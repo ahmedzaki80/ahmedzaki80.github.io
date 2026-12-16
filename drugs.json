@@ -9032,5 +9032,1771 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"etoposide": {
+  "generic_name": "Etoposide",
+
+  "brand_names": [
+    "Eposin",
+    "Etoposid Ebewe",
+    "Etoposide Mylan",
+    "Etopul",
+    "Etosid",
+    "Fytosid",
+    "Lastet"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Etoposid Ebewe",
+
+      "active_ingredient": "etoposide",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Do not give as a rapid intravenous injection"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, only that the concentrate must be diluted before use, so every bag size sold here is offered. In-use stability was demonstrated at 0.2 and 0.4 mg/mL, so check the final concentration the calculator shows."
+        },
+
+        "administration": "Intravenous infusion, usually over 30 to 60 minutes.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Do not give as a rapid intravenous injection",
+
+        "mixing": "Add the concentrate to the bag and mix. Do not use a solution that shows precipitation.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other medicines in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze.",
+
+        "special_notes": [
+          "In-use stability was demonstrated at 0.2 and 0.4 mg/mL; outside that range the product information gives no stability data.",
+          "Do not store the diluted solution in a refrigerator: cold can cause precipitation.",
+          "Do not use the solution if it shows any sign of precipitation."
+        ],
+
+        "source": "Approved SmPC for etoposide 20 mg/mL concentrate for solution for infusion (Fresenius Kabi, MHRA text updated 12 November 2025), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Etoposide Mylan",
+
+      "active_ingredient": "etoposide",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial of concentrate",
+        "200 mg/10 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Do not give as a rapid intravenous injection"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, only that the concentrate must be diluted before use, so every bag size sold here is offered. In-use stability was demonstrated at 0.2 and 0.4 mg/mL, so check the final concentration the calculator shows."
+        },
+
+        "administration": "Intravenous infusion, usually over 30 to 60 minutes.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Do not give as a rapid intravenous injection",
+
+        "mixing": "Add the concentrate to the bag and mix. Do not use a solution that shows precipitation.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other medicines in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze.",
+
+        "special_notes": [
+          "In-use stability was demonstrated at 0.2 and 0.4 mg/mL; outside that range the product information gives no stability data.",
+          "Do not store the diluted solution in a refrigerator: cold can cause precipitation.",
+          "Do not use the solution if it shows any sign of precipitation."
+        ],
+
+        "source": "Approved SmPC for etoposide 20 mg/mL concentrate for solution for infusion (Fresenius Kabi, MHRA text updated 12 November 2025), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Etopul",
+
+      "active_ingredient": "etoposide",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Do not give as a rapid intravenous injection"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, only that the concentrate must be diluted before use, so every bag size sold here is offered. In-use stability was demonstrated at 0.2 and 0.4 mg/mL, so check the final concentration the calculator shows."
+        },
+
+        "administration": "Intravenous infusion, usually over 30 to 60 minutes.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Do not give as a rapid intravenous injection",
+
+        "mixing": "Add the concentrate to the bag and mix. Do not use a solution that shows precipitation.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other medicines in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze.",
+
+        "special_notes": [
+          "In-use stability was demonstrated at 0.2 and 0.4 mg/mL; outside that range the product information gives no stability data.",
+          "Do not store the diluted solution in a refrigerator: cold can cause precipitation.",
+          "Do not use the solution if it shows any sign of precipitation."
+        ],
+
+        "source": "Approved SmPC for etoposide 20 mg/mL concentrate for solution for infusion (Fresenius Kabi, MHRA text updated 12 November 2025), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Etosid",
+
+      "active_ingredient": "etoposide",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Do not give as a rapid intravenous injection"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, only that the concentrate must be diluted before use, so every bag size sold here is offered. In-use stability was demonstrated at 0.2 and 0.4 mg/mL, so check the final concentration the calculator shows."
+        },
+
+        "administration": "Intravenous infusion, usually over 30 to 60 minutes.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Do not give as a rapid intravenous injection",
+
+        "mixing": "Add the concentrate to the bag and mix. Do not use a solution that shows precipitation.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other medicines in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze.",
+
+        "special_notes": [
+          "In-use stability was demonstrated at 0.2 and 0.4 mg/mL; outside that range the product information gives no stability data.",
+          "Do not store the diluted solution in a refrigerator: cold can cause precipitation.",
+          "Do not use the solution if it shows any sign of precipitation."
+        ],
+
+        "source": "Approved SmPC for etoposide 20 mg/mL concentrate for solution for infusion (Fresenius Kabi, MHRA text updated 12 November 2025), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Fytosid",
+
+      "active_ingredient": "etoposide",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Do not give as a rapid intravenous injection"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, only that the concentrate must be diluted before use, so every bag size sold here is offered. In-use stability was demonstrated at 0.2 and 0.4 mg/mL, so check the final concentration the calculator shows."
+        },
+
+        "administration": "Intravenous infusion, usually over 30 to 60 minutes.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Do not give as a rapid intravenous injection",
+
+        "mixing": "Add the concentrate to the bag and mix. Do not use a solution that shows precipitation.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other medicines in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze.",
+
+        "special_notes": [
+          "In-use stability was demonstrated at 0.2 and 0.4 mg/mL; outside that range the product information gives no stability data.",
+          "Do not store the diluted solution in a refrigerator: cold can cause precipitation.",
+          "Do not use the solution if it shows any sign of precipitation."
+        ],
+
+        "source": "Approved SmPC for etoposide 20 mg/mL concentrate for solution for infusion (Fresenius Kabi, MHRA text updated 12 November 2025), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Lastet",
+
+      "active_ingredient": "etoposide",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Do not give as a rapid intravenous injection"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, only that the concentrate must be diluted before use, so every bag size sold here is offered. In-use stability was demonstrated at 0.2 and 0.4 mg/mL, so check the final concentration the calculator shows."
+        },
+
+        "administration": "Intravenous infusion, usually over 30 to 60 minutes.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Do not give as a rapid intravenous injection",
+
+        "mixing": "Add the concentrate to the bag and mix. Do not use a solution that shows precipitation.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other medicines in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze.",
+
+        "special_notes": [
+          "In-use stability was demonstrated at 0.2 and 0.4 mg/mL; outside that range the product information gives no stability data.",
+          "Do not store the diluted solution in a refrigerator: cold can cause precipitation.",
+          "Do not use the solution if it shows any sign of precipitation."
+        ],
+
+        "source": "Approved SmPC for etoposide 20 mg/mL concentrate for solution for infusion (Fresenius Kabi, MHRA text updated 12 November 2025), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Eposin",
+
+      "active_ingredient": "etoposide",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "vial of concentrate at 20 mg/mL"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Do not give as a rapid intravenous injection"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, only that the concentrate must be diluted before use, so every bag size sold here is offered. In-use stability was demonstrated at 0.2 and 0.4 mg/mL, so check the final concentration the calculator shows."
+        },
+
+        "administration": "Intravenous infusion, usually over 30 to 60 minutes.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Do not give as a rapid intravenous injection",
+
+        "mixing": "Add the concentrate to the bag and mix. Do not use a solution that shows precipitation.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other medicines in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Diluted to 0.2 or 0.4 mg/mL: chemically and physically stable up to 24 hours at 15-25 C. From a microbiological point of view use it immediately, and normally not beyond 12 hours at 15-25 C unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze.",
+
+        "special_notes": [
+          "In-use stability was demonstrated at 0.2 and 0.4 mg/mL; outside that range the product information gives no stability data.",
+          "Do not store the diluted solution in a refrigerator: cold can cause precipitation.",
+          "Do not use the solution if it shows any sign of precipitation."
+        ],
+
+        "source": "Approved SmPC for etoposide 20 mg/mL concentrate for solution for infusion (Fresenius Kabi, MHRA text updated 12 November 2025), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Podophyllotoxin derivative (topoisomerase II inhibitor)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Small cell lung cancer",
+    "Testicular cancer",
+    "Hodgkin and non-Hodgkin lymphoma",
+    "Acute myeloid leukaemia",
+    "Ovarian cancer",
+    "Gestational trophoblastic disease"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 20 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% dextrose. In-use stability is demonstrated at 0.2 and 0.4 mg/mL.",
+
+    "infusion_time": "Usually 30 to 60 minutes."
+  },
+
+  "warnings": [
+    "Myelosuppression, mainly leukopenia and thrombocytopenia.",
+    "Hypersensitivity reactions, including anaphylaxis.",
+    "Hypotension with rapid infusion.",
+    "Peripheral neuropathy.",
+    "Nausea, vomiting and mucositis."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Nausea and vomiting",
+    "Mucositis",
+    "Alopecia",
+    "Hypotension",
+    "Hypersensitivity reactions"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Etoposide 20 mg/mL concentrate for solution for infusion SmPC (Fresenius Kabi, MHRA)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://patient-info.co.uk/etoposide-20-mg-ml-concentrate-for-solution-for-infusion-86820/summary-of-medicine-characteristics"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"cytarabine": {
+  "generic_name": "Cytarabine",
+
+  "brand_names": [
+    "Alexan",
+    "Tabine",
+    "Aracytin",
+    "Cytarabine",
+    "Cytarabine Stada"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Alexan",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Alexan",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "50 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "500 mg/10 mL vial",
+        "1000 mg/20 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Tabine",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL ampoule"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Aracytin",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Cytarabine",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL ampoule"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Cytarabine",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "50 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "500 mg/10 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Cytarabine Stada",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "40 mg/2 mL vial",
+        "100 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Cytarabine Stada",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "50 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 g/20 mL vial",
+        "4 g/80 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+      }
+    }
+  ],
+
+  "drug_class": "Pyrimidine antimetabolite",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Acute myeloid leukaemia, induction and consolidation",
+    "Acute lymphoblastic leukaemia",
+    "Non-Hodgkin lymphoma, high-dose regimens"
+  ],
+
+  "routes": [
+    "Intravenous infusion",
+    "Intravenous injection",
+    "Subcutaneous injection"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 20 or 50 mg/mL: no reconstitution needed, but it is diluted for infusion.",
+
+    "dilution": "Dilute in water for injections, 0.9% sodium chloride or 5% dextrose. The product information fixes no infusion volume.",
+
+    "infusion_time": "Set by the regimen: rapid intravenous injection, or infusion over minutes to hours."
+  },
+
+  "warnings": [
+    "Myelosuppression, with a characteristic megaloblastic marrow.",
+    "Cerebellar toxicity, more likely with high doses and with rapid infusion.",
+    "Conjunctivitis and keratitis with high-dose regimens.",
+    "Nausea, vomiting and mucositis.",
+    "Cytarabine syndrome: fever, rash, arthralgia and occasionally chest pain."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Nausea and vomiting",
+    "Mucositis",
+    "Cerebellar toxicity",
+    "Conjunctivitis",
+    "Rash"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Cytarabine Injection Solution 100 mg/mL SmPC (Hospira UK, emc product 1570)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/1570/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"epirubicin": {
+  "generic_name": "Epirubicin",
+
+  "brand_names": [
+    "Epirubicin Ebewe",
+    "Epirubicin Mylan",
+    "Epizin",
+    "Farmorubicin RD",
+    "Riboepi"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Epirubicin Ebewe",
+
+      "active_ingredient": "epirubicin",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial",
+        "50 mg/25 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid intravenous bolus",
+          "Do not give by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, so every bag size sold here is offered. Epirubicin is often given as a slow intravenous injection instead, which needs no bag."
+        },
+
+        "administration": "Slow intravenous injection over 3 to 5 minutes, or as an infusion. Given through the tubing of a free-running 0.9% sodium chloride infusion after checking the needle is properly in the vein.",
+
+        "iv_push_or_bolus": "Do not give as a rapid intravenous bolus; Do not give by the intrathecal route",
+
+        "mixing": "Add the injection to the bag and mix. The solution contains no preservative, so any unused portion of the vial is discarded immediately.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C.",
+
+          "5% Dextrose in Water": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "Epirubicin is a vesicant: check the line is properly in the vein before giving it, and stop at once if extravasation is suspected.",
+          "The injection contains no preservative; discard any unused portion of the vial.",
+          "Urine may be coloured red for a day or two after the dose."
+        ],
+
+        "source": "Approved SmPC for epirubicin hydrochloride 2 mg/mL solution for injection (emc product 13242), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Epirubicin Mylan",
+
+      "active_ingredient": "epirubicin",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial",
+        "50 mg/25 mL vial",
+        "100 mg/50 mL vial",
+        "200 mg/100 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid intravenous bolus",
+          "Do not give by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, so every bag size sold here is offered. Epirubicin is often given as a slow intravenous injection instead, which needs no bag."
+        },
+
+        "administration": "Slow intravenous injection over 3 to 5 minutes, or as an infusion. Given through the tubing of a free-running 0.9% sodium chloride infusion after checking the needle is properly in the vein.",
+
+        "iv_push_or_bolus": "Do not give as a rapid intravenous bolus; Do not give by the intrathecal route",
+
+        "mixing": "Add the injection to the bag and mix. The solution contains no preservative, so any unused portion of the vial is discarded immediately.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C.",
+
+          "5% Dextrose in Water": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "Epirubicin is a vesicant: check the line is properly in the vein before giving it, and stop at once if extravasation is suspected.",
+          "The injection contains no preservative; discard any unused portion of the vial.",
+          "Urine may be coloured red for a day or two after the dose."
+        ],
+
+        "source": "Approved SmPC for epirubicin hydrochloride 2 mg/mL solution for injection (emc product 13242), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Epizin",
+
+      "active_ingredient": "epirubicin",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial",
+        "50 mg/25 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid intravenous bolus",
+          "Do not give by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, so every bag size sold here is offered. Epirubicin is often given as a slow intravenous injection instead, which needs no bag."
+        },
+
+        "administration": "Slow intravenous injection over 3 to 5 minutes, or as an infusion. Given through the tubing of a free-running 0.9% sodium chloride infusion after checking the needle is properly in the vein.",
+
+        "iv_push_or_bolus": "Do not give as a rapid intravenous bolus; Do not give by the intrathecal route",
+
+        "mixing": "Add the injection to the bag and mix. The solution contains no preservative, so any unused portion of the vial is discarded immediately.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C.",
+
+          "5% Dextrose in Water": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "Epirubicin is a vesicant: check the line is properly in the vein before giving it, and stop at once if extravasation is suspected.",
+          "The injection contains no preservative; discard any unused portion of the vial.",
+          "Urine may be coloured red for a day or two after the dose."
+        ],
+
+        "source": "Approved SmPC for epirubicin hydrochloride 2 mg/mL solution for injection (emc product 13242), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Farmorubicin RD",
+
+      "active_ingredient": "epirubicin",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial",
+        "50 mg/25 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid intravenous bolus",
+          "Do not give by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, so every bag size sold here is offered. Epirubicin is often given as a slow intravenous injection instead, which needs no bag."
+        },
+
+        "administration": "Slow intravenous injection over 3 to 5 minutes, or as an infusion. Given through the tubing of a free-running 0.9% sodium chloride infusion after checking the needle is properly in the vein.",
+
+        "iv_push_or_bolus": "Do not give as a rapid intravenous bolus; Do not give by the intrathecal route",
+
+        "mixing": "Add the injection to the bag and mix. The solution contains no preservative, so any unused portion of the vial is discarded immediately.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C.",
+
+          "5% Dextrose in Water": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "Epirubicin is a vesicant: check the line is properly in the vein before giving it, and stop at once if extravasation is suspected.",
+          "The injection contains no preservative; discard any unused portion of the vial.",
+          "Urine may be coloured red for a day or two after the dose."
+        ],
+
+        "source": "Approved SmPC for epirubicin hydrochloride 2 mg/mL solution for injection (emc product 13242), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Riboepi",
+
+      "active_ingredient": "epirubicin",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial",
+        "50 mg/25 mL vial",
+        "200 mg/100 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid intravenous bolus",
+          "Do not give by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume, so every bag size sold here is offered. Epirubicin is often given as a slow intravenous injection instead, which needs no bag."
+        },
+
+        "administration": "Slow intravenous injection over 3 to 5 minutes, or as an infusion. Given through the tubing of a free-running 0.9% sodium chloride infusion after checking the needle is properly in the vein.",
+
+        "iv_push_or_bolus": "Do not give as a rapid intravenous bolus; Do not give by the intrathecal route",
+
+        "mixing": "Add the injection to the bag and mix. The solution contains no preservative, so any unused portion of the vial is discarded immediately.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C.",
+
+          "5% Dextrose in Water": "After first puncture of the stopper the solution may be kept up to 24 hours at 2-8 C protected from light. From a microbiological point of view use it immediately; if not, normally not more than 24 hours at 2-8 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "Epirubicin is a vesicant: check the line is properly in the vein before giving it, and stop at once if extravasation is suspected.",
+          "The injection contains no preservative; discard any unused portion of the vial.",
+          "Urine may be coloured red for a day or two after the dose."
+        ],
+
+        "source": "Approved SmPC for epirubicin hydrochloride 2 mg/mL solution for injection (emc product 13242), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Anthracycline antineoplastic antibiotic",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Breast cancer",
+    "Non-Hodgkin lymphoma",
+    "Gastric cancer",
+    "Oesophageal cancer",
+    "Small cell lung cancer",
+    "Soft tissue sarcoma"
+  ],
+
+  "routes": [
+    "Intravenous injection",
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 2 mg/mL: no reconstitution needed.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% dextrose when an infusion is used; the product information fixes no volume.",
+
+    "infusion_time": "As a slow intravenous injection over 3 to 5 minutes, or as an infusion through a free-running saline line."
+  },
+
+  "warnings": [
+    "Cardiotoxicity, cumulative and dose-limiting; keep within the maximum cumulative dose.",
+    "Severe myelosuppression.",
+    "Vesicant: extravasation causes severe tissue damage.",
+    "Nausea, vomiting and mucositis.",
+    "Red colouration of urine."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Nausea and vomiting",
+    "Mucositis",
+    "Alopecia",
+    "Cardiotoxicity",
+    "Extravasation injury"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Epirubicin Hydrochloride 2 mg/mL solution for injection SmPC (emc product 13242)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/13242/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
