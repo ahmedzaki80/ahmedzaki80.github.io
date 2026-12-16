@@ -3754,89 +3754,51 @@
   "generic_name": "Carboplatin",
 
   "brand_names": [
-    "Carboplatin"
-  ],
-
-  "drug_class": "Platinum-based antineoplastic agent",
-
-  "category": "Oncology",
-
-  "indications": [
-    "Treatment of ovarian cancer according to the prescribed chemotherapy regimen",
-    "May be used in combination chemotherapy regimens for other malignancies according to the prescribed protocol"
-  ],
-
-  "routes": [
-    "Intravenous"
-  ],
-
-  "preparation": {
-    "status": "Ready-to-use solution; no reconstitution required.",
-
-    "dilution": "Dilute according to the prescribed regimen and institutional protocol using 0.9% Sodium Chloride or 5% Dextrose in Water. The final diluted concentration should be at least 0.5 mg/mL.",
-
-    "infusion_time": "Administer by intravenous infusion over 15 minutes or longer according to the prescribed regimen and institutional protocol."
-  },
-
-  "warnings": [
-    "Do not administer undiluted.",
-    "Do not administer as an intravenous push or bolus.",
-    "Carboplatin is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-    "Monitor for hypersensitivity or anaphylactic-like reactions during administration.",
-    "Verify a secure and patent intravenous line before and during administration.",
-    "Protect the product from light according to product-specific labeling."
-  ],
-
-  "adverse_effects": [
-    "Myelosuppression",
-    "Nausea and vomiting",
-    "Hypersensitivity reactions",
-    "Thrombocytopenia",
-    "Neutropenia",
-    "Anemia",
-    "Peripheral neuropathy",
-    "Ototoxicity"
-  ],
-
-  "references": [
-    {
-      "name": "DailyMed – Carboplatin Injection Prescribing Information",
-      "type": "Official prescribing information"
-    }
+    "Carboplatin Ebewe",
+    "Carboplatin Actavis",
+    "Carboplatin Pfizer",
+    "Carboplatin Sandoz",
+    "Carboplatine Mylan",
+    "Carbosin",
+    "Carbotinol",
+    "Cytocarb",
+    "Kemocarb"
   ],
 
   "products": [
     {
-      "brand_name": "Carboplatin",
+      "brand_name": "Carboplatin Ebewe",
 
       "active_ingredient": "carboplatin",
 
       "concentration": "10 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "150 mg/15 mL solution",
-        "450 mg/45 mL solution"
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
       ],
 
-      "route": "Intravenous",
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
-
         "diluent_options": [
           "0.9% Sodium Chloride",
           "5% Dextrose in Water"
         ],
 
         "do_not_use": [
-          "Do not administer undiluted",
-          "Do not administer as an intravenous push or bolus"
+          "Aluminium-containing needles or administration equipment"
         ],
-
-        "concentration_requirement": {
-          "minimum": 0.5,
-          "unit": "mg/mL",
-          "description": "The final diluted carboplatin concentration should be at least 0.5 mg/mL."
-        },
 
         "available_bag_sizes": [
           100,
@@ -3846,40 +3808,734 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select the final total infusion volume according to the prescribed regimen and institutional protocol. The final carboplatin concentration must be at least 0.5 mg/mL."
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
         },
 
-        "administration": "Intravenous infusion over 15 minutes or longer according to the prescribed regimen and institutional protocol",
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
 
-        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
 
-        "mixing": "Gently mix after dilution according to institutional aseptic preparation procedures.",
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
 
-        "line": "Administer through a secure, patent intravenous line and monitor the patient during administration.",
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
 
-        "compatibility": [
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Carboplatin Actavis",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
           "0.9% Sodium Chloride",
           "5% Dextrose in Water"
         ],
 
-        "special_notes": [
-          "Ready-to-use solution; no reconstitution required.",
-          "Carboplatin is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-          "Protect the product from light according to product labeling.",
-          "Inspect the solution visually for particulate matter and discoloration before administration.",
-          "The diluted solution should be discarded according to the applicable product-specific stability information.",
-          "Monitor for hypersensitivity or anaphylactic-like reactions during administration.",
-          "Carboplatin dosing is commonly calculated using the Calvert formula based on target AUC and renal function."
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
         ],
 
-        "source": "Current Carboplatin Injection prescribing information / DailyMed; verify the specific local carboplatin product information before clinical use."
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
+    },
+
+    {
+      "brand_name": "Carboplatin Pfizer",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/5 mL vial of concentrate",
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Carboplatin Sandoz",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Carboplatine Mylan",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Carbosin",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Carbotinol",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/5 mL vial of concentrate",
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Cytocarb",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Kemocarb",
+
+      "active_ingredient": "carboplatin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and protect from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "150 mg/15 mL vial of concentrate",
+        "450 mg/45 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Aluminium-containing needles or administration equipment"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires dilution before infusion but fixes no bag volume or final concentration. The volume is the one the protocol specifies; the label only gives the in-use stability of diluted solutions at 0.2 to 3.5 mg/mL."
+        },
+
+        "administration": "Single short intravenous infusion over 15 to 60 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not use aluminium-containing equipment.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% glucose: chemical and physical in-use stability demonstrated for 56 days at 2-8 C at final concentrations of 0.2 to 3.5 mg/mL in non-PVC bags protected from light.",
+
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically stable for up to 24 hours at 2-8 C and up to 8 hours at 22 C."
+        },
+
+        "vial_stability": "Store at 2-8 C and protect from light. From a microbiological point of view use the diluted solution immediately unless it was prepared under validated aseptic conditions.",
+
+        "special_notes": [
+          "Aluminium-containing equipment must not be used: aluminium reacts with carboplatin.",
+          "The dose is usually set by renal function (Calvert formula or AUC), so check the prescribed total mg against the protocol.",
+          "Inspect for particulate matter before use; if particles are seen, shake and re-inspect and do not use the vial if they persist.",
+          "Myelosuppression, especially thrombocytopenia, is dose limiting and worse with poor renal function.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Carboplatin 10 mg/mL concentrate SmPC (emc, Hospira), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    }
+  ],
+
+  "drug_class": "Platinum-based antineoplastic agent",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Ovarian cancer",
+    "Non-small cell lung cancer",
+    "Squamous cell carcinoma of the head and neck",
+    "Testicular cancer",
+    "Bladder cancer",
+    "Breast cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 10 mg/mL: it must be diluted before administration.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% glucose. The product information fixes no bag volume and no final concentration range; it gives in-use stability for dilutions between 0.2 and 3.5 mg/mL.",
+
+    "infusion_time": "Single short infusion over 15 to 60 minutes."
+  },
+
+  "warnings": [
+    "Myelosuppression, especially thrombocytopenia, is dose limiting.",
+    "Dose is set by renal function; reduce it in renal impairment.",
+    "Hypersensitivity reactions, including anaphylaxis, are more common after repeated courses.",
+    "Nausea and vomiting, sometimes delayed.",
+    "Peripheral neuropathy, usually after several courses.",
+    "Aluminium-containing equipment must not be used."
+  ],
+
+  "adverse_effects": [
+    "Thrombocytopenia",
+    "Neutropenia",
+    "Anaemia",
+    "Nausea and vomiting",
+    "Electrolyte disturbances",
+    "Peripheral neuropathy",
+    "Hypersensitivity reactions"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Carboplatin 10 mg/mL concentrate for solution for infusion SmPC (emc, Hospira)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.2, 6.3; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/3787/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
-  "cisplatin": {
+
+"cisplatin": {
   "generic_name": "Cisplatin",
 
   "brand_names": [
