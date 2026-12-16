@@ -20299,5 +20299,175 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"aldesleukin": {
+  "generic_name": "Aldesleukin",
+
+  "brand_names": [
+    "Proleukin"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Proleukin",
+
+      "active_ingredient": "aldesleukin",
+
+      "concentration": "18 million IU/mL",
+
+      "dose_unit": "million IU",
+
+          "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "22 million IU vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% sodium chloride or bacteriostatic water, for reconstitution or dilution",
+          "In-line filters of any kind",
+          "Shaking the vial",
+          "Co-administering other drugs through the same line"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The label dilutes to 0.03 to 0.07 mg/mL: 25 mL of 5% glucose for doses up to 25.4 million IU, 50 mL up to 60 million IU, and 100 mL above that. 25 mL is not a size sold here, so a dose of 25.4 million IU or less falls below the label's concentration floor in the smallest sold bag."
+        },
+
+        "concentration_requirement": {
+          "minimum": 0.49,
+
+          "maximum": 1.15,
+
+          "unit": "million IU/mL"
+        },
+
+        "administration": "Intravenous infusion over 15 minutes. Do not use an in-line filter.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute the 22 million IU vial with 1.2 mL of sterile water for injection, added down the wall of the vial, to 18 million IU/mL. Swirl slowly; do not shake. Withdraw the dose and add it to a PVC bag of 5% glucose.",
+
+        "compatibility": "5% glucose only, in a PVC bag. Never sodium chloride and never bacteriostatic water. No in-line filters.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted solution: store at 2-8 C, protected from light, for no more than 48 hours from preparation to the end of the infusion. Do not freeze. Let it come to room temperature before infusing."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C. Reconstituted vial contains no preservative: use it and discard the remainder.",
+
+        "special_notes": [
+          "Reconstitute with 1.2 mL of sterile water for injection to 18 million IU/mL. Never sodium chloride, never bacteriostatic water.",
+          "Dilute in 5% glucose only, in a PVC bag, to 0.03 to 0.07 mg/mL.",
+          "The label's 25 mL dilution volume for doses up to 25.4 million IU is not a sold bag size here.",
+          "No in-line filters, and never share the line with another drug.",
+          "Capillary leak syndrome and hypotension are the defining toxicities: this needs an intensive-care-capable setting."
+        ],
+
+        "source": "FDA prescribing information for Proleukin (aldesleukin) for injection, section 2.5 Preparation and Administration, checked 16 December 2026. The Egyptian market entry gives Proleukin I.V. infusion without a strength, so the 22 million IU (1.3 mg) vial and the reconstitution and dilution volumes come from this label."
+      }
+    }
+  ],
+
+  "dose_unit": "million IU",
+
+  "reconstitution": {
+    "22 million IU": {
+      "diluent": "Sterile Water for Injection",
+
+      "volume_to_add": "1.2 mL",
+
+      "resulting_concentration": "18 million IU/mL",
+
+      "resulting_volume": 1.2
+    }
+  },
+
+  "drug_class": "Recombinant interleukin-2",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Metastatic renal cell carcinoma",
+    "Metastatic melanoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for injection: reconstitute with 1.2 mL of sterile water for injection to 18 million IU/mL.",
+
+    "dilution": "Dilute in 5% glucose to 0.03 to 0.07 mg/mL: 25 mL up to 25.4 million IU, 50 mL up to 60 million IU, 100 mL above that.",
+
+    "infusion_time": "15 minutes."
+  },
+
+  "warnings": [
+    "Capillary leak syndrome.",
+    "Hypotension and arrhythmias.",
+    "Renal and hepatic toxicity.",
+    "Mental status changes.",
+    "Infection and neutropenia.",
+    "Never reconstitute or dilute with sodium chloride."
+  ],
+
+  "adverse_effects": [
+    "Hypotension",
+    "Fever and chills",
+    "Capillary leak syndrome",
+    "Oliguria",
+    "Nausea",
+    "Vomiting",
+    "Rash",
+    "Confusion"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Proleukin (aldesleukin) for injection, FDA prescribing information",
+
+      "type": "Regulatory (US); section 2.5; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3c516ad-d405-4fbe-af6a-962080dbfa7d"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
