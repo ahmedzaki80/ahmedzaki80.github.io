@@ -7270,81 +7270,47 @@
 },
 
 "leucovorin": {
-  "generic_name": "Leucovorin",
+  "generic_name": "Calcium folinate (leucovorin)",
+
   "brand_names": [
+    "Folinobiogen",
     "Nyrin",
-    "Folinobiogen"
-  ],
-  "drug_class": "Folate analog",
-  "category": "Oncology",
-
-  "indications": [
-    "Folinic acid rescue after high-dose methotrexate therapy",
-    "Reduction of toxicity associated with folic acid antagonist overdose",
-    "Enhancement of fluorouracil activity in combination chemotherapy regimens",
-    "Treatment of folate deficiency when parenteral folinic acid is indicated"
-  ],
-
-  "routes": [
-    "Intravenous",
-    "Intramuscular"
-  ],
-
-  "preparation": {
-    "status": "Ready-to-use solution; no reconstitution required for the listed products.",
-    "dilution": "For intravenous infusion, dilute according to the prescribed regimen and product-specific instructions using a compatible diluent.",
-    "infusion_time": "Administration rate and infusion duration are regimen-dependent. Because of the calcium content, intravenous administration should not exceed 160 mg/min."
-  },
-
-  "warnings": [
-    "Do not administer leucovorin intrathecally.",
-    "Do not exceed 160 mg/min when administered intravenously.",
-    "Leucovorin dose and timing are regimen-dependent, particularly for methotrexate rescue.",
-    "Do not mix calcium folinate in the same infusion as 5-fluorouracil unless compatibility has been specifically established for the exact products and conditions.",
-    "Monitor methotrexate concentrations and renal function when leucovorin is used for high-dose methotrexate rescue.",
-    "Leucovorin does not reverse the toxic effects of folic acid antagonists when administered too late in the rescue setting.",
-    "Inspect the solution visually for particulate matter and discoloration before administration."
-  ],
-
-  "adverse_effects": [
-    "Allergic reactions",
-    "Hypersensitivity reactions",
-    "Fever",
-    "Gastrointestinal disturbances",
-    "Seizures have been reported rarely"
-  ],
-
-  "references": [
-    {
-      "name": "Leucovorin Calcium Injection – DailyMed Prescribing Information",
-      "type": "Official prescribing information"
-    },
-    {
-      "name": "Calcium Folinate Injection/Infusion – Summary of Product Characteristics",
-      "type": "Official product information"
-    }
+    "Bendafolin",
+    "Calcifolinon",
+    "Calcium Folinate",
+    "Calcium Folinate Stada"
   ],
 
   "products": [
     {
-      "brand_name": "Nyrin",
-      "active_ingredient": "leucovorin calcium",
+      "brand_name": "Folinobiogen",
+
+      "active_ingredient": "calcium folinate (folinic acid)",
+
       "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial or ampoule",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store protected from light.",
+
+        "reuse_conditions": "Single use only: use immediately after opening and discard what is left."
+      },
+
       "presentations": [
-        "50 mg/5 mL solution"
+        "50 mg/5 mL vial",
+        "100 mg/10 mL vial",
+        "300 mg/30 mL vial"
       ],
-      "route": "Intravenous / Intramuscular",
+
+      "route": "Intravenous",
 
       "iv_preparation": {
         "diluent_options": [
           "0.9% Sodium Chloride",
           "5% Dextrose in Water"
-        ],
-
-        "do_not_use": [
-          "Do not administer intrathecally",
-          "Do not exceed 160 mg/min during intravenous administration",
-          "Do not mix in the same infusion as 5-fluorouracil unless compatibility has been specifically established"
         ],
 
         "available_bag_sizes": [
@@ -7356,59 +7322,69 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select the final total infusion volume according to the prescribed regimen and institutional protocol. No universal product-specific final infusion volume is imposed."
+
+          "basis": "bag",
+
+          "description": "The product information allows dilution in 0.9% sodium chloride or 5% glucose and fixes no bag volume or final concentration. The volume is the one the protocol specifies; it may also be given as a bolus injection."
         },
 
-        "administration": "Intravenous or intramuscular administration according to the prescribed regimen.",
+        "administration": "Bolus intravenous injection, or infusion over the time the protocol specifies (commonly 2 hours with fluorouracil regimens). Never faster than 160 mg per minute.",
 
-        "iv_push_or_bolus": "Intravenous injection may be used when specified by the prescribed regimen, with a maximum intravenous administration rate of 160 mg/min.",
+        "iv_push_or_bolus": "Bolus injection is a normal route for calcium folinate; do not exceed 160 mg per minute.",
 
-        "mixing": "For intravenous infusion, dilute the required dose aseptically with a compatible diluent according to the prescribed regimen and product-specific instructions.",
+        "mixing": "Withdraw the dose and add it to the bag, or give it as a bolus. Mix by gentle inversion.",
 
-        "line": "Administer through a secure, patent intravenous line. When used with fluorouracil, follow the specific chemotherapy protocol and compatibility instructions.",
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not mix with fluorouracil in the same bag; they are given separately.",
 
-        "compatibility": [
-          "0.9% Sodium Chloride",
-          "5% Dextrose in Water"
-        ],
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for 4 days at 25 C protected from light and at 2-8 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "After dilution in 5% glucose: chemical and physical in-use stability has been demonstrated; keep it protected from light and use it within the microbiological limits for an aseptically prepared product."
+        },
+
+        "vial_stability": "Use immediately after opening the vial. Protect from light.",
 
         "special_notes": [
-          "Ready-to-use solution; no reconstitution required.",
-          "Dose and administration schedule are highly regimen-dependent.",
-          "High-dose methotrexate rescue requires timing based on the methotrexate treatment regimen and serum methotrexate concentrations.",
-          "Do not mix in the same infusion as 5-fluorouracil unless compatibility has been specifically established.",
-          "Protect and handle according to the specific product information.",
-          "Inspect visually before administration."
+          "Do not exceed 160 mg per minute intravenously, because of the calcium content of the solution.",
+          "Calcium folinate and fluorouracil are given separately, never mixed in the same bag.",
+          "Protect the solution from light.",
+          "Inspect before use and discard if particles or deterioration are visible.",
+          "Single use only."
         ],
 
-        "source": "Nyrin 50 mg/5 mL product information; Leucovorin Calcium Injection prescribing information. Verify the current local Nyrin leaflet before clinical use."
+        "source": "Calcium folinate 10 mg/mL solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
     },
 
     {
-      "brand_name": "Folinobiogen",
-      "active_ingredient": "leucovorin calcium",
+      "brand_name": "Nyrin",
+
+      "active_ingredient": "calcium folinate (folinic acid)",
+
       "concentration": "10 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial or ampoule",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store protected from light.",
+
+        "reuse_conditions": "Single use only: use immediately after opening and discard what is left."
+      },
+
       "presentations": [
-        "50 mg/5 mL solution",
-        "100 mg/10 mL solution"
+        "50 mg/5 mL ampoule"
       ],
 
-      "route": "Intravenous / Intramuscular",
+      "route": "Intravenous",
 
       "iv_preparation": {
         "diluent_options": [
           "0.9% Sodium Chloride",
           "5% Dextrose in Water"
-        ],
-
-        "do_not_use": [
-          "Do not administer intrathecally",
-          "Do not exceed 160 mg/min during intravenous administration",
-          "Do not mix in the same infusion as 5-fluorouracil unless compatibility has been specifically established"
         ],
 
         "available_bag_sizes": [
@@ -7420,39 +7396,402 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select the final total infusion volume according to the prescribed regimen and institutional protocol. No universal product-specific final infusion volume is imposed."
+
+          "basis": "bag",
+
+          "description": "The product information allows dilution in 0.9% sodium chloride or 5% glucose and fixes no bag volume or final concentration. The volume is the one the protocol specifies; it may also be given as a bolus injection."
         },
 
-        "administration": "Intravenous or intramuscular administration according to the prescribed regimen.",
+        "administration": "Bolus intravenous injection, or infusion over the time the protocol specifies (commonly 2 hours with fluorouracil regimens). Never faster than 160 mg per minute.",
 
-        "iv_push_or_bolus": "Intravenous injection may be used when specified by the prescribed regimen, with a maximum intravenous administration rate of 160 mg/min.",
+        "iv_push_or_bolus": "Bolus injection is a normal route for calcium folinate; do not exceed 160 mg per minute.",
 
-        "mixing": "For intravenous infusion, dilute the required dose aseptically with a compatible diluent according to the prescribed regimen and product-specific instructions.",
+        "mixing": "Withdraw the dose and add it to the bag, or give it as a bolus. Mix by gentle inversion.",
 
-        "line": "Administer through a secure, patent intravenous line. When used with fluorouracil, follow the specific chemotherapy protocol and compatibility instructions.",
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not mix with fluorouracil in the same bag; they are given separately.",
 
-        "compatibility": [
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for 4 days at 25 C protected from light and at 2-8 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "After dilution in 5% glucose: chemical and physical in-use stability has been demonstrated; keep it protected from light and use it within the microbiological limits for an aseptically prepared product."
+        },
+
+        "vial_stability": "Use immediately after opening the vial. Protect from light.",
+
+        "special_notes": [
+          "Do not exceed 160 mg per minute intravenously, because of the calcium content of the solution.",
+          "Calcium folinate and fluorouracil are given separately, never mixed in the same bag.",
+          "Protect the solution from light.",
+          "Inspect before use and discard if particles or deterioration are visible.",
+          "Single use only."
+        ],
+
+        "source": "Calcium folinate 10 mg/mL solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Bendafolin",
+
+      "active_ingredient": "calcium folinate (folinic acid)",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial or ampoule",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store protected from light.",
+
+        "reuse_conditions": "Single use only: use immediately after opening and discard what is left."
+      },
+
+      "presentations": [
+        "10 mg/mL solution, 50 mg vial"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "diluent_options": [
           "0.9% Sodium Chloride",
           "5% Dextrose in Water"
         ],
 
-        "special_notes": [
-          "Ready-to-use solution; no reconstitution required.",
-          "Both listed presentations provide the same concentration of 10 mg/mL.",
-          "Dose and administration schedule are highly regimen-dependent.",
-          "High-dose methotrexate rescue requires timing based on the methotrexate treatment regimen and serum methotrexate concentrations.",
-          "Do not mix in the same infusion as 5-fluorouracil unless compatibility has been specifically established.",
-          "Inspect visually before administration."
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
         ],
 
-        "source": "Folinobiogen 50 mg/5 mL and 100 mg/10 mL product information; Calcium Folinate Injection/Infusion product information. Verify the current local Folinobiogen leaflet before clinical use."
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information allows dilution in 0.9% sodium chloride or 5% glucose and fixes no bag volume or final concentration. The volume is the one the protocol specifies; it may also be given as a bolus injection."
+        },
+
+        "administration": "Bolus intravenous injection, or infusion over the time the protocol specifies (commonly 2 hours with fluorouracil regimens). Never faster than 160 mg per minute.",
+
+        "iv_push_or_bolus": "Bolus injection is a normal route for calcium folinate; do not exceed 160 mg per minute.",
+
+        "mixing": "Withdraw the dose and add it to the bag, or give it as a bolus. Mix by gentle inversion.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not mix with fluorouracil in the same bag; they are given separately.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for 4 days at 25 C protected from light and at 2-8 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "After dilution in 5% glucose: chemical and physical in-use stability has been demonstrated; keep it protected from light and use it within the microbiological limits for an aseptically prepared product."
+        },
+
+        "vial_stability": "Use immediately after opening the vial. Protect from light.",
+
+        "special_notes": [
+          "Do not exceed 160 mg per minute intravenously, because of the calcium content of the solution.",
+          "Calcium folinate and fluorouracil are given separately, never mixed in the same bag.",
+          "Protect the solution from light.",
+          "Inspect before use and discard if particles or deterioration are visible.",
+          "Single use only."
+        ],
+
+        "source": "Calcium folinate 10 mg/mL solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
+    },
+
+    {
+      "brand_name": "Calcifolinon",
+
+      "active_ingredient": "calcium folinate (folinic acid)",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial or ampoule",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store protected from light.",
+
+        "reuse_conditions": "Single use only: use immediately after opening and discard what is left."
+      },
+
+      "presentations": [
+        "50 mg/5 mL vial",
+        "100 mg/10 mL vial"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information allows dilution in 0.9% sodium chloride or 5% glucose and fixes no bag volume or final concentration. The volume is the one the protocol specifies; it may also be given as a bolus injection."
+        },
+
+        "administration": "Bolus intravenous injection, or infusion over the time the protocol specifies (commonly 2 hours with fluorouracil regimens). Never faster than 160 mg per minute.",
+
+        "iv_push_or_bolus": "Bolus injection is a normal route for calcium folinate; do not exceed 160 mg per minute.",
+
+        "mixing": "Withdraw the dose and add it to the bag, or give it as a bolus. Mix by gentle inversion.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not mix with fluorouracil in the same bag; they are given separately.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for 4 days at 25 C protected from light and at 2-8 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "After dilution in 5% glucose: chemical and physical in-use stability has been demonstrated; keep it protected from light and use it within the microbiological limits for an aseptically prepared product."
+        },
+
+        "vial_stability": "Use immediately after opening the vial. Protect from light.",
+
+        "special_notes": [
+          "Do not exceed 160 mg per minute intravenously, because of the calcium content of the solution.",
+          "Calcium folinate and fluorouracil are given separately, never mixed in the same bag.",
+          "Protect the solution from light.",
+          "Inspect before use and discard if particles or deterioration are visible.",
+          "Single use only."
+        ],
+
+        "source": "Calcium folinate 10 mg/mL solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Calcium Folinate (Orion)",
+
+      "active_ingredient": "calcium folinate (folinic acid)",
+
+      "concentration": "3 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial or ampoule",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store protected from light.",
+
+        "reuse_conditions": "Single use only: use immediately after opening and discard what is left."
+      },
+
+      "presentations": [
+        "30 mg/10 mL ampoule"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information allows dilution in 0.9% sodium chloride or 5% glucose and fixes no bag volume or final concentration. The volume is the one the protocol specifies; it may also be given as a bolus injection."
+        },
+
+        "administration": "Bolus intravenous injection, or infusion over the time the protocol specifies (commonly 2 hours with fluorouracil regimens). Never faster than 160 mg per minute.",
+
+        "iv_push_or_bolus": "Bolus injection is a normal route for calcium folinate; do not exceed 160 mg per minute.",
+
+        "mixing": "Withdraw the dose and add it to the bag, or give it as a bolus. Mix by gentle inversion.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not mix with fluorouracil in the same bag; they are given separately.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for 4 days at 25 C protected from light and at 2-8 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "After dilution in 5% glucose: chemical and physical in-use stability has been demonstrated; keep it protected from light and use it within the microbiological limits for an aseptically prepared product."
+        },
+
+        "vial_stability": "Use immediately after opening the vial. Protect from light.",
+
+        "special_notes": [
+          "Do not exceed 160 mg per minute intravenously, because of the calcium content of the solution.",
+          "Calcium folinate and fluorouracil are given separately, never mixed in the same bag.",
+          "Protect the solution from light.",
+          "Inspect before use and discard if particles or deterioration are visible.",
+          "Single use only."
+        ],
+
+        "source": "Calcium folinate 10 mg/mL solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Calcium Folinate Stada",
+
+      "active_ingredient": "calcium folinate (folinic acid)",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial or ampoule",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store protected from light.",
+
+        "reuse_conditions": "Single use only: use immediately after opening and discard what is left."
+      },
+
+      "presentations": [
+        "100 mg vial",
+        "200 mg vial",
+        "500 mg vial",
+        "1 g vial"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information allows dilution in 0.9% sodium chloride or 5% glucose and fixes no bag volume or final concentration. The volume is the one the protocol specifies; it may also be given as a bolus injection."
+        },
+
+        "administration": "Bolus intravenous injection, or infusion over the time the protocol specifies (commonly 2 hours with fluorouracil regimens). Never faster than 160 mg per minute.",
+
+        "iv_push_or_bolus": "Bolus injection is a normal route for calcium folinate; do not exceed 160 mg per minute.",
+
+        "mixing": "Withdraw the dose and add it to the bag, or give it as a bolus. Mix by gentle inversion.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% glucose. Do not mix with fluorouracil in the same bag; they are given separately.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for 4 days at 25 C protected from light and at 2-8 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "After dilution in 5% glucose: chemical and physical in-use stability has been demonstrated; keep it protected from light and use it within the microbiological limits for an aseptically prepared product."
+        },
+
+        "vial_stability": "Use immediately after opening the vial. Protect from light.",
+
+        "special_notes": [
+          "Do not exceed 160 mg per minute intravenously, because of the calcium content of the solution.",
+          "Calcium folinate and fluorouracil are given separately, never mixed in the same bag.",
+          "Protect the solution from light.",
+          "Inspect before use and discard if particles or deterioration are visible.",
+          "Single use only."
+        ],
+
+        "source": "Calcium folinate 10 mg/mL solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    }
+  ],
+
+  "drug_class": "Folate analogue (rescue agent)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "With fluorouracil in colorectal cancer regimens",
+    "High-dose methotrexate rescue",
+    "Treatment of folate deficiency when oral treatment is not possible"
+  ],
+
+  "routes": [
+    "Intravenous"
+  ],
+
+  "preparation": {
+    "status": "Solution for injection or infusion, 10 mg/mL (one product is 3 mg/mL): it may be given as a bolus or diluted for infusion.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% glucose for an infusion. The product information fixes no bag volume or final concentration.",
+
+    "infusion_time": "As the protocol specifies; commonly 2 hours alongside fluorouracil regimens."
+  },
+
+  "warnings": [
+    "Do not exceed 160 mg per minute intravenously because of the calcium content.",
+    "Calcium folinate can mask the signs of vitamin B12 deficiency and pernicious anaemia.",
+    "In methotrexate rescue the schedule must be followed exactly; a missed dose can be dangerous.",
+    "Hypersensitivity reactions can occur."
+  ],
+
+  "adverse_effects": [
+    "Nausea",
+    "Diarrhoea",
+    "Stomatitis",
+    "Rash",
+    "Hypersensitivity reactions",
+    "Insomnia and agitation at high doses"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Calcium folinate 10 mg/mL solution for injection or infusion SmPC (emc)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/15684/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
-  
+
 "docetaxel": {
   "generic_name": "Docetaxel",
 
