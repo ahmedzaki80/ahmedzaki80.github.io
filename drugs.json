@@ -16530,5 +16530,758 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"pembrolizumab": {
+  "generic_name": "Pembrolizumab",
+
+  "brand_names": [
+    "Keytruda"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Keytruda",
+
+      "active_ingredient": "pembrolizumab",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/4 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a bolus",
+          "Do not shake the bag"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes pembrolizumab in saline or 5% glucose to a final concentration between 1 and 10 mg/mL, so every bag size sold here is offered and the calculator checks that range."
+        },
+
+        "administration": "Intravenous infusion over 30 minutes after dilution.",
+
+        "iv_push_or_bolus": "Never give as an intravenous bolus",
+
+        "mixing": "Add the required volume to the bag and mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: no more than 6 hours at room temperature or 24 hours at 2-8 C from the time of dilution.",
+
+          "5% Dextrose in Water": "Diluted solution: no more than 6 hours at room temperature or 24 hours at 2-8 C from the time of dilution."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Final concentration must be between 1 and 10 mg/mL.",
+          "Infuse over 30 minutes through a sterile, non-pyrogenic, low-protein-binding in-line or add-on filter.",
+          "Immune-mediated adverse reactions can affect any organ; report them promptly."
+        ],
+
+        "source": "FDA prescribing information for KEYTRUDA (pembrolizumab) injection, preparation and administration sections (DailyMed setid 9333c79b-d487-4538-a9f0-71b91a02b287), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "target_concentration": {
+          "minimum": 1,
+
+          "maximum": 10,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes to a final concentration between 1 and 10 mg/mL."
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Anti-PD-1 monoclonal antibody",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Melanoma",
+    "Non-small cell lung cancer",
+    "Head and neck squamous cell carcinoma",
+    "Urothelial carcinoma",
+    "Classical Hodgkin lymphoma",
+    "Other PD-L1 positive tumours"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 25 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% dextrose to 1 to 10 mg/mL.",
+
+    "infusion_time": "30 minutes."
+  },
+
+  "warnings": [
+    "Immune-mediated pneumonitis, colitis, hepatitis, endocrinopathies and nephritis.",
+    "Infusion-related reactions.",
+    "Immune-mediated rash and severe skin reactions.",
+    "Can cause fetal harm."
+  ],
+
+  "adverse_effects": [
+    "Fatigue",
+    "Rash",
+    "Pruritus",
+    "Diarrhoea",
+    "Nausea",
+    "Immune-mediated reactions"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "KEYTRUDA (pembrolizumab) prescribing information (DailyMed)",
+
+      "type": "FDA label; dilution, stability, administration; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"nivolumab": {
+  "generic_name": "Nivolumab",
+
+  "brand_names": [
+    "Opdivo"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Opdivo",
+
+      "active_ingredient": "nivolumab",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "40 mg/4 mL vial of concentrate",
+        "100 mg/10 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a bolus",
+          "The total infusion volume must not exceed 160 mL"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes nivolumab to a final concentration of 1 to 10 mg/mL and caps the total infusion volume at 160 mL, so 50, 100 and 250 mL are the sold sizes that can comply."
+        },
+
+        "administration": "Intravenous infusion over 30 minutes after dilution.",
+
+        "iv_push_or_bolus": "Never give as an intravenous bolus",
+
+        "mixing": "Withdraw the required volume and add it to the bag, then mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: up to 8 hours at 20-25 C in room light, or up to 24 hours at 2-8 C protected from light.",
+
+          "5% Dextrose in Water": "Diluted solution: up to 8 hours at 20-25 C in room light, or up to 24 hours at 2-8 C protected from light."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Final concentration 1 to 10 mg/mL and total volume no more than 160 mL, which is why only 50, 100 and 250 mL bags are offered.",
+          "Infuse through a sterile, non-pyrogenic, low-protein-binding in-line filter.",
+          "Immune-mediated adverse reactions can affect any organ."
+        ],
+
+        "source": "FDA prescribing information for OPDIVO (nivolumab) injection, preparation section (DailyMed setid f570b9c4-6846-4de2-abfa-4d0a4ae4e394), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "target_concentration": {
+          "minimum": 1,
+
+          "maximum": 10,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes to a final concentration of 1 to 10 mg/mL with a maximum total volume of 160 mL."
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Anti-PD-1 monoclonal antibody",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Melanoma",
+    "Non-small cell lung cancer",
+    "Renal cell carcinoma",
+    "Classical Hodgkin lymphoma",
+    "Head and neck squamous cell carcinoma",
+    "Urothelial carcinoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 10 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% dextrose to 1 to 10 mg/mL, total volume no more than 160 mL.",
+
+    "infusion_time": "30 minutes."
+  },
+
+  "warnings": [
+    "Immune-mediated pneumonitis, colitis, hepatitis, endocrinopathies and nephritis.",
+    "Infusion-related reactions.",
+    "Immune-mediated severe skin reactions.",
+    "Can cause fetal harm."
+  ],
+
+  "adverse_effects": [
+    "Fatigue",
+    "Rash",
+    "Pruritus",
+    "Diarrhoea",
+    "Nausea",
+    "Immune-mediated reactions"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "OPDIVO (nivolumab) prescribing information (DailyMed)",
+
+      "type": "FDA label; dilution, stability; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"ipilimumab": {
+  "generic_name": "Ipilimumab",
+
+  "brand_names": [
+    "Yervoy"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Yervoy",
+
+      "active_ingredient": "ipilimumab",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/10 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a bolus",
+          "Do not shake the bag"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes ipilimumab to a final concentration of 1 to 2 mg/mL, so the bag is chosen to land in that range."
+        },
+
+        "administration": "Intravenous infusion over 30 minutes after dilution.",
+
+        "iv_push_or_bolus": "Never give as an intravenous bolus",
+
+        "mixing": "Allow the vial to stand at room temperature for about 5 minutes, withdraw the required volume, add it to the bag and mix by gentle inversion.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: no more than 24 hours at 2-8 C or at 20-25 C from preparation to infusion.",
+
+          "5% Dextrose in Water": "Diluted solution: no more than 24 hours at 2-8 C or at 20-25 C from preparation to infusion."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Final concentration must be between 1 and 2 mg/mL.",
+          "Infuse through a sterile, non-pyrogenic, low-protein-binding in-line filter.",
+          "Immune-mediated adverse reactions, especially colitis and hepatitis, can be severe."
+        ],
+
+        "source": "FDA prescribing information for YERVOY (ipilimumab) injection, preparation section (DailyMed setid 2265ef30-253e-11df-8a39-0800200c9a66), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "target_concentration": {
+          "minimum": 1,
+
+          "maximum": 2,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes to a final concentration of 1 to 2 mg/mL."
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Anti-CTLA-4 monoclonal antibody",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Advanced melanoma",
+    "Renal cell carcinoma in combination",
+    "Hepatocellular carcinoma in combination",
+    "Non-small cell lung cancer in combination"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 5 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% dextrose to 1 to 2 mg/mL.",
+
+    "infusion_time": "30 minutes."
+  },
+
+  "warnings": [
+    "Immune-mediated colitis, hepatitis, endocrinopathies and dermatitis.",
+    "Severe infusion reactions.",
+    "Can cause fetal harm."
+  ],
+
+  "adverse_effects": [
+    "Fatigue",
+    "Diarrhoea",
+    "Rash",
+    "Pruritus",
+    "Colitis",
+    "Endocrinopathy"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "YERVOY (ipilimumab) prescribing information (DailyMed)",
+
+      "type": "FDA label; dilution, stability; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"atezolizumab": {
+  "generic_name": "Atezolizumab",
+
+  "brand_names": [
+    "Tecentriq"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Tecentriq",
+
+      "active_ingredient": "atezolizumab",
+
+      "concentration": "60 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "840 mg/14 mL vial of concentrate",
+        "1200 mg/20 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Do not give as a bolus",
+          "Do not dilute in glucose",
+          "Do not shake the bag"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes atezolizumab in 0.9% sodium chloride to a final concentration between 3.2 and 16.8 mg/mL, so the bag is chosen to land in that range."
+        },
+
+        "administration": "Intravenous infusion after dilution; the first infusion is given over 60 minutes and later ones over 30 minutes if the first was tolerated.",
+
+        "iv_push_or_bolus": "Never give as an intravenous bolus",
+
+        "mixing": "Withdraw the required volume and add it to the bag, then mix by gentle inversion.",
+
+        "compatibility": "0.9% sodium chloride only.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use immediately; if not, store at 2-8 C or at room temperature and use within the period the label states, protected from light."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Final concentration must be between 3.2 and 16.8 mg/mL.",
+          "Dilute in 0.9% sodium chloride only, never glucose.",
+          "Immune-mediated adverse reactions can affect any organ."
+        ],
+
+        "source": "FDA prescribing information for TECENTRIQ (atezolizumab) injection, preparation section (DailyMed setid 6fa682c9-a312-4932-9831-f286908660ee), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "target_concentration": {
+          "minimum": 3.2,
+
+          "maximum": 16.8,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes in 0.9% sodium chloride to a final concentration between 3.2 and 16.8 mg/mL."
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Anti-PD-L1 monoclonal antibody",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Non-small cell lung cancer",
+    "Small cell lung cancer",
+    "Urothelial carcinoma",
+    "Hepatocellular carcinoma",
+    "Breast cancer (PD-L1 positive)"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 60 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute in 0.9% sodium chloride to 3.2 to 16.8 mg/mL.",
+
+    "infusion_time": "60 minutes for the first infusion, 30 minutes afterwards if tolerated."
+  },
+
+  "warnings": [
+    "Immune-mediated pneumonitis, hepatitis, colitis and endocrinopathies.",
+    "Infusion-related reactions.",
+    "Can cause fetal harm."
+  ],
+
+  "adverse_effects": [
+    "Fatigue",
+    "Decreased appetite",
+    "Nausea",
+    "Cough",
+    "Dyspnoea",
+    "Immune-mediated reactions"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "TECENTRIQ (atezolizumab) prescribing information (DailyMed)",
+
+      "type": "FDA label; dilution, stability; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"daratumumab": {
+  "generic_name": "Daratumumab",
+
+  "brand_names": [
+    "Darzalex"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Darzalex",
+
+      "active_ingredient": "daratumumab",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/5 mL vial of concentrate",
+        "400 mg/20 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Do not give as a bolus",
+          "Do not dilute in glucose"
+        ],
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes daratumumab with 0.9% sodium chloride to a volume set by its table, which depends on the dose and on the infusion number. 250 and 500 mL are the sold sizes that cover that table; check the table for the infusion being prepared."
+        },
+
+        "administration": "Intravenous infusion after dilution, with pre-medication and post-infusion medication according to the protocol. The first infusion is given slowly and later ones faster if tolerated.",
+
+        "iv_push_or_bolus": "Never give as an intravenous bolus",
+
+        "mixing": "Remove a volume of saline equal to the dose volume, add the daratumumab and mix by gentle inversion.",
+
+        "compatibility": "0.9% sodium chloride only.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use within the period the product information states for refrigerated or room-temperature storage."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "The dilution volume comes from a table in the product information that depends on the dose and on which infusion it is: check it before preparing.",
+          "Pre-medicate with a corticosteroid, an antipyretic and an antihistamine.",
+          "The 1800 mg subcutaneous vial is not covered by this calculator."
+        ],
+
+        "source": "FDA prescribing information for DARZALEX (daratumumab) injection, preparation and administration sections (DailyMed setid a4d0efe9-5e54-467e-9eb4-56fa7d53b60b), checked 16 December 2026. The dilution volume is set by a table in the product information that depends on the dose and on which infusion it is, so no single volume is fixed here. The 1800 mg subcutaneous vial sold here is out of scope and is not listed."
+      }
+    }
+  ],
+
+  "drug_class": "Anti-CD38 monoclonal antibody",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Multiple myeloma, in combination regimens"
+  ],
+
+  "routes": [
+    "Intravenous infusion",
+    "Subcutaneous injection"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 20 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute with 0.9% sodium chloride to the volume given in the product information's table for that dose and infusion number.",
+
+    "infusion_time": "According to the infusion number and tolerance."
+  },
+
+  "warnings": [
+    "Infusion-related reactions, common with the first infusion.",
+    "Neutropenia and thrombocytopenia.",
+    "Interference with blood cross-matching: check the antibody screen before transfusion."
+  ],
+
+  "adverse_effects": [
+    "Infusion-related reactions",
+    "Fatigue",
+    "Neutropenia",
+    "Thrombocytopenia",
+    "Nausea",
+    "Anaemia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "DARZALEX (daratumumab) prescribing information (DailyMed)",
+
+      "type": "FDA label; preparation, dilution table; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4d0efe9-5e54-467e-9eb4-56fa7d53b60b"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
