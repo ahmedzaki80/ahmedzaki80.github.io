@@ -19976,5 +19976,164 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"nab_paclitaxel": {
+  "generic_name": "Nab-paclitaxel",
+
+  "brand_names": [
+    "Abraxane"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Abraxane",
+
+      "active_ingredient": "paclitaxel (albumin-bound)",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "100 mg vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% glucose or any other diluent",
+          "A filter finer than 15 micrometre: it blocks",
+          "Shaking or foaming the dispersion"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The reconstituted dispersion is injected into an empty sterile bag and no diluent is added, so the bag only has to hold the drug volume. 50 mL is the smallest sold size."
+        },
+
+        "no_diluent": true,
+
+        "administration": "Intravenous infusion over 30 minutes, through an infusion set with a 15 micrometre filter.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute the 100 mg vial with 20 mL of 0.9% sodium chloride added slowly down the inside wall, let it stand 5 minutes, then swirl gently for at least 2 minutes to 5 mg/mL. Withdraw the dose and inject it into an empty sterile bag. Do not add diluent to the bag.",
+
+        "compatibility": "0.9% sodium chloride for reconstitution only. Do not mix with other drugs in the same bag. Use a 15 micrometre filter; finer filters block.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The reconstituted dispersion and the bag contain no preservative: use them within the period the product information allows."
+        },
+
+        "vial_stability": "Unopened vial: store below 25 C, protect from light. Reconstituted dispersion: refrigerate and use within the period the product information allows; do not freeze.",
+
+        "special_notes": [
+          "Reconstitute with 20 mL of 0.9% sodium chloride for the 100 mg vial to 5 mg/mL.",
+          "The dose goes into an EMPTY bag: no diluent is added.",
+          "Use a 15 micrometre filter on the infusion set. Finer filters block.",
+          "Do not shake: foaming and protein strands spoil the dispersion.",
+          "It is a vesicant-adjacent irritant: watch the infusion site for infiltration."
+        ],
+
+        "source": "Approved EU product information for Abraxane 5 mg/mL powder for dispersion for infusion (section 6.6 reconstitution and administration, section 4.2), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "reconstitution": {
+    "100 mg": {
+      "diluent": "0.9% Sodium Chloride",
+
+      "volume_to_add": "20 mL",
+
+      "resulting_concentration": "5 mg/mL",
+
+      "resulting_volume": 20
+    }
+  },
+
+  "drug_class": "Taxane (albumin-bound nanoparticle)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Metastatic breast cancer",
+    "Metastatic pancreatic adenocarcinoma",
+    "Non-small cell lung cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for dispersion: reconstitute with 20 mL of 0.9% sodium chloride to 5 mg/mL.",
+
+    "dilution": "None. The dose is injected into an empty sterile bag with no diluent added.",
+
+    "infusion_time": "30 minutes."
+  },
+
+  "warnings": [
+    "Peripheral neuropathy, which is dose-limiting.",
+    "Myelosuppression, mainly neutropenia.",
+    "Hypersensitivity reactions.",
+    "Pneumonitis.",
+    "Embryo-fetal toxicity."
+  ],
+
+  "adverse_effects": [
+    "Peripheral neuropathy",
+    "Fatigue",
+    "Alopecia",
+    "Nausea",
+    "Diarrhoea",
+    "Neutropenia",
+    "Anaemia",
+    "Rash"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Abraxane 5 mg/mL powder for dispersion for infusion, EU product information",
+
+      "type": "Regulatory (EU); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/abraxane-epar-product-information_en.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }

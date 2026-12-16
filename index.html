@@ -2798,8 +2798,15 @@ if (
 // before drug addition, that volume is the diluent
 // volume.
 
+// Some labels have the dose injected into an empty bag
+// with no diluent added at all (Abraxane). The bag size
+// then only has to hold the drug volume.
+
+const noDiluent =
+    ivPreparation?.no_diluent === true;
+
 const diluentVolume =
-    directInjection
+    directInjection || noDiluent
         ? 0
         : volumeBasis === "final_total"
             ? finalBagVolume - drugVolume
@@ -2811,6 +2818,7 @@ const diluentVolume =
 
 if (
     !directInjection &&
+    !noDiluent &&
     (
         !isFinite(diluentVolume) ||
         diluentVolume <= 0
@@ -4725,8 +4733,11 @@ ${
             <strong>
                 Diluent volume:
             </strong>
-            ${diluentVolume.toFixed(2)}
-            mL
+            ${
+                noDiluent
+                    ? "none. The dose goes into an empty bag and no diluent is added."
+                    : diluentVolume.toFixed(2) + " mL"
+            }
         </p>
 
 
