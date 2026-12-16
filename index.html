@@ -2364,6 +2364,38 @@ if (
     diluentVolume <= 0
 ) {
 
+    // The chosen volume is a final total volume that
+    // the concentrate alone already exceeds.
+
+    if (
+        finalBagVolume <
+        drugVolume - 1e-9
+    ) {
+
+        const tooSmallResult =
+            document.getElementById(
+                "calculatorResult"
+            );
+
+        tooSmallResult.style.display =
+            "block";
+
+        tooSmallResult.innerHTML = `
+            <div style="
+                padding:16px 18px;
+                background:#fdf3f3;
+                border:1px solid #e8b4b4;
+                border-radius:10px;
+                color:#9b3030;
+                font-weight:600;
+            ">
+                ⚠ The selected volume (${finalBagVolume.toFixed(2)} mL) is smaller than the drug volume (${drugVolume.toFixed(2)} mL), so the concentrate cannot fit in it. Choose a larger volume.
+            </div>
+        `;
+
+        return;
+    }
+
     alert(
         "Unable to calculate a valid diluent volume."
     );
