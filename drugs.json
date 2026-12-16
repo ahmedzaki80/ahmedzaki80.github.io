@@ -11260,7 +11260,11 @@
 
         "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
 
-        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted."
+        "no_bag": true,
+
+        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted.",
+
+        "no_diluent_used": true
       }
     },
 
@@ -11334,7 +11338,11 @@
 
         "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
 
-        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted."
+        "no_bag": true,
+
+        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted.",
+
+        "no_diluent_used": true
       }
     }
   ],
@@ -13543,7 +13551,9 @@
 
         "push_note": "This product is given by direct intravenous injection into a running infusion.",
 
-        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "no_bag": true
       }
     }
   ],
@@ -14571,7 +14581,9 @@
 
         "intrathecal_warning": true,
 
-        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "no_bag": true
       }
     },
 
@@ -14668,7 +14680,9 @@
 
         "intrathecal_warning": true,
 
-        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "no_bag": true
       }
     },
 
@@ -14765,7 +14779,9 @@
 
         "intrathecal_warning": true,
 
-        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "no_bag": true
       }
     },
 
@@ -14862,7 +14878,9 @@
 
         "intrathecal_warning": true,
 
-        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "no_bag": true
       }
     },
 
@@ -14959,7 +14977,9 @@
 
         "intrathecal_warning": true,
 
-        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "no_bag": true
       }
     }
   ],
@@ -18663,9 +18683,7 @@
           "Mixing with any other drug in the same syringe"
         ],
 
-        "available_bag_sizes": [
-          50
-        ],
+        "available_bag_sizes": [],
 
         "bag_volume_rule": {
           "type": "user_selected",
@@ -18702,7 +18720,13 @@
 
         "source": "FDA prescribing information for Folotyn (pralatrexate injection), section 2.5 Preparation and Administration, checked 16 December 2026. The Egyptian market entry gives the strength as 20 mg/mL without a fill volume, so the 20 mg/1 mL vial comes from this label.",
 
-        "diluent_not_applicable": "None: Folotyn is given undiluted as a slow intravenous push."
+        "diluent_not_applicable": "None: Folotyn is given undiluted as a slow intravenous push.",
+
+        "no_diluent_used": true,
+
+        "bag_not_applicable": "None: Folotyn is given by direct intravenous injection, so no bag is prepared.",
+
+        "no_bag": true
       }
     }
   ],
