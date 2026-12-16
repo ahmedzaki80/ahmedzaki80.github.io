@@ -1670,21 +1670,36 @@
 
 "panitumumab": {
   "generic_name": "Panitumumab",
+
   "brand_names": [
     "Vectibix"
   ],
+
   "drug_class": "Monoclonal antibody",
+
   "category": "Oncology",
 
   "products": [
     {
       "brand_name": "Vectibix",
+
       "active_ingredient": "panitumumab",
+
       "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
         "100 mg/5 mL single-dose vial",
         "400 mg/20 mL single-dose vial"
       ],
+
       "route": "Intravenous",
 
       "iv_preparation": {
@@ -1699,7 +1714,9 @@
 
         "target_concentration": {
           "maximum": 10,
+
           "unit": "mg/mL",
+
           "description": "Final concentration must not exceed 10 mg/mL"
         },
 
@@ -1709,9 +1726,13 @@
 
         "bag_volume_rule": {
           "type": "fixed",
+
           "volume": 100,
+
           "unit": "mL",
+
           "basis": "final_total",
+
           "description": "The product information fixes a total volume of 100 mL for doses up to 1000 mg. Doses above 1000 mg are diluted to 150 mL, which is not a bag size sold here, so the calculator uses the 100 mL bag and the dose must be checked against the product information."
         },
 
@@ -1727,7 +1748,9 @@
 
         "product_stability": {
           "room_temperature": "Use within 6 hours of preparation.",
+
           "refrigerated": "Use within 24 hours of dilution when stored at 2–8°C.",
+
           "do_not_freeze": "Do not freeze."
         },
 
@@ -1757,7 +1780,9 @@
 
   "preparation": {
     "status": "Product-specific preparation requirements apply",
+
     "dilution": "Dilute with 0.9% Sodium Chloride to a final total volume of 100 mL for doses up to 1000 mg; doses above 1000 mg require a final total volume of 150 mL.",
+
     "infusion_time": "Doses ≤1000 mg: 60 minutes initially; subsequent infusions may be 30–60 minutes if tolerated. Doses >1000 mg: 90 minutes."
   },
 
@@ -1783,10 +1808,13 @@
   "references": [
     {
       "name": "FDA/DailyMed — Vectibix (panitumumab) Prescribing Information",
+
       "type": "Regulatory"
     },
+
     {
       "name": "EMA — Vectibix Product Information",
+
       "type": "Regulatory"
     }
   ]
@@ -4745,6 +4773,7 @@
     }
   ]
 },
+
 "cisplatin": {
   "generic_name": "Cisplatin",
 
@@ -4763,6 +4792,16 @@
       "active_ingredient": "cisplatin",
 
       "concentration": "0.5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "No special storage conditions are required for the unopened vial. Protect the diluted solution from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
 
       "presentations": [
         "10 mg/20 mL vial of concentrate",
@@ -4834,6 +4873,16 @@
 
       "concentration": "1 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "No special storage conditions are required for the unopened vial. Protect the diluted solution from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
         "50 mg/50 mL vial of concentrate",
         "100 mg/100 mL vial of concentrate"
@@ -4904,6 +4953,16 @@
 
       "concentration": "0.5 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "No special storage conditions are required for the unopened vial. Protect the diluted solution from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
         "25 mg/50 mL vial of concentrate"
       ],
@@ -4972,6 +5031,16 @@
       "active_ingredient": "cisplatin",
 
       "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "No special storage conditions are required for the unopened vial. Protect the diluted solution from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
 
       "presentations": [
         "10 mg/10 mL vial of concentrate",
@@ -5045,6 +5114,16 @@
 
       "concentration": "0.5 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "No special storage conditions are required for the unopened vial. Protect the diluted solution from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
         "10 mg/20 mL vial of concentrate"
       ],
@@ -5114,6 +5193,16 @@
 
       "concentration": "1 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "No special storage conditions are required for the unopened vial. Protect the diluted solution from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
         "50 mg/50 mL vial of concentrate"
       ],
@@ -5182,6 +5271,16 @@
       "active_ingredient": "cisplatin",
 
       "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "No special storage conditions are required for the unopened vial. Protect the diluted solution from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
 
       "presentations": [
         "10 mg/10 mL vial of concentrate",
