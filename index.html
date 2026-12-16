@@ -4171,7 +4171,7 @@ function buildPreparationLabel() {
             <div><span class="label-key">ID:</span> ${escapeLabel(patientId)}</div>
         </div>
 
-        <div class="label-drug">${escapeLabel(calc.drugName)}${calc.brand ? " (" + escapeLabel(calc.brand) + ")" : ""}</div>
+        <div class="label-drug">${escapeLabel(calc.drugName)}${calc.brand && calc.brand.toLowerCase() !== calc.drugName.toLowerCase() ? " (" + escapeLabel(calc.brand) + ")" : ""}</div>
 
         <div class="label-rows">
             ${rows.map(([key, value, stack]) => `

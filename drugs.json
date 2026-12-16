@@ -4745,13 +4745,507 @@
     }
   ]
 },
-
 "cisplatin": {
   "generic_name": "Cisplatin",
 
   "brand_names": [
     "Cisplatin",
+    "Cisplatin-Ebewe",
+    "Cisplatine Mylan",
+    "Cytoplatin",
     "Unistin"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Cisplatin",
+
+      "active_ingredient": "cisplatin",
+
+      "concentration": "0.5 mg/mL",
+
+      "presentations": [
+        "10 mg/20 mL vial of concentrate",
+        "50 mg/100 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "0.9% Sodium Chloride + 5% Glucose (1:1)"
+        ],
+
+        "do_not_use": [
+          "5% glucose alone as the only diluent",
+          "Administration undiluted or as a rapid intravenous injection",
+          "Mixing with other drugs or additives in the same bag",
+          "Aluminium-containing needles, syringes, catheters or infusion sets"
+        ],
+
+        "available_bag_sizes": [
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "A single 500 mL bag is this unit's practice, and it is the only size offered. The product information asks for the dose to be diluted in at least 1 litre of infusion fluid, so the 500 mL bag is the unit's own protocol and not a volume the label fixes. Check the unit's dilution and hydration protocol before preparing."
+        },
+
+        "administration": "Intravenous infusion over 6 to 8 hours. Hydration runs from 2 to 12 hours before the dose until at least 6 hours after it, with 0.9% sodium chloride or 0.9% sodium chloride with 5% glucose 1:1: at least 1 litre before and another 2 litres afterwards. Mannitol or a diuretic is added when the dose is above 60 mg/m2.",
+
+        "iv_push_or_bolus": "Never give undiluted or as a rapid intravenous injection.",
+
+        "mixing": "Withdraw the volume of concentrate the dose needs and add it to the infusion fluid, then mix. Do not shake. Check that the solution is clear and free of particles before it goes up, and discard it if it is cloudy or a precipitate forms.",
+
+        "tubing_and_filter": "No aluminium anywhere in the line. Cisplatin reacts with aluminium to form a black precipitate and loses potency, so aluminium-containing needles, syringes, catheters and infusion sets are excluded.",
+
+        "compatibility": "0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. Never 5% glucose alone. Do not mix with other drugs or additives in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C.",
+
+          "0.9% Sodium Chloride + 5% Glucose (1:1)": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years, with no special storage conditions required. Protect the diluted solution from light.",
+
+        "special_notes": [
+          "The product information asks for at least 1 litre of infusion fluid. The 500 mL bag offered here is the unit's own practice and sits below that stated minimum.",
+          "Never let cisplatin touch aluminium: needles, syringes, catheters or infusion sets.",
+          "Hydration and urine output are part of the preparation: at least 1 litre before the dose and 2 litres after, per the product information.",
+          "Check the solution for particles before administration and discard it if it is not clear."
+        ],
+
+        "source": "Approved SmPC for cisplatin 1 mg/mL concentrate for solution for infusion (sections 4.2, 4.4, 6.3, 6.4, 6.6), checked 16 December 2026, together with the Hikma cisplatin injection label (1 mg/mL) for the dilution example, the aluminium warning and the storage of the diluted solution. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Cisplatin",
+
+      "active_ingredient": "cisplatin",
+
+      "concentration": "1 mg/mL",
+
+      "presentations": [
+        "50 mg/50 mL vial of concentrate",
+        "100 mg/100 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "0.9% Sodium Chloride + 5% Glucose (1:1)"
+        ],
+
+        "do_not_use": [
+          "5% glucose alone as the only diluent",
+          "Administration undiluted or as a rapid intravenous injection",
+          "Mixing with other drugs or additives in the same bag",
+          "Aluminium-containing needles, syringes, catheters or infusion sets"
+        ],
+
+        "available_bag_sizes": [
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "A single 500 mL bag is this unit's practice, and it is the only size offered. The product information asks for the dose to be diluted in at least 1 litre of infusion fluid, so the 500 mL bag is the unit's own protocol and not a volume the label fixes. Check the unit's dilution and hydration protocol before preparing."
+        },
+
+        "administration": "Intravenous infusion over 6 to 8 hours. Hydration runs from 2 to 12 hours before the dose until at least 6 hours after it, with 0.9% sodium chloride or 0.9% sodium chloride with 5% glucose 1:1: at least 1 litre before and another 2 litres afterwards. Mannitol or a diuretic is added when the dose is above 60 mg/m2.",
+
+        "iv_push_or_bolus": "Never give undiluted or as a rapid intravenous injection.",
+
+        "mixing": "Withdraw the volume of concentrate the dose needs and add it to the infusion fluid, then mix. Do not shake. Check that the solution is clear and free of particles before it goes up, and discard it if it is cloudy or a precipitate forms.",
+
+        "tubing_and_filter": "No aluminium anywhere in the line. Cisplatin reacts with aluminium to form a black precipitate and loses potency, so aluminium-containing needles, syringes, catheters and infusion sets are excluded.",
+
+        "compatibility": "0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. Never 5% glucose alone. Do not mix with other drugs or additives in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C.",
+
+          "0.9% Sodium Chloride + 5% Glucose (1:1)": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years, with no special storage conditions required. Protect the diluted solution from light.",
+
+        "special_notes": [
+          "The product information asks for at least 1 litre of infusion fluid. The 500 mL bag offered here is the unit's own practice and sits below that stated minimum.",
+          "Never let cisplatin touch aluminium: needles, syringes, catheters or infusion sets.",
+          "Hydration and urine output are part of the preparation: at least 1 litre before the dose and 2 litres after, per the product information.",
+          "Check the solution for particles before administration and discard it if it is not clear."
+        ],
+
+        "source": "Approved SmPC for cisplatin 1 mg/mL concentrate for solution for infusion (sections 4.2, 4.4, 6.3, 6.4, 6.6), checked 16 December 2026, together with the Hikma cisplatin injection label (1 mg/mL) for the dilution example, the aluminium warning and the storage of the diluted solution. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Cisplatin-Ebewe",
+
+      "active_ingredient": "cisplatin",
+
+      "concentration": "0.5 mg/mL",
+
+      "presentations": [
+        "25 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "0.9% Sodium Chloride + 5% Glucose (1:1)"
+        ],
+
+        "do_not_use": [
+          "5% glucose alone as the only diluent",
+          "Administration undiluted or as a rapid intravenous injection",
+          "Mixing with other drugs or additives in the same bag",
+          "Aluminium-containing needles, syringes, catheters or infusion sets"
+        ],
+
+        "available_bag_sizes": [
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "A single 500 mL bag is this unit's practice, and it is the only size offered. The product information asks for the dose to be diluted in at least 1 litre of infusion fluid, so the 500 mL bag is the unit's own protocol and not a volume the label fixes. Check the unit's dilution and hydration protocol before preparing."
+        },
+
+        "administration": "Intravenous infusion over 6 to 8 hours. Hydration runs from 2 to 12 hours before the dose until at least 6 hours after it, with 0.9% sodium chloride or 0.9% sodium chloride with 5% glucose 1:1: at least 1 litre before and another 2 litres afterwards. Mannitol or a diuretic is added when the dose is above 60 mg/m2.",
+
+        "iv_push_or_bolus": "Never give undiluted or as a rapid intravenous injection.",
+
+        "mixing": "Withdraw the volume of concentrate the dose needs and add it to the infusion fluid, then mix. Do not shake. Check that the solution is clear and free of particles before it goes up, and discard it if it is cloudy or a precipitate forms.",
+
+        "tubing_and_filter": "No aluminium anywhere in the line. Cisplatin reacts with aluminium to form a black precipitate and loses potency, so aluminium-containing needles, syringes, catheters and infusion sets are excluded.",
+
+        "compatibility": "0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. Never 5% glucose alone. Do not mix with other drugs or additives in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C.",
+
+          "0.9% Sodium Chloride + 5% Glucose (1:1)": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years, with no special storage conditions required. Protect the diluted solution from light.",
+
+        "special_notes": [
+          "The product information asks for at least 1 litre of infusion fluid. The 500 mL bag offered here is the unit's own practice and sits below that stated minimum.",
+          "Never let cisplatin touch aluminium: needles, syringes, catheters or infusion sets.",
+          "Hydration and urine output are part of the preparation: at least 1 litre before the dose and 2 litres after, per the product information.",
+          "Check the solution for particles before administration and discard it if it is not clear."
+        ],
+
+        "source": "Approved SmPC for cisplatin 1 mg/mL concentrate for solution for infusion (sections 4.2, 4.4, 6.3, 6.4, 6.6), checked 16 December 2026, together with the Hikma cisplatin injection label (1 mg/mL) for the dilution example, the aluminium warning and the storage of the diluted solution. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Cisplatine Mylan",
+
+      "active_ingredient": "cisplatin",
+
+      "concentration": "1 mg/mL",
+
+      "presentations": [
+        "10 mg/10 mL vial of concentrate",
+        "25 mg/25 mL vial of concentrate",
+        "50 mg/50 mL vial of concentrate",
+        "100 mg/100 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "0.9% Sodium Chloride + 5% Glucose (1:1)"
+        ],
+
+        "do_not_use": [
+          "5% glucose alone as the only diluent",
+          "Administration undiluted or as a rapid intravenous injection",
+          "Mixing with other drugs or additives in the same bag",
+          "Aluminium-containing needles, syringes, catheters or infusion sets"
+        ],
+
+        "available_bag_sizes": [
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "A single 500 mL bag is this unit's practice, and it is the only size offered. The product information asks for the dose to be diluted in at least 1 litre of infusion fluid, so the 500 mL bag is the unit's own protocol and not a volume the label fixes. Check the unit's dilution and hydration protocol before preparing."
+        },
+
+        "administration": "Intravenous infusion over 6 to 8 hours. Hydration runs from 2 to 12 hours before the dose until at least 6 hours after it, with 0.9% sodium chloride or 0.9% sodium chloride with 5% glucose 1:1: at least 1 litre before and another 2 litres afterwards. Mannitol or a diuretic is added when the dose is above 60 mg/m2.",
+
+        "iv_push_or_bolus": "Never give undiluted or as a rapid intravenous injection.",
+
+        "mixing": "Withdraw the volume of concentrate the dose needs and add it to the infusion fluid, then mix. Do not shake. Check that the solution is clear and free of particles before it goes up, and discard it if it is cloudy or a precipitate forms.",
+
+        "tubing_and_filter": "No aluminium anywhere in the line. Cisplatin reacts with aluminium to form a black precipitate and loses potency, so aluminium-containing needles, syringes, catheters and infusion sets are excluded.",
+
+        "compatibility": "0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. Never 5% glucose alone. Do not mix with other drugs or additives in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C.",
+
+          "0.9% Sodium Chloride + 5% Glucose (1:1)": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years, with no special storage conditions required. Protect the diluted solution from light.",
+
+        "special_notes": [
+          "The product information asks for at least 1 litre of infusion fluid. The 500 mL bag offered here is the unit's own practice and sits below that stated minimum.",
+          "Never let cisplatin touch aluminium: needles, syringes, catheters or infusion sets.",
+          "Hydration and urine output are part of the preparation: at least 1 litre before the dose and 2 litres after, per the product information.",
+          "Check the solution for particles before administration and discard it if it is not clear."
+        ],
+
+        "source": "Approved SmPC for cisplatin 1 mg/mL concentrate for solution for infusion (sections 4.2, 4.4, 6.3, 6.4, 6.6), checked 16 December 2026, together with the Hikma cisplatin injection label (1 mg/mL) for the dilution example, the aluminium warning and the storage of the diluted solution. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Cytoplatin",
+
+      "active_ingredient": "cisplatin",
+
+      "concentration": "0.5 mg/mL",
+
+      "presentations": [
+        "10 mg/20 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "0.9% Sodium Chloride + 5% Glucose (1:1)"
+        ],
+
+        "do_not_use": [
+          "5% glucose alone as the only diluent",
+          "Administration undiluted or as a rapid intravenous injection",
+          "Mixing with other drugs or additives in the same bag",
+          "Aluminium-containing needles, syringes, catheters or infusion sets"
+        ],
+
+        "available_bag_sizes": [
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "A single 500 mL bag is this unit's practice, and it is the only size offered. The product information asks for the dose to be diluted in at least 1 litre of infusion fluid, so the 500 mL bag is the unit's own protocol and not a volume the label fixes. Check the unit's dilution and hydration protocol before preparing."
+        },
+
+        "administration": "Intravenous infusion over 6 to 8 hours. Hydration runs from 2 to 12 hours before the dose until at least 6 hours after it, with 0.9% sodium chloride or 0.9% sodium chloride with 5% glucose 1:1: at least 1 litre before and another 2 litres afterwards. Mannitol or a diuretic is added when the dose is above 60 mg/m2.",
+
+        "iv_push_or_bolus": "Never give undiluted or as a rapid intravenous injection.",
+
+        "mixing": "Withdraw the volume of concentrate the dose needs and add it to the infusion fluid, then mix. Do not shake. Check that the solution is clear and free of particles before it goes up, and discard it if it is cloudy or a precipitate forms.",
+
+        "tubing_and_filter": "No aluminium anywhere in the line. Cisplatin reacts with aluminium to form a black precipitate and loses potency, so aluminium-containing needles, syringes, catheters and infusion sets are excluded.",
+
+        "compatibility": "0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. Never 5% glucose alone. Do not mix with other drugs or additives in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C.",
+
+          "0.9% Sodium Chloride + 5% Glucose (1:1)": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years, with no special storage conditions required. Protect the diluted solution from light.",
+
+        "special_notes": [
+          "The product information asks for at least 1 litre of infusion fluid. The 500 mL bag offered here is the unit's own practice and sits below that stated minimum.",
+          "Never let cisplatin touch aluminium: needles, syringes, catheters or infusion sets.",
+          "Hydration and urine output are part of the preparation: at least 1 litre before the dose and 2 litres after, per the product information.",
+          "Check the solution for particles before administration and discard it if it is not clear."
+        ],
+
+        "source": "Approved SmPC for cisplatin 1 mg/mL concentrate for solution for infusion (sections 4.2, 4.4, 6.3, 6.4, 6.6), checked 16 December 2026, together with the Hikma cisplatin injection label (1 mg/mL) for the dilution example, the aluminium warning and the storage of the diluted solution. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Cytoplatin",
+
+      "active_ingredient": "cisplatin",
+
+      "concentration": "1 mg/mL",
+
+      "presentations": [
+        "50 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "0.9% Sodium Chloride + 5% Glucose (1:1)"
+        ],
+
+        "do_not_use": [
+          "5% glucose alone as the only diluent",
+          "Administration undiluted or as a rapid intravenous injection",
+          "Mixing with other drugs or additives in the same bag",
+          "Aluminium-containing needles, syringes, catheters or infusion sets"
+        ],
+
+        "available_bag_sizes": [
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "A single 500 mL bag is this unit's practice, and it is the only size offered. The product information asks for the dose to be diluted in at least 1 litre of infusion fluid, so the 500 mL bag is the unit's own protocol and not a volume the label fixes. Check the unit's dilution and hydration protocol before preparing."
+        },
+
+        "administration": "Intravenous infusion over 6 to 8 hours. Hydration runs from 2 to 12 hours before the dose until at least 6 hours after it, with 0.9% sodium chloride or 0.9% sodium chloride with 5% glucose 1:1: at least 1 litre before and another 2 litres afterwards. Mannitol or a diuretic is added when the dose is above 60 mg/m2.",
+
+        "iv_push_or_bolus": "Never give undiluted or as a rapid intravenous injection.",
+
+        "mixing": "Withdraw the volume of concentrate the dose needs and add it to the infusion fluid, then mix. Do not shake. Check that the solution is clear and free of particles before it goes up, and discard it if it is cloudy or a precipitate forms.",
+
+        "tubing_and_filter": "No aluminium anywhere in the line. Cisplatin reacts with aluminium to form a black precipitate and loses potency, so aluminium-containing needles, syringes, catheters and infusion sets are excluded.",
+
+        "compatibility": "0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. Never 5% glucose alone. Do not mix with other drugs or additives in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C.",
+
+          "0.9% Sodium Chloride + 5% Glucose (1:1)": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years, with no special storage conditions required. Protect the diluted solution from light.",
+
+        "special_notes": [
+          "The product information asks for at least 1 litre of infusion fluid. The 500 mL bag offered here is the unit's own practice and sits below that stated minimum.",
+          "Never let cisplatin touch aluminium: needles, syringes, catheters or infusion sets.",
+          "Hydration and urine output are part of the preparation: at least 1 litre before the dose and 2 litres after, per the product information.",
+          "Check the solution for particles before administration and discard it if it is not clear."
+        ],
+
+        "source": "Approved SmPC for cisplatin 1 mg/mL concentrate for solution for infusion (sections 4.2, 4.4, 6.3, 6.4, 6.6), checked 16 December 2026, together with the Hikma cisplatin injection label (1 mg/mL) for the dilution example, the aluminium warning and the storage of the diluted solution. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Unistin",
+
+      "active_ingredient": "cisplatin",
+
+      "concentration": "1 mg/mL",
+
+      "presentations": [
+        "10 mg/10 mL vial of concentrate",
+        "50 mg/50 mL vial of concentrate",
+        "100 mg/100 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "0.9% Sodium Chloride + 5% Glucose (1:1)"
+        ],
+
+        "do_not_use": [
+          "5% glucose alone as the only diluent",
+          "Administration undiluted or as a rapid intravenous injection",
+          "Mixing with other drugs or additives in the same bag",
+          "Aluminium-containing needles, syringes, catheters or infusion sets"
+        ],
+
+        "available_bag_sizes": [
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "A single 500 mL bag is this unit's practice, and it is the only size offered. The product information asks for the dose to be diluted in at least 1 litre of infusion fluid, so the 500 mL bag is the unit's own protocol and not a volume the label fixes. Check the unit's dilution and hydration protocol before preparing."
+        },
+
+        "administration": "Intravenous infusion over 6 to 8 hours. Hydration runs from 2 to 12 hours before the dose until at least 6 hours after it, with 0.9% sodium chloride or 0.9% sodium chloride with 5% glucose 1:1: at least 1 litre before and another 2 litres afterwards. Mannitol or a diuretic is added when the dose is above 60 mg/m2.",
+
+        "iv_push_or_bolus": "Never give undiluted or as a rapid intravenous injection.",
+
+        "mixing": "Withdraw the volume of concentrate the dose needs and add it to the infusion fluid, then mix. Do not shake. Check that the solution is clear and free of particles before it goes up, and discard it if it is cloudy or a precipitate forms.",
+
+        "tubing_and_filter": "No aluminium anywhere in the line. Cisplatin reacts with aluminium to form a black precipitate and loses potency, so aluminium-containing needles, syringes, catheters and infusion sets are excluded.",
+
+        "compatibility": "0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. Never 5% glucose alone. Do not mix with other drugs or additives in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C.",
+
+          "0.9% Sodium Chloride + 5% Glucose (1:1)": "After dilution: chemically and physically stable for 14 days at 15-25 C, protected from light. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions; otherwise it is normally not kept longer than 24 hours at 15-25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years, with no special storage conditions required. Protect the diluted solution from light.",
+
+        "special_notes": [
+          "The product information asks for at least 1 litre of infusion fluid. The 500 mL bag offered here is the unit's own practice and sits below that stated minimum.",
+          "Never let cisplatin touch aluminium: needles, syringes, catheters or infusion sets.",
+          "Hydration and urine output are part of the preparation: at least 1 litre before the dose and 2 litres after, per the product information.",
+          "Check the solution for particles before administration and discard it if it is not clear."
+        ],
+
+        "source": "Approved SmPC for cisplatin 1 mg/mL concentrate for solution for infusion (sections 4.2, 4.4, 6.3, 6.4, 6.6), checked 16 December 2026, together with the Hikma cisplatin injection label (1 mg/mL) for the dilution example, the aluminium warning and the storage of the diluted solution. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
   ],
 
   "drug_class": "Platinum-based antineoplastic agent",
@@ -4759,30 +5253,34 @@
   "category": "Oncology",
 
   "indications": [
-    "Treatment of various solid tumors according to the prescribed chemotherapy regimen",
-    "May be used as part of combination chemotherapy protocols according to the prescribed indication"
+    "Testicular cancer, usually in combination chemotherapy",
+    "Ovarian cancer",
+    "Bladder cancer",
+    "Head and neck cancer",
+    "Lung cancer, according to the prescribed regimen",
+    "Other solid tumours according to the prescribed chemotherapy protocol"
   ],
 
   "routes": [
-    "Intravenous"
+    "Intravenous infusion"
   ],
 
   "preparation": {
-    "status": "Ready-to-use solution; no reconstitution required.",
+    "status": "Concentrate for solution for infusion: it must be diluted before use.",
 
-    "dilution": "Cisplatin must be diluted before intravenous administration according to the prescribed chemotherapy regimen and current product-specific instructions.",
+    "dilution": "Dilute the dose in 0.9% sodium chloride, or 0.9% sodium chloride with 5% glucose 1:1. The product information asks for at least 1 litre of infusion fluid; this unit uses a single 500 mL bag.",
 
-    "infusion_time": "Administer by intravenous infusion according to the prescribed regimen and institutional protocol."
+    "infusion_time": "6 to 8 hours, with hydration before and after the dose."
   },
 
   "warnings": [
-    "Do not administer cisplatin undiluted.",
-    "Do not administer as an intravenous push or bolus.",
-    "Cisplatin is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-    "Cisplatin is nephrotoxic; appropriate hydration and renal monitoring are required according to the treatment protocol.",
-    "Monitor renal function, electrolytes, hearing, and blood counts according to the prescribed regimen.",
-    "Avoid aluminum-containing needles, syringes, catheters, or administration sets because cisplatin can react with aluminum.",
-    "Monitor for hypersensitivity reactions during administration."
+    "Nephrotoxicity is cumulative and dose-limiting; adequate hydration and urine output are required around every dose.",
+    "Severe nausea and vomiting; antiemetic cover is part of the protocol.",
+    "Cumulative ototoxicity, and peripheral neuropathy that can become irreversible.",
+    "Myelosuppression, mainly thrombocytopenia and leukopenia.",
+    "Hypersensitivity and anaphylactic reactions; resuscitation equipment must be available.",
+    "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+    "Do not administer undiluted or as a rapid intravenous injection."
   ],
 
   "adverse_effects": [
@@ -4795,84 +5293,39 @@
     "Hypersensitivity reactions"
   ],
 
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
   "references": [
     {
-      "name": "Cisplatin Injection Prescribing Information / DailyMed",
-      "type": "Official prescribing information"
-    }
-  ],
+      "name": "Cisplatin 1 mg/mL concentrate for solution for infusion SmPC (emc, Amarox)",
 
-  "products": [
+      "type": "Regulatory (UK); sections 4.2, 4.4, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/100546/smpc"
+    },
+
     {
-      "brand_name": "Cisplatin",
+      "name": "Cisplatin Injection 1 mg/mL label, Hikma Pharmaceuticals USA (DailyMed)",
 
-      "active_ingredient": "cisplatin",
+      "type": "FDA-approved label; dilution example, aluminium warning, storage of the diluted solution; checked 16 Dec 2026",
 
-      "concentration": "1 mg/mL",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76aea034-6d58-4390-a164-36aa09c1f101"
+    },
 
-      "presentations": [
-        "10 mg/10 mL solution",
-        "50 mg/50 mL solution"
-      ],
+    {
+      "name": "Cisplatin E MYLAN PHARMA 1 mg/mL, solution a diluer pour perfusion (ANSM RCP)",
 
-      "route": "Intravenous",
+      "type": "Regulatory (FR); confirms the 1 mg/mL strength and the 50 mL and 100 mL vials; checked 16 Dec 2026",
 
-      "iv_preparation": {
+      "url": "https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0262461.htm"
+    },
 
-        "diluent_options": [
-          "0.9% Sodium Chloride",
-          "5% Dextrose in Water"
-        ],
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
 
-        "do_not_use": [
-          "Do not administer undiluted",
-          "Do not administer as an intravenous push or bolus",
-          "Do not use aluminum-containing administration equipment"
-        ],
+      "type": "Market data derived from the EDA register; June 2026",
 
-        "concentration_requirement": {
-          "description": "Final concentration and infusion volume should be selected according to the prescribed chemotherapy regimen and current product-specific instructions."
-        },
-
-        "available_bag_sizes": [
-          100,
-          250,
-          500
-        ],
-
-        "bag_volume_rule": {
-          "type": "user_selected",
-          "unit": "mL",
-          "basis": "final_total",
-          "description": "Select the final total infusion volume according to the prescribed chemotherapy regimen and institutional protocol. The calculator will determine the required diluent volume and final cisplatin concentration."
-        },
-
-        "administration": "Intravenous infusion according to the prescribed chemotherapy regimen and institutional protocol",
-
-        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
-
-        "mixing": "Gently mix after dilution according to institutional aseptic preparation procedures.",
-
-        "line": "Administer through a secure, patent intravenous line. Avoid aluminum-containing administration equipment.",
-
-        "compatibility": [
-          "0.9% Sodium Chloride",
-          "5% Dextrose in Water"
-        ],
-
-        "special_notes": [
-          "Ready-to-use solution; no reconstitution required.",
-          "Cisplatin is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-          "Appropriate hydration is an important component of cisplatin administration according to the chemotherapy protocol.",
-          "Monitor renal function and serum electrolytes according to the treatment protocol.",
-          "Monitor for ototoxicity and neurotoxicity.",
-          "Inspect the solution visually for particulate matter and discoloration before administration.",
-          "Protect the product from light according to product-specific labeling.",
-          "Discard unused solution according to institutional cytotoxic-drug procedures."
-        ],
-
-        "source": "Cisplatin Injection prescribing information / DailyMed; verify the specific local Cisplatin/Unistin product information before clinical use."
-      }
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
