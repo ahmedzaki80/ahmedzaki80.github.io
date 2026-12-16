@@ -631,6 +631,71 @@
 
 
 <script>
+function clearDrugResult() {
+
+    // A search that finds nothing must not leave the
+    // previous drug on screen. The card and the whole
+    // calculator live inside #drugResult, so hide it and
+    // empty the fields a search fills. Never replace the
+    // markup of #drugResult: the calculator is in there.
+
+    const drugResult =
+        document.getElementById("drugResult");
+
+    drugResult.style.display = "none";
+
+    [
+        "resultName",
+        "resultClass",
+        "productsContainer",
+        "resultIndications",
+        "resultRoute",
+        "ivPreparationContainer",
+        "resultWarnings",
+        "resultAdverse",
+        "resultReferences",
+        "resultNote"
+    ].forEach(
+        id => {
+
+            const element =
+                document.getElementById(id);
+
+            if (element) {
+
+                element.innerHTML = "";
+            }
+        }
+    );
+
+    const calculatorProduct =
+        document.getElementById("calculatorProduct");
+
+    calculatorProduct.innerHTML =
+        `<option value="">
+            Select a product
+        </option>`;
+
+    document.getElementById("calculatorDose").value = "";
+
+    const bagSelect =
+        document.getElementById("finalBagVolume");
+
+    bagSelect.innerHTML =
+        `<option value="">
+            Select bag size
+        </option>`;
+
+    const calculatorResult =
+        document.getElementById("calculatorResult");
+
+    calculatorResult.innerHTML = "";
+
+    calculatorResult.style.display = "none";
+
+    window.currentDrug = null;
+}
+
 async function searchDrug() {
 
     const drugInput =
@@ -690,6 +755,8 @@ async function searchDrug() {
         }
 
         if (!drug) {
+
+            clearDrugResult();
 
             alert(
                 "Drug not found.\n\n" +
