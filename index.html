@@ -1254,7 +1254,14 @@ document.getElementById(
             "<br><br>" +
 
             "<strong>Infusion Time:</strong> " +
-            drug.preparation.infusion_time;
+            drug.preparation.infusion_time +
+
+            (
+                drug.sourcing_note
+                    ? "<br><br><strong>Sources:</strong> " +
+                      drug.sourcing_note
+                    : ""
+            );
 
 
         // =========================

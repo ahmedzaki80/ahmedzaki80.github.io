@@ -84,7 +84,7 @@
           "MabThera 1400 mg/11.7 mL solution for subcutaneous injection is also sold in Egypt. It is a fixed dose with no dilution step, so it is not part of this intravenous calculator."
         ],
 
-        "source": "Roche MabThera product information (August 2022) and the EMA MabThera SmPC, sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The Egyptian package leaflet is not attached yet; confirm against it before use."
+        "source": "Roche MabThera product information (August 2022) and the EMA MabThera SmPC, sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Approved product information for the molecule; local leaflet to be reconciled when one turns up."
       }
     },
 
@@ -164,7 +164,7 @@
           "An unopened Rixathon vial may be kept at up to 30 C for a single period of up to 7 days, not beyond its original expiry date, and must not go back into the refrigerator afterwards."
         ],
 
-        "source": "Rixathon (Sandoz) SmPC, emc product 2714, last updated 14 August 2025, checked 16 December 2026. The Egyptian package leaflet is not attached yet; confirm against it before use."
+        "source": "Rixathon (Sandoz) SmPC, emc product 2714, last updated 14 August 2025, checked 16 December 2026. Approved product information for the molecule; local leaflet to be reconciled when one turns up."
       }
     },
 
@@ -240,10 +240,10 @@
           "No antimicrobial preservative: prepare with aseptic technique and use the prepared bag immediately unless it was compounded under validated aseptic conditions.",
           "Premedicate with an antipyretic and an antihistamine before each infusion.",
           "Store unopened vials at 2-8 C, do not freeze, and keep the vial in the outer carton to protect it from light.",
-          "Rituxera is Roche rituximab distributed in Egypt by Memphis; its preparation data here comes from the Roche MabThera information, pending the Rituxera package leaflet."
+          "Rituxera is Roche rituximab distributed in Egypt by Memphis; its preparation data here comes from the Roche MabThera information and will be reconciled against the Rituxera leaflet if one is available."
         ],
 
-        "source": "Roche MabThera product information (August 2022) and the EMA MabThera SmPC, sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The Egyptian package leaflet is not attached yet; confirm against it before use."
+        "source": "Roche MabThera product information (August 2022) and the EMA MabThera SmPC, sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Approved product information for the molecule; local leaflet to be reconciled when one turns up."
       }
     }
   ],
@@ -284,6 +284,8 @@
     "Fatigue",
     "Nausea"
   ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
 
   "references": [
     {
