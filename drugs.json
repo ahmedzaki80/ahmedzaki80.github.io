@@ -4209,72 +4209,42 @@
 },
   "oxaliplatin": {
   "generic_name": "Oxaliplatin",
+
   "brand_names": [
-    "Oxaliplatin"
-  ],
-  "drug_class": "Platinum-based antineoplastic agent",
-  "category": "Oncology",
-
-  "indications": [
-    "Adjuvant treatment of stage III colon cancer after complete resection of the primary tumor",
-    "Treatment of metastatic colorectal cancer, usually in combination with fluoropyrimidine-based chemotherapy"
-  ],
-
-  "routes": [
-    "Intravenous"
-  ],
-
-  "preparation": {
-    "status": "Concentrate for solution for infusion; dilution is required before administration.",
-    "dilution": "Dilute the required dose with 5% Glucose in Water to a final volume of 250–500 mL according to the prescribed regimen and institutional protocol.",
-    "infusion_time": "Administer by intravenous infusion over 2–6 hours according to the prescribed regimen and product-specific instructions."
-  },
-
-  "warnings": [
-    "Must be diluted before intravenous administration.",
-    "Do not dilute or mix with sodium chloride or other chloride-containing solutions.",
-    "Do not mix with alkaline solutions or alkaline medications.",
-    "Do not use injection equipment containing aluminium.",
-    "Oxaliplatin is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-    "Monitor for hypersensitivity and acute infusion-related reactions.",
-    "Monitor for peripheral sensory neuropathy and acute cold-induced dysesthesia.",
-    "Monitor blood counts and renal function according to the treatment protocol.",
-    "Verify a secure and patent intravenous line before and during administration."
-  ],
-
-  "adverse_effects": [
-    "Peripheral sensory neuropathy",
-    "Nausea and vomiting",
-    "Diarrhea",
-    "Myelosuppression",
-    "Thrombocytopenia",
-    "Neutropenia",
-    "Anemia",
-    "Fatigue",
-    "Hypersensitivity reactions",
-    "Electrolyte abnormalities"
-  ],
-
-  "references": [
-    {
-      "name": "Oxaliplatin 5 mg/mL Concentrate for Solution for Infusion – Summary of Product Characteristics",
-      "type": "Official product information"
-    },
-    {
-      "name": "DailyMed – Oxaliplatin Injection Prescribing Information",
-      "type": "Official prescribing information"
-    }
+    "Eloxatin",
+    "Oxaliplatin Actavis",
+    "Oxaliplatin Ebewe",
+    "Oxaliplatin Hospira",
+    "Oxaliplatin Jiangsu",
+    "Oxaliplatine Mylan",
+    "Oxaplatin",
+    "Oxitan"
   ],
 
   "products": [
     {
-      "brand_name": "Oxaliplatin 50 mg/10 mL",
+      "brand_name": "Eloxatin",
+
       "active_ingredient": "oxaliplatin",
+
       "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "50 mg/10 mL concentrate for solution for infusion"
+        "50 mg/10 mL vial of concentrate",
+        "100 mg/20 mL vial of concentrate"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -4282,17 +4252,20 @@
         ],
 
         "do_not_use": [
-          "Do not dilute with 0.9% Sodium Chloride",
-          "Do not use sodium chloride or other chloride-containing solutions",
-          "Do not mix with alkaline solutions or alkaline medications",
-          "Do not use aluminium-containing injection equipment"
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
         ],
 
-        "concentration_requirement": {
+        "target_concentration": {
           "minimum": 0.2,
+
           "maximum": 0.7,
+
           "unit": "mg/mL",
-          "description": "Final oxaliplatin concentration should be maintained between 0.2 and 0.7 mg/mL according to the product-specific infusion instructions."
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
         },
 
         "available_bag_sizes": [
@@ -4302,46 +4275,66 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select a final total infusion volume of 250 mL or 500 mL according to the prescribed regimen and institutional protocol. The calculator will determine the required 5% Dextrose volume and final oxaliplatin concentration."
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
         },
 
-        "administration": "Intravenous infusion over 2–6 hours according to the prescribed regimen and product-specific instructions.",
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
 
-        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
 
-        "mixing": "Withdraw the required amount of oxaliplatin concentrate aseptically and dilute with 5% Dextrose in Water to the selected final total volume. Mix gently.",
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
 
-        "line": "Administer through a secure, patent intravenous line. Oxaliplatin infusion should precede 5-fluorouracil when used in combination regimens.",
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
 
-        "compatibility": [
-          "5% Dextrose in Water"
-        ],
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
 
         "special_notes": [
-          "Concentrate for solution for infusion; no reconstitution is required.",
-          "Do not use sodium chloride or chloride-containing solutions for dilution.",
-          "Do not use aluminium-containing injection equipment.",
-          "Inspect the solution visually before administration.",
-          "Oxaliplatin infusion should precede 5-fluorouracil when used in combination regimens.",
-          "Monitor for acute cold-induced dysesthesia and peripheral sensory neuropathy.",
-          "Follow institutional hazardous-drug handling procedures.",
-          "Discard unused product according to cytotoxic-drug disposal procedures."
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
         ],
 
-        "source": "Oxaliplatin 5 mg/mL product information / SmPC; DailyMed Oxaliplatin Injection prescribing information. Verify the specific local product information before clinical use."
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
     },
 
     {
-      "brand_name": "Oxaliplatin 100 mg/20 mL",
+      "brand_name": "Oxaliplatin Actavis",
+
       "active_ingredient": "oxaliplatin",
+
       "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/20 mL concentrate for solution for infusion"
+        "50 mg/10 mL vial of concentrate",
+        "100 mg/20 mL vial of concentrate"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -4349,17 +4342,20 @@
         ],
 
         "do_not_use": [
-          "Do not dilute with 0.9% Sodium Chloride",
-          "Do not use sodium chloride or other chloride-containing solutions",
-          "Do not mix with alkaline solutions or alkaline medications",
-          "Do not use aluminium-containing injection equipment"
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
         ],
 
-        "concentration_requirement": {
+        "target_concentration": {
           "minimum": 0.2,
+
           "maximum": 0.7,
+
           "unit": "mg/mL",
-          "description": "Final oxaliplatin concentration should be maintained between 0.2 and 0.7 mg/mL according to the product-specific infusion instructions."
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
         },
 
         "available_bag_sizes": [
@@ -4369,40 +4365,647 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select a final total infusion volume of 250 mL or 500 mL according to the prescribed regimen and institutional protocol. The calculator will determine the required 5% Dextrose volume and final oxaliplatin concentration."
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
         },
 
-        "administration": "Intravenous infusion over 2–6 hours according to the prescribed regimen and product-specific instructions.",
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
 
-        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
 
-        "mixing": "Withdraw the required amount of oxaliplatin concentrate aseptically and dilute with 5% Dextrose in Water to the selected final total volume. Mix gently.",
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
 
-        "line": "Administer through a secure, patent intravenous line. Oxaliplatin infusion should precede 5-fluorouracil when used in combination regimens.",
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
 
-        "compatibility": [
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
+        ],
+
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Oxaliplatin Ebewe",
+
+      "active_ingredient": "oxaliplatin",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/10 mL vial of concentrate",
+        "100 mg/20 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
           "5% Dextrose in Water"
         ],
 
-        "special_notes": [
-          "Concentrate for solution for infusion; no reconstitution is required.",
-          "Do not use sodium chloride or chloride-containing solutions for dilution.",
-          "Do not use aluminium-containing injection equipment.",
-          "Inspect the solution visually before administration.",
-          "Oxaliplatin infusion should precede 5-fluorouracil when used in combination regimens.",
-          "Monitor for acute cold-induced dysesthesia and peripheral sensory neuropathy.",
-          "Follow institutional hazardous-drug handling procedures.",
-          "Discard unused product according to cytotoxic-drug disposal procedures."
+        "do_not_use": [
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
         ],
 
-        "source": "Oxaliplatin 5 mg/mL product information / SmPC; DailyMed Oxaliplatin Injection prescribing information. Verify the specific local product information before clinical use."
+        "target_concentration": {
+          "minimum": 0.2,
+
+          "maximum": 0.7,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
+        },
+
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
+
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
+
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
+
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
+        ],
+
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
+    },
+
+    {
+      "brand_name": "Oxaliplatin Hospira",
+
+      "active_ingredient": "oxaliplatin",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/10 mL vial of concentrate",
+        "100 mg/20 mL vial of concentrate",
+        "200 mg/40 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.2,
+
+          "maximum": 0.7,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
+        },
+
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
+
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
+
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
+
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
+        ],
+
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Oxaliplatin Jiangsu",
+
+      "active_ingredient": "oxaliplatin",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/10 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.2,
+
+          "maximum": 0.7,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
+        },
+
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
+
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
+
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
+
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
+        ],
+
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Oxaliplatine Mylan",
+
+      "active_ingredient": "oxaliplatin",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/10 mL vial of concentrate",
+        "100 mg/20 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.2,
+
+          "maximum": 0.7,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
+        },
+
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
+
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
+
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
+
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
+        ],
+
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Oxaplatin",
+
+      "active_ingredient": "oxaliplatin",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/10 mL vial of concentrate",
+        "100 mg/20 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.2,
+
+          "maximum": 0.7,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
+        },
+
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
+
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
+
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
+
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
+        ],
+
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Oxitan",
+
+      "active_ingredient": "oxaliplatin",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/10 mL vial of concentrate",
+        "100 mg/20 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% Sodium Chloride or any chloride-containing solution",
+          "Administration undiluted",
+          "Mixing with other medicines in the same bag or line",
+          "Aluminium-containing needles, syringes or infusion equipment"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.2,
+
+          "maximum": 0.7,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL; 0.70 mg/mL is the highest concentration used in practice for an 85 mg/m2 dose."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 250 to 500 mL of 5% glucose. No other bag size and no other diluent are allowed."
+        },
+
+        "administration": "Infuse over 2 to 6 hours through a central or a peripheral vein. If laryngopharyngeal dysaesthesia occurs during or after a 2-hour infusion, the next dose is given over 6 hours. Oxaliplatin always goes before fluorouracil.",
+
+        "iv_push_or_bolus": "Do not administer undiluted or as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to 5% glucose and mix by gentle inversion. Do not shake.",
+
+        "tubing_and_filter": "No aluminium-containing equipment anywhere in the line: needles, syringes, catheters and infusion sets.",
+
+        "compatibility": "5% glucose only. Do not dilute with sodium chloride or any chloride-containing solution, and do not mix with other medicines.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "After dilution in 5% glucose: 24 hours at 15-25 C or 48 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "special_notes": [
+          "Never dilute with sodium chloride or any chloride-containing solution.",
+          "Never use aluminium-containing needles, syringes, catheters or infusion sets.",
+          "Do not administer undiluted and do not mix with other medicines in the same bag or line.",
+          "Oxaliplatin must be given before fluorouracil in combination regimens.",
+          "Stop the infusion at once if extravasation occurs.",
+          "Peripheral neuropathy is cumulative and is checked before each dose; cold-triggered dysaesthesia is common."
+        ],
+
+        "source": "Oxaliplatin 5 mg/mL concentrate SmPC (emc), sections 4.2, 6.2 and 6.3, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    }
+  ],
+
+  "drug_class": "Platinum-based antineoplastic agent",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Metastatic colorectal cancer, usually with fluorouracil and folinic acid",
+    "Adjuvant colorectal cancer",
+    "Pancreatic cancer (with gemcitabine, off-label in some settings)"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 5 mg/mL: it must be diluted in 5% glucose before administration.",
+
+    "dilution": "Dilute in 250 to 500 mL of 5% glucose to a concentration between 0.2 and 0.70 mg/mL. Never with sodium chloride.",
+
+    "infusion_time": "2 to 6 hours, through a central or peripheral vein."
+  },
+
+  "warnings": [
+    "Peripheral sensory neuropathy, acute and cumulative; cold-triggered dysaesthesia is common.",
+    "Laryngopharyngeal dysaesthesia during or after the infusion.",
+    "Severe gastrointestinal toxicity, including diarrhoea and dehydration.",
+    "Myelosuppression, mainly neutropenia and thrombocytopenia.",
+    "Hypersensitivity reactions, including anaphylaxis.",
+    "Never mix with chloride-containing solutions and never use aluminium equipment."
+  ],
+
+  "adverse_effects": [
+    "Peripheral neuropathy",
+    "Nausea and vomiting",
+    "Diarrhoea",
+    "Neutropenia",
+    "Thrombocytopenia",
+    "Stomatitis",
+    "Fatigue"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Oxaliplatin 5 mg/mL concentrate for solution for infusion SmPC (emc)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.2, 6.3; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/3024/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
-  "fluorouracil": {
+
+"fluorouracil": {
   "generic_name": "Fluorouracil",
   "brand_names": [
     "Utoral",
