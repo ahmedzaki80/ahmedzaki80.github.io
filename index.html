@@ -332,11 +332,33 @@
     </p>
 
     <div class="search-box">
-        <input
-            type="text"
-            id="drugSearch"
-            placeholder="Search for a drug... e.g. Rituximab"
-        >
+        <div style="position:relative; flex:1; min-width:0;">
+            <input
+                type="text"
+                id="drugSearch"
+                placeholder="Search for a drug... e.g. Rituximab"
+                autocomplete="off"
+                aria-autocomplete="list"
+                aria-controls="searchSuggestions"
+            >
+
+            <div id="searchSuggestions" role="listbox" style="
+                display:none;
+                position:absolute;
+                top:100%;
+                left:0;
+                right:0;
+                background:#ffffff;
+                border:1px solid #ccd8e5;
+                border-top:none;
+                border-radius:0 0 10px 10px;
+                box-shadow:0 10px 24px rgba(0,0,0,0.10);
+                z-index:60;
+                max-height:340px;
+                overflow:auto;
+                text-align:left;
+            "></div>
+        </div>
 
         <button onclick="searchDrug()">
             Search
@@ -831,6 +853,200 @@ function clearDrugResult() {
     calculatorResult.style.display = "none";
 
     window.currentDrug = null;
+}
+
+// =================================================
+// SEARCH SUGGESTIONS
+//
+// Type-ahead over the drugs that actually exist in
+// drugs.json: generic name, brand names and the
+// search aliases recorded on each entry. Mouse and
+// keyboard selection both load the drug.
+// =================================================
+
+let searchIndex = null;
+
+let suggestionItems = [];
+
+let suggestionActive = -1;
+
+async function buildSearchIndex() {
+
+    if (searchIndex) { return searchIndex; }
+
+    const response = await fetch("./drugs.json");
+
+    if (!response.ok) { return []; }
+
+    const drugs = await response.json();
+
+    searchIndex = Object.keys(drugs).map(key => {
+
+        const entry = drugs[key];
+
+        const terms = [];
+
+        if (entry.generic_name) { terms.push(entry.generic_name); }
+
+        (entry.brand_names || []).forEach(b => terms.push(b));
+
+        (entry.search_aliases || []).forEach(a => terms.push(a));
+
+        return {
+            key: key,
+            name: entry.generic_name || key,
+            terms: terms.filter(Boolean)
+        };
+    });
+
+    return searchIndex;
+}
+
+function hideSuggestions() {
+
+    const box = document.getElementById("searchSuggestions");
+
+    if (box) {
+
+        box.style.display = "none";
+
+        box.innerHTML = "";
+    }
+
+    suggestionItems = [];
+
+    suggestionActive = -1;
+}
+
+function paintSuggestions() {
+
+    const box = document.getElementById("searchSuggestions");
+
+    if (!box) { return; }
+
+    box.querySelectorAll("[data-index]").forEach(row => {
+
+        const active =
+            parseInt(row.dataset.index, 10) === suggestionActive;
+
+        row.style.background = active ? "#eef6ff" : "#ffffff";
+    });
+}
+
+async function updateSuggestions() {
+
+    const input = document.getElementById("drugSearch");
+
+    const box = document.getElementById("searchSuggestions");
+
+    if (!input || !box) { return; }
+
+    const query = input.value.trim().toLowerCase();
+
+    if (query === "") {
+
+        hideSuggestions();
+
+        return;
+    }
+
+    const index = await buildSearchIndex();
+
+    const starts = [];
+
+    const contains = [];
+
+    index.forEach(item => {
+
+        let matched = null;
+
+        item.terms.forEach(term => {
+
+            const lower = term.toLowerCase();
+
+            if (lower.startsWith(query)) {
+
+                matched = "start";
+            }
+            else if (matched !== "start" && lower.includes(query)) {
+
+                matched = "contain";
+            }
+        });
+
+        if (matched === "start") { starts.push(item); }
+        else if (matched === "contain") { contains.push(item); }
+    });
+
+    const results = starts.concat(contains).slice(0, 8);
+
+    suggestionItems = results;
+
+    suggestionActive = -1;
+
+    if (results.length === 0) {
+
+        box.style.display = "block";
+
+        box.innerHTML = `
+            <div style="padding:12px 14px; color:#687386; font-size:14px;">
+                No drug in the list matches that.
+            </div>
+        `;
+
+        return;
+    }
+
+    box.style.display = "block";
+
+    box.innerHTML = results.map((item, i) => {
+
+        const brand =
+            item.terms.find(t => t !== item.name) || "";
+
+        return `
+            <div
+                data-index="${i}"
+                data-name="${item.name.replace(/"/g, "&quot;")}"
+                role="option"
+                style="
+                    padding:11px 14px;
+                    cursor:pointer;
+                    border-bottom:1px solid #eef2f7;
+                    font-size:15px;
+                    color:#243040;
+                "
+            >
+                <strong>${item.name}</strong>
+                ${brand ? `<span style="color:#687386; font-size:13px;"> — ${brand}</span>` : ""}
+            </div>
+        `;
+    }).join("");
+
+    box.querySelectorAll("[data-index]").forEach(row => {
+
+        row.addEventListener("mousedown", event => {
+
+            event.preventDefault();
+
+            chooseSuggestion(parseInt(row.dataset.index, 10));
+        });
+    });
+}
+
+function chooseSuggestion(position) {
+
+    const item = suggestionItems[position];
+
+    if (!item) { return; }
+
+    const input = document.getElementById("drugSearch");
+
+    input.value = item.name;
+
+    hideSuggestions();
+
+    searchDrug();
 }
 
 async function searchDrug() {
@@ -4877,6 +5093,91 @@ function printPreparationLabel() {
 
     window.print();
 }
+
+// =================================================
+// SEARCH SUGGESTION EVENTS
+// =================================================
+
+(function () {
+
+    const input = document.getElementById("drugSearch");
+
+    if (!input) { return; }
+
+    // Warm the index so the first keystroke already has
+    // the list ready; the fetch is local and cheap.
+
+    buildSearchIndex();
+
+    input.addEventListener("input", updateSuggestions);
+
+    input.addEventListener("focus", () => {
+
+        if (input.value.trim() !== "") { updateSuggestions(); }
+    });
+
+    input.addEventListener("keydown", event => {
+
+        const box = document.getElementById("searchSuggestions");
+
+        const open =
+            box && box.style.display === "block" && suggestionItems.length > 0;
+
+        if (event.key === "ArrowDown") {
+
+            if (!open) { updateSuggestions(); return; }
+
+            event.preventDefault();
+
+            suggestionActive = (suggestionActive + 1) % suggestionItems.length;
+
+            paintSuggestions();
+        }
+        else if (event.key === "ArrowUp") {
+
+            if (!open) { return; }
+
+            event.preventDefault();
+
+            suggestionActive =
+                suggestionActive <= 0
+                    ? suggestionItems.length - 1
+                    : suggestionActive - 1;
+
+            paintSuggestions();
+        }
+        else if (event.key === "Enter") {
+
+            if (open && suggestionActive >= 0) {
+
+                event.preventDefault();
+
+                chooseSuggestion(suggestionActive);
+            }
+            else {
+
+                hideSuggestions();
+            }
+        }
+        else if (event.key === "Escape") {
+
+            hideSuggestions();
+        }
+    });
+
+    document.addEventListener("click", event => {
+
+        const box = document.getElementById("searchSuggestions");
+
+        if (!box) { return; }
+
+        if (!box.contains(event.target) && event.target.id !== "drugSearch") {
+
+            hideSuggestions();
+        }
+    });
+})();
+
 </script>
 <div id="labelPrint" class="label"></div>
 </body>
