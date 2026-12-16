@@ -1210,22 +1210,34 @@
 },
  "cetuximab": {
   "generic_name": "Cetuximab",
+
   "brand_names": [
     "Erbitux"
   ],
-  "drug_class": "Monoclonal antibody",
-  "category": "Oncology",
 
   "products": [
     {
       "brand_name": "Erbitux",
+
       "active_ingredient": "cetuximab",
+
       "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C.",
+
+        "reuse_conditions": "No antimicrobial preservative: use immediately after opening, or within the in-use limits in the product information under validated aseptic conditions."
+      },
+
       "presentations": [
-        "100 mg/20 mL single-dose vial",
-        "500 mg/100 mL single-dose vial"
+        "100 mg/20 mL vial of solution for infusion"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -1233,50 +1245,62 @@
         ],
 
         "do_not_use": [
-          "Do not mix with other medicinal products."
+          "5% Dextrose in Water or any other diluent",
+          "Mixing with other medicines in the same infusion",
+          "Intravenous push or bolus"
         ],
 
         "available_bag_sizes": [
+          50,
           100,
-          250
+          250,
+          500
         ],
 
-       "bag_volume_rule": {
-  "type": "user_selected",
-  "basis": "final_total",
-  "description": "For diluted administration, select an adequate final infusion volume using sterile 0.9% Sodium Chloride. Remove a volume of Sodium Chloride equal to the required volume of Erbitux before adding Erbitux, so that the selected volume represents the final total infusion volume."
-},
+        "bag_volume_rule": {
+          "type": "user_selected",
 
-        "administration": "Intravenous infusion",
+          "unit": "mL",
 
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+          "basis": "bag",
 
-        "mixing": "Do not shake. For diluted administration, use sterile 0.9% Sodium Chloride and remove an adequate volume of diluent before adding the calculated volume of Erbitux. Erbitux may also be administered undiluted.",
-
-        "line": "Administer through a low protein-binding 0.22 micrometer in-line filter.",
-
-        "infusion_rate": "Do not exceed 10 mg/min.",
-
-        "infusion_time": {
-          "initial_dose": "120 minutes",
-          "subsequent_weekly_dose": "60 minutes if the initial infusion is well tolerated",
-          "subsequent_biweekly_dose": "120 minutes"
+          "description": "The product information uses an infusion bag of adequate size of 0.9% sodium chloride, or gives the solution undiluted from a container or syringe pump. It fixes no volume and no final concentration, so the bag size is the one the protocol specifies."
         },
 
-        "flush": "Flush the infusion line with sterile 0.9% Sodium Chloride after the infusion.",
+        "administration": "Initial dose over 120 minutes and no faster than 5 mg/min. Subsequent weekly doses over 60 minutes and no faster than 10 mg/min. Give by infusion pump, gravity drip or syringe pump.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the calculated volume and add it to the bag of 0.9% sodium chloride, or transfer it undiluted to a container or syringe for a pump. Prime the line with the prepared solution.",
+
+        "tubing_and_filter": "A separate infusion line, flushed with 0.9% sodium chloride at the end of the infusion. The US labelling specifies a low protein-binding 0.22 micrometre in-line filter; the EU SmPC does not mention a filter.",
+
+        "compatibility": "Only 0.9% sodium chloride. Do not mix with other medicines.",
 
         "product_stability": {
-          "prepared_solution": "Chemical and physical in-use stability has been demonstrated for up to 48 hours at 25°C when prepared as directed.",
-          "opened_vial": "Use immediately from a microbiological perspective. If not used immediately, storage conditions and duration are the responsibility of the user and would normally not exceed 24 hours at 2–8°C unless prepared under controlled and validated aseptic conditions."
+          "0.9% Sodium Chloride": "Chemical and physical in-use stability of the 5 mg/mL solution has been demonstrated for 48 hours at 30 C when prepared as the product information describes. It contains no preservative: use it immediately after opening, or within 24 hours at 2-8 C if it was prepared under validated aseptic conditions."
         },
 
-        "source": "Erbitux 5 mg/mL Summary of Product Characteristics (SmPC), revised August 2025 — verify current local product information before clinical use"
+        "vial_stability": "Store at 2-8 C. No antimicrobial preservative: use immediately after opening unless handled under validated aseptic conditions.",
+
+        "special_notes": [
+          "Severe infusion-related reactions, including anaphylaxis, can occur; the first dose is given slowly under close supervision.",
+          "The solution may contain a small amount of easily visible white amorphous cetuximab particles; do not shake.",
+          "Inspect for particulate matter and discolouration before use and discard if present.",
+          "A separate infusion line must be used and flushed with 0.9% sodium chloride at the end."
+        ],
+
+        "source": "Erbitux 5 mg/mL SmPC, sections 4.2, 6.3 and 6.6, and the US Erbitux prescribing information, checked 16 December 2026. Brand and presentation from the Egyptian market data."
       }
     }
   ],
 
+  "drug_class": "Monoclonal antibody (EGFR inhibitor)",
+
+  "category": "Oncology",
+
   "indications": [
-    "RAS wild-type, EGFR-expressing metastatic colorectal cancer",
+    "RAS wild-type metastatic colorectal cancer",
     "Squamous cell carcinoma of the head and neck"
   ],
 
@@ -1285,39 +1309,58 @@
   ],
 
   "preparation": {
-    "status": "Product-specific preparation requirements apply",
-    "dilution": "May be administered diluted with sterile 0.9% Sodium Chloride or undiluted according to the product instructions.",
-    "infusion_time": "Initial dose: 120 minutes. Subsequent weekly dose: 60 minutes if tolerated. Subsequent biweekly dose: 120 minutes.",
-    "infusion_rate": "Do not exceed 10 mg/min."
+    "status": "Solution for infusion, 5 mg/mL: it may be given diluted in 0.9% sodium chloride or undiluted from a container or syringe pump.",
+
+    "dilution": "Dilute in 0.9% sodium chloride in a bag of adequate size, or give undiluted. Only 0.9% sodium chloride is compatible.",
+
+    "infusion_time": "Initial dose over 120 minutes at no more than 5 mg/min; later weekly doses over 60 minutes at no more than 10 mg/min."
   },
 
   "warnings": [
-    "Serious infusion-related reactions may occur, particularly during the first infusion.",
-    "Patients should be monitored for infusion-related reactions.",
-    "Electrolyte disturbances, including hypomagnesemia, may occur.",
-    "Severe dermatologic reactions may occur."
+    "Severe infusion-related reactions, including anaphylaxis and cardiopulmonary arrest.",
+    "Skin reactions, including acneiform rash and, less often, severe skin toxicity.",
+    "Electrolyte disturbances, including hypomagnesaemia.",
+    "Cardiopulmonary arrest has been reported."
   ],
 
   "adverse_effects": [
-    "Acneiform dermatitis",
+    "Acneiform rash",
     "Infusion-related reactions",
-    "Hypomagnesemia",
-    "Diarrhea",
-    "Fatigue",
-    "Skin reactions"
+    "Hypomagnesaemia",
+    "Diarrhoea",
+    "Asthenia"
   ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
 
   "references": [
     {
-      "name": "Erbitux 5 mg/mL — Summary of Product Characteristics (SmPC)",
-      "type": "Regulatory"
+      "name": "Erbitux 5 mg/mL solution for infusion SmPC (EMA text, NAFDAC copy)",
+
+      "type": "Regulatory (EU); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://admin.greenbook.nafdac.gov.ng/uploadImage/smpc_files/2025/10/15/2025101503f46769-ee3b-5438-96a7-3af997c65bdc.pdf"
     },
+
     {
-      "name": "FDA — Erbitux Prescribing Information",
-      "type": "Regulatory"
+      "name": "Erbitux (cetuximab) US prescribing information",
+
+      "type": "Regulatory (US); preparation and administration; checked 16 Dec 2026",
+
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125084s279lbl.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
-},  "panitumumab": {
+},
+
+"panitumumab": {
   "generic_name": "Panitumumab",
   "brand_names": [
     "Vectibix"
@@ -4504,133 +4547,672 @@
   
 "docetaxel": {
   "generic_name": "Docetaxel",
+
   "brand_names": [
-    "Docetaxel",
+    "Taxotere",
+    "Daxotel",
+    "Docetax",
+    "Docetaxel Filaxis",
+    "Docetaxel Sandoz",
     "Eutaxer"
   ],
-  "drug_class": "Taxane antineoplastic agent",
-  "category": "Oncology",
-  "indications": [
-    "Treatment of selected malignancies according to the approved product information and prescribed oncology regimen."
-  ],
-  "routes": [
-    "Intravenous infusion"
-  ],
-  "preparation": {
-    "status": "Ready-to-use solution; no reconstitution required for the presentations listed here.",
-    "dilution": "Confirm the compatible diluent, required final concentration, and infusion volume using the current product-specific leaflet before preparation.",
-    "infusion_time": "Follow the prescribed regimen and current product-specific instructions."
-  },
-  "warnings": [
-    "Verify the exact product, strength, and presentation before preparation.",
-    "Docetaxel is a hazardous antineoplastic drug; follow institutional hazardous-drug handling and aseptic-compounding procedures.",
-    "Verify the prescribed dose, final concentration, diluent, infusion duration, stability, and storage requirements against the current product information.",
-    "Inspect the solution before use and follow the product-specific instructions for any unused contents."
-  ],
-  "adverse_effects": [
-    "Neutropenia and other myelosuppression",
-    "Hypersensitivity reactions",
-    "Fluid retention",
-    "Peripheral neuropathy",
-    "Mucositis",
-    "Nausea and vomiting"
-  ],
-  "references": [
-    {
-      "name": "Current local Docetaxel product leaflet",
-      "type": "Product-specific prescribing information; verify before clinical use"
-    },
-    {
-      "name": "Current local Eutaxer product leaflet",
-      "type": "Product-specific prescribing information; verify before clinical use"
-    }
-  ],
+
   "products": [
     {
-      "brand_name": "Docetaxel",
+      "brand_name": "Taxotere",
+
       "active_ingredient": "docetaxel",
-      "concentration": "10 mg/mL",
+
+      "concentration": "20 mg/mL",
+
       "vial_use_policy": {
-  "container_type": "verify_from_local_leaflet",
-  "reuse_after_first_puncture": true,
-  "in_use_period_days": 28,
-  "storage_conditions": "Confirm exact temperature and light protection requirements from the local product leaflet.",
-  "reuse_conditions": "Reuse only if the local leaflet permits it and all required storage, aseptic handling, and beyond-use conditions are met."
-},
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: use as the leaflet directs and discard what is left."
+      },
+
       "presentations": [
-        "20 mg/2 mL ready-to-use solution",
-        "80 mg/8 mL ready-to-use solution"
+        "20 mg/1 mL vial of concentrate",
+        "80 mg/4 mL vial of concentrate"
       ],
+
       "route": "Intravenous infusion",
+
       "iv_preparation": {
-        "diluent_options": [],
-        "do_not_use": [
-          "Do not use a diluent or final concentration unless confirmed in the current product-specific leaflet."
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
         ],
-         "available_bag_sizes": [
-          250,
-          500
-        ],
-        "bag_volume_rule": {
-          "type": "user_selected",
-          "unit": "mL",
-          "basis": "final_total",
-          "description": "Final infusion volume must be selected according to the current product-specific leaflet and prescribed regimen. Do not calculate a preparation recommendation until the permitted concentration range is verified."
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 0.74,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires a final concentration of 0.3 to 0.74 mg/mL in the infusion bag."
         },
-        "administration": "Intravenous infusion according to the prescribed regimen and current product-specific instructions.",
-        "iv_push_or_bolus": "Do not administer as an IV push or bolus.",
-        "mixing": "Confirm compatible diluent, final concentration, and preparation procedure from the current local product leaflet.",
-        "special_notes": [
-          "Ready-to-use solution; no reconstitution required.",
-          "Both presentations have a concentration of 10 mg/mL.",
-          "Confirm whether each presentation is single-dose or multidose from the package leaflet before defining vial-wastage behavior.",
-          "Stability after dilution has not been entered pending verification of the current product leaflet."
-        ],
-        "source": "Current local Docetaxel product leaflet — required for confirmation of preparation, stability, and vial-use instructions."
-      }
-    },
-    {
-      "brand_name": "Eutaxer",
-      "active_ingredient": "docetaxel",
-      "concentration": "10 mg/mL",
-      "vial_use_policy": {
-  "container_type": "single_use",
-  "reuse_after_first_puncture": false,
-  "in_use_period_days": 0,
-  "storage_conditions": "Follow the current Eutaxer product leaflet.",
-  "reuse_conditions": "Discard any unused contents after use; do not retain the opened vial for a later preparation."
-},
-      "presentations": [
-        "20 mg/2 mL ready-to-use solution",
-        "80 mg/8 mL ready-to-use solution"
-      ],
-      "route": "Intravenous infusion",
-      "iv_preparation": {
-        "diluent_options": [],
-        "do_not_use": [
-          "Do not use a diluent or final concentration unless confirmed in the current product-specific leaflet."
-        ],
+
         "available_bag_sizes": [
           250,
           500
         ],
+
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Final infusion volume must be selected according to the current product-specific leaflet and prescribed regimen. Do not calculate a preparation recommendation until the permitted concentration range is verified."
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in a 250 mL bag of 0.9% sodium chloride or 5% dextrose. Doses above 200 mg use a larger volume so that 0.74 mg/mL is not exceeded, which is why 500 mL is also offered. No smaller bag is allowed."
         },
-        "administration": "Intravenous infusion according to the prescribed regimen and current product-specific instructions.",
-        "iv_push_or_bolus": "Do not administer as an IV push or bolus.",
-        "mixing": "Confirm compatible diluent, final concentration, and preparation procedure from the current local product leaflet.",
+
+        "administration": "One-hour intravenous infusion every three weeks. Premedicate with a corticosteroid such as dexamethasone as the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the dose to the bag in a single injection and mix by gentle manual rotation. Do not shake.",
+
+        "tubing_and_filter": "Non-PVC equipment: PVC infusion bags and administration sets are not recommended, because polysorbate 80 leaches DEHP from plasticised PVC.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information).",
+
+          "5% Dextrose in Water": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information)."
+        },
+
+        "vial_stability": "Concentrate: store at 2-8 C, protect from light, do not freeze. Once the solvent is added, use the reconstituted concentrate as the leaflet directs.",
+
         "special_notes": [
-          "Ready-to-use solution; no reconstitution required.",
-          "Both presentations have a concentration of 10 mg/mL.",
-          "Confirm whether each presentation is single-dose or multidose from the package leaflet before defining vial-wastage behavior.",
-          "Stability after dilution has not been entered pending verification of the current product leaflet."
+          "Docetaxel contains polysorbate 80: severe hypersensitivity reactions can occur despite premedication. Have resuscitation equipment available.",
+          "Premedication with a corticosteroid is standard before every cycle.",
+          "Use a 21 gauge needle to withdraw the concentrate; do not use PVC equipment.",
+          "Inspect the infusion solution before use and discard it if it is cloudy or contains a precipitate.",
+          "Single-dose vial: discard any unused concentrate."
         ],
-        "source": "Current local Eutaxer product leaflet — required for confirmation of preparation, stability, and vial-use instructions."
+
+        "source": "Docetaxel (one-vial and two-vial) US prescribing information, sections 2.5 and 16, and the Taxotere EU product information, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data and the EDA register."
       }
+    },
+
+    {
+      "brand_name": "Daxotel",
+
+      "active_ingredient": "docetaxel",
+
+      "concentration": "10 mg/mL after the solvent is added (20 mg/0.5 mL concentrate with 1.5 mL solvent)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: use as the leaflet directs and discard what is left."
+      },
+
+      "presentations": [
+        "20 mg/0.5 mL concentrate with solvent",
+        "80 mg/2 mL concentrate with solvent"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "20 mg": {
+            "diluent": "The solvent supplied with the vial",
+
+            "volume_to_add": "1.5 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 2
+          },
+
+          "80 mg": {
+            "diluent": "The solvent supplied with the vial",
+
+            "volume_to_add": "6 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 8
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 0.74,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires a final concentration of 0.3 to 0.74 mg/mL in the infusion bag."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in a 250 mL bag of 0.9% sodium chloride or 5% dextrose. Doses above 200 mg use a larger volume so that 0.74 mg/mL is not exceeded, which is why 500 mL is also offered. No smaller bag is allowed."
+        },
+
+        "administration": "One-hour intravenous infusion every three weeks. Premedicate with a corticosteroid such as dexamethasone as the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the dose to the bag in a single injection and mix by gentle manual rotation. Do not shake.",
+
+        "tubing_and_filter": "Non-PVC equipment: PVC infusion bags and administration sets are not recommended, because polysorbate 80 leaches DEHP from plasticised PVC.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information).",
+
+          "5% Dextrose in Water": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information)."
+        },
+
+        "vial_stability": "Concentrate: store at 2-8 C, protect from light, do not freeze. Once the solvent is added, use the reconstituted concentrate as the leaflet directs.",
+
+        "special_notes": [
+          "Docetaxel contains polysorbate 80: severe hypersensitivity reactions can occur despite premedication. Have resuscitation equipment available.",
+          "Premedication with a corticosteroid is standard before every cycle.",
+          "Use a 21 gauge needle to withdraw the concentrate; do not use PVC equipment.",
+          "Inspect the infusion solution before use and discard it if it is cloudy or contains a precipitate.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Docetaxel (one-vial and two-vial) US prescribing information, sections 2.5 and 16, and the Taxotere EU product information, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data and the EDA register."
+      }
+    },
+
+    {
+      "brand_name": "Docetax",
+
+      "active_ingredient": "docetaxel",
+
+      "concentration": "10 mg/mL after the solvent is added (40 mg/mL concentrate)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: use as the leaflet directs and discard what is left."
+      },
+
+      "presentations": [
+        "20 mg/0.5 mL concentrate with solvent",
+        "80 mg/2 mL concentrate with solvent",
+        "120 mg/3 mL concentrate with solvent"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "20 mg": {
+            "diluent": "The solvent supplied with the vial",
+
+            "volume_to_add": "1.5 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 2
+          },
+
+          "80 mg": {
+            "diluent": "The solvent supplied with the vial",
+
+            "volume_to_add": "6 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 8
+          },
+
+          "120 mg": {
+            "diluent": "The solvent supplied with the vial",
+
+            "volume_to_add": "9 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 12
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 0.74,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires a final concentration of 0.3 to 0.74 mg/mL in the infusion bag."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in a 250 mL bag of 0.9% sodium chloride or 5% dextrose. Doses above 200 mg use a larger volume so that 0.74 mg/mL is not exceeded, which is why 500 mL is also offered. No smaller bag is allowed."
+        },
+
+        "administration": "One-hour intravenous infusion every three weeks. Premedicate with a corticosteroid such as dexamethasone as the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the dose to the bag in a single injection and mix by gentle manual rotation. Do not shake.",
+
+        "tubing_and_filter": "Non-PVC equipment: PVC infusion bags and administration sets are not recommended, because polysorbate 80 leaches DEHP from plasticised PVC.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information).",
+
+          "5% Dextrose in Water": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information)."
+        },
+
+        "vial_stability": "Concentrate: store at 2-8 C, protect from light, do not freeze. Once the solvent is added, use the reconstituted concentrate as the leaflet directs.",
+
+        "special_notes": [
+          "Docetaxel contains polysorbate 80: severe hypersensitivity reactions can occur despite premedication. Have resuscitation equipment available.",
+          "Premedication with a corticosteroid is standard before every cycle.",
+          "Use a 21 gauge needle to withdraw the concentrate; do not use PVC equipment.",
+          "Inspect the infusion solution before use and discard it if it is cloudy or contains a precipitate.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Docetaxel (one-vial and two-vial) US prescribing information, sections 2.5 and 16, and the Taxotere EU product information, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data and the EDA register."
+      }
+    },
+
+    {
+      "brand_name": "Docetaxel Filaxis",
+
+      "active_ingredient": "docetaxel",
+
+      "concentration": "10 mg/mL after the solvent is added (40 mg/mL concentrate)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: use as the leaflet directs and discard what is left."
+      },
+
+      "presentations": [
+        "20 mg/0.5 mL concentrate with solvent",
+        "80 mg/2 mL concentrate with solvent"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "20 mg": {
+            "diluent": "The solvent supplied with the vial",
+
+            "volume_to_add": "1.5 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 2
+          },
+
+          "80 mg": {
+            "diluent": "The solvent supplied with the vial",
+
+            "volume_to_add": "6 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 8
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 0.74,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires a final concentration of 0.3 to 0.74 mg/mL in the infusion bag."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in a 250 mL bag of 0.9% sodium chloride or 5% dextrose. Doses above 200 mg use a larger volume so that 0.74 mg/mL is not exceeded, which is why 500 mL is also offered. No smaller bag is allowed."
+        },
+
+        "administration": "One-hour intravenous infusion every three weeks. Premedicate with a corticosteroid such as dexamethasone as the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the dose to the bag in a single injection and mix by gentle manual rotation. Do not shake.",
+
+        "tubing_and_filter": "Non-PVC equipment: PVC infusion bags and administration sets are not recommended, because polysorbate 80 leaches DEHP from plasticised PVC.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information).",
+
+          "5% Dextrose in Water": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information)."
+        },
+
+        "vial_stability": "Concentrate: store at 2-8 C, protect from light, do not freeze. Once the solvent is added, use the reconstituted concentrate as the leaflet directs.",
+
+        "special_notes": [
+          "Docetaxel contains polysorbate 80: severe hypersensitivity reactions can occur despite premedication. Have resuscitation equipment available.",
+          "Premedication with a corticosteroid is standard before every cycle.",
+          "Use a 21 gauge needle to withdraw the concentrate; do not use PVC equipment.",
+          "Inspect the infusion solution before use and discard it if it is cloudy or contains a precipitate.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Docetaxel (one-vial and two-vial) US prescribing information, sections 2.5 and 16, and the Taxotere EU product information, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data and the EDA register."
+      }
+    },
+
+    {
+      "brand_name": "Docetaxel Sandoz",
+
+      "active_ingredient": "docetaxel",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: use as the leaflet directs and discard what is left."
+      },
+
+      "presentations": [
+        "20 mg/2 mL vial of concentrate",
+        "80 mg/8 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 0.74,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires a final concentration of 0.3 to 0.74 mg/mL in the infusion bag."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in a 250 mL bag of 0.9% sodium chloride or 5% dextrose. Doses above 200 mg use a larger volume so that 0.74 mg/mL is not exceeded, which is why 500 mL is also offered. No smaller bag is allowed."
+        },
+
+        "administration": "One-hour intravenous infusion every three weeks. Premedicate with a corticosteroid such as dexamethasone as the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the dose to the bag in a single injection and mix by gentle manual rotation. Do not shake.",
+
+        "tubing_and_filter": "Non-PVC equipment: PVC infusion bags and administration sets are not recommended, because polysorbate 80 leaches DEHP from plasticised PVC.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information).",
+
+          "5% Dextrose in Water": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information)."
+        },
+
+        "vial_stability": "Concentrate: store at 2-8 C, protect from light, do not freeze. Once the solvent is added, use the reconstituted concentrate as the leaflet directs.",
+
+        "special_notes": [
+          "Docetaxel contains polysorbate 80: severe hypersensitivity reactions can occur despite premedication. Have resuscitation equipment available.",
+          "Premedication with a corticosteroid is standard before every cycle.",
+          "Use a 21 gauge needle to withdraw the concentrate; do not use PVC equipment.",
+          "Inspect the infusion solution before use and discard it if it is cloudy or contains a precipitate.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Docetaxel (one-vial and two-vial) US prescribing information, sections 2.5 and 16, and the Taxotere EU product information, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data and the EDA register."
+      }
+    },
+
+    {
+      "brand_name": "Eutaxer",
+
+      "active_ingredient": "docetaxel",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: use as the leaflet directs and discard what is left."
+      },
+
+      "presentations": [
+        "20 mg/2 mL vial of concentrate",
+        "80 mg/8 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 0.74,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires a final concentration of 0.3 to 0.74 mg/mL in the infusion bag."
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in a 250 mL bag of 0.9% sodium chloride or 5% dextrose. Doses above 200 mg use a larger volume so that 0.74 mg/mL is not exceeded, which is why 500 mL is also offered. No smaller bag is allowed."
+        },
+
+        "administration": "One-hour intravenous infusion every three weeks. Premedicate with a corticosteroid such as dexamethasone as the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Add the dose to the bag in a single injection and mix by gentle manual rotation. Do not shake.",
+
+        "tubing_and_filter": "Non-PVC equipment: PVC infusion bags and administration sets are not recommended, because polysorbate 80 leaches DEHP from plasticised PVC.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information).",
+
+          "5% Dextrose in Water": "Infusion solution: use within 6 hours, including the 1-hour infusion; physical and chemical in-use stability in non-PVC bags has been demonstrated for up to 48 hours at 2-8 C (US prescribing information)."
+        },
+
+        "vial_stability": "Concentrate: store at 2-8 C, protect from light, do not freeze. Once the solvent is added, use the reconstituted concentrate as the leaflet directs.",
+
+        "special_notes": [
+          "Docetaxel contains polysorbate 80: severe hypersensitivity reactions can occur despite premedication. Have resuscitation equipment available.",
+          "Premedication with a corticosteroid is standard before every cycle.",
+          "Use a 21 gauge needle to withdraw the concentrate; do not use PVC equipment.",
+          "Inspect the infusion solution before use and discard it if it is cloudy or contains a precipitate.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Docetaxel (one-vial and two-vial) US prescribing information, sections 2.5 and 16, and the Taxotere EU product information, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data and the EDA register."
+      }
+    }
+  ],
+
+  "drug_class": "Antimicrotubule agent (taxane)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Breast cancer",
+    "Non-small cell lung cancer",
+    "Metastatic castration-resistant prostate cancer",
+    "Gastric adenocarcinoma",
+    "Squamous cell carcinoma of the head and neck"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion: it must be diluted before administration. The two-vial products are first mixed with their solvent to 10 mg/mL.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% dextrose to a final concentration of 0.3 to 0.74 mg/mL, in a 250 mL bag for doses up to 200 mg and a larger bag above that.",
+
+    "infusion_time": "One-hour infusion every three weeks, in non-PVC equipment."
+  },
+
+  "warnings": [
+    "Severe hypersensitivity reactions, including anaphylaxis, related to polysorbate 80; premedication is standard.",
+    "Dose-limiting neutropenia; febrile neutropenia can occur.",
+    "Fluid retention and peripheral oedema, reduced by corticosteroid premedication.",
+    "Peripheral neuropathy, cumulative.",
+    "Cutaneous reactions, including severe skin toxicity."
+  ],
+
+  "adverse_effects": [
+    "Neutropenia",
+    "Hypersensitivity reactions",
+    "Fluid retention and oedema",
+    "Peripheral neuropathy",
+    "Alopecia",
+    "Nail changes",
+    "Stomatitis"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Docetaxel injection and docetaxel for injection, US prescribing information (DailyMed)",
+
+      "type": "Regulatory (US); sections 2.5 and 16; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd0ca36d-1f54-4568-8d19-a7152addcd52"
+    },
+
+    {
+      "name": "Taxotere (docetaxel), EMA product information",
+
+      "type": "Regulatory (EU); posology and preparation; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/taxotere-epar-product-information_en.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 }
