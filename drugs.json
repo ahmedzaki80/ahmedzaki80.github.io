@@ -13335,5 +13335,993 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"daunorubicin": {
+  "generic_name": "Daunorubicin",
+
+  "brand_names": [
+    "Daunocipla",
+    "Daunorubicin"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Daunocipla",
+
+      "active_ingredient": "daunorubicin hydrochloride",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "20 mg/4 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is fatal",
+          "Do not mix with other drugs or with heparin in the same syringe"
+        ],
+
+        "available_bag_sizes": [],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Daunorubicin is injected into the tubing of a running infusion, so no bag of its own is prepared."
+        },
+
+        "administration": "Withdraw the dose into a syringe containing 10 to 15 mL of 0.9% sodium chloride and inject it into the tubing or sidearm of a rapidly flowing intravenous infusion of 5% dextrose or 0.9% sodium chloride.",
+
+        "iv_push_or_bolus": "A single slow injection into a running line; never a rapid bolus, and never intrathecally",
+
+        "mixing": "Draw the dose into a syringe already holding 10 to 15 mL of 0.9% sodium chloride, then inject it into the running line.",
+
+        "compatibility": "5% dextrose or 0.9% sodium chloride running infusion. Do not mix with other drugs or heparin.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Use the prepared syringe promptly; the product information gives no in-use storage period for it."
+        },
+
+        "vial_stability": "Store unopened vials in a refrigerator at 2-8 C.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
+          "Daunorubicin is a vesicant: extravasation causes severe tissue necrosis.",
+          "Cumulative cardiotoxicity; keep within the maximum lifetime dose."
+        ],
+
+        "source": "FDA prescribing information for daunorubicin hydrochloride injection 5 mg/mL (Hikma, DailyMed setid 227784a8-ce68-4dd4-8ac5-a65265969677), checked 16 December 2026. The Egyptian market data gives the Daunocipla 20 mg vial without a fill volume, so the 4 mL fill volume comes from the international product information, which lists 20 mg/4 mL and 50 mg/10 mL vials. Daunocin is cancelled in the market data and is left out.",
+
+        "administration_mode": "direct_injection",
+
+        "intrathecal_warning": true,
+
+        "push_note": "This product is given by direct intravenous injection into a running infusion."
+      }
+    }
+  ],
+
+  "drug_class": "Anthracycline antineoplastic antibiotic",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Acute myeloid leukaemia",
+    "Acute lymphoblastic leukaemia"
+  ],
+
+  "routes": [
+    "Intravenous injection"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 5 mg/mL: no reconstitution needed.",
+
+    "dilution": "Injected into a running infusion through a syringe holding 10 to 15 mL of 0.9% sodium chloride; not added to a bag of its own.",
+
+    "infusion_time": "Slow injection into the running line."
+  },
+
+  "warnings": [
+    "Fatal if given by the intrathecal route.",
+    "Vesicant: extravasation causes tissue necrosis.",
+    "Cumulative cardiotoxicity.",
+    "Severe myelosuppression.",
+    "Red urine for a day or two."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Cardiotoxicity",
+    "Mucositis",
+    "Alopecia",
+    "Nausea and vomiting",
+    "Extravasation injury"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Daunorubicin Hydrochloride Injection 5 mg/mL prescribing information (Hikma, DailyMed)",
+
+      "type": "FDA label; administration and storage; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=227784a8-ce68-4dd4-8ac5-a65265969677"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"idarubicin": {
+  "generic_name": "Idarubicin",
+
+  "brand_names": [
+    "Zavedos"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Zavedos",
+
+      "active_ingredient": "idarubicin hydrochloride",
+
+      "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "5 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is fatal",
+          "Do not give as a direct push injection: the extravasation risk is higher"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Idarubicin is given slowly into the tubing of a freely running 0.9% sodium chloride infusion rather than diluted into a bag of its own; the bag selected here is that running infusion."
+        },
+
+        "administration": "Slow administration over 5 to 10 minutes through the tubing of a freely running intravenous infusion of 0.9% sodium chloride.",
+
+        "iv_push_or_bolus": "Not a push injection: the product information specifically advises against a direct push",
+
+        "mixing": "No mixing step: the dose is injected into the running line.",
+
+        "compatibility": "0.9% sodium chloride running infusion.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The vial is for single use and should be used immediately after opening."
+        },
+
+        "vial_stability": "Unopened vial: 3 years. Keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
+          "Idarubicin is a vesicant: stop at once if extravasation is suspected; dexrazoxane can reduce the injury.",
+          "Cumulative cardiotoxicity; keep within the maximum lifetime dose."
+        ],
+
+        "source": "Approved SmPC for idarubicin 1 mg/mL solution for injection (emc product 13262), sections 4.2, 4.4, 6.3 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "intrathecal_warning": true
+      }
+    },
+
+    {
+      "brand_name": "Zavedos",
+
+      "active_ingredient": "idarubicin hydrochloride",
+
+      "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/10 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is fatal",
+          "Do not give as a direct push injection: the extravasation risk is higher"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Idarubicin is given slowly into the tubing of a freely running 0.9% sodium chloride infusion rather than diluted into a bag of its own; the bag selected here is that running infusion."
+        },
+
+        "administration": "Slow administration over 5 to 10 minutes through the tubing of a freely running intravenous infusion of 0.9% sodium chloride.",
+
+        "iv_push_or_bolus": "Not a push injection: the product information specifically advises against a direct push",
+
+        "mixing": "No mixing step: the dose is injected into the running line.",
+
+        "compatibility": "0.9% sodium chloride running infusion.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The vial is for single use and should be used immediately after opening."
+        },
+
+        "vial_stability": "Unopened vial: 3 years. Keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
+          "Idarubicin is a vesicant: stop at once if extravasation is suspected; dexrazoxane can reduce the injury.",
+          "Cumulative cardiotoxicity; keep within the maximum lifetime dose."
+        ],
+
+        "source": "Approved SmPC for idarubicin 1 mg/mL solution for injection (emc product 13262), sections 4.2, 4.4, 6.3 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "intrathecal_warning": true
+      }
+    }
+  ],
+
+  "drug_class": "Anthracycline antineoplastic antibiotic",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Acute myeloid leukaemia",
+    "Acute lymphoblastic leukaemia"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 1 mg/mL: no reconstitution needed.",
+
+    "dilution": "Injected over 5 to 10 minutes into the tubing of a running 0.9% sodium chloride infusion.",
+
+    "infusion_time": "5 to 10 minutes."
+  },
+
+  "warnings": [
+    "Fatal if given by the intrathecal route.",
+    "Vesicant: extravasation causes tissue necrosis.",
+    "Cumulative cardiotoxicity.",
+    "Severe myelosuppression.",
+    "Tumour lysis syndrome."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Cardiotoxicity",
+    "Mucositis",
+    "Nausea and vomiting",
+    "Alopecia",
+    "Extravasation injury"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Idarubicin 1 mg/mL solution for injection SmPC (emc product 13262)",
+
+      "type": "Regulatory (UK); sections 4.2, 4.4, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/13262/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"dacarbazine": {
+  "generic_name": "Dacarbazine",
+
+  "brand_names": [
+    "Dacarbazine"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Dacarbazine",
+
+      "active_ingredient": "dacarbazine",
+
+      "concentration": "10 mg/mL after reconstitution (200 mg + 20 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "200 mg powder for solution for injection"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route",
+          "Do not infuse without protecting the solution from light"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the reconstituted solution before infusion and fixes no single volume, so every bag size sold here is offered. Protect the bag and the giving set from light."
+        },
+
+        "administration": "Intravenous infusion, protected from light including during administration with a light-resistant infusion set.",
+
+        "iv_push_or_bolus": "Do not give as a rapid bolus",
+
+        "mixing": "Reconstitute the powder with water for injections to 10 mg/mL, then dilute the dose in 0.9% sodium chloride or 5% dextrose before it goes up.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Reconstituted solution: chemically and physically stable for 48 hours at 2-8 C protected from light. Microbiologically use it immediately unless prepared aseptically.",
+
+          "5% Dextrose in Water": "Reconstituted solution: chemically and physically stable for 48 hours at 2-8 C protected from light. Microbiologically use it immediately unless prepared aseptically."
+        },
+
+        "vial_stability": "Unopened vial: 3 years. The reconstituted solution must be protected from light.",
+
+        "special_notes": [
+          "Dacarbazine is light sensitive: protect the bag and use a light-resistant giving set.",
+          "It is a vesicant: check the line before infusing.",
+          "Nausea and vomiting can be severe; antiemetic cover is part of the protocol."
+        ],
+
+        "source": "Approved SmPC for dacarbazine 200 mg powder for solution for injection (medac, emc product 7749), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "Water for Injections",
+
+            "volume_to_add": "20 mL",
+
+            "resulting_concentration": "10 mg/mL",
+
+            "resulting_volume": 20
+          }
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Alkylating agent (triazene)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Hodgkin lymphoma",
+    "Malignant melanoma",
+    "Soft tissue sarcoma",
+    "Neuroendocrine tumours"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for solution for injection: reconstitute with water for injections to 10 mg/mL.",
+
+    "dilution": "Dilute the dose in 0.9% sodium chloride or 5% dextrose before infusion, protected from light.",
+
+    "infusion_time": "According to the protocol."
+  },
+
+  "warnings": [
+    "Severe nausea and vomiting.",
+    "Myelosuppression, mainly leukopenia and thrombocytopenia.",
+    "Photosensitivity and light sensitivity of the solution.",
+    "Vesicant: extravasation causes tissue damage.",
+    "Flu-like symptoms after the dose."
+  ],
+
+  "adverse_effects": [
+    "Nausea and vomiting",
+    "Myelosuppression",
+    "Flu-like symptoms",
+    "Photosensitivity",
+    "Alopecia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Dacarbazine 200 mg powder for solution for injection SmPC (medac, emc product 7749)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/7749/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"dactinomycin": {
+  "generic_name": "Dactinomycin",
+
+  "brand_names": [
+    "Cosmegen Lyovac"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Cosmegen Lyovac",
+
+      "active_ingredient": "dactinomycin",
+
+      "concentration": "0.5 mg/mL after reconstitution (500 micrograms + 1.1 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "0.5 mg powder for solution for injection"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water",
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route",
+          "Do not use a solution below 10 micrograms/mL if it has to stand"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information allows the reconstituted solution to be added to an infusion of 5% dextrose or sodium chloride, and fixes no volume, so every bag size sold here is offered."
+        },
+
+        "administration": "Added to an infusion of 5% dextrose or 0.9% sodium chloride, given directly or into the tubing of a running infusion.",
+
+        "iv_push_or_bolus": "Not a rapid bolus: give it diluted or into a running line",
+
+        "mixing": "Reconstitute with 1.1 mL of water for injections to 0.5 mg/mL, then add the dose to the infusion and mix.",
+
+        "compatibility": "5% dextrose or 0.9% sodium chloride.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted to 10 micrograms/mL or more: stable for up to 10 hours at room temperature. More dilute solutions are less stable.",
+
+          "0.9% Sodium Chloride": "Diluted to 10 micrograms/mL or more: stable for up to 10 hours at room temperature. More dilute solutions are less stable."
+        },
+
+        "vial_stability": "Unopened vial: 36 months. Store below 25 C, do not freeze, keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "Dactinomycin is a vesicant: check the line before giving it.",
+          "Keep the diluted solution at 10 micrograms/mL (0.01 mg/mL) or more; more dilute solutions lose stability.",
+          "It is a potent radiosensitiser: check whether radiotherapy is running alongside."
+        ],
+
+        "source": "Approved SmPC for Cosmegen 500 micrograms powder for solution for injection (emc product 5360), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "reconstitution": {
+          "0.5 mg": {
+            "diluent": "Water for Injections",
+
+            "volume_to_add": "1.1 mL",
+
+            "resulting_concentration": "0.5 mg/mL",
+
+            "resulting_volume": 1.1
+          }
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Antitumour antibiotic (actinomycin)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Gestational trophoblastic disease",
+    "Wilms tumour",
+    "Rhabdomyosarcoma",
+    "Ewing sarcoma",
+    "Other paediatric solid tumours"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for solution for injection: reconstitute with 1.1 mL of water for injections to 0.5 mg/mL.",
+
+    "dilution": "Add the dose to an infusion of 5% dextrose or 0.9% sodium chloride.",
+
+    "infusion_time": "According to the protocol."
+  },
+
+  "warnings": [
+    "Vesicant: extravasation causes severe tissue damage.",
+    "Severe myelosuppression.",
+    "Mucositis and diarrhoea.",
+    "Potent radiosensitiser.",
+    "Nausea and vomiting."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Mucositis",
+    "Nausea and vomiting",
+    "Alopecia",
+    "Skin reactions",
+    "Extravasation injury"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Cosmegen 500 micrograms powder for solution for injection SmPC (emc product 5360)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/5360/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"filgrastim": {
+  "generic_name": "Filgrastim",
+
+  "brand_names": [
+    "Filgrastim Sedico",
+    "Geneleukim",
+    "Jilifen"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Filgrastim Sedico",
+
+      "active_ingredient": "filgrastim",
+
+      "concentration": "300 mcg/mL",
+
+      "dose_unit": "mcg",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "300 mcg/1 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not dilute below 2 micrograms per mL",
+          "Do not dilute in sodium chloride for infusion"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "For intravenous use the product information dilutes filgrastim in 5% glucose and gives it over 30 minutes, and warns against diluting below 2 micrograms per mL. Every bag size sold here is offered and the calculator checks that floor."
+        },
+
+        "administration": "By intravenous infusion in 5% glucose over 30 minutes, or by subcutaneous injection, which the product information prefers in most cases.",
+
+        "iv_push_or_bolus": "Not for bolus injection",
+
+        "mixing": "Add the dose to 5% glucose and mix gently. Do not shake.",
+
+        "compatibility": "5% glucose only for the infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted solution for infusion: chemically and physically stable for 24 hours at 2-8 C. Microbiologically use it immediately unless prepared aseptically."
+        },
+
+        "vial_stability": "Unopened vial: 30 months. Store at 2-8 C.",
+
+        "special_notes": [
+          "The subcutaneous route is the usual one; this calculator prepares the intravenous infusion.",
+          "Never dilute below 2 micrograms per mL.",
+          "Fixed-dose prefilled syringes are not covered by this calculator."
+        ],
+
+        "source": "Approved SmPC for filgrastim 30 MU/300 micrograms per mL solution for injection (Neupogen, emc product 3000), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Only the vials and ampoules are listed; the prefilled syringes sold here are fixed-dose subcutaneous presentations, which are out of scope for this calculator.",
+
+        "target_concentration": {
+          "minimum": 2,
+
+          "unit": "mcg/mL",
+
+          "description": "The product information states that dilution to a final concentration below 2 micrograms per mL is not recommended at any time."
+        }
+      }
+    },
+
+    {
+      "brand_name": "Geneleukim",
+
+      "active_ingredient": "filgrastim",
+
+      "concentration": "300 mcg/mL",
+
+      "dose_unit": "mcg",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "300 mcg/1 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not dilute below 2 micrograms per mL",
+          "Do not dilute in sodium chloride for infusion"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "For intravenous use the product information dilutes filgrastim in 5% glucose and gives it over 30 minutes, and warns against diluting below 2 micrograms per mL. Every bag size sold here is offered and the calculator checks that floor."
+        },
+
+        "administration": "By intravenous infusion in 5% glucose over 30 minutes, or by subcutaneous injection, which the product information prefers in most cases.",
+
+        "iv_push_or_bolus": "Not for bolus injection",
+
+        "mixing": "Add the dose to 5% glucose and mix gently. Do not shake.",
+
+        "compatibility": "5% glucose only for the infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted solution for infusion: chemically and physically stable for 24 hours at 2-8 C. Microbiologically use it immediately unless prepared aseptically."
+        },
+
+        "vial_stability": "Unopened vial: 30 months. Store at 2-8 C.",
+
+        "special_notes": [
+          "The subcutaneous route is the usual one; this calculator prepares the intravenous infusion.",
+          "Never dilute below 2 micrograms per mL.",
+          "Fixed-dose prefilled syringes are not covered by this calculator."
+        ],
+
+        "source": "Approved SmPC for filgrastim 30 MU/300 micrograms per mL solution for injection (Neupogen, emc product 3000), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Only the vials and ampoules are listed; the prefilled syringes sold here are fixed-dose subcutaneous presentations, which are out of scope for this calculator.",
+
+        "target_concentration": {
+          "minimum": 2,
+
+          "unit": "mcg/mL",
+
+          "description": "The product information states that dilution to a final concentration below 2 micrograms per mL is not recommended at any time."
+        }
+      }
+    },
+
+    {
+      "brand_name": "Jilifen",
+
+      "active_ingredient": "filgrastim",
+
+      "concentration": "250 mcg/mL",
+
+      "dose_unit": "mcg",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "300 mcg/1.2 mL ampoule"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not dilute below 2 micrograms per mL",
+          "Do not dilute in sodium chloride for infusion"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "For intravenous use the product information dilutes filgrastim in 5% glucose and gives it over 30 minutes, and warns against diluting below 2 micrograms per mL. Every bag size sold here is offered and the calculator checks that floor."
+        },
+
+        "administration": "By intravenous infusion in 5% glucose over 30 minutes, or by subcutaneous injection, which the product information prefers in most cases.",
+
+        "iv_push_or_bolus": "Not for bolus injection",
+
+        "mixing": "Add the dose to 5% glucose and mix gently. Do not shake.",
+
+        "compatibility": "5% glucose only for the infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted solution for infusion: chemically and physically stable for 24 hours at 2-8 C. Microbiologically use it immediately unless prepared aseptically."
+        },
+
+        "vial_stability": "Unopened vial: 30 months. Store at 2-8 C.",
+
+        "special_notes": [
+          "The subcutaneous route is the usual one; this calculator prepares the intravenous infusion.",
+          "Never dilute below 2 micrograms per mL.",
+          "Fixed-dose prefilled syringes are not covered by this calculator."
+        ],
+
+        "source": "Approved SmPC for filgrastim 30 MU/300 micrograms per mL solution for injection (Neupogen, emc product 3000), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Only the vials and ampoules are listed; the prefilled syringes sold here are fixed-dose subcutaneous presentations, which are out of scope for this calculator.",
+
+        "target_concentration": {
+          "minimum": 2,
+
+          "unit": "mcg/mL",
+
+          "description": "The product information states that dilution to a final concentration below 2 micrograms per mL is not recommended at any time."
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Granulocyte colony-stimulating factor",
+
+  "category": "Supportive care in oncology",
+
+  "indications": [
+    "Prevention of neutropenia after cytotoxic chemotherapy",
+    "Mobilisation of peripheral blood stem cells"
+  ],
+
+  "routes": [
+    "Intravenous infusion",
+    "Subcutaneous injection"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 300 mcg/mL (250 mcg/mL for the 1.2 mL ampoule).",
+
+    "dilution": "For intravenous use dilute in 5% glucose, never below 2 micrograms per mL.",
+
+    "infusion_time": "30 minutes."
+  },
+
+  "warnings": [
+    "Do not dilute below 2 micrograms per mL.",
+    "Bone pain.",
+    "Splenomegaly, rarely splenic rupture.",
+    "Leukocytosis; monitor the white cell count.",
+    "Allergic reactions."
+  ],
+
+  "adverse_effects": [
+    "Bone pain",
+    "Leukocytosis",
+    "Headache",
+    "Nausea",
+    "Splenomegaly"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Filgrastim 30 MU/300 micrograms per mL solution for injection SmPC (Neupogen, emc product 3000)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/3000/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }

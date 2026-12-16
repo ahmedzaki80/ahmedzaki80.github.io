@@ -3364,8 +3364,29 @@ if (bagOptions.length > 0) {
 
                 if (unitMatch) {
 
+                    const unitAmount =
+                        parseFloat(unitMatch[1].replace(/,/g, ""));
+
+                    // "300 mcg/1 mL" or "2000 IU/1 mL" is a
+                    // solution vial; a bare "15,000 IU" is a
+                    // powder that has to be reconstituted.
+
+                    const unitVolumeMatch =
+                        text.match(
+                            /[\d,.]+\s*(?:million\s+)?(?:IU|mcg|µg|ug)\s*\/\s*([\d.]+)\s*mL/i
+                        );
+
+                    if (unitVolumeMatch) {
+
+                        return {
+                            mg: unitAmount,
+                            ml: parseFloat(unitVolumeMatch[1]),
+                            isPowder: false
+                        };
+                    }
+
                     return {
-                        mg: parseFloat(unitMatch[1].replace(/,/g, "")),
+                        mg: unitAmount,
                         ml: null,
                         isPowder: true
                     };
@@ -4376,14 +4397,20 @@ ${
             ">
                 <strong>
                     ${
-                        bestCombination &&
-                        bestCombination.some(vial => vial.isPowder)
-                            ? "This product is given by direct intravenous injection after reconstitution."
-                            : "This product is given undiluted by direct intravenous injection."
+                        ivPreparation.push_note
+                            ? ivPreparation.push_note
+                            : bestCombination &&
+                              bestCombination.some(vial => vial.isPowder)
+                                ? "This product is given by direct intravenous injection after reconstitution."
+                                : "This product is given undiluted by direct intravenous injection."
                     }
                 </strong>
                 <br>
-                Do not add it to an infusion bag and do not dilute it further. Draw up the volume above and give it directly into the vein.
+                ${
+                    ivPreparation.push_note
+                        ? "Draw up the volume above and give it as described."
+                        : "Do not add it to an infusion bag and do not dilute it further. Draw up the volume above and give it directly into the vein."
+                }
                 ${ivPreparation.administration ? `<br><br>${ivPreparation.administration}` : ""}
             </div>
 
