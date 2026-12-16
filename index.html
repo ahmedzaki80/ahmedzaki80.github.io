@@ -863,10 +863,21 @@ async function searchDrug() {
                         brand.trim().toLowerCase() === searchTerm
                 );
 
+            // Alternative real names, such as the
+            // generic wording a pharmacist may type
+            // for a drug that is keyed on its brand.
+
+            const aliasMatch =
+                currentDrug.search_aliases?.some(
+                    alias =>
+                        alias.trim().toLowerCase() === searchTerm
+                );
+
             if (
                 keyMatch ||
                 genericMatch ||
-                brandMatch
+                brandMatch ||
+                aliasMatch
             ) {
                 drug = currentDrug;
                 break;

@@ -3453,6 +3453,13 @@
     "Caelyx"
   ],
 
+  "search_aliases": [
+    "liposomal doxorubicin",
+    "doxorubicin liposomal",
+    "pegylated liposomal doxorubicin",
+    "PLD"
+  ],
+
   "products": [
     {
       "brand_name": "Caelyx",
@@ -6953,6 +6960,12 @@
     "Fluorouracil"
   ],
 
+  "search_aliases": [
+    "5-FU",
+    "5FU",
+    "5-fluorouracil"
+  ],
+
   "products": [
     {
       "brand_name": "Utoral",
@@ -7831,6 +7844,11 @@
     "Calcifolinon",
     "Calcium Folinate",
     "Calcium Folinate Stada"
+  ],
+
+  "search_aliases": [
+    "folinic acid",
+    "calcium folinate"
   ],
 
   "products": [
