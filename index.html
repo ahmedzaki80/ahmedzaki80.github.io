@@ -1696,16 +1696,22 @@ async function searchDrug() {
 
         if (iv) {
 
+            // A product given undiluted, or given with no bag of
+            // its own, says so plainly instead of showing a blank.
+
             const diluentOptions =
-                iv.diluent_options
+                (iv.diluent_options && iv.diluent_options.length)
                     ? iv.diluent_options.join(", ")
-                    : "Not specified";
+                    : (iv.diluent_not_applicable
+                        ? iv.diluent_not_applicable
+                        : "Not stated in the product information");
 
             const bagSizes =
-                iv.available_bag_sizes
-                    ? iv.available_bag_sizes.join(", ") +
-                      " mL"
-                    : "Not specified";
+                (iv.available_bag_sizes && iv.available_bag_sizes.length)
+                    ? iv.available_bag_sizes.join(", ") + " mL"
+                    : (iv.bag_not_applicable
+                        ? iv.bag_not_applicable
+                        : "Not stated in the product information");
 
             const concentrationRange =
                 concentrationRuleText(

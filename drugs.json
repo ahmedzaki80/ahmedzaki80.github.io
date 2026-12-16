@@ -1161,7 +1161,11 @@
           "Single-dose vial: discard any unused concentrate."
         ],
 
-        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data.",
+
+        "product_stability": {"diluted_solution": "Diluted in 0.9% sodium chloride: chemical and physical in-use stability has been demonstrated for 30 days at 2-8 C plus 48 hours at 2-30 C. From a microbiological point of view, use it immediately, or within 24 hours at 2-8 C if dilution was done in controlled aseptic conditions."},
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, keep the vial in the outer carton to protect it from light."
       }
     },
 
@@ -1230,7 +1234,11 @@
           "Single-dose vial: discard any unused concentrate."
         ],
 
-        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data.",
+
+        "product_stability": {"diluted_solution": "Diluted in 0.9% sodium chloride: chemical and physical in-use stability has been demonstrated for 30 days at 2-8 C plus 48 hours at 2-30 C. From a microbiological point of view, use it immediately, or within 24 hours at 2-8 C if dilution was done in controlled aseptic conditions."},
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, keep the vial in the outer carton to protect it from light."
       }
     },
 
@@ -1299,7 +1307,11 @@
           "Single-dose vial: discard any unused concentrate."
         ],
 
-        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data.",
+
+        "product_stability": {"diluted_solution": "Diluted in 0.9% sodium chloride: chemical and physical in-use stability has been demonstrated for 30 days at 2-8 C plus 48 hours at 2-30 C. From a microbiological point of view, use it immediately, or within 24 hours at 2-8 C if dilution was done in controlled aseptic conditions."},
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, keep the vial in the outer carton to protect it from light."
       }
     },
 
@@ -1368,7 +1380,11 @@
           "Single-dose vial: discard any unused concentrate."
         ],
 
-        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data.",
+
+        "product_stability": {"diluted_solution": "Diluted in 0.9% sodium chloride: chemical and physical in-use stability has been demonstrated for 30 days at 2-8 C plus 48 hours at 2-30 C. From a microbiological point of view, use it immediately, or within 24 hours at 2-8 C if dilution was done in controlled aseptic conditions."},
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, keep the vial in the outer carton to protect it from light."
       }
     },
 
@@ -1437,7 +1453,11 @@
           "Single-dose vial: discard any unused concentrate."
         ],
 
-        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data.",
+
+        "product_stability": {"diluted_solution": "Diluted in 0.9% sodium chloride: chemical and physical in-use stability has been demonstrated for 30 days at 2-8 C plus 48 hours at 2-30 C. From a microbiological point of view, use it immediately, or within 24 hours at 2-8 C if dilution was done in controlled aseptic conditions."},
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, keep the vial in the outer carton to protect it from light."
       }
     }
   ],
@@ -1692,7 +1712,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, keep it in the original carton to protect from light."
       },
 
       "presentations": [
@@ -1764,7 +1786,9 @@
           "Discard unused vial contents after single use."
         ],
 
-        "source": "FDA/DailyMed — Vectibix (panitumumab) Prescribing Information, effective June 23, 2026; verify current local product information before clinical use"
+        "source": "FDA/DailyMed — Vectibix (panitumumab) Prescribing Information, effective June 23, 2026; verify current local product information before clinical use",
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, keep it in the original carton to protect from light."
       }
     }
   ],
@@ -9060,7 +9084,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze."
       },
 
       "presentations": [
@@ -9135,7 +9161,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze."
       },
 
       "presentations": [
@@ -9211,7 +9239,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze."
       },
 
       "presentations": [
@@ -9286,7 +9316,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze."
       },
 
       "presentations": [
@@ -9361,7 +9393,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze."
       },
 
       "presentations": [
@@ -9436,7 +9470,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze."
       },
 
       "presentations": [
@@ -9511,7 +9547,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. No special temperature storage conditions; store in the original package to protect from light and do not freeze."
       },
 
       "presentations": [
@@ -9662,7 +9700,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -9740,7 +9780,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -9819,7 +9861,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -9897,7 +9941,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -9976,7 +10022,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -10054,7 +10102,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -10132,7 +10182,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -10210,7 +10262,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -10289,7 +10343,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton."
       },
 
       "presentations": [
@@ -10443,7 +10499,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -10519,7 +10577,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -10597,7 +10657,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -10673,7 +10735,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -10749,7 +10813,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -10900,7 +10966,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -10979,7 +11047,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -11132,7 +11202,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -11170,7 +11242,7 @@
 
         "compatibility": "Given undiluted. Do not mix with other drugs in the same syringe.",
 
-        "product_stability": {},
+        "product_stability": {"diluted_solution": "Use the diluted product immediately; if it is not used immediately, no longer than 24 hours at 2-8 C."},
 
         "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
 
@@ -11184,7 +11256,11 @@
 
         "administration_mode": "direct_injection",
 
-        "intrathecal_warning": true
+        "intrathecal_warning": true,
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted."
       }
     },
 
@@ -11200,7 +11276,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -11238,7 +11316,7 @@
 
         "compatibility": "Given undiluted. Do not mix with other drugs in the same syringe.",
 
-        "product_stability": {},
+        "product_stability": {"diluted_solution": "Use the diluted product immediately; if it is not used immediately, no longer than 24 hours at 2-8 C."},
 
         "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
 
@@ -11252,7 +11330,11 @@
 
         "administration_mode": "direct_injection",
 
-        "intrathecal_warning": true
+        "intrathecal_warning": true,
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared.",
+
+        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted."
       }
     }
   ],
@@ -11341,7 +11423,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, and keep it in the original package to protect from light."
       },
 
       "presentations": [
@@ -11417,7 +11501,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, and keep it in the original package to protect from light."
       },
 
       "presentations": [
@@ -11493,7 +11579,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, and keep it in the original package to protect from light."
       },
 
       "presentations": [
@@ -11645,7 +11733,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -11720,7 +11810,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -11795,7 +11887,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -11870,7 +11964,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -11944,7 +12040,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -12019,7 +12117,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -12094,7 +12194,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -12169,7 +12271,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -12243,7 +12347,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -12317,7 +12423,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store at 20-25 C, protect from light."
       },
 
       "presentations": [
@@ -12468,7 +12576,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened ampoule: 5 years. Store below 30 C, protected from light."
       },
 
       "presentations": [
@@ -12543,7 +12653,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened ampoule: 5 years. Store below 30 C, protected from light."
       },
 
       "presentations": [
@@ -12617,7 +12729,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened ampoule: 5 years. Store below 30 C, protected from light."
       },
 
       "presentations": [
@@ -12760,7 +12874,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 5 years."
       },
 
       "presentations": [
@@ -12853,7 +12969,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 5 years."
       },
 
       "presentations": [
@@ -12946,7 +13064,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 5 years."
       },
 
       "presentations": [
@@ -13114,7 +13234,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused solution."
+        "reuse_conditions": "Single-dose vial: discard any unused solution.",
+
+        "storage_conditions": "Unopened vial: 36 months. Single use only; discard any unused solution."
       },
 
       "presentations": [
@@ -13200,7 +13322,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused solution."
+        "reuse_conditions": "Single-dose vial: discard any unused solution.",
+
+        "storage_conditions": "Unopened vial: 36 months. Single use only; discard any unused solution."
       },
 
       "presentations": [
@@ -13358,7 +13482,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Store unopened vials in a refrigerator at 2-8 C."
       },
 
       "presentations": [
@@ -13415,7 +13541,9 @@
 
         "intrathecal_warning": true,
 
-        "push_note": "This product is given by direct intravenous injection into a running infusion."
+        "push_note": "This product is given by direct intravenous injection into a running infusion.",
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
       }
     }
   ],
@@ -13499,7 +13627,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -13573,7 +13703,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -13715,7 +13847,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years."
       },
 
       "presentations": [
@@ -13871,7 +14005,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 36 months. Store below 25 C, do not freeze, keep the vial in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -14033,7 +14169,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 30 months. Store at 2-8 C."
       },
 
       "presentations": [
@@ -14115,7 +14253,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 30 months. Store at 2-8 C."
       },
 
       "presentations": [
@@ -14197,7 +14337,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 30 months. Store at 2-8 C."
       },
 
       "presentations": [
@@ -14348,7 +14490,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled; the reconstituted solution contains no preservative."
       },
 
       "presentations": [
@@ -14425,7 +14569,9 @@
 
         "administration_mode": "direct_injection",
 
-        "intrathecal_warning": true
+        "intrathecal_warning": true,
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
       }
     },
 
@@ -14441,7 +14587,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled; the reconstituted solution contains no preservative."
       },
 
       "presentations": [
@@ -14518,7 +14666,9 @@
 
         "administration_mode": "direct_injection",
 
-        "intrathecal_warning": true
+        "intrathecal_warning": true,
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
       }
     },
 
@@ -14534,7 +14684,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled; the reconstituted solution contains no preservative."
       },
 
       "presentations": [
@@ -14611,7 +14763,9 @@
 
         "administration_mode": "direct_injection",
 
-        "intrathecal_warning": true
+        "intrathecal_warning": true,
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
       }
     },
 
@@ -14627,7 +14781,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled; the reconstituted solution contains no preservative."
       },
 
       "presentations": [
@@ -14704,7 +14860,9 @@
 
         "administration_mode": "direct_injection",
 
-        "intrathecal_warning": true
+        "intrathecal_warning": true,
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
       }
     },
 
@@ -14720,7 +14878,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled; the reconstituted solution contains no preservative."
       },
 
       "presentations": [
@@ -14797,7 +14957,9 @@
 
         "administration_mode": "direct_injection",
 
-        "intrathecal_warning": true
+        "intrathecal_warning": true,
+
+        "bag_not_applicable": "None: this product is given by direct intravenous injection, so no bag is prepared."
       }
     }
   ],
@@ -14883,7 +15045,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Reconstitute immediately after opening."
       },
 
       "presentations": [
@@ -14976,7 +15140,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Reconstitute immediately after opening."
       },
 
       "presentations": [
@@ -15069,7 +15235,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Reconstitute immediately after opening."
       },
 
       "presentations": [
@@ -15162,7 +15330,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Reconstitute immediately after opening."
       },
 
       "presentations": [
@@ -15326,7 +15496,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 1 mg/mL multi-dose vial; follow the label for in-use storage after first puncture."
       },
 
       "presentations": [
@@ -15401,7 +15573,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 1 mg/mL multi-dose vial; follow the label for in-use storage after first puncture."
       },
 
       "presentations": [
@@ -15477,7 +15651,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 1 mg/mL multi-dose vial; follow the label for in-use storage after first puncture."
       },
 
       "presentations": [
@@ -15624,7 +15800,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled. The diluted product keeps 24 hours refrigerated."
       },
 
       "presentations": [
@@ -15717,7 +15895,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled. The diluted product keeps 24 hours refrigerated."
       },
 
       "presentations": [
@@ -15810,7 +15990,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled. The diluted product keeps 24 hours refrigerated."
       },
 
       "presentations": [
@@ -15903,7 +16085,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled. The diluted product keeps 24 hours refrigerated."
       },
 
       "presentations": [
@@ -15996,7 +16180,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled. The diluted product keeps 24 hours refrigerated."
       },
 
       "presentations": [
@@ -16089,7 +16275,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store as labelled. The diluted product keeps 24 hours refrigerated."
       },
 
       "presentations": [
@@ -16253,7 +16441,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Do not store above 25 C and do not freeze."
       },
 
       "presentations": [
@@ -16330,7 +16520,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Do not store above 25 C and do not freeze."
       },
 
       "presentations": [
@@ -16406,7 +16598,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: 3 years. Do not store above 25 C and do not freeze."
       },
 
       "presentations": [
@@ -16552,7 +16746,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, protect from light, do not freeze."
       },
 
       "presentations": [
@@ -16708,7 +16904,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, protect from light, do not freeze."
       },
 
       "presentations": [
@@ -16863,7 +17061,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, protect from light, do not freeze."
       },
 
       "presentations": [
@@ -17015,7 +17215,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, protect from light, do not freeze."
       },
 
       "presentations": [
@@ -17167,7 +17369,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, protect from light, do not freeze."
       },
 
       "presentations": [
@@ -17304,7 +17508,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, do not freeze."
       },
 
       "presentations": [
@@ -17449,7 +17655,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store below 25 C."
       },
 
       "presentations": [
@@ -17522,7 +17730,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store below 25 C."
       },
 
       "presentations": [
@@ -17595,7 +17805,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store below 25 C."
       },
 
       "presentations": [
@@ -17668,7 +17880,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store below 25 C."
       },
 
       "presentations": [
@@ -17741,7 +17955,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store below 25 C."
       },
 
       "presentations": [
@@ -17814,7 +18030,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate.",
+
+        "storage_conditions": "Unopened vial: store below 25 C."
       },
 
       "presentations": [
@@ -17956,7 +18174,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened kit: store below 25 C. Do not refrigerate the concentrate."
       },
 
       "presentations": [
@@ -18108,7 +18328,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store in a refrigerator at 2-8 C."
       },
 
       "presentations": [
@@ -18273,7 +18495,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened kit: store in a refrigerator at 2-8 C, do not freeze, keep it in the outer carton. Concentrate-solvent mixture: 24 hours below 25 C, protected from light."
       },
 
       "presentations": [
@@ -18419,7 +18643,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 20-25 C. Use the withdrawn dose immediately and discard the vial with any unused portion."
       },
 
       "presentations": [
@@ -18459,7 +18685,7 @@
 
         "compatibility": "Give it through a line running 0.9% sodium chloride. Do not dilute the drug itself.",
 
-        "product_stability": {},
+        "product_stability": {"undiluted_solution": "No dilution: withdraw the dose and give it immediately; discard the vial with any unused portion."},
 
         "vial_stability": "Unopened vial: store at 20-25 C. Use the withdrawn dose immediately and discard the vial with any unused portion.",
 
@@ -18474,7 +18700,9 @@
 
         "push_note": "Undiluted slow intravenous push over 3 to 5 minutes, through the side port of a free-flowing 0.9% sodium chloride infusion.",
 
-        "source": "FDA prescribing information for Folotyn (pralatrexate injection), section 2.5 Preparation and Administration, checked 16 December 2026. The Egyptian market entry gives the strength as 20 mg/mL without a fill volume, so the 20 mg/1 mL vial comes from this label."
+        "source": "FDA prescribing information for Folotyn (pralatrexate injection), section 2.5 Preparation and Administration, checked 16 December 2026. The Egyptian market entry gives the strength as 20 mg/mL without a fill volume, so the 20 mg/1 mL vial comes from this label.",
+
+        "diluent_not_applicable": "None: Folotyn is given undiluted as a slow intravenous push."
       }
     }
   ],
@@ -18559,7 +18787,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store in a refrigerator at 2-8 C, do not freeze, do not shake, keep it in the outer carton."
       },
 
       "presentations": [
@@ -18706,7 +18936,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, do not freeze, keep it in the outer carton."
       },
 
       "presentations": [
@@ -18856,7 +19088,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C."
       },
 
       "presentations": [
@@ -19022,7 +19256,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C."
       },
 
       "presentations": [
@@ -19186,7 +19422,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C."
       },
 
       "presentations": [
@@ -19341,7 +19579,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, do not freeze, keep it in the outer carton to protect from light."
       },
 
       "presentations": [
@@ -19496,7 +19736,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C."
       },
 
       "presentations": [
@@ -19663,7 +19905,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C."
       },
 
       "presentations": [
@@ -19820,7 +20064,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, keep it in the outer carton, do not freeze."
       },
 
       "presentations": [
@@ -19997,7 +20243,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store below 25 C, protect from light."
       },
 
       "presentations": [
@@ -20157,7 +20405,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C, protected from light."
       },
 
       "presentations": [
@@ -20322,7 +20572,9 @@
 
         "reuse_after_first_puncture": false,
 
-        "reuse_conditions": "Single-dose vial: discard any unused contents."
+        "reuse_conditions": "Single-dose vial: discard any unused contents.",
+
+        "storage_conditions": "Unopened vial: store at 2-8 C."
       },
 
       "presentations": [
