@@ -936,26 +936,39 @@
 },
 "pertuzumab": {
   "generic_name": "Pertuzumab",
+
   "brand_names": [
     "Perjeta"
   ],
-  "drug_class": "Monoclonal antibody",
-  "category": "Oncology",
 
   "products": [
     {
       "brand_name": "Perjeta",
+
       "active_ingredient": "pertuzumab",
+
       "concentration": "30 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, do not freeze, keep the vial in the outer carton.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "420 mg/14 mL single-dose vial"
+        "420 mg/14 mL vial of concentrate"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
-          "0.45% Sodium Chloride Injection",
-          "0.9% Sodium Chloride Injection"
+          "0.9% Sodium Chloride",
+          "0.45% Sodium Chloride"
         ],
 
         "do_not_use": [
@@ -968,28 +981,49 @@
 
         "bag_volume_rule": {
           "type": "fixed",
+
           "volume": 250,
+
           "unit": "mL",
-          "description": "Withdraw the required volume of Perjeta and dilute in a 250 mL infusion bag containing 0.45% or 0.9% Sodium Chloride Injection."
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in a 250 mL infusion bag of 0.45% or 0.9% sodium chloride. No other bag size is used."
         },
 
-        "administration": "Intravenous infusion",
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+        "administration": "Initial dose of 840 mg over 60 minutes; later doses of 420 mg over 30 to 60 minutes.",
 
-        "mixing": "Gently invert the infusion bag to mix. Do not shake.",
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the 250 mL bag, then mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.45% or 0.9% sodium chloride only. Do not dilute with 5% dextrose.",
 
         "product_stability": {
-          "diluted_infusion": "Administer immediately after preparation. If not used immediately, store refrigerated at 2–8°C for up to 24 hours. Do not freeze."
+          "diluted_infusion": "Administer immediately once prepared. If it is not used immediately, it can be stored at 2-8 C for up to 24 hours. Do not freeze."
         },
 
-        "source": "Current FDA Perjeta Prescribing Information — verify current product-specific information before clinical use"
+        "vial_stability": "Store the vial at 2-8 C, do not freeze, and keep it in the outer carton.",
+
+        "special_notes": [
+          "Dilute with 0.45% or 0.9% sodium chloride only; never with 5% dextrose.",
+          "Administer immediately once prepared, or refrigerate at 2-8 C for no more than 24 hours.",
+          "Mix by gentle inversion. Do not shake.",
+          "Inspect for particulate matter and discolouration before administration."
+        ],
+
+        "source": "Perjeta (pertuzumab) US prescribing information, preparation and administration sections, and the Perjeta EU product information, checked 16 December 2026. Brand and presentation from the Egyptian market data."
       }
     }
   ],
 
+  "drug_class": "Monoclonal antibody (HER2 dimerisation inhibitor)",
+
+  "category": "Oncology",
+
   "indications": [
-    "HER2-positive early breast cancer",
-    "HER2-positive metastatic breast cancer"
+    "HER2-positive metastatic breast cancer",
+    "HER2-positive early breast cancer"
   ],
 
   "routes": [
@@ -997,57 +1031,94 @@
   ],
 
   "preparation": {
-    "status": "Product-specific preparation requirements apply",
-    "dilution": "Withdraw the required dose and dilute in a 250 mL infusion bag containing 0.45% or 0.9% Sodium Chloride Injection. Do not use 5% Dextrose.",
-    "infusion_time": "Loading dose: 60 minutes; maintenance dose: 30–60 minutes"
+    "status": "Concentrate for solution for infusion, 30 mg/mL: it must be diluted before administration.",
+
+    "dilution": "Dilute in a 250 mL bag of 0.45% or 0.9% sodium chloride. Never in 5% dextrose.",
+
+    "infusion_time": "Initial dose over 60 minutes; later doses over 30 to 60 minutes."
   },
 
   "warnings": [
-    "Left ventricular dysfunction may occur; cardiac function monitoring may be required.",
-    "Infusion-related reactions may occur.",
-    "Severe hypersensitivity reactions including anaphylaxis may occur."
+    "Left ventricular dysfunction and heart failure; check the ejection fraction before and during treatment.",
+    "Infusion-related reactions, including hypersensitivity and anaphylaxis.",
+    "Embryo-fetal toxicity.",
+    "Diarrhoea, sometimes severe, especially with chemotherapy."
   ],
 
   "adverse_effects": [
-    "Diarrhea",
+    "Diarrhoea",
     "Alopecia",
     "Nausea",
+    "Neutropenia",
     "Fatigue",
     "Rash",
-    "Infusion-related reactions"
+    "Left ventricular dysfunction"
   ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
 
   "references": [
     {
-      "name": "FDA — Perjeta Prescribing Information",
-      "type": "Regulatory"
+      "name": "Perjeta (pertuzumab) US prescribing information",
+
+      "type": "Regulatory (US); preparation and administration; checked 16 Dec 2026",
+
+      "url": "https://www.gene.com/download/pdf/perjeta_prescribing.pdf"
     },
+
     {
-      "name": "Cancer Care Ontario — Pertuzumab",
-      "type": "Cancer Drug Monograph"
+      "name": "Perjeta 420 mg concentrate for solution for infusion, EMA product information",
+
+      "type": "Regulatory (EU); composition and preparation; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/perjeta-epar-product-information_en.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
-  "bevacizumab": {
+
+"bevacizumab": {
   "generic_name": "Bevacizumab",
+
   "brand_names": [
+    "Avastin",
+    "Avasting",
     "Abevmy",
     "Krabeva",
-    "Alymsys"
+    "Mvasi"
   ],
-  "drug_class": "Monoclonal antibody",
-  "category": "Oncology",
 
   "products": [
     {
-      "brand_name": "Abevmy",
+      "brand_name": "Avastin",
+
       "active_ingredient": "bevacizumab",
+
       "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/4 mL single-dose vial",
-        "400 mg/16 mL single-dose vial"
+        "100 mg/4 mL vial of concentrate",
+        "400 mg/16 mL vial of concentrate"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -1055,7 +1126,8 @@
         ],
 
         "do_not_use": [
-          "5% Dextrose in Water"
+          "5% Dextrose in Water",
+          "Glucose solutions of any kind"
         ],
 
         "available_bag_sizes": [
@@ -1063,31 +1135,197 @@
         ],
 
         "bag_volume_rule": {
-  "type": "fixed",
-  "volume": 100,
-  "unit": "mL",
-  "basis": "final_total",
-  "description": "Dilute the required dose to a final total volume of 100 mL using 0.9% Sodium Chloride."
-},
+          "type": "fixed",
 
-        "administration": "Intravenous infusion",
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+          "volume": 100,
 
-        "mixing": "Gently invert the infusion bag to mix; do not shake",
+          "unit": "mL",
 
-        "source": "Egyptian Drug Authority — Targeted Anticancer Formulary; verify current product-specific manufacturer information before clinical use"
+          "basis": "final_total",
+
+          "description": "The product information dilutes the dose to a total volume of 100 mL with 0.9% sodium chloride. The 100 mL is the total volume, so the concentrate is part of it and the diluent makes up the rest."
+        },
+
+        "administration": "Initial dose as a 90-minute intravenous infusion; if that is tolerated, later infusions may be given over 60 minutes. Do not give as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the saline, then mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride only. Do not administer or mix with dextrose or glucose solutions. No incompatibility has been observed with PVC or polyolefin bags.",
+
+        "special_notes": [
+          "Do not administer or mix with dextrose or glucose solutions.",
+          "No incompatibility has been observed with PVC or polyolefin bags or with polyolefin infusion sets.",
+          "Inspect the solution before use and discard it if it is discoloured or contains particulate matter.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Avasting",
+
+      "active_ingredient": "bevacizumab",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/4 mL vial of concentrate",
+        "400 mg/16 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% Dextrose in Water",
+          "Glucose solutions of any kind"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 100,
+
+          "unit": "mL",
+
+          "basis": "final_total",
+
+          "description": "The product information dilutes the dose to a total volume of 100 mL with 0.9% sodium chloride. The 100 mL is the total volume, so the concentrate is part of it and the diluent makes up the rest."
+        },
+
+        "administration": "Initial dose as a 90-minute intravenous infusion; if that is tolerated, later infusions may be given over 60 minutes. Do not give as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the saline, then mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride only. Do not administer or mix with dextrose or glucose solutions. No incompatibility has been observed with PVC or polyolefin bags.",
+
+        "special_notes": [
+          "Do not administer or mix with dextrose or glucose solutions.",
+          "No incompatibility has been observed with PVC or polyolefin bags or with polyolefin infusion sets.",
+          "Inspect the solution before use and discard it if it is discoloured or contains particulate matter.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Abevmy",
+
+      "active_ingredient": "bevacizumab",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "100 mg/4 mL vial of concentrate",
+        "400 mg/16 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% Dextrose in Water",
+          "Glucose solutions of any kind"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 100,
+
+          "unit": "mL",
+
+          "basis": "final_total",
+
+          "description": "The product information dilutes the dose to a total volume of 100 mL with 0.9% sodium chloride. The 100 mL is the total volume, so the concentrate is part of it and the diluent makes up the rest."
+        },
+
+        "administration": "Initial dose as a 90-minute intravenous infusion; if that is tolerated, later infusions may be given over 60 minutes. Do not give as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the saline, then mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride only. Do not administer or mix with dextrose or glucose solutions. No incompatibility has been observed with PVC or polyolefin bags.",
+
+        "special_notes": [
+          "Do not administer or mix with dextrose or glucose solutions.",
+          "No incompatibility has been observed with PVC or polyolefin bags or with polyolefin infusion sets.",
+          "Inspect the solution before use and discard it if it is discoloured or contains particulate matter.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
     },
 
     {
       "brand_name": "Krabeva",
+
       "active_ingredient": "bevacizumab",
+
       "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/4 mL vial",
-        "400 mg/16 mL vial"
+        "100 mg/4 mL vial of concentrate",
+        "400 mg/16 mL vial of concentrate"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -1095,7 +1333,8 @@
         ],
 
         "do_not_use": [
-          "5% Dextrose in Water"
+          "5% Dextrose in Water",
+          "Glucose solutions of any kind"
         ],
 
         "available_bag_sizes": [
@@ -1103,31 +1342,59 @@
         ],
 
         "bag_volume_rule": {
-  "type": "fixed",
-  "volume": 100,
-  "unit": "mL",
-  "basis": "final_total",
-  "description": "Dilute the required dose to a final total volume of 100 mL using 0.9% Sodium Chloride."
-},
+          "type": "fixed",
 
-        "administration": "Intravenous infusion",
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+          "volume": 100,
 
-        "mixing": "Gently invert the infusion bag to mix; do not shake",
+          "unit": "mL",
 
-        "source": "Egyptian Drug Authority — Targeted Anticancer Formulary; verify current product-specific manufacturer information before clinical use"
+          "basis": "final_total",
+
+          "description": "The product information dilutes the dose to a total volume of 100 mL with 0.9% sodium chloride. The 100 mL is the total volume, so the concentrate is part of it and the diluent makes up the rest."
+        },
+
+        "administration": "Initial dose as a 90-minute intravenous infusion; if that is tolerated, later infusions may be given over 60 minutes. Do not give as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the saline, then mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride only. Do not administer or mix with dextrose or glucose solutions. No incompatibility has been observed with PVC or polyolefin bags.",
+
+        "special_notes": [
+          "Do not administer or mix with dextrose or glucose solutions.",
+          "No incompatibility has been observed with PVC or polyolefin bags or with polyolefin infusion sets.",
+          "Inspect the solution before use and discard it if it is discoloured or contains particulate matter.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
     },
 
     {
-      "brand_name": "Alymsys",
+      "brand_name": "Mvasi",
+
       "active_ingredient": "bevacizumab",
+
       "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, protect from light, do not freeze.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/4 mL vial",
-        "400 mg/16 mL vial"
+        "100 mg/4 mL vial of concentrate",
+        "400 mg/16 mL vial of concentrate"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -1135,7 +1402,8 @@
         ],
 
         "do_not_use": [
-          "5% Dextrose in Water"
+          "5% Dextrose in Water",
+          "Glucose solutions of any kind"
         ],
 
         "available_bag_sizes": [
@@ -1143,32 +1411,49 @@
         ],
 
         "bag_volume_rule": {
-  "type": "fixed",
-  "volume": 100,
-  "unit": "mL",
-  "basis": "final_total",
-  "description": "Dilute the required dose to a final total volume of 100 mL using 0.9% Sodium Chloride."
-},
+          "type": "fixed",
 
-        "administration": "Intravenous infusion",
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+          "volume": 100,
 
-        "mixing": "Gently invert the infusion bag to mix; do not shake",
+          "unit": "mL",
 
-        "source": "Egyptian Drug Authority — Targeted Anticancer Formulary; verify current product-specific manufacturer information before clinical use"
+          "basis": "final_total",
+
+          "description": "The product information dilutes the dose to a total volume of 100 mL with 0.9% sodium chloride. The 100 mL is the total volume, so the concentrate is part of it and the diluent makes up the rest."
+        },
+
+        "administration": "Initial dose as a 90-minute intravenous infusion; if that is tolerated, later infusions may be given over 60 minutes. Do not give as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the saline, then mix by gentle inversion. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride only. Do not administer or mix with dextrose or glucose solutions. No incompatibility has been observed with PVC or polyolefin bags.",
+
+        "special_notes": [
+          "Do not administer or mix with dextrose or glucose solutions.",
+          "No incompatibility has been observed with PVC or polyolefin bags or with polyolefin infusion sets.",
+          "Inspect the solution before use and discard it if it is discoloured or contains particulate matter.",
+          "Single-dose vial: discard any unused concentrate."
+        ],
+
+        "source": "Avastin (bevacizumab) Roche product information, preparation and incompatibility sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
     }
   ],
 
+  "drug_class": "Monoclonal antibody (VEGF inhibitor)",
+
+  "category": "Oncology",
+
   "indications": [
     "Metastatic colorectal cancer",
     "Non-small cell lung cancer",
-    "Glioblastoma",
-    "Metastatic renal cell carcinoma",
+    "Metastatic breast cancer",
+    "Renal cell carcinoma",
+    "Ovarian and fallopian tube cancer",
     "Cervical cancer",
-    "Ovarian cancer",
-    "Fallopian tube cancer",
-    "Primary peritoneal cancer"
+    "Glioblastoma"
   ],
 
   "routes": [
@@ -1176,39 +1461,62 @@
   ],
 
   "preparation": {
-    "status": "Product-specific preparation requirements apply",
-    "dilution": "Dilute in 0.9% Sodium Chloride according to the product-specific preparation instructions",
-    "infusion_time": "Product- and regimen-dependent"
+    "status": "Concentrate for solution for infusion, 25 mg/mL: it must be diluted before administration.",
+
+    "dilution": "Dilute the dose to a total volume of 100 mL with 0.9% sodium chloride. Never with dextrose or glucose.",
+
+    "infusion_time": "Initial dose over 90 minutes; later doses over 60 minutes if tolerated."
   },
 
   "warnings": [
-    "Infusion-related reactions may occur.",
-    "Hypertension may occur.",
-    "Proteinuria may occur.",
-    "Risk of gastrointestinal perforation and wound-healing complications should be considered."
+    "Gastrointestinal perforation and fistula formation.",
+    "Arterial thromboembolic events, including stroke and myocardial infarction.",
+    "Hypertension, sometimes severe; reversible posterior leukoencephalopathy syndrome.",
+    "Proteinuria, including nephrotic syndrome.",
+    "Haemorrhage, including pulmonary haemorrhage in squamous non-small cell lung cancer.",
+    "Impaired wound healing; hold before and after surgery as the protocol specifies."
   ],
 
   "adverse_effects": [
     "Hypertension",
     "Proteinuria",
+    "Haemorrhage",
+    "Thromboembolic events",
     "Fatigue",
-    "Epistaxis",
-    "Headache",
-    "Infusion-related reactions"
+    "Diarrhoea",
+    "Impaired wound healing"
   ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
 
   "references": [
     {
-      "name": "Egyptian Drug Authority — Targeted Anticancer Formulary",
-      "type": "Regulatory"
+      "name": "Avastin (bevacizumab) Roche product information, May 2023",
+
+      "type": "Manufacturer PI; preparation and incompatibility sections; checked 16 Dec 2026",
+
+      "url": "https://assets.roche.com/f/170883/x/1874a47bf0/avastin-pi-may-2023.pdf"
     },
+
     {
-      "name": "FDA Prescribing Information",
-      "type": "Regulatory"
+      "name": "Avastin 25 mg/mL concentrate, EMA product information",
+
+      "type": "Regulatory (EU); composition and preparation; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/avastin-epar-product-information_en.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
- "cetuximab": {
+
+"cetuximab": {
   "generic_name": "Cetuximab",
 
   "brand_names": [
