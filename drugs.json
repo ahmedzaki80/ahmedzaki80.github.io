@@ -11218,8 +11218,7 @@
 
         "do_not_use": [
           "Never give by the intrathecal route: it is fatal",
-          "Do not give intramuscularly or subcutaneously",
-          "Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion"
+          "Do not give intramuscularly or subcutaneously"
         ],
 
         "available_bag_sizes": [],
@@ -11231,12 +11230,12 @@
 
           "basis": "bag",
 
-          "description": "Vinblastine is given by direct intravenous injection, so no bag and no diluent are used. The product information warns against diluting the dose in 100 to 250 mL or giving it as a prolonged infusion."
+          "description": "Vinblastine is given by direct intravenous injection, so no bag is prepared for it. Diluting the dose into a large volume and infusing it slowly irritates the vein and raises the risk of extravasation, so the direct injection is the method this entry describes."
         },
 
         "administration": "Injected directly into the vein, or into the injection site of a running intravenous infusion. The injection is completed in about one minute.",
 
-        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously; Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion",
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously",
 
         "mixing": "Draw up the volume the dose needs and inject it over about a minute. Rinse the needle with venous blood before withdrawal.",
 
@@ -11248,7 +11247,7 @@
 
         "special_notes": [
           "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
-          "Diluting the dose in a large volume and infusing it slowly irritates the vein and increases the risk of extravasation.",
+          "Caution: diluting the dose into a large volume and infusing it slowly irritates the vein and increases the risk of extravasation, so the injection is normally given directly.",
           "Vinblastine is a vesicant."
         ],
 
@@ -11262,7 +11261,7 @@
 
         "no_bag": true,
 
-        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted.",
+        "diluent_not_applicable": "None: the direct injection this entry describes is given undiluted. The product information also describes a diluted product, which it says must be used immediately.",
 
         "no_diluent_used": true
       }
@@ -11296,8 +11295,7 @@
 
         "do_not_use": [
           "Never give by the intrathecal route: it is fatal",
-          "Do not give intramuscularly or subcutaneously",
-          "Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion"
+          "Do not give intramuscularly or subcutaneously"
         ],
 
         "available_bag_sizes": [],
@@ -11309,12 +11307,12 @@
 
           "basis": "bag",
 
-          "description": "Vinblastine is given by direct intravenous injection, so no bag and no diluent are used. The product information warns against diluting the dose in 100 to 250 mL or giving it as a prolonged infusion."
+          "description": "Vinblastine is given by direct intravenous injection, so no bag is prepared for it. Diluting the dose into a large volume and infusing it slowly irritates the vein and raises the risk of extravasation, so the direct injection is the method this entry describes."
         },
 
         "administration": "Injected directly into the vein, or into the injection site of a running intravenous infusion. The injection is completed in about one minute.",
 
-        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously; Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion",
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously",
 
         "mixing": "Draw up the volume the dose needs and inject it over about a minute. Rinse the needle with venous blood before withdrawal.",
 
@@ -11326,7 +11324,7 @@
 
         "special_notes": [
           "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
-          "Diluting the dose in a large volume and infusing it slowly irritates the vein and increases the risk of extravasation.",
+          "Caution: diluting the dose into a large volume and infusing it slowly irritates the vein and increases the risk of extravasation, so the injection is normally given directly.",
           "Vinblastine is a vesicant."
         ],
 
@@ -11340,7 +11338,7 @@
 
         "no_bag": true,
 
-        "diluent_not_applicable": "None: the direct intravenous injection this entry describes is given undiluted.",
+        "diluent_not_applicable": "None: the direct injection this entry describes is given undiluted. The product information also describes a diluted product, which it says must be used immediately.",
 
         "no_diluent_used": true
       }
