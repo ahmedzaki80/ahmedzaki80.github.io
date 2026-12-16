@@ -1049,6 +1049,47 @@ function chooseSuggestion(position) {
     searchDrug();
 }
 
+// =================================================
+// CONCENTRATION RULE WORDING
+//
+// A rule can have a minimum, a maximum, or both.
+// The same wording is used everywhere it appears:
+// the preparation panel, the result line and the
+// bag marks.
+// =================================================
+
+function concentrationRuleText(rule) {
+
+    if (!rule) { return ""; }
+
+    const unit = rule.unit || "mg/mL";
+
+    const low = parseFloat(rule.minimum);
+
+    const high = parseFloat(rule.maximum);
+
+    const hasLow = !isNaN(low);
+
+    const hasHigh = !isNaN(high);
+
+    if (hasLow && hasHigh) {
+
+        return low + "\u2013" + high + " " + unit;
+    }
+
+    if (hasLow) {
+
+        return "at least " + low + " " + unit;
+    }
+
+    if (hasHigh) {
+
+        return "no more than " + high + " " + unit;
+    }
+
+    return "";
+}
+
 async function searchDrug() {
 
     const drugInput =
@@ -1667,9 +1708,10 @@ async function searchDrug() {
                     : "Not specified";
 
             const concentrationRange =
-                iv.target_concentration
-                    ? `${iv.target_concentration.minimum}–${iv.target_concentration.maximum} ${iv.target_concentration.unit}`
-                    : "Not specified";
+                concentrationRuleText(
+                    iv.target_concentration ||
+                    iv.concentration_requirement
+                ) || "Not specified";
 
             const stabilityLabels = {
                 normal_saline:
@@ -2764,11 +2806,10 @@ if (
                             : "⚠ Outside"
                     }
 
-                    product-specific
+                    the product-specific
                     concentration range
 
-                    (${minimum}–${maximum}
-                    ${unit})
+                    (${concentrationRuleText(concentrationRule)})
 
                 </p>
             `;
@@ -2801,11 +2842,10 @@ if (
                             : "⚠ Exceeds"
                     }
 
-                    maximum product-specific
+                    the maximum product-specific
                     concentration
 
-                    (maximum ${maximum}
-                    ${unit})
+                    (${concentrationRuleText(concentrationRule)})
 
                 </p>
             `;
@@ -2835,14 +2875,13 @@ if (
                     ${
                         meetsMinimum
                             ? "✓ Meets"
-                            : "⚠ Below"
+                            : "⚠ Falls below"
                     }
 
-                    minimum product-specific
+                    the minimum product-specific
                     concentration
 
-                    (minimum ${minimum}
-                    ${unit})
+                    (${concentrationRuleText(concentrationRule)})
 
                 </p>
             `;
@@ -3525,9 +3564,12 @@ if (bagOptions.length > 0) {
                         ) {
 
                             statusText =
-                                isRecommended
-                                    ? "✓ Recommended"
-                                    : "✓ Within concentration requirement";
+                                (isRecommended
+                                    ? "✓ Recommended, inside the requirement"
+                                    : "✓ Inside the requirement") +
+                                (concentrationRuleText(concentrationRule)
+                                    ? " (" + concentrationRuleText(concentrationRule) + ")"
+                                    : "");
 
                             statusColor =
                                 "#176b3a";
@@ -3541,7 +3583,10 @@ if (bagOptions.length > 0) {
                         else {
 
                             statusText =
-                                "⚠ Outside concentration requirement";
+                                "⚠ Outside the requirement" +
+                                (concentrationRuleText(concentrationRule)
+                                    ? " (" + concentrationRuleText(concentrationRule) + ")"
+                                    : "");
 
                             statusColor =
                                 "#9b3030";
