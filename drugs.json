@@ -13089,5 +13089,251 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"bleomycin": {
+  "generic_name": "Bleomycin",
+
+  "brand_names": [
+    "Bleocip",
+    "Bloicin-S"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Bleocip",
+
+      "active_ingredient": "bleomycin sulfate",
+
+      "concentration": "1500 IU/mL after reconstitution (15,000 IU + 10 mL)",
+
+      "dose_unit": "IU",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused solution."
+      },
+
+      "presentations": [
+        "15,000 IU powder for solution for injection"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "administration_mode": "direct_injection",
+
+        "reconstitution": {
+          "15000 IU": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "10 mL",
+
+            "resulting_concentration": "1500 IU/mL",
+
+            "resulting_volume": 10
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Fast bolus injection",
+          "Glucose solutions for reconstitution of the powder"
+        ],
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Bleomycin is usually given by slow direct intravenous injection, so no bag is used. When it is infused instead, the product information dissolves the vial in 200 to 1000 mL of physiological saline."
+        },
+
+        "administration": "Slow intravenous injection over 5 to 10 minutes after dissolving in 5 to 10 mL of physiological saline. As an infusion, dissolve the vial in 200 to 1000 mL of saline. It may also be given intramuscularly, subcutaneously or intrapleurally.",
+
+        "iv_push_or_bolus": "Do not give as a fast bolus: it raises the intrapulmonary concentration and the risk of lung damage",
+
+        "mixing": "Dissolve the powder with 0.9% sodium chloride and mix gently. Use the solution within its in-use period.",
+
+        "compatibility": "0.9% sodium chloride. Do not mix with other drugs in the same syringe or bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After reconstitution or dilution: chemically and physically stable for 10 days at 2-8 C and for 48 hours at 25 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 36 months. Single use only; discard any unused solution.",
+
+        "special_notes": [
+          "The product information allows 5 to 10 mL of saline for the injection; this entry uses 10 mL, giving 1500 IU/mL.",
+          "Never give a fast bolus: the risk of pulmonary toxicity rises with high peak concentrations.",
+          "Cumulative dose matters: lung toxicity rises steeply above a total lifetime dose of about 400,000 IU."
+        ],
+
+        "source": "Approved SmPC for bleomycin 15,000 IU powder for solution for injection (emc product 15505), sections 4.2, 6.3 and 6.6, checked 16 December 2026. The market data gives the 15,000 IU vials without a fill volume, so the reconstitution volume of 10 mL comes from the international product information, which allows 5 to 10 mL. Bleocin is cancelled in the market data and is left out."
+      }
+    },
+
+    {
+      "brand_name": "Bloicin-S",
+
+      "active_ingredient": "bleomycin sulfate",
+
+      "concentration": "1500 IU/mL after reconstitution (15,000 IU + 10 mL)",
+
+      "dose_unit": "IU",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused solution."
+      },
+
+      "presentations": [
+        "15,000 IU powder for solution for injection"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "administration_mode": "direct_injection",
+
+        "reconstitution": {
+          "15000 IU": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "10 mL",
+
+            "resulting_concentration": "1500 IU/mL",
+
+            "resulting_volume": 10
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Fast bolus injection",
+          "Glucose solutions for reconstitution of the powder"
+        ],
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Bleomycin is usually given by slow direct intravenous injection, so no bag is used. When it is infused instead, the product information dissolves the vial in 200 to 1000 mL of physiological saline."
+        },
+
+        "administration": "Slow intravenous injection over 5 to 10 minutes after dissolving in 5 to 10 mL of physiological saline. As an infusion, dissolve the vial in 200 to 1000 mL of saline. It may also be given intramuscularly, subcutaneously or intrapleurally.",
+
+        "iv_push_or_bolus": "Do not give as a fast bolus: it raises the intrapulmonary concentration and the risk of lung damage",
+
+        "mixing": "Dissolve the powder with 0.9% sodium chloride and mix gently. Use the solution within its in-use period.",
+
+        "compatibility": "0.9% sodium chloride. Do not mix with other drugs in the same syringe or bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After reconstitution or dilution: chemically and physically stable for 10 days at 2-8 C and for 48 hours at 25 C. From a microbiological point of view use it immediately unless prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Unopened vial: 36 months. Single use only; discard any unused solution.",
+
+        "special_notes": [
+          "The product information allows 5 to 10 mL of saline for the injection; this entry uses 10 mL, giving 1500 IU/mL.",
+          "Never give a fast bolus: the risk of pulmonary toxicity rises with high peak concentrations.",
+          "Cumulative dose matters: lung toxicity rises steeply above a total lifetime dose of about 400,000 IU."
+        ],
+
+        "source": "Approved SmPC for bleomycin 15,000 IU powder for solution for injection (emc product 15505), sections 4.2, 6.3 and 6.6, checked 16 December 2026. The market data gives the 15,000 IU vials without a fill volume, so the reconstitution volume of 10 mL comes from the international product information, which allows 5 to 10 mL. Bleocin is cancelled in the market data and is left out."
+      }
+    }
+  ],
+
+  "drug_class": "Glycopeptide antitumour antibiotic",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Hodgkin lymphoma",
+    "Non-Hodgkin lymphoma",
+    "Testicular cancer",
+    "Squamous cell carcinoma of head and neck, cervix and skin",
+    "Malignant pleural effusion (intrapleural use outside this calculator)"
+  ],
+
+  "routes": [
+    "Intravenous injection",
+    "Intramuscular injection",
+    "Subcutaneous injection"
+  ],
+
+  "preparation": {
+    "status": "Powder for solution for injection: reconstitute with 0.9% sodium chloride.",
+
+    "dilution": "10 mL of saline gives 1500 IU/mL; the product information allows 5 to 10 mL. For an infusion, dissolve in 200 to 1000 mL of saline.",
+
+    "infusion_time": "Injected slowly over 5 to 10 minutes; never as a fast bolus."
+  },
+
+  "warnings": [
+    "Pulmonary toxicity, cumulative and potentially fatal; watch the total lifetime dose.",
+    "Anaphylactoid reactions, especially in lymphoma.",
+    "Myelosuppression is mild.",
+    "Mucositis and skin changes.",
+    "Fever and chills after the dose."
+  ],
+
+  "adverse_effects": [
+    "Pulmonary fibrosis",
+    "Mucositis",
+    "Fever",
+    "Skin reactions",
+    "Alopecia",
+    "Anaphylactoid reactions"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Bleomycin 15,000 IU powder for solution for injection SmPC (emc product 15505)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/15505/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }

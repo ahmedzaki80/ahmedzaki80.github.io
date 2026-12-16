@@ -495,7 +495,7 @@
             font-weight:bold;
             margin-bottom:7px;
         ">
-            Prescribed Dose (mg)
+            Prescribed Dose (<span id="doseUnitLabel">mg</span>)
         </label>
 
         <input
@@ -977,6 +977,15 @@ async function searchDrug() {
             const value = String(text);
 
             let match =
+                value.match(/([\d,.]+)\s*(?:million\s+)?IU/i);
+
+            if (match) { return parseFloat(match[1].replace(/,/g, "")); }
+
+            match = value.match(/([\d,.]+)\s*(?:mcg|µg|ug)\b/i);
+
+            if (match) { return parseFloat(match[1].replace(/,/g, "")); }
+
+            match =
                 value.match(/(\d+(?:\.\d+)?)\s*mg\s*\/\s*(\d+(?:\.\d+)?)\s*mL/i);
 
             if (match) { return parseFloat(match[1]); }
@@ -993,6 +1002,15 @@ async function searchDrug() {
         }
 
         function updateVialStrengths(selectedProduct) {
+
+            const strengthUnit =
+                selectedProduct?.dose_unit || "mg";
+
+            const unitLabel =
+                document.getElementById("doseUnitLabel");
+
+            if (unitLabel) { unitLabel.textContent = strengthUnit; }
+
 
             const field =
                 document.getElementById("vialStrengthField");
@@ -1026,7 +1044,7 @@ async function searchDrug() {
                     "beforeend",
                     `<label style="display:flex; align-items:center; gap:6px;">
                         <input type="checkbox" class="vialStrengthBox" value="${mg}" checked>
-                        ${mg} mg
+                        ${mg} ${strengthUnit}
                     </label>`
                 );
             });
@@ -1983,6 +2001,13 @@ function calculateDrugVolume() {
 
     const ivPreparation =
         product.iv_preparation || {};
+
+    // Dose unit for this product: mg for most, IU or
+    // micrograms for products dosed that way. The
+    // arithmetic never converts between units.
+
+    const doseUnit =
+        product.dose_unit || "mg";
 
 
 // =================================================
@@ -3015,7 +3040,7 @@ if (bagOptions.length > 0) {
 
             noBagGuidanceHTML = `
                 <div style="margin-top:10px; font-weight:500;">
-                    No amount of dilution reaches the range for this dose. The ${drugVolume.toFixed(2)} mL of concentrate needed for ${dose} mg is already at or above the ${maximumTotalVolume.toFixed(2)} mL total volume the range allows (${dose} mg ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL), so adding ${diluentList} would only dilute it further.
+                    No amount of dilution reaches the range for this dose. The ${drugVolume.toFixed(2)} mL of concentrate needed for ${dose} ${doseUnit} is already at or above the ${maximumTotalVolume.toFixed(2)} mL total volume the range allows (${dose} ${doseUnit} ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL), so adding ${diluentList} would only dilute it further.
                 </div>
             `;
         }
@@ -3041,7 +3066,7 @@ if (bagOptions.length > 0) {
 
             noBagGuidanceHTML = `
                 <div style="margin-top:10px; font-weight:500;">
-                    A non-standard volume does reach it. Total volume ${minimumTotalVolume.toFixed(2)} to ${maximumTotalVolume.toFixed(2)} mL (${dose} mg ÷ ${maximum} ${unit} = ${minimumTotalVolume.toFixed(2)} mL; ${dose} mg ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL). The concentrate supplies ${drugVolume.toFixed(2)} mL of that, so add ${minimumDiluent.toFixed(2)} to ${maximumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
+                    A non-standard volume does reach it. Total volume ${minimumTotalVolume.toFixed(2)} to ${maximumTotalVolume.toFixed(2)} mL (${dose} ${doseUnit} ÷ ${maximum} ${unit} = ${minimumTotalVolume.toFixed(2)} mL; ${dose} ${doseUnit} ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL). The concentrate supplies ${drugVolume.toFixed(2)} mL of that, so add ${minimumDiluent.toFixed(2)} to ${maximumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
                 </div>
             `;
         }
@@ -3063,7 +3088,7 @@ if (bagOptions.length > 0) {
 
             noBagGuidanceHTML = `
                 <div style="margin-top:10px; font-weight:500;">
-                    A non-standard volume does reach it. Total volume of at least ${minimumTotalVolume.toFixed(2)} mL (${dose} mg ÷ ${maximum} ${unit}), so add at least ${minimumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
+                    A non-standard volume does reach it. Total volume of at least ${minimumTotalVolume.toFixed(2)} mL (${dose} ${doseUnit} ÷ ${maximum} ${unit}), so add at least ${minimumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
                 </div>
             `;
         }
@@ -3326,6 +3351,27 @@ if (bagOptions.length > 0) {
                 // 500 mg/50 mL
                 // ---------------------------------
 
+                // Units and international units, for products
+                // dosed that way rather than in milligrams.
+
+                const unitMatch =
+                    text.match(
+                        /([\d,.]+)\s*(?:million\s+)?IU/i
+                    ) ||
+                    text.match(
+                        /([\d,.]+)\s*(?:mcg|µg|ug)\b/i
+                    );
+
+                if (unitMatch) {
+
+                    return {
+                        mg: parseFloat(unitMatch[1].replace(/,/g, "")),
+                        ml: null,
+                        isPowder: true
+                    };
+                }
+
+
                 const solutionMatch =
                     text.match(
                         /(\d+(?:\.\d+)?)\s*mg\s*\/\s*(\d+(?:\.\d+)?)\s*mL/i
@@ -3500,7 +3546,7 @@ if (bagOptions.length > 0) {
         uniqueVialSizes
             .map(vial => vial.mg)
             .sort((a, b) => a - b)
-            .map(mg => mg + " mg")
+            .map(mg => mg + " " + doseUnit)
             .join(", ");
 
 
@@ -3877,7 +3923,7 @@ if (
                     The vial strengths you selected cannot make up this dose.
                 </strong>
                 <br><br>
-                ${dose} mg cannot be reached with ${strengthsInUse || "the strengths selected"}.
+                ${dose} ${doseUnit} cannot be reached with ${strengthsInUse || "the strengths selected"}.
                 Tick another strength the pharmacy has, or check the dose.
             </div>
         `;
@@ -3921,7 +3967,7 @@ if (
             )
             .map(
                 ([mg, count]) =>
-                    `${count} × ${mg} mg vial`
+                    `${count} × ${mg} ${doseUnit} vial`
             )
             .join("<br>");
 
@@ -4080,14 +4126,14 @@ vialSummary += `
    <strong>
     Total vial amount:
 </strong>
-${totalVialMg} mg
+${totalVialMg} ${doseUnit}
 
 <br>
 
 <strong>
     Wastage:
 </strong>
-${wastageMg.toFixed(2)} mg
+${wastageMg.toFixed(2)} ${doseUnit}
 (${wastageVolume.toFixed(2)} mL)
 
 <br><br>
@@ -4128,7 +4174,7 @@ ${
             product.brand_name
                 ? product.brand_name
                 : "",
-        dose: dose,
+        dose: dose, doseUnit: doseUnit,
         vials: vialSummary
             .replace(/<[^>]+>/g, " ")
             .replace(/\s+/g, " ")
@@ -4218,7 +4264,7 @@ ${
                 product.brand_name
                     ? product.brand_name
                     : "",
-            dose: dose,
+            dose: dose, doseUnit: doseUnit,
             vials: vialSummary
                 .replace(/<[^>]+>/g, " ")
                 .replace(/\s+/g, " ")
@@ -4239,7 +4285,7 @@ ${
 
             <p style="margin-top:8px;">
                 <strong>Prescribed dose:</strong>
-                ${dose} mg
+                ${dose} ${doseUnit}
             </p>
 
             <p style="margin-top:8px;">
@@ -4257,6 +4303,58 @@ ${
                 <strong>Strengths used:</strong>
                 ${strengthsInUse}
             </p>
+
+            ${
+                bestCombination &&
+                bestCombination.some(vial => vial.isPowder)
+                    ? `
+                        <div style="
+                            margin-top:15px;
+                            padding:15px;
+                            background:#fff8e8;
+                            border:1px solid #f0d58a;
+                            border-radius:10px;
+                        ">
+                            <strong>Reconstitution</strong>
+                            <br><br>
+                            ${[
+                                ...new Set(
+                                    bestCombination
+                                        .filter(vial => vial.isPowder)
+                                        .map(vial => vial.mg)
+                                )
+                            ]
+                            .map(vialMg => {
+
+                                const vial =
+                                    bestCombination.find(
+                                        item => item.isPowder && item.mg === vialMg
+                                    );
+
+                                const reconstitution =
+                                    getVialReconstitution(vial);
+
+                                if (!reconstitution) {
+
+                                    return `<div style="margin-bottom:10px; color:#9b3030;">
+                                        ⚠ Reconstitution data unavailable for ${vialMg} ${doseUnit} vial.
+                                    </div>`;
+                                }
+
+                                return `
+                                    <div style="margin-bottom:10px;">
+                                        <strong>${vialMg} ${doseUnit} vial</strong><br>
+                                        Reconstitution volume: ${reconstitution.volumeToAdd} mL per vial<br>
+                                        Reconstitution diluent: ${Array.isArray(reconstitution.diluent) ? reconstitution.diluent.join(", ") : reconstitution.diluent}<br>
+                                        Resulting concentration: ${reconstitution.concentration} ${doseUnit}/mL
+                                    </div>
+                                `;
+                            })
+                            .join("")}
+                        </div>
+                    `
+                    : ""
+            }
 
             <p style="margin-top:8px;">
                 <strong>Volume to draw up:</strong>
@@ -4277,10 +4375,15 @@ ${
                 color:#0b4a86;
             ">
                 <strong>
-                    This product is given undiluted by direct intravenous injection.
+                    ${
+                        bestCombination &&
+                        bestCombination.some(vial => vial.isPowder)
+                            ? "This product is given by direct intravenous injection after reconstitution."
+                            : "This product is given undiluted by direct intravenous injection."
+                    }
                 </strong>
                 <br>
-                Do not add it to an infusion bag and do not dilute it. Draw up the volume above and give it directly into the vein.
+                Do not add it to an infusion bag and do not dilute it further. Draw up the volume above and give it directly into the vein.
                 ${ivPreparation.administration ? `<br><br>${ivPreparation.administration}` : ""}
             </div>
 
@@ -4325,7 +4428,7 @@ ${
             <strong>
                 Prescribed dose:
             </strong>
-            ${dose} mg
+            ${dose} ${doseUnit}
         </p>
 
 
@@ -4421,7 +4524,7 @@ ${
                                             color:#9b3030;
                                         ">
                                             ⚠ Reconstitution data unavailable for
-                                            ${vialMg} mg vial.
+                                            ${vialMg} ${doseUnit} vial.
                                         </div>
                                     `;
                                 }
@@ -4441,7 +4544,7 @@ ${
 
                                         <strong>
                                             ${vialCount} ×
-                                            ${vialMg} mg vial
+                                            ${vialMg} ${doseUnit} vial
                                         </strong>
 
                                         <div style="
@@ -4604,15 +4707,17 @@ function buildPreparationLabel() {
     const stamp = now.toLocaleDateString("en-GB") + " " +
         now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
 
+    const labelUnit = calc.doseUnit || "mg";
+
     const rows = calc.mode === "push"
         ? [
-            ["Dose", calc.dose + " mg", false],
+            ["Dose", calc.dose + " " + labelUnit, false],
             ["Vials", calc.vials, false],
             ["Volume to draw up", calc.volumeToDraw + " mL", false],
             ["Route", "Direct IV injection", true]
         ]
         : [
-            ["Dose", calc.dose + " mg", false],
+            ["Dose", calc.dose + " " + labelUnit, false],
             ["Vials", calc.vials, false],
             ["Drug volume", calc.drugVolume + " mL", false],
             ["Diluent", diluent, true],
