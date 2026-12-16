@@ -19475,5 +19475,506 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"trastuzumab_emtansine": {
+  "generic_name": "Trastuzumab emtansine",
+
+  "brand_names": [
+    "Kadcyla"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Kadcyla",
+
+      "active_ingredient": "trastuzumab emtansine",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "100 mg vial of powder",
+        "160 mg vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% glucose",
+          "Shaking the vial or the bag",
+          "Infusing through 0.9% sodium chloride without a 0.20 or 0.22 micrometre polyethersulfone in-line filter"
+        ],
+
+        "available_bag_sizes": [
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 250,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the bag at 250 mL of sodium chloride 0.45% or 0.9%, and 250 mL is sold here."
+        },
+
+        "administration": "Intravenous infusion over 90 minutes. Do not give it as a push.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute the 100 mg vial with 5 mL (160 mg vial with 8 mL) of water for injections and swirl gently to 20 mg/mL. Withdraw the dose volume and add it to the 250 mL bag, then invert gently. Do not shake.",
+
+        "compatibility": "Sodium chloride only, never glucose. With 0.9% sodium chloride a 0.20 or 0.22 micrometre polyethersulfone in-line filter is required; with 0.45% sodium chloride it is not.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Give the infusion immediately once prepared; do not freeze or shake it."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C. Reconstituted solution contains no preservative; use it immediately.",
+
+        "special_notes": [
+          "Check the vial label: this is trastuzumab emtansine, not trastuzumab or trastuzumab deruxtecan.",
+          "Never dilute in glucose.",
+          "With 0.9% sodium chloride a 0.20 or 0.22 micrometre polyethersulfone in-line filter is required.",
+          "Reconstitute with 5 mL for the 100 mg vial and 8 mL for the 160 mg vial, both to 20 mg/mL.",
+          "Thrombocytopenia and peripheral neuropathy are the main dose-limiting effects."
+        ],
+
+        "source": "Approved EU product information for Kadcyla 100 mg and 160 mg powder for concentrate for solution for infusion (section 6.6 instructions for reconstitution and dilution, section 4.2), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "reconstitution": {
+    "100 mg": {
+      "diluent": "Water for Injections",
+
+      "volume_to_add": "5 mL",
+
+      "resulting_concentration": "20 mg/mL",
+
+      "resulting_volume": 5
+    },
+
+    "160 mg": {
+      "diluent": "Water for Injections",
+
+      "volume_to_add": "8 mL",
+
+      "resulting_concentration": "20 mg/mL",
+
+      "resulting_volume": 8
+    }
+  },
+
+  "drug_class": "Antibody-drug conjugate (anti-HER2)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "HER2-positive early breast cancer with residual disease after neoadjuvant treatment",
+    "HER2-positive metastatic breast cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for concentrate: reconstitute with 5 mL (100 mg) or 8 mL (160 mg) of water for injections to 20 mg/mL.",
+
+    "dilution": "Add the dose volume to a 250 mL bag of sodium chloride 0.45% or 0.9%. Never glucose.",
+
+    "infusion_time": "90 minutes."
+  },
+
+  "warnings": [
+    "Thrombocytopenia.",
+    "Peripheral neuropathy.",
+    "Left ventricular dysfunction: check the ejection fraction before starting.",
+    "Infusion-related reactions.",
+    "Pulmonary toxicity, including interstitial lung disease.",
+    "Hepatotoxicity."
+  ],
+
+  "adverse_effects": [
+    "Thrombocytopenia",
+    "Fatigue",
+    "Nausea",
+    "Headache",
+    "Anaemia",
+    "Peripheral neuropathy",
+    "Raised liver enzymes"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Kadcyla 100 mg and 160 mg powder for concentrate for solution for infusion, EU product information",
+
+      "type": "Regulatory (EU); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/kadcyla-epar-product-information_en.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"trastuzumab_deruxtecan": {
+  "generic_name": "Trastuzumab deruxtecan",
+
+  "brand_names": [
+    "Enhertu"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Enhertu",
+
+      "active_ingredient": "trastuzumab deruxtecan",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "100 mg vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% sodium chloride or any other diluent",
+          "Shaking the vial or the bag",
+          "Freezing the solution"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 100,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the bag at 100 mL of 5% glucose, and 100 mL is sold here."
+        },
+
+        "administration": "Intravenous infusion over 90 minutes, then 30 minutes if the previous infusion was tolerated.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute each 100 mg vial with 5 mL of water for injections to 20 mg/mL and swirl gently; do not shake. Withdraw the dose volume and add it to the 100 mL bag of 5% glucose, then invert gently.",
+
+        "compatibility": "5% glucose only, never sodium chloride, in a PVC or polyolefin bag.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Reconstituted vials: up to 48 hours at 2-8 C. Use the diluted bag as soon as it is prepared."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C. Reconstituted solution: up to 48 hours at 2-8 C, protected from light, never frozen.",
+
+        "special_notes": [
+          "Check the vial label: this is trastuzumab deruxtecan, not trastuzumab or trastuzumab emtansine.",
+          "Never dilute in sodium chloride; 5% glucose only.",
+          "Interstitial lung disease and pneumonitis are the most serious risks: stop and investigate new respiratory symptoms.",
+          "Left ventricular dysfunction and neutropenia need monitoring.",
+          "Do not shake the vial or the bag."
+        ],
+
+        "source": "Approved SmPC for Enhertu 100 mg powder for concentrate for solution for infusion (emc product 12135, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "reconstitution": {
+    "100 mg": {
+      "diluent": "Water for Injections",
+
+      "volume_to_add": "5 mL",
+
+      "resulting_concentration": "20 mg/mL",
+
+      "resulting_volume": 5
+    }
+  },
+
+  "drug_class": "Antibody-drug conjugate (anti-HER2)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "HER2-positive and HER2-low breast cancer",
+    "HER2-positive gastric and gastro-oesophageal junction cancer",
+    "HER2-mutant non-small cell lung cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for concentrate: reconstitute with 5 mL of water for injections to 20 mg/mL.",
+
+    "dilution": "Add the dose volume to a 100 mL bag of 5% glucose. Never sodium chloride.",
+
+    "infusion_time": "90 minutes."
+  },
+
+  "warnings": [
+    "Interstitial lung disease and pneumonitis, which can be fatal.",
+    "Left ventricular dysfunction.",
+    "Neutropenia.",
+    "Infusion-related reactions.",
+    "Embryo-fetal toxicity."
+  ],
+
+  "adverse_effects": [
+    "Nausea",
+    "Fatigue",
+    "Anaemia",
+    "Neutropenia",
+    "Vomiting",
+    "Alopecia",
+    "Constipation",
+    "Decreased appetite"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Enhertu 100 mg powder for concentrate for solution for infusion SmPC (emc product 12135)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/12135/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"enfortumab_vedotin": {
+  "generic_name": "Enfortumab vedotin",
+
+  "brand_names": [
+    "Padcev"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Padcev",
+
+      "active_ingredient": "enfortumab vedotin",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "20 mg vial of powder",
+        "30 mg vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Shaking the vial or the bag",
+          "Exposing the solution to direct sunlight",
+          "Infusing through a filter finer than 0.2 micrometre"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information lets the bag size be chosen as long as the final concentration is 0.3 to 4 mg/mL, so any sold size that reaches it can be used."
+        },
+
+        "concentration_requirement": {
+          "minimum": 0.3,
+
+          "maximum": 4,
+
+          "unit": "mg/mL"
+        },
+
+        "administration": "Intravenous infusion over 30 minutes.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute the 20 mg vial with 2.3 mL or the 30 mg vial with 3.3 mL of sterile water for injection to 10 mg/mL, swirl gently and let the bubbles settle. Withdraw the dose and add it to the bag, then invert gently.",
+
+        "compatibility": "0.9% sodium chloride, 5% glucose or lactated Ringer's. PVC, ethylvinyl acetate, polyolefin, polypropylene or polyethylene containers; filter 0.2 to 1.2 micrometre.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Use the diluted solution within the period the product information allows; do not freeze it.",
+
+          "5% Dextrose in Water": "Use the diluted solution within the period the product information allows; do not freeze it."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, keep it in the outer carton, do not freeze.",
+
+        "special_notes": [
+          "Reconstitute with 2.3 mL for the 20 mg vial and 3.3 mL for the 30 mg vial, both to 10 mg/mL.",
+          "The final concentration in the bag must be 0.3 to 4 mg/mL.",
+          "Peripheral neuropathy and skin reactions, including Stevens-Johnson syndrome, are the main risks.",
+          "Hyperglycaemia can be severe; monitor glucose.",
+          "Do not shake the vial or the bag and do not expose it to direct sunlight."
+        ],
+
+        "source": "Approved SmPC for Padcev 20 mg and 30 mg powder for concentrate for solution for infusion (emc product 13669, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "reconstitution": {
+    "20 mg": {
+      "diluent": "Sterile Water for Injection",
+
+      "volume_to_add": "2.3 mL",
+
+      "resulting_concentration": "10 mg/mL",
+
+      "resulting_volume": 2.3
+    },
+
+    "30 mg": {
+      "diluent": "Sterile Water for Injection",
+
+      "volume_to_add": "3.3 mL",
+
+      "resulting_concentration": "10 mg/mL",
+
+      "resulting_volume": 3.3
+    }
+  },
+
+  "drug_class": "Antibody-drug conjugate (anti-Nectin-4)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Locally advanced or metastatic urothelial carcinoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for concentrate: reconstitute with 2.3 mL (20 mg) or 3.3 mL (30 mg) of sterile water for injection to 10 mg/mL.",
+
+    "dilution": "Add the dose volume to a bag so the final concentration is 0.3 to 4 mg/mL.",
+
+    "infusion_time": "30 minutes."
+  },
+
+  "warnings": [
+    "Skin reactions, including Stevens-Johnson syndrome and toxic epidermal necrolysis.",
+    "Peripheral neuropathy.",
+    "Hyperglycaemia, which can be severe.",
+    "Ocular disorders.",
+    "Infusion site extravasation."
+  ],
+
+  "adverse_effects": [
+    "Fatigue",
+    "Peripheral neuropathy",
+    "Alopecia",
+    "Rash",
+    "Decreased appetite",
+    "Diarrhoea",
+    "Nausea",
+    "Pruritus"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Padcev 20 mg and 30 mg powder for concentrate for solution for infusion SmPC (emc product 13669)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/13669/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
