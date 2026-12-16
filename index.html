@@ -1025,6 +1025,64 @@ async function searchDrug() {
                     ? `${iv.target_concentration.minimum}–${iv.target_concentration.maximum} ${iv.target_concentration.unit}`
                     : "Not specified";
 
+            const stabilityLabels = {
+                normal_saline:
+                    "0.9% Sodium Chloride",
+                d5w: "5% Dextrose in Water",
+                refrigerated: "Refrigerated",
+                room_temperature:
+                    "Room temperature",
+                undiluted_solution:
+                    "Undiluted solution",
+                diluted_solution:
+                    "Diluted solution"
+            };
+
+            const stabilityBullets =
+                iv.product_stability
+                    ? Object.entries(
+                          iv.product_stability
+                      )
+                          .filter(
+                              ([, value]) =>
+                                  value
+                          )
+                          .map(([key, value]) => {
+                              const label =
+                                  stabilityLabels[key] ||
+                                  key
+                                      .charAt(0)
+                                      .toUpperCase() +
+                                      key
+                                          .slice(1)
+                                          .replace(
+                                              /_/g,
+                                              " "
+                                          );
+
+                              return `<li><strong>${label}:</strong> ${value}</li>`;
+                          })
+                          .join("")
+                    : "";
+
+            const doNotUseText =
+                iv.do_not_use
+                    ? Array.isArray(
+                          iv.do_not_use
+                      )
+                        ? iv.do_not_use.join(", ")
+                        : iv.do_not_use
+                    : "";
+
+            const specialNotes =
+                iv.special_notes
+                    ? Array.isArray(
+                          iv.special_notes
+                      )
+                        ? iv.special_notes
+                        : [iv.special_notes]
+                    : [];
+
             ivContainer.innerHTML = `
 
                 <div style="
@@ -1077,6 +1135,32 @@ async function searchDrug() {
                     </p>
 
                     ${
+                        doNotUseText
+                            ? `
+                            <p style="margin-top:8px;">
+                                <strong>
+                                    Do not use:
+                                </strong>
+                                ${doNotUseText}
+                            </p>
+                            `
+                            : ""
+                    }
+
+                    ${
+                        iv.tubing_and_filter
+                            ? `
+                            <p style="margin-top:8px;">
+                                <strong>
+                                    Tubing &amp; filter:
+                                </strong>
+                                ${iv.tubing_and_filter}
+                            </p>
+                            `
+                            : ""
+                    }
+
+                    ${
                         iv.line
                             ? `
                             <p style="margin-top:8px;">
@@ -1103,7 +1187,8 @@ async function searchDrug() {
                     }
 
                     ${
-                        iv.product_stability
+                        stabilityBullets ||
+                        iv.vial_stability
                             ? `
                             <p style="margin-top:15px;">
                                 <strong>
@@ -1111,49 +1196,24 @@ async function searchDrug() {
                                 </strong>
                             </p>
 
-                            <ul>
+                            ${
+                                iv.vial_stability
+                                    ? `
+                                    <p style="margin-top:4px;">
+                                        <strong>
+                                            Vial / in-use:
+                                        </strong>
+                                        ${iv.vial_stability}
+                                    </p>
+                                    `
+                                    : ""
+                            }
 
-                                ${
-                                    iv.product_stability.normal_saline
-                                        ? `
-                                        <li>
-                                            ${iv.product_stability.normal_saline}
-                                        </li>
-                                        `
-                                        : ""
-                                }
-
-                                ${
-                                    iv.product_stability.d5w
-                                        ? `
-                                        <li>
-                                            ${iv.product_stability.d5w}
-                                        </li>
-                                        `
-                                        : ""
-                                }
-
-                                ${
-                                    iv.product_stability.refrigerated
-                                        ? `
-                                        <li>
-                                            ${iv.product_stability.refrigerated}
-                                        </li>
-                                        `
-                                        : ""
-                                }
-
-                                ${
-                                    iv.product_stability.room_temperature
-                                        ? `
-                                        <li>
-                                            ${iv.product_stability.room_temperature}
-                                        </li>
-                                        `
-                                        : ""
-                                }
-
-                            </ul>
+                            ${
+                                stabilityBullets
+                                    ? `<ul>${stabilityBullets}</ul>`
+                                    : ""
+                            }
                             `
                             : `
                             <p style="
@@ -1164,6 +1224,27 @@ async function searchDrug() {
                                 is not available.
                             </p>
                             `
+                    }
+
+                    ${
+                        specialNotes.length
+                            ? `
+                            <p style="margin-top:15px;">
+                                <strong>
+                                    Preparation notes:
+                                </strong>
+                            </p>
+
+                            <ul>
+                                ${specialNotes
+                                    .map(
+                                        note =>
+                                            `<li>${note}</li>`
+                                    )
+                                    .join("")}
+                            </ul>
+                            `
+                            : ""
                     }
 
                     ${

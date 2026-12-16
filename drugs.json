@@ -1444,91 +1444,1003 @@
 },
   "paclitaxel": {
   "generic_name": "Paclitaxel",
+
   "brand_names": [
-    "Unitaxel"
+    "Taxol",
+    "Unitaxel",
+    "Anzatax",
+    "Intaxel",
+    "Kansotaxil",
+    "Paclitax",
+    "Paclitaxel Ebewe",
+    "Paclitaxel Stragen",
+    "Paclitaxel Actavis",
+    "Paklitaxfil",
+    "Genexol"
   ],
-  "drug_class": "Taxane",
-  "category": "Oncology",
 
   "products": [
     {
-      "brand_name": "Unitaxel",
+      "brand_name": "Taxol",
+
       "active_ingredient": "paclitaxel",
+
       "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
       "presentations": [
-        "30 mg/5 mL vial",
-        "100 mg/16.67 mL vial",
-        "150 mg/25 mL vial",
-        "300 mg/50 mL vial"
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
           "0.9% Sodium Chloride",
           "5% Dextrose in Water",
-          "5% Dextrose in 0.9% Sodium Chloride",
-          "5% Dextrose in Ringer's Injection"
-        ],
-
-        "do_not_use": [
-          "Do not administer undiluted",
-          "Do not administer as IV push or bolus"
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
         ],
 
         "target_concentration": {
           "minimum": 0.3,
+
           "maximum": 1.2,
+
           "unit": "mg/mL"
         },
 
         "available_bag_sizes": [
-          100,
           250,
-          500
+          500,
+          1000
         ],
 
         "bag_volume_rule": {
-          "type": "concentration-dependent",
-          "minimum_concentration": 0.3,
-          "maximum_concentration": 1.2,
-          "unit": "mg/mL",
-          "description": "Select a final volume that keeps the paclitaxel concentration within 0.3–1.2 mg/mL."
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
         },
 
-        "administration": "Intravenous infusion",
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
 
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
 
-        "mixing": "Gently mix after dilution according to institutional aseptic preparation procedures.",
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
 
-        "line": "Use an in-line filter with a microporous membrane not greater than 0.22 micrometer.",
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
 
-        "compatibility": "Use compatible non-PVC administration equipment where available according to current product and institutional requirements.",
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
 
         "product_stability": {
-          "diluted_solution": "Diluted solutions are physically and chemically stable for up to 27 hours at approximately 25°C under room lighting conditions."
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
         },
 
         "special_notes": [
-          "Paclitaxel requires dilution before administration.",
-          "The formulation may produce haziness after dilution.",
-          "Inspect the diluted solution visually for particulate matter and discoloration before administration.",
-          "Monitor the infusion site because extravasation may occur.",
-          "Use appropriate precautions for handling hazardous antineoplastic drugs.",
-          "Premedication is required according to the current product-specific prescribing information and treatment protocol."
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
         ],
 
-        "source": "Egyptian Drug Authority Conventional Anticancer Drugs Formulary and current Paclitaxel prescribing information — verify current local product information before clinical use"
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Unitaxel",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "150 mg/25 mL vial of concentrate",
+        "300 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Anzatax",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "150 mg/25 mL vial of concentrate",
+        "300 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Intaxel",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "150 mg/25 mL vial of concentrate",
+        "260 mg/43.3 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Kansotaxil",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "150 mg/25 mL vial of concentrate",
+        "300 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Paclitax",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "150 mg/25 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Paclitaxel Ebewe",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "300 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Paclitaxel Stragen",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "300 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Paclitaxel Actavis",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "150 mg/25 mL vial of concentrate",
+        "300 mg/50 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use.",
+          "This brand's own SmPC gives the shorter glucose limit: 7 days rather than 14."
+        ],
+
+        "source": "Paclitaxel Actavis 6 mg/mL SmPC (Swedish MPA), section 6.3: 14 days in 0.9% sodium chloride and 7 days in 5% glucose at 5 C and 25 C; checked 16 December 2026."
+      }
+    },
+
+    {
+      "brand_name": "Paklitaxfil",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate",
+        "150 mg/25 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Genexol",
+
+      "active_ingredient": "paclitaxel",
+
+      "concentration": "6 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "vial of concentrate",
+
+        "reuse_after_first_puncture": true,
+
+        "storage_conditions": "Store below 25 C, protected from light.",
+
+        "reuse_conditions": "Multi-dose vial after first puncture: keep below 25 C protected from light and follow the leaflet's in-use limit; discard if the solution is not clear."
+      },
+
+      "presentations": [
+        "30 mg/5 mL vial of concentrate",
+        "100 mg/16.7 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "5% Dextrose and 0.9% Sodium Chloride",
+          "Ringer's solution with 5% glucose"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.3,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500,
+          1000
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The selected volume is the infusion bag before the concentrate is added. The final concentration has to land between 0.3 and 1.2 mg/mL, so the calculator checks the bag you choose and marks the ones that fit."
+        },
+
+        "administration": "Intravenous infusion over 3 hours as labelled; some regimens use a 1-hour or a 24-hour infusion. Never as an intravenous push or bolus.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Add the concentrate to the bag and mix by gentle inversion or rotation. Do not shake.",
+
+        "tubing_and_filter": "A 0.22 micron in-line filter on a non-PVC (polyethylene-lined) administration set. A preparation requirement from the product information; the calculator does not check it.",
+
+        "vial_stability": "Approved SmPCs for paclitaxel 6 mg/mL differ in their in-use limits after dilution: sodium chloride dilutions are demonstrated for 14 to 28 days at 2-8 C, glucose dilutions for 7 to 14 days, and diluted solutions for 72 hours at 25 C in non-PVC bags. Use the figure in the leaflet of the brand in hand; the concentrate also tolerates multiple needle entries, but check its own leaflet for that limit.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Demonstrated for 14 to 28 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC.",
+
+          "5% Dextrose": "Demonstrated for 7 to 14 days at 2-8 C and 72 hours at 25 C, depending on the brand's SmPC."
+        },
+
+        "special_notes": [
+          "Dilute before use; the concentrate is not given undiluted.",
+          "The final concentration must be between 0.3 and 1.2 mg/mL. The calculator checks the bag you choose against that range.",
+          "Prepare, store and administer in non-PVC equipment: glass, polypropylene or polyolefin bags, and polyethylene-lined administration sets. The vehicle leaches DEHP from plasticised PVC.",
+          "Give through an in-line filter with a microporous membrane of 0.22 microns or smaller.",
+          "Do not use cytostatic dispensing needles or spikes on the vial: they can collapse the stopper and break sterility.",
+          "Haziness right after dilution comes from the vehicle, is not removed by filtration and does not reduce potency.",
+          "Precipitation can occur, usually late in long infusions. Use the infusion as soon as possible after dilution, avoid shaking, and inspect it during the infusion.",
+          "Diluted solution is for single use."
+        ],
+
+        "source": "Approved SmPC for paclitaxel 6 mg/mL concentrate for solution for infusion (sections 6.2, 6.3 and 6.6), checked 16 December 2026. Brand-specific leaflet not retrieved for this brand; reconcile when one is available."
       }
     }
   ],
 
+  "drug_class": "Antimicrotubule agent (taxane)",
+
+  "category": "Oncology",
+
   "indications": [
-    "Ovarian cancer",
     "Breast cancer",
     "Non-small cell lung cancer",
-    "AIDS-related Kaposi's sarcoma"
+    "Ovarian cancer",
+    "AIDS-related Kaposi sarcoma"
   ],
 
   "routes": [
@@ -1536,36 +2448,61 @@
   ],
 
   "preparation": {
-    "status": "Product-specific preparation requirements apply",
-    "dilution": "Dilute to a final concentration of 0.3–1.2 mg/mL using an approved diluent.",
-    "infusion_time": "Regimen-dependent; commonly administered over 3 hours or 24 hours according to protocol."
+    "status": "Concentrate for solution for infusion, 6 mg/mL: it must be diluted before administration.",
+
+    "dilution": "Dilute in 0.9% Sodium Chloride, 5% Dextrose, 5% Dextrose with 0.9% Sodium Chloride, or Ringer's solution with 5% glucose to a final concentration of 0.3 to 1.2 mg/mL, in non-PVC equipment.",
+
+    "infusion_time": "Usually 3 hours; some regimens use 1 hour or 24 hours. Give through a 0.22 micron in-line filter."
   },
 
   "warnings": [
-    "Severe hypersensitivity reactions may occur.",
-    "Myelosuppression is dose-limiting.",
-    "Peripheral neuropathy may occur.",
-    "Extravasation may cause local tissue injury.",
-    "Premedication is required to reduce the risk of hypersensitivity reactions."
+    "Severe hypersensitivity reactions, including anaphylaxis, can occur; premedication is standard.",
+    "Myelosuppression, mainly neutropenia, is dose limiting.",
+    "Peripheral neuropathy is cumulative and may need dose reduction.",
+    "Extravasation can cause tissue damage."
   ],
 
   "adverse_effects": [
     "Neutropenia",
     "Peripheral neuropathy",
-    "Alopecia",
-    "Myalgia",
-    "Arthralgia",
-    "Hypersensitivity reactions"
+    "Hypersensitivity reactions",
+    "Myalgia and arthralgia",
+    "Alopecia"
   ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
 
   "references": [
     {
-      "name": "Egyptian Drug Authority — Conventional Anticancer Drugs Formulary",
-      "type": "Regulatory"
+      "name": "Paclitaxel 6 mg/mL concentrate SmPC (emc, updated 23 Mar 2026)",
+
+      "type": "Regulatory (UK); sections 6.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/3891/smpc"
     },
+
     {
-      "name": "FDA/DailyMed — Paclitaxel Injection Prescribing Information",
-      "type": "Regulatory"
+      "name": "Paclitaxel Actavis 6 mg/mL SmPC (Swedish MPA)",
+
+      "type": "Regulatory (SE); section 6.3; checked 16 Dec 2026",
+
+      "url": "https://docetp.mpa.se/LMF/Paclitaxel%20Actavis%20concentrate%20for%20solution%20for%20infusion%20ENG%20SmPC_09001bee80c82f42.pdf"
+    },
+
+    {
+      "name": "Paclitaxel 6 mg/mL SmPC (HPRA, Ireland)",
+
+      "type": "Regulatory (IE); sections 6.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://assets.hpra.ie/products/Human/27560/Licence_PA2315-115-001_09012026104101.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
