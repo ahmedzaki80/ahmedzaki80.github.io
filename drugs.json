@@ -11616,5 +11616,1478 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"methotrexate": {
+  "generic_name": "Methotrexate",
+
+  "brand_names": [
+    "Emthexate PF",
+    "Methotrexate",
+    "Methotrexate Ebewe",
+    "Methotrexate Mylan",
+    "MTX",
+    "Methocip",
+    "Tumichem",
+    "Unitrexate"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Emthexate PF",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/2 mL vial",
+        "500 mg/20 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Emthexate PF",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "100 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 g/10 mL vial",
+        "5 g/50 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Methotrexate",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/2 mL vial",
+        "500 mg/20 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Methotrexate Ebewe",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Methotrexate Ebewe",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "100 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "500 mg/5 mL vial",
+        "5 g/50 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Methotrexate Mylan",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/2 mL vial",
+        "500 mg/20 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "MTX",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/2 mL vial",
+        "500 mg/20 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Methocip",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/2 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Tumichem",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/2 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    },
+
+    {
+      "brand_name": "Unitrexate",
+
+      "active_ingredient": "methotrexate",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "50 mg/2 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for methotrexate, so every bag size sold here is offered. High-dose regimens use a large volume over several hours according to the protocol."
+        },
+
+        "administration": "By intravenous injection, by infusion, or intramuscularly according to the regimen. High-dose regimens are given as an infusion with hydration and urine alkalinisation.",
+
+        "iv_push_or_bolus": "Never give intrathecally a solution prepared for intravenous use, and never use a preservative-containing product for intrathecal or high-dose use",
+
+        "mixing": "Dilute immediately before use with 0.9% sodium chloride or 5% dextrose and mix. Inspect for particles before use.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion.",
+
+          "5% Dextrose in Water": "The label directs that the solution is diluted immediately before use and gives no in-use storage period for the diluted infusion."
+        },
+
+        "vial_stability": "Store at 20-25 C, protect from light.",
+
+        "special_notes": [
+          "The same active substance is also given intrathecally at much lower doses; this calculator covers intravenous preparation only. Never give an intravenous strength or volume by the intrathecal route.",
+          "High-dose methotrexate needs hydration, urine alkalinisation and leucovorin rescue according to the protocol.",
+          "Methotrexate is eliminated renally; check renal function before a high dose."
+        ],
+
+        "source": "Approved FDA prescribing information for methotrexate injection, preservative-free (DailyMed setid 86adefa3-0340-48bf-8a53-b23042ac2e1b), sections 2, 16 and the dilution instructions, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Unitrexate 500 mg, 1 g and 5 g solutions are sold here but the market data gives no fill volume, so they are not listed."
+      }
+    }
+  ],
+
+  "drug_class": "Antifolate antimetabolite",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Acute lymphoblastic leukaemia",
+    "Osteosarcoma, high-dose regimens",
+    "Non-Hodgkin lymphoma",
+    "Breast cancer",
+    "Head and neck cancer",
+    "Gestational trophoblastic disease"
+  ],
+
+  "routes": [
+    "Intravenous injection",
+    "Intravenous infusion",
+    "Intramuscular injection",
+    "Intrathecal injection (outside this calculator)"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution at 10, 25 or 100 mg/mL: no reconstitution needed.",
+
+    "dilution": "Dilute immediately before use in 0.9% sodium chloride or 5% dextrose. The product information fixes no infusion volume.",
+
+    "infusion_time": "Set by the regimen; high-dose infusions run over hours."
+  },
+
+  "warnings": [
+    "Myelosuppression, mucositis and hepatotoxicity.",
+    "Nephrotoxicity at high dose, worsened by acidic urine or poor hydration.",
+    "Fatal if an intravenous dose is given by the intrathecal route.",
+    "Pulmonary toxicity with long-term use.",
+    "Leucovorin rescue is required after high-dose methotrexate."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Mucositis",
+    "Hepatotoxicity",
+    "Nephrotoxicity",
+    "Nausea and vomiting",
+    "Alopecia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Methotrexate Injection, preservative-free, prescribing information (DailyMed)",
+
+      "type": "FDA label; dilution and storage; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86adefa3-0340-48bf-8a53-b23042ac2e1b"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"mesna": {
+  "generic_name": "Mesna",
+
+  "brand_names": [
+    "Uromes",
+    "Uromitexan",
+    "Mesna"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Uromes",
+
+      "active_ingredient": "mesna",
+
+      "concentration": "100 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "200 mg/2 mL ampoule",
+        "400 mg/4 mL ampoule"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid bolus; the injection is given over 15 to 30 minutes"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for mesna, so every bag size sold here is offered. The usual preparation is a short infusion over 15 to 30 minutes."
+        },
+
+        "administration": "By intravenous injection over 15 to 30 minutes, at 20% of the oxazaphosphorine dose on a weight for weight basis, repeated at 4 and 8 hours. It may also be infused in a larger volume or given orally.",
+
+        "iv_push_or_bolus": "Do not give as a rapid bolus; the injection is given over 15 to 30 minutes",
+
+        "mixing": "Draw up the volume the dose needs, or add it to the infusion bag and mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix in the same bag as epirubicin: mesna inactivates it.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The product information gives no in-use storage period for a diluted solution; prepare it when it is needed.",
+
+          "5% Dextrose in Water": "The product information gives no in-use storage period for a diluted solution; prepare it when it is needed."
+        },
+
+        "vial_stability": "Unopened ampoule: 5 years. Store below 30 C, protected from light.",
+
+        "special_notes": [
+          "Mesna is given with ifosfamide or cyclophosphamide to protect the bladder: 20% of the oxazaphosphorine dose at 0, 4 and 8 hours, 60% in total.",
+          "Mesna inactivates epirubicin; never put them in the same bag or line.",
+          "Maintain a urine output of about 100 mL/hour and watch for haematuria during treatment."
+        ],
+
+        "source": "Approved SmPC for mesna 100 mg/mL injection (Baxter, emc product 1838), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Uromitexan",
+
+      "active_ingredient": "mesna",
+
+      "concentration": "100 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "400 mg/4 mL ampoule"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid bolus; the injection is given over 15 to 30 minutes"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for mesna, so every bag size sold here is offered. The usual preparation is a short infusion over 15 to 30 minutes."
+        },
+
+        "administration": "By intravenous injection over 15 to 30 minutes, at 20% of the oxazaphosphorine dose on a weight for weight basis, repeated at 4 and 8 hours. It may also be infused in a larger volume or given orally.",
+
+        "iv_push_or_bolus": "Do not give as a rapid bolus; the injection is given over 15 to 30 minutes",
+
+        "mixing": "Draw up the volume the dose needs, or add it to the infusion bag and mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix in the same bag as epirubicin: mesna inactivates it.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The product information gives no in-use storage period for a diluted solution; prepare it when it is needed.",
+
+          "5% Dextrose in Water": "The product information gives no in-use storage period for a diluted solution; prepare it when it is needed."
+        },
+
+        "vial_stability": "Unopened ampoule: 5 years. Store below 30 C, protected from light.",
+
+        "special_notes": [
+          "Mesna is given with ifosfamide or cyclophosphamide to protect the bladder: 20% of the oxazaphosphorine dose at 0, 4 and 8 hours, 60% in total.",
+          "Mesna inactivates epirubicin; never put them in the same bag or line.",
+          "Maintain a urine output of about 100 mL/hour and watch for haematuria during treatment."
+        ],
+
+        "source": "Approved SmPC for mesna 100 mg/mL injection (Baxter, emc product 1838), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Mesna",
+
+      "active_ingredient": "mesna",
+
+      "concentration": "100 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "200 mg/2 mL ampoule"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Do not give as a rapid bolus; the injection is given over 15 to 30 minutes"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for mesna, so every bag size sold here is offered. The usual preparation is a short infusion over 15 to 30 minutes."
+        },
+
+        "administration": "By intravenous injection over 15 to 30 minutes, at 20% of the oxazaphosphorine dose on a weight for weight basis, repeated at 4 and 8 hours. It may also be infused in a larger volume or given orally.",
+
+        "iv_push_or_bolus": "Do not give as a rapid bolus; the injection is given over 15 to 30 minutes",
+
+        "mixing": "Draw up the volume the dose needs, or add it to the infusion bag and mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% dextrose. Do not mix in the same bag as epirubicin: mesna inactivates it.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "The product information gives no in-use storage period for a diluted solution; prepare it when it is needed.",
+
+          "5% Dextrose in Water": "The product information gives no in-use storage period for a diluted solution; prepare it when it is needed."
+        },
+
+        "vial_stability": "Unopened ampoule: 5 years. Store below 30 C, protected from light.",
+
+        "special_notes": [
+          "Mesna is given with ifosfamide or cyclophosphamide to protect the bladder: 20% of the oxazaphosphorine dose at 0, 4 and 8 hours, 60% in total.",
+          "Mesna inactivates epirubicin; never put them in the same bag or line.",
+          "Maintain a urine output of about 100 mL/hour and watch for haematuria during treatment."
+        ],
+
+        "source": "Approved SmPC for mesna 100 mg/mL injection (Baxter, emc product 1838), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Uroprotective thiol compound",
+
+  "category": "Supportive care in oncology",
+
+  "indications": [
+    "Prevention of urothelial toxicity from ifosfamide or cyclophosphamide"
+  ],
+
+  "routes": [
+    "Intravenous injection",
+    "Intravenous infusion",
+    "Oral"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 100 mg/mL: no reconstitution needed.",
+
+    "dilution": "Given as it is, or diluted in 0.9% sodium chloride or 5% dextrose for a short infusion.",
+
+    "infusion_time": "15 to 30 minutes per dose."
+  },
+
+  "warnings": [
+    "Do not mix with epirubicin: mesna inactivates it.",
+    "Nausea, vomiting and diarrhoea.",
+    "Occasional hypersensitivity reactions.",
+    "Maintain urine output and monitor for haematuria."
+  ],
+
+  "adverse_effects": [
+    "Nausea",
+    "Vomiting",
+    "Diarrhoea",
+    "Headache",
+    "Hypersensitivity reactions"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Mesna 100 mg/mL injection SmPC (Baxter, emc product 1838)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/1838/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"ifosfamide": {
+  "generic_name": "Ifosfamide",
+
+  "brand_names": [
+    "Holoxan",
+    "Ifos",
+    "Isoxan"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Holoxan",
+
+      "active_ingredient": "ifosfamide",
+
+      "concentration": "80 mg/mL after reconstitution (1 g + 12.5 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 g powder for solution for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Never inject the reconstituted 8% solution directly into the vein",
+          "Never give without mesna cover"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL."
+        },
+
+        "administration": "Infused in 0.9% sodium chloride over 30 to 120 minutes, or as a 24 hour infusion in 3 litres of sodium chloride given one litre every eight hours.",
+
+        "iv_push_or_bolus": "Never inject the reconstituted 8% solution directly into the vein; Never give without mesna cover",
+
+        "mixing": "Reconstitute the powder with water for injections, then dilute the dose in 0.9% sodium chloride to below 4% before it goes up.",
+
+        "compatibility": "0.9% sodium chloride only. Glucose solutions can reduce the stability of ifosfamide.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically and physically stable for 17 hours at 25 C. Refrigerated storage extends it, per the table in the product information."
+        },
+
+        "vial_stability": "Unopened vial: 5 years.",
+
+        "special_notes": [
+          "Mesna cover is part of the preparation, not an optional extra: 20% of the ifosfamide dose at 0, 4 and 8 hours.",
+          "The reconstituted solution is 80 mg/mL (8%) and must be diluted below 40 mg/mL (4%) before it is given.",
+          "Use 0.9% sodium chloride; glucose solutions reduce its stability.",
+          "Haemorrhagic cystitis is the dose-limiting toxicity without adequate mesna and hydration."
+        ],
+
+        "source": "Approved SmPC for ifosfamide 1 g powder for concentrate for solution for infusion (Baxter, emc product 1834), sections 4.2, 6.3 and 6.6, checked 16 December 2026. The Holoxan 2 g and Isoxan 2 g vials are sold here but no approved label read states their reconstitution volume, so only the 1 g vials are listed. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "reconstitution": {
+          "1 g": {
+            "diluent": "Water for Injections",
+
+            "volume_to_add": "12.5 mL",
+
+            "resulting_concentration": "80 mg/mL",
+
+            "resulting_volume": 12.5
+          }
+        },
+
+        "target_concentration": {
+          "maximum": 40,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted 8% solution to be diluted to below a 4% solution, 40 mg/mL, in 0.9% sodium chloride before it is given."
+        }
+      }
+    },
+
+    {
+      "brand_name": "Ifos",
+
+      "active_ingredient": "ifosfamide",
+
+      "concentration": "80 mg/mL after reconstitution (1 g + 12.5 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 g powder for solution for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Never inject the reconstituted 8% solution directly into the vein",
+          "Never give without mesna cover"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL."
+        },
+
+        "administration": "Infused in 0.9% sodium chloride over 30 to 120 minutes, or as a 24 hour infusion in 3 litres of sodium chloride given one litre every eight hours.",
+
+        "iv_push_or_bolus": "Never inject the reconstituted 8% solution directly into the vein; Never give without mesna cover",
+
+        "mixing": "Reconstitute the powder with water for injections, then dilute the dose in 0.9% sodium chloride to below 4% before it goes up.",
+
+        "compatibility": "0.9% sodium chloride only. Glucose solutions can reduce the stability of ifosfamide.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically and physically stable for 17 hours at 25 C. Refrigerated storage extends it, per the table in the product information."
+        },
+
+        "vial_stability": "Unopened vial: 5 years.",
+
+        "special_notes": [
+          "Mesna cover is part of the preparation, not an optional extra: 20% of the ifosfamide dose at 0, 4 and 8 hours.",
+          "The reconstituted solution is 80 mg/mL (8%) and must be diluted below 40 mg/mL (4%) before it is given.",
+          "Use 0.9% sodium chloride; glucose solutions reduce its stability.",
+          "Haemorrhagic cystitis is the dose-limiting toxicity without adequate mesna and hydration."
+        ],
+
+        "source": "Approved SmPC for ifosfamide 1 g powder for concentrate for solution for infusion (Baxter, emc product 1834), sections 4.2, 6.3 and 6.6, checked 16 December 2026. The Holoxan 2 g and Isoxan 2 g vials are sold here but no approved label read states their reconstitution volume, so only the 1 g vials are listed. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "reconstitution": {
+          "1 g": {
+            "diluent": "Water for Injections",
+
+            "volume_to_add": "12.5 mL",
+
+            "resulting_concentration": "80 mg/mL",
+
+            "resulting_volume": 12.5
+          }
+        },
+
+        "target_concentration": {
+          "maximum": 40,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted 8% solution to be diluted to below a 4% solution, 40 mg/mL, in 0.9% sodium chloride before it is given."
+        }
+      }
+    },
+
+    {
+      "brand_name": "Isoxan",
+
+      "active_ingredient": "ifosfamide",
+
+      "concentration": "80 mg/mL after reconstitution (1 g + 12.5 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 g powder for solution for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "Never inject the reconstituted 8% solution directly into the vein",
+          "Never give without mesna cover"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL."
+        },
+
+        "administration": "Infused in 0.9% sodium chloride over 30 to 120 minutes, or as a 24 hour infusion in 3 litres of sodium chloride given one litre every eight hours.",
+
+        "iv_push_or_bolus": "Never inject the reconstituted 8% solution directly into the vein; Never give without mesna cover",
+
+        "mixing": "Reconstitute the powder with water for injections, then dilute the dose in 0.9% sodium chloride to below 4% before it goes up.",
+
+        "compatibility": "0.9% sodium chloride only. Glucose solutions can reduce the stability of ifosfamide.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: chemically and physically stable for 17 hours at 25 C. Refrigerated storage extends it, per the table in the product information."
+        },
+
+        "vial_stability": "Unopened vial: 5 years.",
+
+        "special_notes": [
+          "Mesna cover is part of the preparation, not an optional extra: 20% of the ifosfamide dose at 0, 4 and 8 hours.",
+          "The reconstituted solution is 80 mg/mL (8%) and must be diluted below 40 mg/mL (4%) before it is given.",
+          "Use 0.9% sodium chloride; glucose solutions reduce its stability.",
+          "Haemorrhagic cystitis is the dose-limiting toxicity without adequate mesna and hydration."
+        ],
+
+        "source": "Approved SmPC for ifosfamide 1 g powder for concentrate for solution for infusion (Baxter, emc product 1834), sections 4.2, 6.3 and 6.6, checked 16 December 2026. The Holoxan 2 g and Isoxan 2 g vials are sold here but no approved label read states their reconstitution volume, so only the 1 g vials are listed. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "reconstitution": {
+          "1 g": {
+            "diluent": "Water for Injections",
+
+            "volume_to_add": "12.5 mL",
+
+            "resulting_concentration": "80 mg/mL",
+
+            "resulting_volume": 12.5
+          }
+        },
+
+        "target_concentration": {
+          "maximum": 40,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted 8% solution to be diluted to below a 4% solution, 40 mg/mL, in 0.9% sodium chloride before it is given."
+        }
+      }
+    }
+  ],
+
+  "drug_class": "Alkylating agent (oxazaphosphorine)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Testicular cancer",
+    "Soft tissue sarcoma",
+    "Ewing sarcoma",
+    "Non-Hodgkin and Hodgkin lymphoma",
+    "Small cell and non-small cell lung cancer",
+    "Cervical cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for concentrate: reconstitute with water for injections to 80 mg/mL.",
+
+    "dilution": "Dilute the dose in 0.9% sodium chloride to below 40 mg/mL before infusion.",
+
+    "infusion_time": "30 to 120 minutes, or a 24 hour infusion in 3 litres."
+  },
+
+  "warnings": [
+    "Haemorrhagic cystitis without adequate mesna and hydration.",
+    "Myelosuppression, mainly leukopenia.",
+    "Encephalopathy, especially with low albumin or renal impairment.",
+    "Nephrotoxicity and Fanconi syndrome.",
+    "Nausea and vomiting."
+  ],
+
+  "adverse_effects": [
+    "Haemorrhagic cystitis",
+    "Myelosuppression",
+    "Encephalopathy",
+    "Nephrotoxicity",
+    "Nausea and vomiting",
+    "Alopecia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Ifosfamide 1 g powder for concentrate for solution for infusion SmPC (Baxter, emc product 1834)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/1834/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
