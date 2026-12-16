@@ -16731,8 +16731,7 @@
 
         "available_bag_sizes": [
           50,
-          100,
-          250
+          100
         ],
 
         "bag_volume_rule": {
@@ -16742,7 +16741,7 @@
 
           "basis": "bag",
 
-          "description": "The product information dilutes nivolumab to a final concentration of 1 to 10 mg/mL and caps the total infusion volume at 160 mL, so 50, 100 and 250 mL are the sold sizes that can comply."
+          "description": "The product information dilutes nivolumab to a final concentration of 1 to 10 mg/mL and caps the total infusion volume at 160 mL, so only the 50 and 100 mL bags sold here can be used; 250 mL is left out because it breaks the 160 mL cap."
         },
 
         "administration": "Intravenous infusion over 30 minutes after dilution.",
@@ -18302,7 +18301,7 @@
         "bag_volume_rule": {
           "type": "fixed",
 
-          "value": 250,
+          "volume": 250,
 
           "unit": "mL",
 
