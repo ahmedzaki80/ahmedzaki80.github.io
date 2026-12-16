@@ -441,15 +441,6 @@
     presentation) are deliberately excluded, now and for future drugs.
     Do not add them as products.
 -->
-<div id="oralSection" style="
-    display:none;
-    background:#f4faf6;
-    border:1px solid #cfe8d8;
-    border-radius:14px;
-    padding:25px;
-    margin-bottom:28px;
-"></div>
-
 <div id="calculatorSection" style="
     background:#eef6ff;
     border:1px solid #cfe2f5;
@@ -832,24 +823,6 @@ function clearDrugResult() {
             Select bag size
         </option>`;
 
-    const oralSection =
-        document.getElementById("oralSection");
-
-    if (oralSection) {
-
-        oralSection.style.display = "none";
-
-        oralSection.innerHTML = "";
-    }
-
-    const calculatorSection =
-        document.getElementById("calculatorSection");
-
-    if (calculatorSection) {
-
-        calculatorSection.style.display = "block";
-    }
-
     const calculatorResult =
         document.getElementById("calculatorResult");
 
@@ -858,101 +831,6 @@ function clearDrugResult() {
     calculatorResult.style.display = "none";
 
     window.currentDrug = null;
-}
-
-function renderOralEntry(drug) {
-
-    const rows =
-        (drug.oral_presentations || []).map(item => `
-
-            <tr>
-                <td style="padding:8px 10px; border-bottom:1px solid #e2ece6;">
-                    ${item.brand}
-                </td>
-                <td style="padding:8px 10px; border-bottom:1px solid #e2ece6;">
-                    ${item.strength || ""}
-                </td>
-                <td style="padding:8px 10px; border-bottom:1px solid #e2ece6; color:#5a6572;">
-                    ${item.company || ""}
-                </td>
-            </tr>
-        `).join("");
-
-    const references =
-        (drug.references || []).map(ref => `
-
-            <li style="margin-bottom:6px; color:#4a5563; font-size:13px;">
-                ${ref.name}
-                ${ref.type ? " (" + ref.type + ")" : ""}
-                ${ref.url
-                    ? '<br><a href="' + ref.url + '" target="_blank" rel="noopener" style="color:#0b5cab;">' + ref.url + "</a>"
-                    : ""}
-            </li>
-        `).join("");
-
-    return `
-
-        <h3 style="color:#176b3a; margin-bottom:12px;">
-            ${drug.generic_name} - oral product
-        </h3>
-
-        <p style="
-            font-size:16px;
-            color:#243040;
-            margin-bottom:16px;
-            line-height:1.5;
-        ">
-            There is nothing to prepare and no dilution applies to this
-            product. It is taken by mouth, so the vial and bag calculator
-            does not apply and is not shown.
-        </p>
-
-        ${
-            rows
-                ? `
-
-        <table style="
-            width:100%;
-            border-collapse:collapse;
-            background:#ffffff;
-            border:1px solid #e2ece6;
-            border-radius:10px;
-            overflow:hidden;
-            font-size:14px;
-            margin-bottom:16px;
-        ">
-            <thead>
-                <tr style="background:#eaf5ee;">
-                    <th style="text-align:left; padding:9px 10px;">Brand sold here</th>
-                    <th style="text-align:left; padding:9px 10px;">Strength and pack</th>
-                    <th style="text-align:left; padding:9px 10px;">Company</th>
-                </tr>
-            </thead>
-            <tbody>
-                ${rows}
-            </tbody>
-        </table>
-                `
-                : ""
-        }
-
-        <p style="font-size:13px; color:#5a6572; line-height:1.5; margin-bottom:10px;">
-            ${drug.sourcing_note || ""}
-        </p>
-
-        ${
-            references
-                ? `
-
-        <p style="font-weight:bold; font-size:13px; margin-bottom:6px;">Sources</p>
-
-        <ul style="padding-left:20px; margin:0;">
-            ${references}
-        </ul>
-                `
-                : ""
-        }
-    `;
 }
 
 async function searchDrug() {
@@ -1038,55 +916,6 @@ async function searchDrug() {
 
         // Store current drug
         window.currentDrug = drug;
-
-
-        // =========================
-        // ORAL PRODUCTS
-        //
-        // An oral product has nothing to prepare and no
-        // dilution, so the vial and bag calculator is hidden
-        // rather than shown empty, and the entry lists the
-        // brands and strengths sold here.
-        // =========================
-
-        const isOral =
-            drug.oral === true;
-
-        const oralSection =
-            document.getElementById("oralSection");
-
-        const calculatorSection =
-            document.getElementById("calculatorSection");
-
-        if (isOral) {
-
-            if (calculatorSection) {
-
-                calculatorSection.style.display = "none";
-            }
-
-            if (oralSection) {
-
-                oralSection.style.display = "block";
-
-                oralSection.innerHTML =
-                    renderOralEntry(drug);
-            }
-
-            return;
-        }
-
-        if (oralSection) {
-
-            oralSection.style.display = "none";
-
-            oralSection.innerHTML = "";
-        }
-
-        if (calculatorSection) {
-
-            calculatorSection.style.display = "block";
-        }
 
 
         // =========================
