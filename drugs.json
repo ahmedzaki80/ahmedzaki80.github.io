@@ -6766,79 +6766,40 @@
 
 "irinotecan": {
   "generic_name": "Irinotecan",
+
   "brand_names": [
     "Campto",
-    "Irinotecan"
-  ],
-  "drug_class": "Topoisomerase I inhibitor",
-  "category": "Oncology",
-
-  "indications": [
-    "Advanced colorectal cancer in combination with 5-fluorouracil and folinic acid",
-    "Advanced colorectal cancer as a single agent after failure of a fluorouracil-containing regimen",
-    "Metastatic colorectal cancer in combination with cetuximab in appropriate patients according to the prescribed regimen"
-  ],
-
-  "routes": [
-    "Intravenous"
-  ],
-
-  "preparation": {
-    "status": "Concentrate for solution for infusion; dilution is required before administration.",
-    "dilution": "Dilute the required dose in 5% Dextrose in Water or 0.9% Sodium Chloride according to the prescribed chemotherapy regimen and product-specific instructions.",
-    "infusion_time": "Administer by intravenous infusion according to the prescribed chemotherapy regimen; commonly over 30–90 minutes."
-  },
-
-  "warnings": [
-    "Must be diluted before intravenous infusion.",
-    "Do not administer as an undiluted intravenous injection.",
-    "Do not administer as an intravenous push or bolus.",
-    "Irinotecan is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-    "Monitor for early cholinergic symptoms; atropine may be considered when clinically appropriate.",
-    "Monitor for severe or late-onset diarrhea and manage according to the treatment protocol.",
-    "Monitor complete blood counts for neutropenia and other myelosuppression.",
-    "Monitor for hypersensitivity reactions.",
-    "Verify a secure and patent intravenous line before and during administration."
-  ],
-
-  "adverse_effects": [
-    "Diarrhea",
-    "Neutropenia",
-    "Anemia",
-    "Thrombocytopenia",
-    "Nausea and vomiting",
-    "Abdominal pain",
-    "Mucositis",
-    "Alopecia",
-    "Fatigue",
-    "Fever",
-    "Cholinergic syndrome",
-    "Hypersensitivity reactions"
-  ],
-
-  "references": [
-    {
-      "name": "CAMPT0 20 mg/mL Concentrate for Solution for Infusion – Summary of Product Characteristics",
-      "type": "Official product information"
-    },
-    {
-      "name": "DailyMed – Irinotecan Hydrochloride Injection Prescribing Information",
-      "type": "Official prescribing information"
-    }
+    "Irinotecan Actavis",
+    "Irinotecan Mylan",
+    "Irinotel",
+    "Irinovar"
   ],
 
   "products": [
     {
       "brand_name": "Campto",
-      "active_ingredient": "irinotecan hydrochloride",
+
+      "active_ingredient": "irinotecan hydrochloride trihydrate",
+
       "concentration": "20 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 20-25 C, protect from light.",
+
+        "reuse_conditions": "Single use only: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/5 mL concentrate for solution for infusion",
-        "300 mg/15 mL concentrate for solution for infusion"
+        "40 mg/2 mL vial of concentrate",
+        "100 mg/5 mL vial of concentrate",
+        "300 mg/15 mL vial of concentrate"
       ],
 
-      "route": "Intravenous",
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -6846,20 +6807,18 @@
           "0.9% Sodium Chloride"
         ],
 
-        "do_not_use": [
-          "Do not administer undiluted",
-          "Do not administer as an intravenous push or bolus",
-          "Do not add other medicinal products to the infusion solution unless compatibility has been specifically established"
-        ],
-
-        "concentration_requirement": {
+        "target_concentration": {
           "minimum": 0.12,
+
           "maximum": 2.8,
+
           "unit": "mg/mL",
-          "description": "Final irinotecan concentration should be maintained within 0.12–2.8 mg/mL."
+
+          "description": "The product information dilutes the dose to a final concentration of 0.12 to 2.8 mg/mL, in 5% dextrose (preferred) or 0.9% sodium chloride."
         },
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -6867,40 +6826,450 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select the final total infusion volume according to the prescribed chemotherapy regimen and institutional protocol. The calculator will determine the required diluent volume and final irinotecan concentration."
+
+          "basis": "bag",
+
+          "description": "The product information fixes the final concentration range but not a bag volume, so any sold bag that lands inside 0.12 to 2.8 mg/mL is allowed."
         },
 
-        "administration": "Intravenous infusion according to the prescribed chemotherapy regimen, commonly over 30–90 minutes.",
+        "administration": "Intravenous infusion over 90 minutes.",
 
-        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
 
-        "mixing": "Withdraw the required dose aseptically and dilute with 5% Dextrose in Water or 0.9% Sodium Chloride to the selected final total volume. Mix gently.",
+        "mixing": "Withdraw the dose and add it to the bag. No other drug may be added to the infusion solution.",
 
-        "line": "Administer through a secure, patent intravenous line and monitor the patient during infusion.",
+        "compatibility": "5% dextrose is preferred; 0.9% sodium chloride may also be used. Do not add other drugs to the infusion.",
 
-        "compatibility": [
+        "product_stability": {
+          "5% Dextrose in Water": "Prepare the infusion immediately before use and start it as soon as possible after preparation.",
+
+          "0.9% Sodium Chloride": "Prepare the infusion immediately before use and start it as soon as possible after preparation."
+        },
+
+        "vial_stability": "Store at 20-25 C protected from light. Single use only.",
+
+        "special_notes": [
+          "Prepare the infusion immediately before use and start it as soon as possible.",
+          "No other drug may be added to the infusion solution.",
+          "Early diarrhoea and cholinergic symptoms during or shortly after the infusion are treated with atropine.",
+          "Late diarrhoea can be severe; the protocol's loperamide schedule applies.",
+          "Myelosuppression, especially neutropenia, is dose limiting and worse in patients with reduced UGT1A1 activity.",
+          "Single use only: discard any unused concentrate."
+        ],
+
+        "source": "Irinotecan hydrochloride injection US prescribing information (DailyMed), preparation and administration sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Irinotecan Actavis",
+
+      "active_ingredient": "irinotecan hydrochloride trihydrate",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 20-25 C, protect from light.",
+
+        "reuse_conditions": "Single use only: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "40 mg/2 mL vial of concentrate",
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
           "5% Dextrose in Water",
           "0.9% Sodium Chloride"
         ],
 
-        "special_notes": [
-          "Concentrate for solution for infusion; no reconstitution is required.",
-          "Dilute before intravenous infusion.",
-          "Monitor for early cholinergic symptoms; atropine may be considered when clinically appropriate.",
-          "Monitor for severe diarrhea and neutropenia.",
-          "Inspect the solution visually for particulate matter and discoloration before administration.",
-          "Prepare and handle using appropriate hazardous-drug precautions.",
-          "Discard unused product according to cytotoxic-drug disposal procedures."
+        "target_concentration": {
+          "minimum": 0.12,
+
+          "maximum": 2.8,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose to a final concentration of 0.12 to 2.8 mg/mL, in 5% dextrose (preferred) or 0.9% sodium chloride."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
         ],
 
-        "source": "CAMPT0 20 mg/mL SmPC; DailyMed Irinotecan Hydrochloride Injection prescribing information. Verify the specific local Campto product information before clinical use."
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the final concentration range but not a bag volume, so any sold bag that lands inside 0.12 to 2.8 mg/mL is allowed."
+        },
+
+        "administration": "Intravenous infusion over 90 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the bag. No other drug may be added to the infusion solution.",
+
+        "compatibility": "5% dextrose is preferred; 0.9% sodium chloride may also be used. Do not add other drugs to the infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Prepare the infusion immediately before use and start it as soon as possible after preparation.",
+
+          "0.9% Sodium Chloride": "Prepare the infusion immediately before use and start it as soon as possible after preparation."
+        },
+
+        "vial_stability": "Store at 20-25 C protected from light. Single use only.",
+
+        "special_notes": [
+          "Prepare the infusion immediately before use and start it as soon as possible.",
+          "No other drug may be added to the infusion solution.",
+          "Early diarrhoea and cholinergic symptoms during or shortly after the infusion are treated with atropine.",
+          "Late diarrhoea can be severe; the protocol's loperamide schedule applies.",
+          "Myelosuppression, especially neutropenia, is dose limiting and worse in patients with reduced UGT1A1 activity.",
+          "Single use only: discard any unused concentrate."
+        ],
+
+        "source": "Irinotecan hydrochloride injection US prescribing information (DailyMed), preparation and administration sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
+    },
+
+    {
+      "brand_name": "Irinotecan Mylan",
+
+      "active_ingredient": "irinotecan hydrochloride trihydrate",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 20-25 C, protect from light.",
+
+        "reuse_conditions": "Single use only: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "40 mg/2 mL vial of concentrate",
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water",
+          "0.9% Sodium Chloride"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.12,
+
+          "maximum": 2.8,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose to a final concentration of 0.12 to 2.8 mg/mL, in 5% dextrose (preferred) or 0.9% sodium chloride."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the final concentration range but not a bag volume, so any sold bag that lands inside 0.12 to 2.8 mg/mL is allowed."
+        },
+
+        "administration": "Intravenous infusion over 90 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the bag. No other drug may be added to the infusion solution.",
+
+        "compatibility": "5% dextrose is preferred; 0.9% sodium chloride may also be used. Do not add other drugs to the infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Prepare the infusion immediately before use and start it as soon as possible after preparation.",
+
+          "0.9% Sodium Chloride": "Prepare the infusion immediately before use and start it as soon as possible after preparation."
+        },
+
+        "vial_stability": "Store at 20-25 C protected from light. Single use only.",
+
+        "special_notes": [
+          "Prepare the infusion immediately before use and start it as soon as possible.",
+          "No other drug may be added to the infusion solution.",
+          "Early diarrhoea and cholinergic symptoms during or shortly after the infusion are treated with atropine.",
+          "Late diarrhoea can be severe; the protocol's loperamide schedule applies.",
+          "Myelosuppression, especially neutropenia, is dose limiting and worse in patients with reduced UGT1A1 activity.",
+          "Single use only: discard any unused concentrate."
+        ],
+
+        "source": "Irinotecan hydrochloride injection US prescribing information (DailyMed), preparation and administration sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Irinotel",
+
+      "active_ingredient": "irinotecan hydrochloride trihydrate",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 20-25 C, protect from light.",
+
+        "reuse_conditions": "Single use only: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "40 mg/2 mL vial of concentrate",
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water",
+          "0.9% Sodium Chloride"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.12,
+
+          "maximum": 2.8,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose to a final concentration of 0.12 to 2.8 mg/mL, in 5% dextrose (preferred) or 0.9% sodium chloride."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the final concentration range but not a bag volume, so any sold bag that lands inside 0.12 to 2.8 mg/mL is allowed."
+        },
+
+        "administration": "Intravenous infusion over 90 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the bag. No other drug may be added to the infusion solution.",
+
+        "compatibility": "5% dextrose is preferred; 0.9% sodium chloride may also be used. Do not add other drugs to the infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Prepare the infusion immediately before use and start it as soon as possible after preparation.",
+
+          "0.9% Sodium Chloride": "Prepare the infusion immediately before use and start it as soon as possible after preparation."
+        },
+
+        "vial_stability": "Store at 20-25 C protected from light. Single use only.",
+
+        "special_notes": [
+          "Prepare the infusion immediately before use and start it as soon as possible.",
+          "No other drug may be added to the infusion solution.",
+          "Early diarrhoea and cholinergic symptoms during or shortly after the infusion are treated with atropine.",
+          "Late diarrhoea can be severe; the protocol's loperamide schedule applies.",
+          "Myelosuppression, especially neutropenia, is dose limiting and worse in patients with reduced UGT1A1 activity.",
+          "Single use only: discard any unused concentrate."
+        ],
+
+        "source": "Irinotecan hydrochloride injection US prescribing information (DailyMed), preparation and administration sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Irinovar",
+
+      "active_ingredient": "irinotecan hydrochloride trihydrate",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 20-25 C, protect from light.",
+
+        "reuse_conditions": "Single use only: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "40 mg/2 mL vial of concentrate",
+        "100 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water",
+          "0.9% Sodium Chloride"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.12,
+
+          "maximum": 2.8,
+
+          "unit": "mg/mL",
+
+          "description": "The product information dilutes the dose to a final concentration of 0.12 to 2.8 mg/mL, in 5% dextrose (preferred) or 0.9% sodium chloride."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the final concentration range but not a bag volume, so any sold bag that lands inside 0.12 to 2.8 mg/mL is allowed."
+        },
+
+        "administration": "Intravenous infusion over 90 minutes.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Withdraw the dose and add it to the bag. No other drug may be added to the infusion solution.",
+
+        "compatibility": "5% dextrose is preferred; 0.9% sodium chloride may also be used. Do not add other drugs to the infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Prepare the infusion immediately before use and start it as soon as possible after preparation.",
+
+          "0.9% Sodium Chloride": "Prepare the infusion immediately before use and start it as soon as possible after preparation."
+        },
+
+        "vial_stability": "Store at 20-25 C protected from light. Single use only.",
+
+        "special_notes": [
+          "Prepare the infusion immediately before use and start it as soon as possible.",
+          "No other drug may be added to the infusion solution.",
+          "Early diarrhoea and cholinergic symptoms during or shortly after the infusion are treated with atropine.",
+          "Late diarrhoea can be severe; the protocol's loperamide schedule applies.",
+          "Myelosuppression, especially neutropenia, is dose limiting and worse in patients with reduced UGT1A1 activity.",
+          "Single use only: discard any unused concentrate."
+        ],
+
+        "source": "Irinotecan hydrochloride injection US prescribing information (DailyMed), preparation and administration sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    }
+  ],
+
+  "drug_class": "Topoisomerase I inhibitor",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Metastatic colorectal cancer",
+    "Pancreatic cancer (with fluorouracil and folinic acid)",
+    "Small cell lung cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 20 mg/mL: it must be diluted before administration.",
+
+    "dilution": "Dilute in 5% dextrose (preferred) or 0.9% sodium chloride to a final concentration of 0.12 to 2.8 mg/mL, immediately before use.",
+
+    "infusion_time": "90 minutes."
+  },
+
+  "warnings": [
+    "Early diarrhoea with cholinergic symptoms, treated with atropine.",
+    "Late diarrhoea, which can be severe or life threatening; follow the loperamide schedule.",
+    "Myelosuppression, especially neutropenia; worse with reduced UGT1A1 activity.",
+    "Interstitial lung disease.",
+    "Hypersensitivity reactions.",
+    "Increased toxicity in patients with hepatic impairment or poor performance status."
+  ],
+
+  "adverse_effects": [
+    "Diarrhoea",
+    "Neutropenia",
+    "Nausea and vomiting",
+    "Alopecia",
+    "Abdominal pain",
+    "Cholinergic syndrome during infusion"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Irinotecan hydrochloride injection, US prescribing information (DailyMed)",
+
+      "type": "Regulatory (US); preparation and administration; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b66dbd6d-6ccb-ce9d-e053-2995a90a4c3c"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
-  "leucovorin": {
+
+"leucovorin": {
   "generic_name": "Leucovorin",
   "brand_names": [
     "Nyrin",
