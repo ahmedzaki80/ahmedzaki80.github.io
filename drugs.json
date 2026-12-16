@@ -17503,7 +17503,8 @@
         "special_notes": [
           "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
           "Infuse over at least 15 minutes.",
-          "Check renal function and calcium before the dose."
+          "Check renal function and calcium before the dose.",
+          "The 5 mg/100 mL ready-to-infuse solutions sold here (Aclasta, Oprasta, Zolebonita) are given as they are, with no dilution, and are not handled by this calculator."
         ],
 
         "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
@@ -17575,7 +17576,8 @@
         "special_notes": [
           "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
           "Infuse over at least 15 minutes.",
-          "Check renal function and calcium before the dose."
+          "Check renal function and calcium before the dose.",
+          "The 5 mg/100 mL ready-to-infuse solutions sold here (Aclasta, Oprasta, Zolebonita) are given as they are, with no dilution, and are not handled by this calculator."
         ],
 
         "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
@@ -17647,7 +17649,8 @@
         "special_notes": [
           "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
           "Infuse over at least 15 minutes.",
-          "Check renal function and calcium before the dose."
+          "Check renal function and calcium before the dose.",
+          "The 5 mg/100 mL ready-to-infuse solutions sold here (Aclasta, Oprasta, Zolebonita) are given as they are, with no dilution, and are not handled by this calculator."
         ],
 
         "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
@@ -17719,7 +17722,8 @@
         "special_notes": [
           "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
           "Infuse over at least 15 minutes.",
-          "Check renal function and calcium before the dose."
+          "Check renal function and calcium before the dose.",
+          "The 5 mg/100 mL ready-to-infuse solutions sold here (Aclasta, Oprasta, Zolebonita) are given as they are, with no dilution, and are not handled by this calculator."
         ],
 
         "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
@@ -17791,7 +17795,8 @@
         "special_notes": [
           "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
           "Infuse over at least 15 minutes.",
-          "Check renal function and calcium before the dose."
+          "Check renal function and calcium before the dose.",
+          "The 5 mg/100 mL ready-to-infuse solutions sold here (Aclasta, Oprasta, Zolebonita) are given as they are, with no dilution, and are not handled by this calculator."
         ],
 
         "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
@@ -17863,7 +17868,8 @@
         "special_notes": [
           "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
           "Infuse over at least 15 minutes.",
-          "Check renal function and calcium before the dose."
+          "Check renal function and calcium before the dose.",
+          "The 5 mg/100 mL ready-to-infuse solutions sold here (Aclasta, Oprasta, Zolebonita) are given as they are, with no dilution, and are not handled by this calculator."
         ],
 
         "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
@@ -17919,6 +17925,756 @@
       "type": "Regulatory (UK); sections 4.2, 6.6; checked 16 Dec 2026",
 
       "url": "https://www.medicines.org.uk/emc/product/2597/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"cabazitaxel": {
+  "generic_name": "Cabazitaxel",
+
+  "brand_names": [
+    "Jevtana"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Jevtana",
+
+      "active_ingredient": "cabazitaxel",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "60 mg/1.5 mL concentrate vial with 5.67 mL solvent"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "PVC infusion containers and polyurethane infusion sets",
+          "Intravenous bolus or push",
+          "Mixing with any other drug in the same bag"
+        ],
+
+        "concentration_requirement": {
+          "minimum": 0.10,
+
+          "maximum": 0.26,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the final concentration, not the bag size: the infusion must contain 0.10 to 0.26 mg/mL of cabazitaxel. 100 mL is left out because at cabazitaxel doses it cannot reach the 0.10 mg/mL minimum. For a 25 mg/m2 dose in an adult the 250 mL bag is the usual choice; check the concentration line before you make it up."
+        },
+
+        "administration": "Intravenous infusion over 1 hour. Never give as a bolus or push. Premedicate at least 30 minutes before every dose.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Step 1: inject the entire supplied solvent into the concentrate vial to get 10 mg/mL. Step 2: withdraw the volume the dose needs from that mixture and inject it into the bag, then rock the bag to mix. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose in a PVC-free container. Do not use PVC bags or polyurethane infusion sets.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Use the prepared infusion within the period the product information allows for storage at room temperature or refrigerated; the solution is supersaturated and may crystallise, so inspect it and discard it if crystals appear.",
+
+          "5% Dextrose in Water": "Use the prepared infusion within the period the product information allows for storage at room temperature or refrigerated; the solution is supersaturated and may crystallise, so inspect it and discard it if crystals appear."
+        },
+
+        "vial_stability": "Unopened kit: store below 25 C. Do not refrigerate the concentrate.",
+
+        "special_notes": [
+          "Two dilutions: the whole solvent vial goes into the concentrate first, giving 10 mg/mL.",
+          "The final bag concentration must be 0.10 to 0.26 mg/mL.",
+          "Use a PVC-free bag and a 0.22 micrometre in-line filter.",
+          "Premedicate with an antihistamine, a corticosteroid and an H2 antagonist at least 30 minutes before.",
+          "Never give it as a bolus or push."
+        ],
+
+        "source": "Approved EU product information for Jevtana 60 mg concentrate and solvent for solution for infusion (section 6.6 two-step dilution, section 4.2 method of administration), checked 16 December 2026. The Egyptian market entry states the 60 mg/1.5 mL vial; the fill volume and the two-step dilution come from this EU product information."
+      }
+    }
+  ],
+
+  "drug_class": "Taxane",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Metastatic castration-resistant prostate cancer after a docetaxel-containing regimen"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate with a solvent vial: it needs two dilutions before infusion.",
+
+    "dilution": "Add the whole solvent vial to the concentrate (10 mg/mL), then add the dose volume to a 0.9% sodium chloride or 5% glucose bag so the final concentration is 0.10 to 0.26 mg/mL.",
+
+    "infusion_time": "1 hour."
+  },
+
+  "warnings": [
+    "Neutropenia, including febrile neutropenia; primary prophylaxis with G-CSF is recommended.",
+    "Hypersensitivity reactions, including to polysorbate 80.",
+    "Peripheral neuropathy.",
+    "Diarrhoea and dehydration.",
+    "Renal and hepatic impairment."
+  ],
+
+  "adverse_effects": [
+    "Neutropenia",
+    "Anaemia",
+    "Diarrhoea",
+    "Nausea",
+    "Fatigue",
+    "Peripheral neuropathy",
+    "Alopecia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Jevtana 60 mg concentrate and solvent for solution for infusion, EU product information",
+
+      "type": "Regulatory (EU); sections 4.2 and 6.6; checked 16 Dec 2026",
+
+      "url": "https://medicines.ie/medicines/jevtana-60-mg-concentrate-and-solvent-for-solution-for-infusion~A0001733/document/spc/026316/file"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"trabectedin": {
+  "generic_name": "Trabectedin",
+
+  "brand_names": [
+    "Yondelis"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Yondelis",
+
+      "active_ingredient": "trabectedin",
+
+      "concentration": "0.05 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "1 mg vial of powder"
+      ],
+
+      "reconstitution": {
+        "1 mg": {
+          "diluent": "Water for Injections",
+
+          "volume_to_add": "20 mL",
+
+          "resulting_concentration": "0.05 mg/mL",
+
+          "resulting_volume": 20
+        }
+      },
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "A 50 mL bag for doses above 1.5 mg: the concentration in the bag must not exceed 0.03 mg/mL",
+          "Peripheral line with a bag under 1000 mL",
+          "Any other diluent"
+        ],
+
+        "concentration_requirement": {
+          "maximum": 0.03,
+
+          "unit": "mg/mL"
+        },
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information allows a bag of at least 50 mL through a central line as long as the trabectedin concentration in the bag stays at or below 0.03 mg/mL, and requires at least 1000 mL for a peripheral line. 50 mL is left out because it only stays inside that ceiling for doses up to 1.5 mg, and 1000 mL is not a size sold here, so a peripheral infusion cannot be made from the sold bags."
+        },
+
+        "administration": "Intravenous infusion through a central venous line, which is strongly recommended. Soft tissue sarcoma: 24 hours. Ovarian cancer: 3 hours, immediately after pegylated liposomal doxorubicin.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute the 1 mg vial with 20 mL of water for injections and shake until dissolved (0.05 mg/mL). Withdraw the volume the dose needs and add it to the bag. The concentration in the bag must stay at or below 0.03 mg/mL.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose. When it follows pegylated liposomal doxorubicin, flush the line with 5% glucose before the trabectedin.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Chemical and physical stability of the diluted solution: 30 hours at up to 25 C. Give it immediately after preparation.",
+
+          "5% Dextrose in Water": "Chemical and physical stability of the diluted solution: 30 hours at up to 25 C. Give it immediately after preparation."
+        },
+
+        "vial_stability": "Unopened vial: store in a refrigerator at 2-8 C. Reconstituted solution: 30 hours at up to 25 C, but dilute and use it immediately.",
+
+        "special_notes": [
+          "Use a central venous line: it is strongly recommended.",
+          "Keep the trabectedin concentration in the bag at or below 0.03 mg/mL.",
+          "A peripheral line needs at least 1000 mL of diluent, which is not a size sold here.",
+          "Give dexamethasone 20 mg intravenously 30 minutes before, as a premedication for hepatic protection.",
+          "Reconstitute with water for injections only; the diluent in the bag is saline or glucose."
+        ],
+
+        "source": "Approved SmPC for Yondelis 1 mg powder for concentrate for solution for infusion (emc product 11123, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Alkylating agent (ecteinascidin)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Advanced soft tissue sarcoma after anthracycline and ifosfamide",
+    "Relapsed platinum-sensitive ovarian cancer with pegylated liposomal doxorubicin"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for concentrate: reconstitute with 20 mL of water for injections to 0.05 mg/mL.",
+
+    "dilution": "Add the dose volume to a bag of 0.9% sodium chloride or 5% glucose so the concentration stays at or below 0.03 mg/mL.",
+
+    "infusion_time": "24 hours for soft tissue sarcoma; 3 hours for ovarian cancer."
+  },
+
+  "warnings": [
+    "Severe neutropenia and thrombocytopenia.",
+    "Rhabdomyolysis: check creatine phosphokinase.",
+    "Hepatotoxicity: check liver tests before each cycle.",
+    "Capillary leak syndrome.",
+    "Extravasation causes tissue damage; use a central line."
+  ],
+
+  "adverse_effects": [
+    "Nausea",
+    "Vomiting",
+    "Fatigue",
+    "Neutropenia",
+    "Thrombocytopenia",
+    "Anaemia",
+    "Increase in liver enzymes",
+    "Constipation"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Yondelis 1 mg powder for concentrate for solution for infusion SmPC (emc product 11123)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/11123/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"temsirolimus": {
+  "generic_name": "Temsirolimus",
+
+  "brand_names": [
+    "Torisel"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Torisel",
+
+      "active_ingredient": "temsirolimus",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "30 mg/1.2 mL concentrate vial with 1.8 mL solvent"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% glucose or any other diluent",
+          "Adding the concentrate directly to the bag without the solvent step",
+          "PVC bags and PVC infusion sets",
+          "Intravenous bolus or push"
+        ],
+
+        "available_bag_sizes": [
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "value": 250,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the bag at 250 mL of 0.9% sodium chloride, and 250 mL is sold here."
+        },
+
+        "administration": "Intravenous infusion over 30 to 60 minutes once weekly. Premedicate with an intravenous antihistamine about 30 minutes before.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "First dilute the concentrate with the 1.8 mL of supplied solvent to 10 mg/mL. Withdraw the volume the dose needs from that mixture and inject it rapidly into the 250 mL bag of 0.9% sodium chloride. Mix by inversion.",
+
+        "compatibility": "0.9% sodium chloride only, in a glass, polyolefin or polyethylene container. Never a PVC bag or PVC set: polysorbate 80 leaches plasticiser from PVC.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After the concentrate-solvent mixture is added to the bag: 6 hours below 25 C, protected from light."
+        },
+
+        "vial_stability": "Unopened kit: store in a refrigerator at 2-8 C, do not freeze, keep it in the outer carton. Concentrate-solvent mixture: 24 hours below 25 C, protected from light.",
+
+        "special_notes": [
+          "Never add the concentrate straight to the bag: it precipitates. Use the supplied solvent first.",
+          "0.9% sodium chloride only, in a non-PVC bag.",
+          "Premedicate with an intravenous antihistamine about 30 minutes before.",
+          "The mixture contains ethanol and propylene glycol.",
+          "Weekly infusion over 30 to 60 minutes."
+        ],
+
+        "source": "Approved SmPC for Torisel 30 mg concentrate and solvent for solution for infusion (emc product 6401, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "mTOR inhibitor",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Advanced renal cell carcinoma",
+    "Relapsed or refractory mantle cell lymphoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate with a solvent vial: dilute with the supplied solvent to 10 mg/mL first.",
+
+    "dilution": "The dose volume of the mixture goes into 250 mL of 0.9% sodium chloride.",
+
+    "infusion_time": "30 to 60 minutes, once weekly."
+  },
+
+  "warnings": [
+    "Hypersensitivity reactions, including to polysorbate 80.",
+    "Hyperglycaemia and hyperlipidaemia.",
+    "Immunosuppression and infections.",
+    "Interstitial lung disease.",
+    "Bowel perforation.",
+    "Do not use PVC bags or sets."
+  ],
+
+  "adverse_effects": [
+    "Rash",
+    "Mucositis",
+    "Asthenia",
+    "Nausea",
+    "Oedema",
+    "Anaemia",
+    "Hyperglycaemia",
+    "Hyperlipidaemia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Torisel 30 mg concentrate and solvent for solution for infusion SmPC (emc product 6401)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/6401/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"pralatrexate": {
+  "generic_name": "Pralatrexate",
+
+  "brand_names": [
+    "Folotyn"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Folotyn",
+
+      "active_ingredient": "pralatrexate",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "20 mg/1 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [],
+
+        "do_not_use": [
+          "Dilution: the dose is given undiluted",
+          "Intravenous bolus as a rapid push faster than 3 to 5 minutes",
+          "Mixing with any other drug in the same syringe"
+        ],
+
+        "available_bag_sizes": [
+          50
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Folotyn is given undiluted as a slow intravenous push over 3 to 5 minutes through the side port of a free-flowing 0.9% sodium chloride infusion, so no bag is prepared for the drug."
+        },
+
+        "administration": "Undiluted slow intravenous push over 3 to 5 minutes, once weekly for 6 weeks in a 7-week cycle, through the side port of a free-flowing 0.9% sodium chloride infusion.",
+
+        "iv_push_or_bolus": "Give it undiluted over 3 to 5 minutes; do not dilute it",
+
+        "mixing": "Withdraw the dose from the vial into a syringe and give it undiluted. Do not dilute it and do not mix it with anything else in the syringe.",
+
+        "compatibility": "Give it through a line running 0.9% sodium chloride. Do not dilute the drug itself.",
+
+        "product_stability": {},
+
+        "vial_stability": "Unopened vial: store at 20-25 C. Use the withdrawn dose immediately and discard the vial with any unused portion.",
+
+        "special_notes": [
+          "Give it undiluted as a slow push over 3 to 5 minutes.",
+          "Vitamin B12 intramuscularly every 8 to 10 weeks from 10 weeks before the first dose, and folic acid 1 to 1.25 mg by mouth daily from 10 days before, reduce mucositis and marrow suppression.",
+          "Severe mucositis and myelosuppression are dose-limiting.",
+          "It is a hazardous drug: handle with cytotoxic precautions."
+        ],
+
+        "administration_mode": "direct_injection",
+
+        "push_note": "Undiluted slow intravenous push over 3 to 5 minutes, through the side port of a free-flowing 0.9% sodium chloride infusion.",
+
+        "source": "FDA prescribing information for Folotyn (pralatrexate injection), section 2.5 Preparation and Administration, checked 16 December 2026. The Egyptian market entry gives the strength as 20 mg/mL without a fill volume, so the 20 mg/1 mL vial comes from this label."
+      }
+    }
+  ],
+
+  "drug_class": "Antifolate",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Relapsed or refractory peripheral T-cell lymphoma"
+  ],
+
+  "routes": [
+    "Intravenous injection"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 20 mg/mL: no reconstitution and no dilution.",
+
+    "dilution": "None: the dose is given undiluted.",
+
+    "infusion_time": "Slow push over 3 to 5 minutes."
+  },
+
+  "warnings": [
+    "Myelosuppression.",
+    "Mucositis, which can be severe.",
+    "Dermatologic reactions, including toxic epidermal necrolysis.",
+    "Tumour lysis syndrome.",
+    "Hepatic toxicity.",
+    "Increased toxicity in severe renal impairment: reduce the dose."
+  ],
+
+  "adverse_effects": [
+    "Mucositis",
+    "Thrombocytopenia",
+    "Neutropenia",
+    "Anaemia",
+    "Fatigue",
+    "Nausea",
+    "Pyrexia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Folotyn (pralatrexate) injection, FDA prescribing information",
+
+      "type": "Regulatory (US); section 2.5; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f3d9c4d-9386-4451-b712-0fbdc5478d8f"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"ramucirumab": {
+  "generic_name": "Ramucirumab",
+
+  "brand_names": [
+    "Cyramza"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Cyramza",
+
+      "active_ingredient": "ramucirumab",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "100 mg/10 mL vial",
+        "500 mg/50 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% glucose or any other diluent",
+          "Co-infusion with other electrolytes or drugs",
+          "Intravenous bolus or push",
+          "Freezing or shaking the infusion"
+        ],
+
+        "available_bag_sizes": [
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "value": 250,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the final total volume in the container at 250 mL of 0.9% sodium chloride, and 250 mL is sold here."
+        },
+
+        "administration": "Intravenous infusion over approximately 60 minutes. The rate must not exceed 25 mg/minute; lengthen the infusion instead of speeding it up.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Withdraw from the 250 mL bag a volume of saline equal to the volume of ramucirumab the dose needs, then add the ramucirumab and invert the bag gently to mix. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride only. Do not dilute with other solutions and do not co-infuse other electrolytes or drugs.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information allows when stored at 2-8 C or at room temperature; do not freeze it."
+        },
+
+        "vial_stability": "Unopened vial: store in a refrigerator at 2-8 C, do not freeze, do not shake, keep it in the outer carton.",
+
+        "special_notes": [
+          "Only 0.9% sodium chloride, and the final volume in the bag is 250 mL.",
+          "Infuse over about 60 minutes and never faster than 25 mg/minute.",
+          "Infusion-related reactions: premedicate with an antihistamine if a reaction happened at the previous dose.",
+          "It is an anti-angiogenic antibody: watch for bleeding, hypertension, arterial thromboembolism and perforation."
+        ],
+
+        "source": "Approved SmPC for Cyramza 10 mg/mL concentrate for solution for infusion (emc product 3640, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Monoclonal antibody (VEGFR-2 antagonist)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Gastric and gastro-oesophageal junction adenocarcinoma",
+    "Non-small cell lung cancer",
+    "Colorectal cancer",
+    "Hepatocellular carcinoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use concentrate, 10 mg/mL: no reconstitution needed.",
+
+    "dilution": "Dilute in a 250 mL bag of 0.9% sodium chloride; the final total volume in the container is 250 mL.",
+
+    "infusion_time": "About 60 minutes."
+  },
+
+  "warnings": [
+    "Haemorrhage and gastrointestinal perforation.",
+    "Arterial thromboembolic events.",
+    "Hypertension.",
+    "Infusion-related reactions.",
+    "Reversible posterior leukoencephalopathy syndrome.",
+    "Impaired wound healing: hold before surgery."
+  ],
+
+  "adverse_effects": [
+    "Hypertension",
+    "Diarrhoea",
+    "Fatigue",
+    "Neutropenia",
+    "Epistaxis",
+    "Stomatitis",
+    "Proteinuria"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Cyramza 10 mg/mL concentrate for solution for infusion SmPC (emc product 3640)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/3640/smpc"
     },
 
     {
