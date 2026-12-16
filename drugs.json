@@ -1353,18 +1353,15 @@
         },
 
         "available_bag_sizes": [
-          100,
-          150
+          100
         ],
 
         "bag_volume_rule": {
-          "type": "dose-dependent",
-          "standard_volume": 100,
-          "high_dose_threshold": 1000,
-          "high_dose_volume": 150,
+          "type": "fixed",
+          "volume": 100,
           "unit": "mL",
           "basis": "final_total",
-          "description": "Dilute to a final total volume of 100 mL for doses up to 1000 mg. Doses above 1000 mg should be diluted to a final total volume of 150 mL."
+          "description": "The product information fixes a total volume of 100 mL for doses up to 1000 mg. Doses above 1000 mg are diluted to 150 mL, which is not a bag size sold here, so the calculator uses the 100 mL bag and the dose must be checked against the product information."
         },
 
         "administration": "Intravenous infusion via infusion pump",
@@ -1389,6 +1386,7 @@
           "Use a 21-gauge or smaller-bore needle for withdrawal.",
           "Do not use needle-free devices for vial withdrawal.",
           "Flush the infusion line before and after administration with 0.9% Sodium Chloride.",
+          "Doses above 1000 mg are diluted to a final total volume of 150 mL in the product information; 150 mL bags are not sold here, so high doses need the volume confirmed against the product information.",
           "Discard unused vial contents after single use."
         ],
 
@@ -1501,9 +1499,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -1590,9 +1589,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -1678,9 +1678,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -1767,9 +1768,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -1856,9 +1858,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -1944,9 +1947,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -2032,9 +2036,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -2120,9 +2125,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -2209,9 +2215,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -2298,9 +2305,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -2385,9 +2393,10 @@
         },
 
         "available_bag_sizes": [
+          50,
+          100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {
@@ -2508,31 +2517,67 @@
 },
 "doxorubicin": {
   "generic_name": "Doxorubicin",
+
   "brand_names": [
-    "Adricin"
+    "Adriblastina RD",
+    "Adricin",
+    "Doxorubicin Hexal",
+    "Doxorubicin Stada",
+    "Doxorubicin Tedec",
+    "Oncodox"
   ],
-  "drug_class": "Anthracycline",
-  "category": "Oncology",
 
   "products": [
     {
-      "brand_name": "Adricin",
+      "brand_name": "Adriblastina RD",
+
       "active_ingredient": "doxorubicin hydrochloride",
-      "concentration": "2 mg/mL",
+
+      "concentration": "2 mg/mL after reconstitution (10 mg vial + 5 mL solvent; 50 mg vial + 25 mL solvent)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after opening or reconstitution and discard the unused portion."
+      },
+
       "presentations": [
-        "10 mg/5 mL solution",
-        "50 mg/25 mL solution"
+        "10 mg powder for solution for injection with 5 mL solvent",
+        "50 mg powder for solution for injection with 25 mL solvent"
       ],
+
       "route": "Intravenous",
 
       "iv_preparation": {
+        "reconstitution": {
+          "10 mg": {
+            "diluent": "Sterile Water for Injection or 0.9% Sodium Chloride",
+
+            "volume_to_add": "5 mL",
+
+            "resulting_concentration": "2 mg/mL",
+
+            "resulting_volume": 5
+          },
+
+          "50 mg": {
+            "diluent": "Sterile Water for Injection or 0.9% Sodium Chloride",
+
+            "volume_to_add": "25 mL",
+
+            "resulting_concentration": "2 mg/mL",
+
+            "resulting_volume": 25
+          }
+        },
+
         "diluent_options": [
           "0.9% Sodium Chloride",
           "5% Dextrose in Water"
-        ],
-
-        "do_not_use": [
-          "Do not administer outside the product-specific and regimen-specific administration instructions"
         ],
 
         "available_bag_sizes": [
@@ -2544,89 +2589,652 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "description": "Bag size is selected according to the prescribed regimen, institutional protocol, and current product-specific information. No fixed product-specific bag size is imposed."
+
+          "basis": "bag",
+
+          "description": "The product information gives no fixed bag volume. Doxorubicin is given through the tubing of a running 0.9% sodium chloride or 5% dextrose infusion, or diluted for an infusion, in the volume the protocol specifies."
         },
 
-        "administration": "Intravenous administration according to regimen",
+        "administration": "Give as an intravenous injection over 3 to 10 minutes, or by intravenous infusion. The European SmPCs describe injecting it over 2 to 15 minutes into the tubing of a freely running 0.9% sodium chloride or 5% dextrose infusion. Slow or stop if erythematous streaking along the vein or facial flushing appears.",
 
-        "iv_push_or_bolus": "Administration method is regimen-dependent",
+        "iv_push_or_bolus": "Never give as a rapid bolus. It is a vesicant: give it through a running infusion or a central line and check the line first.",
 
-        "mixing": "Gently mix after dilution; avoid vigorous shaking",
+        "mixing": "Withdraw the dose into a syringe and add it to the bag, or inject it into the tubing of a running infusion. Do not shake.",
 
-        "line": "Administer through a secure, patent intravenous line. Verify venous access before and during administration.",
+        "line": "Vesicant. Central line for continuous infusion; a central line or a secure, free-flowing peripheral line for a short injection. Stop at once for burning or stinging and manage extravasation.",
 
-        "compatibility": "Use 0.9% Sodium Chloride or 5% Dextrose according to current product information and institutional protocol.",
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines; precipitation is reported with heparin and fluorouracil.",
 
         "product_stability": {
-          "undiluted_solution": "Store according to the current product-specific manufacturer information and protect from light.",
-          "diluted_solution": "Use according to current product-specific stability information and institutional policy."
+          "0.9% Sodium Chloride": "Prepared infusion solutions in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "5% Dextrose in Water": "Prepared infusion solutions in 5% dextrose: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "Other concentrations": "Another approved SmPC gives 7 days at 2-8 C or at 20-25 C for a 0.5 mg/mL solution in polyethylene bags protected from light (emc SmPC 6.3)."
         },
 
+        "vial_stability": "Opened vial: use immediately and discard the unused portion. The US-labelled product states the diluted solution must be used within 1 hour; the European SmPCs give the longer in-use figures above. Protect from light.",
+
         "special_notes": [
-          "Ready-to-use solution; no reconstitution required.",
-          "Doxorubicin is a vesicant.",
-          "Verify IV access and monitor closely for extravasation.",
-          "Protect solution from light.",
-          "Inspect visually before administration.",
-          "Discard unused portion from single-dose vial.",
-          "Follow institutional hazardous-drug handling procedures."
+          "Doxorubicin is a vesicant: extravasation causes severe tissue injury. Check the line before and during administration.",
+          "Continuous infusion must go through a central line; a short injection needs a central line or a secure, free-flowing peripheral line.",
+          "Protect the concentrate and the diluted solution from light.",
+          "Do not mix with other medicines. Precipitation is reported with heparin and fluorouracil.",
+          "The vial contains no preservative: use it immediately after opening and discard what is left.",
+          "Intravesical instillation is a separate route with its own dilution (30-50 mg in 25-50 mL of saline) and is not covered by this intravenous calculator.",
+          "Doxorubicin Tedec is sold in Egypt as 10 mg and 50 mg vials, but the market data does not record whether it is a concentrate or a powder, so it is not in the calculator until its own leaflet is checked."
         ],
 
-        "source": "Current Doxorubicin Hydrochloride Injection prescribing information; verify current Adricin local product information before clinical use"
+        "source": "EU SmPCs for doxorubicin 2 mg/mL concentrate (HPRA, Seacross and emc products), the US prescribing information for doxorubicin hydrochloride injection and for injection (2024), sections 4.2, 6.2, 6.3 and 6.6, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Adricin",
+
+      "active_ingredient": "doxorubicin hydrochloride",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after opening or reconstitution and discard the unused portion."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial of solution",
+        "50 mg/25 mL vial of solution"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information gives no fixed bag volume. Doxorubicin is given through the tubing of a running 0.9% sodium chloride or 5% dextrose infusion, or diluted for an infusion, in the volume the protocol specifies."
+        },
+
+        "administration": "Give as an intravenous injection over 3 to 10 minutes, or by intravenous infusion. The European SmPCs describe injecting it over 2 to 15 minutes into the tubing of a freely running 0.9% sodium chloride or 5% dextrose infusion. Slow or stop if erythematous streaking along the vein or facial flushing appears.",
+
+        "iv_push_or_bolus": "Never give as a rapid bolus. It is a vesicant: give it through a running infusion or a central line and check the line first.",
+
+        "mixing": "Withdraw the dose into a syringe and add it to the bag, or inject it into the tubing of a running infusion. Do not shake.",
+
+        "line": "Vesicant. Central line for continuous infusion; a central line or a secure, free-flowing peripheral line for a short injection. Stop at once for burning or stinging and manage extravasation.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines; precipitation is reported with heparin and fluorouracil.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusion solutions in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "5% Dextrose in Water": "Prepared infusion solutions in 5% dextrose: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "Other concentrations": "Another approved SmPC gives 7 days at 2-8 C or at 20-25 C for a 0.5 mg/mL solution in polyethylene bags protected from light (emc SmPC 6.3)."
+        },
+
+        "vial_stability": "Opened vial: use immediately and discard the unused portion. The US-labelled product states the diluted solution must be used within 1 hour; the European SmPCs give the longer in-use figures above. Protect from light.",
+
+        "special_notes": [
+          "Doxorubicin is a vesicant: extravasation causes severe tissue injury. Check the line before and during administration.",
+          "Continuous infusion must go through a central line; a short injection needs a central line or a secure, free-flowing peripheral line.",
+          "Protect the concentrate and the diluted solution from light.",
+          "Do not mix with other medicines. Precipitation is reported with heparin and fluorouracil.",
+          "The vial contains no preservative: use it immediately after opening and discard what is left.",
+          "Intravesical instillation is a separate route with its own dilution (30-50 mg in 25-50 mL of saline) and is not covered by this intravenous calculator.",
+          "Doxorubicin Tedec is sold in Egypt as 10 mg and 50 mg vials, but the market data does not record whether it is a concentrate or a powder, so it is not in the calculator until its own leaflet is checked."
+        ],
+
+        "source": "EU SmPCs for doxorubicin 2 mg/mL concentrate (HPRA, Seacross and emc products), the US prescribing information for doxorubicin hydrochloride injection and for injection (2024), sections 4.2, 6.2, 6.3 and 6.6, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Doxorubicin Hexal",
+
+      "active_ingredient": "doxorubicin hydrochloride",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after opening or reconstitution and discard the unused portion."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial of concentrate",
+        "50 mg/25 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information gives no fixed bag volume. Doxorubicin is given through the tubing of a running 0.9% sodium chloride or 5% dextrose infusion, or diluted for an infusion, in the volume the protocol specifies."
+        },
+
+        "administration": "Give as an intravenous injection over 3 to 10 minutes, or by intravenous infusion. The European SmPCs describe injecting it over 2 to 15 minutes into the tubing of a freely running 0.9% sodium chloride or 5% dextrose infusion. Slow or stop if erythematous streaking along the vein or facial flushing appears.",
+
+        "iv_push_or_bolus": "Never give as a rapid bolus. It is a vesicant: give it through a running infusion or a central line and check the line first.",
+
+        "mixing": "Withdraw the dose into a syringe and add it to the bag, or inject it into the tubing of a running infusion. Do not shake.",
+
+        "line": "Vesicant. Central line for continuous infusion; a central line or a secure, free-flowing peripheral line for a short injection. Stop at once for burning or stinging and manage extravasation.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines; precipitation is reported with heparin and fluorouracil.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusion solutions in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "5% Dextrose in Water": "Prepared infusion solutions in 5% dextrose: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "Other concentrations": "Another approved SmPC gives 7 days at 2-8 C or at 20-25 C for a 0.5 mg/mL solution in polyethylene bags protected from light (emc SmPC 6.3)."
+        },
+
+        "vial_stability": "Opened vial: use immediately and discard the unused portion. The US-labelled product states the diluted solution must be used within 1 hour; the European SmPCs give the longer in-use figures above. Protect from light.",
+
+        "special_notes": [
+          "Doxorubicin is a vesicant: extravasation causes severe tissue injury. Check the line before and during administration.",
+          "Continuous infusion must go through a central line; a short injection needs a central line or a secure, free-flowing peripheral line.",
+          "Protect the concentrate and the diluted solution from light.",
+          "Do not mix with other medicines. Precipitation is reported with heparin and fluorouracil.",
+          "The vial contains no preservative: use it immediately after opening and discard what is left.",
+          "Intravesical instillation is a separate route with its own dilution (30-50 mg in 25-50 mL of saline) and is not covered by this intravenous calculator.",
+          "Doxorubicin Tedec is sold in Egypt as 10 mg and 50 mg vials, but the market data does not record whether it is a concentrate or a powder, so it is not in the calculator until its own leaflet is checked."
+        ],
+
+        "source": "EU SmPCs for doxorubicin 2 mg/mL concentrate (HPRA, Seacross and emc products), the US prescribing information for doxorubicin hydrochloride injection and for injection (2024), sections 4.2, 6.2, 6.3 and 6.6, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Doxorubicin Stada",
+
+      "active_ingredient": "doxorubicin hydrochloride",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after opening or reconstitution and discard the unused portion."
+      },
+
+      "presentations": [
+        "10 mg/5 mL vial",
+        "50 mg/25 mL vial",
+        "150 mg/75 mL vial"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information gives no fixed bag volume. Doxorubicin is given through the tubing of a running 0.9% sodium chloride or 5% dextrose infusion, or diluted for an infusion, in the volume the protocol specifies."
+        },
+
+        "administration": "Give as an intravenous injection over 3 to 10 minutes, or by intravenous infusion. The European SmPCs describe injecting it over 2 to 15 minutes into the tubing of a freely running 0.9% sodium chloride or 5% dextrose infusion. Slow or stop if erythematous streaking along the vein or facial flushing appears.",
+
+        "iv_push_or_bolus": "Never give as a rapid bolus. It is a vesicant: give it through a running infusion or a central line and check the line first.",
+
+        "mixing": "Withdraw the dose into a syringe and add it to the bag, or inject it into the tubing of a running infusion. Do not shake.",
+
+        "line": "Vesicant. Central line for continuous infusion; a central line or a secure, free-flowing peripheral line for a short injection. Stop at once for burning or stinging and manage extravasation.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines; precipitation is reported with heparin and fluorouracil.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusion solutions in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "5% Dextrose in Water": "Prepared infusion solutions in 5% dextrose: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "Other concentrations": "Another approved SmPC gives 7 days at 2-8 C or at 20-25 C for a 0.5 mg/mL solution in polyethylene bags protected from light (emc SmPC 6.3)."
+        },
+
+        "vial_stability": "Opened vial: use immediately and discard the unused portion. The US-labelled product states the diluted solution must be used within 1 hour; the European SmPCs give the longer in-use figures above. Protect from light.",
+
+        "special_notes": [
+          "Doxorubicin is a vesicant: extravasation causes severe tissue injury. Check the line before and during administration.",
+          "Continuous infusion must go through a central line; a short injection needs a central line or a secure, free-flowing peripheral line.",
+          "Protect the concentrate and the diluted solution from light.",
+          "Do not mix with other medicines. Precipitation is reported with heparin and fluorouracil.",
+          "The vial contains no preservative: use it immediately after opening and discard what is left.",
+          "Intravesical instillation is a separate route with its own dilution (30-50 mg in 25-50 mL of saline) and is not covered by this intravenous calculator.",
+          "Doxorubicin Tedec is sold in Egypt as 10 mg and 50 mg vials, but the market data does not record whether it is a concentrate or a powder, so it is not in the calculator until its own leaflet is checked."
+        ],
+
+        "source": "EU SmPCs for doxorubicin 2 mg/mL concentrate (HPRA, Seacross and emc products), the US prescribing information for doxorubicin hydrochloride injection and for injection (2024), sections 4.2, 6.2, 6.3 and 6.6, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Oncodox",
+
+      "active_ingredient": "doxorubicin hydrochloride",
+
+      "concentration": "2 mg/mL after reconstitution (10 mg vial + 5 mL; 50 mg vial + 25 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C and keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after opening or reconstitution and discard the unused portion."
+      },
+
+      "presentations": [
+        "10 mg powder for solution for injection",
+        "50 mg powder for solution for injection"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "10 mg": {
+            "diluent": "Sterile Water for Injection or 0.9% Sodium Chloride",
+
+            "volume_to_add": "5 mL",
+
+            "resulting_concentration": "2 mg/mL",
+
+            "resulting_volume": 5
+          },
+
+          "50 mg": {
+            "diluent": "Sterile Water for Injection or 0.9% Sodium Chloride",
+
+            "volume_to_add": "25 mL",
+
+            "resulting_concentration": "2 mg/mL",
+
+            "resulting_volume": 25
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information gives no fixed bag volume. Doxorubicin is given through the tubing of a running 0.9% sodium chloride or 5% dextrose infusion, or diluted for an infusion, in the volume the protocol specifies."
+        },
+
+        "administration": "Give as an intravenous injection over 3 to 10 minutes, or by intravenous infusion. The European SmPCs describe injecting it over 2 to 15 minutes into the tubing of a freely running 0.9% sodium chloride or 5% dextrose infusion. Slow or stop if erythematous streaking along the vein or facial flushing appears.",
+
+        "iv_push_or_bolus": "Never give as a rapid bolus. It is a vesicant: give it through a running infusion or a central line and check the line first.",
+
+        "mixing": "Withdraw the dose into a syringe and add it to the bag, or inject it into the tubing of a running infusion. Do not shake.",
+
+        "line": "Vesicant. Central line for continuous infusion; a central line or a secure, free-flowing peripheral line for a short injection. Stop at once for burning or stinging and manage extravasation.",
+
+        "compatibility": "Compatible with 0.9% sodium chloride and 5% dextrose. Do not mix with other medicines; precipitation is reported with heparin and fluorouracil.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusion solutions in 0.9% sodium chloride: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "5% Dextrose in Water": "Prepared infusion solutions in 5% dextrose: chemical and physical in-use stability demonstrated for up to 28 days at 2-8 C and for up to 7 days at 25 C in glass containers protected from light (HPRA SmPC 6.3).",
+
+          "Other concentrations": "Another approved SmPC gives 7 days at 2-8 C or at 20-25 C for a 0.5 mg/mL solution in polyethylene bags protected from light (emc SmPC 6.3)."
+        },
+
+        "vial_stability": "Opened vial: use immediately and discard the unused portion. The US-labelled product states the diluted solution must be used within 1 hour; the European SmPCs give the longer in-use figures above. Protect from light.",
+
+        "special_notes": [
+          "Doxorubicin is a vesicant: extravasation causes severe tissue injury. Check the line before and during administration.",
+          "Continuous infusion must go through a central line; a short injection needs a central line or a secure, free-flowing peripheral line.",
+          "Protect the concentrate and the diluted solution from light.",
+          "Do not mix with other medicines. Precipitation is reported with heparin and fluorouracil.",
+          "The vial contains no preservative: use it immediately after opening and discard what is left.",
+          "Intravesical instillation is a separate route with its own dilution (30-50 mg in 25-50 mL of saline) and is not covered by this intravenous calculator.",
+          "Doxorubicin Tedec is sold in Egypt as 10 mg and 50 mg vials, but the market data does not record whether it is a concentrate or a powder, so it is not in the calculator until its own leaflet is checked."
+        ],
+
+        "source": "EU SmPCs for doxorubicin 2 mg/mL concentrate (HPRA, Seacross and emc products), the US prescribing information for doxorubicin hydrochloride injection and for injection (2024), sections 4.2, 6.2, 6.3 and 6.6, checked 16 December 2026. Brand names, presentations and dosage forms from the Egyptian market data."
       }
     }
   ],
 
+  "drug_class": "Anthracycline",
+
+  "category": "Oncology",
+
   "indications": [
     "Breast cancer",
-    "Lymphomas",
-    "Leukemias",
-    "Sarcomas",
-    "Solid tumors according to regimen"
+    "Hodgkin and non-Hodgkin lymphoma",
+    "Soft tissue and bone sarcoma",
+    "Ovarian cancer",
+    "Small cell lung cancer",
+    "Bladder cancer (intravesical instillation, a separate route)"
   ],
 
   "routes": [
-    "Intravenous administration"
+    "Intravenous"
   ],
 
   "preparation": {
-    "status": "Ready-to-use solution; no reconstitution required",
-    "dilution": "Dilution and final volume are regimen- and protocol-dependent",
-    "infusion_time": "Regimen-dependent"
+    "status": "Concentrate or powder for solution for injection, 2 mg/mL: it must be diluted before administration.",
+
+    "dilution": "Dilute in 0.9% sodium chloride or 5% dextrose. The product information sets no final concentration range: give it through the tubing of a running infusion, or in the volume the protocol specifies.",
+
+    "infusion_time": "Intravenous injection over 3 to 10 minutes, or by infusion. Continuous infusion must go through a central line."
   },
 
   "warnings": [
-    "Doxorubicin is a vesicant and extravasation may cause severe tissue injury.",
-    "Cumulative dose-related cardiotoxicity may occur.",
-    "Severe myelosuppression may occur.",
-    "Hypersensitivity reactions may occur.",
-    "Doxorubicin is a hazardous cytotoxic drug."
+    "Doxorubicin is a vesicant; extravasation causes severe tissue necrosis.",
+    "Cumulative dose-related cardiotoxicity; the lifetime limit is usually 450-550 mg/m2.",
+    "Severe myelosuppression, mainly neutropenia.",
+    "Severe nausea and vomiting.",
+    "Radiation recall can occur in previously irradiated tissue."
   ],
 
   "adverse_effects": [
     "Myelosuppression",
+    "Nausea and vomiting",
     "Alopecia",
-    "Nausea",
-    "Vomiting",
-    "Mucositis",
+    "Mucositis and stomatitis",
     "Cardiotoxicity",
-    "Extravasation injury"
+    "Extravasation injury",
+    "Red urine for a day or two"
   ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
 
   "references": [
     {
-      "name": "FDA/DailyMed — Doxorubicin Hydrochloride Injection Prescribing Information",
-      "type": "Regulatory"
+      "name": "Doxorubicin 2 mg/mL concentrate for solution for infusion SmPC (emc, Seacross)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/8443/smpc"
     },
+
     {
-      "name": "Egyptian Drug Authority",
-      "type": "Regulatory"
+      "name": "Doxorubicin hydrochloride 2 mg/mL solution for infusion SmPC (emc)",
+
+      "type": "Regulatory (UK); section 6.3; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/4613/smpc"
+    },
+
+    {
+      "name": "Doxorubicin 2 mg/mL concentrate for solution for infusion SmPC (HPRA, Ireland)",
+
+      "type": "Regulatory (IE); section 6.3; checked 16 Dec 2026",
+
+      "url": "https://assets.hpra.ie/products/Human/27561/Licence_PA2315-083-001_20022024123027.pdf"
+    },
+
+    {
+      "name": "Doxorubicin hydrochloride injection and doxorubicin hydrochloride for injection, US prescribing information (2024)",
+
+      "type": "Regulatory (US); reconstitution, dilution and administration; checked 16 Dec 2026",
+
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/050629Orig1s033Correctedlbl.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
-  
-  "cyclophosphamide": {
+
+"doxorubicin_liposomal": {
+  "generic_name": "Pegylated liposomal doxorubicin",
+
+  "brand_names": [
+    "Caelyx"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Caelyx",
+
+      "active_ingredient": "pegylated liposomal doxorubicin hydrochloride",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at 2-8 C, do not freeze, and keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Partially used vials must be discarded."
+      },
+
+      "presentations": [
+        "20 mg/10 mL vial of concentrate for dispersion for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% Sodium Chloride",
+          "Any diluent other than 5% dextrose",
+          "Bacteriostatic agents such as benzyl alcohol",
+          "In-line filters",
+          "Mixing with other medicines in the same infusion"
+        ],
+
+        "available_bag_sizes": [
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the bag by dose: 250 mL of 5% dextrose below 90 mg and 500 mL from 90 mg. The calculator checks the bag you choose against that rule."
+        },
+
+        "dose_bag_rule": {
+          "threshold_mg": 90,
+
+          "below_threshold_volume": 250,
+
+          "at_or_above_threshold_volume": 500,
+
+          "unit": "mL",
+
+          "description": "Doses below 90 mg are diluted in 250 mL of 5% dextrose; doses of 90 mg or more in 500 mL (EMA SmPC 4.2; Canadian monograph 4.3)."
+        },
+
+        "administration": "Intravenous infusion only. First dose at no more than 1 mg/minute; later doses over about 60 minutes if no infusion reaction. AIDS-related Kaposi sarcoma: the dose is diluted in 250 mL and given over 30 minutes.",
+
+        "iv_push_or_bolus": "Do not give as a bolus injection or as an undiluted dispersion.",
+
+        "mixing": "Withdraw the dose and add it to 5% dextrose. Do not shake. Connect the line through the side port of a running 5% dextrose infusion.",
+
+        "tubing_and_filter": "No in-line filter. Connect through the side port of a running 5% dextrose infusion.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Diluted in 5% dextrose: up to 24 hours at 2-8 C; use immediately if it was not prepared under validated aseptic conditions (Canadian monograph 4.3)."
+        },
+
+        "vial_stability": "Partially used vials must be discarded. Store the concentrate at 2-8 C, do not freeze, and protect it from light.",
+
+        "special_notes": [
+          "Never interchange with conventional doxorubicin: different dosing and different toxicity.",
+          "It is not a clear solution but a translucent red dispersion. Inspect for particulate matter or discolouration and discard if present.",
+          "Do not mix with other medicines.",
+          "Infusion reactions: stop the infusion, give an antihistamine and/or a corticosteroid, then restart slowly.",
+          "A peripheral vein may be used."
+        ],
+
+        "source": "EMA Caelyx SmPC section 4.2 and the Canadian Caelyx product monograph (Baxter, May 2026) sections 4.3, 4.4 and 11, checked 16 December 2026. Brand name and presentation from the Egyptian market data."
+      }
+    }
+  ],
+
+  "drug_class": "Anthracycline (pegylated liposomal)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Breast cancer",
+    "Ovarian cancer",
+    "Multiple myeloma (with bortezomib)",
+    "AIDS-related Kaposi sarcoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for dispersion for infusion, 2 mg/mL: it must be diluted in 5% dextrose before administration.",
+
+    "dilution": "Dilute in 5% dextrose only: 250 mL for doses below 90 mg and 500 mL for doses of 90 mg or more. Never sodium chloride.",
+
+    "infusion_time": "First dose at no more than 1 mg/minute; later doses over about 60 minutes."
+  },
+
+  "warnings": [
+    "Palmar-plantar erythrodysesthesia (hand-foot syndrome) is common.",
+    "Infusion reactions can occur, especially with the first dose.",
+    "Myelosuppression, mainly neutropenia.",
+    "Cardiotoxicity with cumulative dose.",
+    "It must not be used interchangeably with conventional doxorubicin."
+  ],
+
+  "adverse_effects": [
+    "Palmar-plantar erythrodysesthesia",
+    "Stomatitis",
+    "Nausea",
+    "Myelosuppression",
+    "Infusion reactions",
+    "Asthenia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Caelyx pegylated liposomal, EMA product information (SmPC)",
+
+      "type": "Regulatory (EU); sections 4.2 and 4.4; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/caelyx-pegylated-liposomal-epar-product-information_en.pdf"
+    },
+
+    {
+      "name": "Caelyx pegylated liposomal doxorubicin, Canadian product monograph (Baxter, May 2026)",
+
+      "type": "Regulatory (CA); sections 4.3, 4.4 and 11; checked 16 Dec 2026",
+
+      "url": "https://pdf.hres.ca/dpd_pm/00084624.PDF"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"cyclophosphamide": {
 "generic_name": "Cyclophosphamide",
 "brand_names": [
 "Endoxan"
@@ -3011,8 +3619,7 @@
         "available_bag_sizes": [
           100,
           250,
-          500,
-          1000
+          500
         ],
 
         "bag_volume_rule": {

@@ -2196,7 +2196,9 @@ if (
 
     }
 
-    else {
+    else if (
+        !ivPreparation.dose_bag_rule
+    ) {
 
         concentrationStatus = `
 
@@ -2212,6 +2214,89 @@ if (
 
             </p>
         `;
+    }
+
+
+    // ---------------------------------------------
+    // BAG VOLUME FIXED BY DOSE
+    //
+    // Some products fix the bag volume by dose
+    // (Caelyx: 250 mL below 90 mg, 500 mL from
+    // 90 mg). The bag the user chose is never
+    // changed; it is checked against that rule.
+    // ---------------------------------------------
+
+    let doseBagStatus = "";
+
+    let requiredBagVolume = null;
+
+    const doseBagRule =
+        ivPreparation.dose_bag_rule;
+
+    if (
+        doseBagRule &&
+        !isNaN(
+            parseFloat(
+                doseBagRule.threshold_mg
+            )
+        )
+    ) {
+
+        const thresholdMg =
+            parseFloat(
+                doseBagRule.threshold_mg
+            );
+
+        const belowVolume =
+            parseFloat(
+                doseBagRule.below_threshold_volume
+            );
+
+        const atOrAboveVolume =
+            parseFloat(
+                doseBagRule.at_or_above_threshold_volume
+            );
+
+        if (
+            !isNaN(belowVolume) &&
+            !isNaN(atOrAboveVolume) &&
+            belowVolume > 0 &&
+            atOrAboveVolume > 0
+        ) {
+
+            requiredBagVolume =
+                dose >= thresholdMg
+                    ? atOrAboveVolume
+                    : belowVolume;
+
+            const bagMatchesRule =
+                Math.abs(
+                    requiredBagVolume -
+                    finalBagVolume
+                ) < 0.01;
+
+            doseBagStatus = `
+
+                <p style="
+                    margin-top:12px;
+                    color:${bagMatchesRule ? "#176b3a" : "#9b3030"};
+                    font-weight:bold;
+                ">
+
+                    ${
+                        bagMatchesRule
+                            ? "✓ Matches"
+                            : "⚠ Does not match"
+                    }
+
+                    the bag volume the product information fixes by dose
+                    (${belowVolume} mL below ${thresholdMg} mg,
+                    ${atOrAboveVolume} mL from ${thresholdMg} mg):
+                    this dose needs ${requiredBagVolume} mL.
+
+                </p>
+            `;
+        }
     }
 
 
@@ -2618,10 +2703,36 @@ if (bagOptions.length > 0) {
 
 
                         // ---------------------------------
-                        // No concentration requirement
+                        // Bag volume fixed by dose
                         // ---------------------------------
 
                         if (
+                            requiredBagVolume !== null
+                        ) {
+
+                            const bagMatchesRule =
+                                Math.abs(
+                                    bag.bagSize -
+                                    requiredBagVolume
+                                ) < 0.01;
+
+                            statusText =
+                                bagMatchesRule
+                                    ? "✓ Bag volume specified for this dose"
+                                    : "⚠ Not the bag volume specified for this dose";
+
+                            statusColor =
+                                bagMatchesRule
+                                    ? "#176b3a"
+                                    : "#9b3030";
+                        }
+
+
+                        // ---------------------------------
+                        // No concentration requirement
+                        // ---------------------------------
+
+                        else if (
                             !hasConcentrationRequirement
                         ) {
 
@@ -3696,6 +3807,8 @@ ${
 
 
         ${concentrationStatus}
+
+        ${doseBagStatus}
 
 
                ${bagOptionsHTML}
