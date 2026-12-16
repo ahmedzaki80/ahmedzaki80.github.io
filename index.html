@@ -514,6 +514,20 @@
         >
 
     </div>
+<div id="vialStrengthField" style="display:none; margin-bottom:15px;">
+    <label style="
+        display:block;
+        font-weight:bold;
+        margin-bottom:7px;
+    ">
+        Vial strengths you have
+    </label>
+    <div id="vialStrengthOptions" style="display:flex; flex-wrap:wrap; gap:8px 18px; font-size:15px; color:#28313d;"></div>
+    <p style="margin-top:7px; font-size:13px; color:#687386;">
+        Every sold strength is ticked. Untick any strength the pharmacy does not have, and the calculator will use only the ticked ones.
+    </p>
+</div>
+
 <div id="bagField" style="margin-bottom:15px;">
 
     <label style="
@@ -958,6 +972,68 @@ async function searchDrug() {
                 "finalBagVolume"
             );
 
+        function parsePresentationStrength(text) {
+
+            const value = String(text);
+
+            let match =
+                value.match(/(\d+(?:\.\d+)?)\s*mg\s*\/\s*(\d+(?:\.\d+)?)\s*mL/i);
+
+            if (match) { return parseFloat(match[1]); }
+
+            match = value.match(/(\d+(?:\.\d+)?)\s*g\b/i);
+
+            if (match) { return parseFloat(match[1]) * 1000; }
+
+            match = value.match(/(\d+(?:\.\d+)?)\s*mg\b/i);
+
+            if (match) { return parseFloat(match[1]); }
+
+            return null;
+        }
+
+        function updateVialStrengths(selectedProduct) {
+
+            const field =
+                document.getElementById("vialStrengthField");
+
+            const box =
+                document.getElementById("vialStrengthOptions");
+
+            if (!field || !box) { return; }
+
+            box.innerHTML = "";
+
+            const strengths = [];
+
+            (selectedProduct?.presentations || []).forEach(item => {
+
+                const mg = parsePresentationStrength(item);
+
+                if (mg && !strengths.includes(mg)) { strengths.push(mg); }
+            });
+
+            if (strengths.length <= 1) {
+
+                field.style.display = "none";
+
+                return;
+            }
+
+            strengths.sort((a, b) => a - b).forEach(mg => {
+
+                box.insertAdjacentHTML(
+                    "beforeend",
+                    `<label style="display:flex; align-items:center; gap:6px;">
+                        <input type="checkbox" class="vialStrengthBox" value="${mg}" checked>
+                        ${mg} mg
+                    </label>`
+                );
+            });
+
+            field.style.display = "block";
+        }
+
         function updateBagSizes() {
 
             // Direct intravenous injection products use no bag,
@@ -1005,6 +1081,8 @@ async function searchDrug() {
                 drug.products[
                     parseInt(selectedIndex)
                 ];
+
+            updateVialStrengths(selectedProduct);
 
             const bagSizes =
                 selectedProduct
@@ -3246,7 +3324,7 @@ if (bagOptions.length > 0) {
         .filter(Boolean);
 
     // Remove duplicate vial strengths
-    const uniqueVialSizes =
+    let uniqueVialSizes =
         [];
 
 
@@ -3269,6 +3347,55 @@ if (bagOptions.length > 0) {
             }
         }
     );
+
+
+    // =================================================
+    // STRENGTHS THE USER ACTUALLY HAS
+    //
+    // The pharmacy may not stock every sold strength,
+    // so the combination is built only from the
+    // strengths ticked on the form.
+    // =================================================
+
+    const strengthBoxes =
+        Array.from(
+            document.querySelectorAll(
+                "#vialStrengthOptions input.vialStrengthBox"
+            )
+        );
+
+    if (strengthBoxes.length > 0) {
+
+        const tickedStrengths =
+            strengthBoxes
+                .filter(box => box.checked)
+                .map(box => parseFloat(box.value));
+
+        if (tickedStrengths.length === 0) {
+
+            alert(
+                "Tick at least one vial strength before calculating."
+            );
+
+            return;
+        }
+
+        uniqueVialSizes =
+            uniqueVialSizes.filter(
+                vial =>
+                    tickedStrengths.some(
+                        ticked =>
+                            Math.abs(ticked - vial.mg) < 1e-9
+                    )
+            );
+    }
+
+    const strengthsInUse =
+        uniqueVialSizes
+            .map(vial => vial.mg)
+            .sort((a, b) => a - b)
+            .map(mg => mg + " mg")
+            .join(", ");
 
 
     // =================================================
@@ -3624,6 +3751,32 @@ if (
             dose,
             []
         );
+    }
+
+
+    if (!bestCombination) {
+
+        result.style.display =
+            "block";
+
+        result.innerHTML = `
+            <div style="
+                padding:16px;
+                background:#fdecec;
+                border:1px solid #c62828;
+                border-radius:10px;
+                color:#8e1b1b;
+            ">
+                <strong>
+                    The vial strengths you selected cannot make up this dose.
+                </strong>
+                <br><br>
+                ${dose} mg cannot be reached with ${strengthsInUse || "the strengths selected"}.
+                Tick another strength the pharmacy has, or check the dose.
+            </div>
+        `;
+
+        return;
     }
 
 
@@ -3995,6 +4148,11 @@ ${
             </p>
 
             <p style="margin-top:8px;">
+                <strong>Strengths used:</strong>
+                ${strengthsInUse}
+            </p>
+
+            <p style="margin-top:8px;">
                 <strong>Volume to draw up:</strong>
                 ${drugVolume.toFixed(2)} mL
             </p>
@@ -4079,6 +4237,13 @@ ${
             </strong>
             <br>
             ${vialSummary}
+        </p>
+
+        <p style="margin-top:8px;">
+            <strong>
+                Strengths used:
+            </strong>
+            ${strengthsInUse}
         </p>
 
 
