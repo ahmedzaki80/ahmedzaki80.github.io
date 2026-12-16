@@ -3586,171 +3586,373 @@
 },
 
 "cyclophosphamide": {
-"generic_name": "Cyclophosphamide",
-"brand_names": [
-"Endoxan"
-],
-"drug_class": "Alkylating agent",
-"category": "Oncology",
+  "generic_name": "Cyclophosphamide",
 
-"products": [
-{
-"brand_name": "Endoxan",
-"active_ingredient": "cyclophosphamide",
-"concentration": "20 mg/mL after reconstitution",
-"presentations": [
-"200 mg powder for solution",
-"1 g powder for solution"
-],
-"route": "Intravenous",
-  "reconstitution": {
-    "200 mg": {
-      "diluent": [
-        "0.9% Sodium Chloride",
-        "Sterile Water for Injection"
+  "brand_names": [
+    "Endoxan",
+    "Cycram",
+    "Neophos"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Endoxan",
+
+      "active_ingredient": "cyclophosphamide monohydrate",
+
+      "concentration": "20 mg/mL after reconstitution (200 mg vial + 10 mL; 1 g vial + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial of powder",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Do not store above 25 C.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after reconstitution and discard what is left."
+      },
+
+      "presentations": [
+        "200 mg powder for solution for injection or infusion",
+        "1 g powder for solution for injection or infusion"
       ],
-      "volume_to_add": "10 mL",
-      "resulting_concentration": "20 mg/mL"
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "Water for Injections or 0.9% Sodium Chloride",
+
+            "volume_to_add": "10 mL",
+
+            "resulting_concentration": "20 mg/mL",
+
+            "resulting_volume": 10
+          },
+
+          "1 g": {
+            "diluent": "Water for Injections or 0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "20 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires the reconstituted solution to be further diluted before infusion but fixes no bag volume and no final concentration. The volume is the one the protocol specifies."
+        },
+
+        "administration": "Infuse as the protocol specifies, with adequate hydration to limit bladder toxicity.",
+
+        "iv_push_or_bolus": "Do not give as a rapid bolus. Reconstitute and further dilute before infusion.",
+
+        "mixing": "Reconstitute with Water for Injections or 0.9% sodium chloride, then dilute in 0.9% sodium chloride or 5% dextrose. Mix by gentle inversion.",
+
+        "compatibility": "Reconstitute with Water for Injections or 0.9% sodium chloride; dilute for infusion in 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Chemical and physical in-use stability of the reconstituted and of the diluted solution has been demonstrated for 24 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Chemical and physical in-use stability of the reconstituted and of the diluted solution has been demonstrated for 24 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store the powder below 25 C. The reconstituted and diluted solutions are for single use.",
+
+        "special_notes": [
+          "Injecting the solvent into the vial creates pressure: use a venting needle to release it.",
+          "Haemorrhagic cystitis and other urotoxicity: ensure adequate hydration and use mesna as the protocol requires.",
+          "Reconstituted and diluted solutions contain no preservative: use them immediately or store at 2-8 C for no more than 24 hours.",
+          "Myelosuppression, especially neutropenia, is dose limiting.",
+          "Single-dose vial: discard any unused solution."
+        ],
+
+        "source": "Cyclophosphamide powder for solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
     },
-    "1 g": {
-      "diluent": [
-        "0.9% Sodium Chloride",
-        "Sterile Water for Injection"
+
+    {
+      "brand_name": "Cycram",
+
+      "active_ingredient": "cyclophosphamide monohydrate",
+
+      "concentration": "20 mg/mL after reconstitution (200 mg vial + 10 mL; 1 g vial + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial of powder",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Do not store above 25 C.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after reconstitution and discard what is left."
+      },
+
+      "presentations": [
+        "200 mg powder for solution for injection or infusion",
+        "1 g powder for solution for injection or infusion"
       ],
-      "volume_to_add": "50 mL",
-      "resulting_concentration": "20 mg/mL"
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "Water for Injections or 0.9% Sodium Chloride",
+
+            "volume_to_add": "10 mL",
+
+            "resulting_concentration": "20 mg/mL",
+
+            "resulting_volume": 10
+          },
+
+          "1 g": {
+            "diluent": "Water for Injections or 0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "20 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires the reconstituted solution to be further diluted before infusion but fixes no bag volume and no final concentration. The volume is the one the protocol specifies."
+        },
+
+        "administration": "Infuse as the protocol specifies, with adequate hydration to limit bladder toxicity.",
+
+        "iv_push_or_bolus": "Do not give as a rapid bolus. Reconstitute and further dilute before infusion.",
+
+        "mixing": "Reconstitute with Water for Injections or 0.9% sodium chloride, then dilute in 0.9% sodium chloride or 5% dextrose. Mix by gentle inversion.",
+
+        "compatibility": "Reconstitute with Water for Injections or 0.9% sodium chloride; dilute for infusion in 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Chemical and physical in-use stability of the reconstituted and of the diluted solution has been demonstrated for 24 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Chemical and physical in-use stability of the reconstituted and of the diluted solution has been demonstrated for 24 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store the powder below 25 C. The reconstituted and diluted solutions are for single use.",
+
+        "special_notes": [
+          "Injecting the solvent into the vial creates pressure: use a venting needle to release it.",
+          "Haemorrhagic cystitis and other urotoxicity: ensure adequate hydration and use mesna as the protocol requires.",
+          "Reconstituted and diluted solutions contain no preservative: use them immediately or store at 2-8 C for no more than 24 hours.",
+          "Myelosuppression, especially neutropenia, is dose limiting.",
+          "Single-dose vial: discard any unused solution."
+        ],
+
+        "source": "Cyclophosphamide powder for solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Neophos",
+
+      "active_ingredient": "cyclophosphamide monohydrate",
+
+      "concentration": "20 mg/mL after reconstitution (200 mg vial + 10 mL; 1 g vial + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial of powder",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Do not store above 25 C.",
+
+        "reuse_conditions": "Single-dose vial: use immediately after reconstitution and discard what is left."
+      },
+
+      "presentations": [
+        "200 mg powder for solution for injection or infusion",
+        "1 g powder for solution for injection or infusion"
+      ],
+
+      "route": "Intravenous",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "Water for Injections or 0.9% Sodium Chloride",
+
+            "volume_to_add": "10 mL",
+
+            "resulting_concentration": "20 mg/mL",
+
+            "resulting_volume": 10
+          },
+
+          "1 g": {
+            "diluent": "Water for Injections or 0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "20 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information requires the reconstituted solution to be further diluted before infusion but fixes no bag volume and no final concentration. The volume is the one the protocol specifies."
+        },
+
+        "administration": "Infuse as the protocol specifies, with adequate hydration to limit bladder toxicity.",
+
+        "iv_push_or_bolus": "Do not give as a rapid bolus. Reconstitute and further dilute before infusion.",
+
+        "mixing": "Reconstitute with Water for Injections or 0.9% sodium chloride, then dilute in 0.9% sodium chloride or 5% dextrose. Mix by gentle inversion.",
+
+        "compatibility": "Reconstitute with Water for Injections or 0.9% sodium chloride; dilute for infusion in 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Chemical and physical in-use stability of the reconstituted and of the diluted solution has been demonstrated for 24 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions.",
+
+          "5% Dextrose in Water": "Chemical and physical in-use stability of the reconstituted and of the diluted solution has been demonstrated for 24 hours at 2-8 C. From a microbiological point of view use it immediately unless it was prepared under validated aseptic conditions."
+        },
+
+        "vial_stability": "Store the powder below 25 C. The reconstituted and diluted solutions are for single use.",
+
+        "special_notes": [
+          "Injecting the solvent into the vial creates pressure: use a venting needle to release it.",
+          "Haemorrhagic cystitis and other urotoxicity: ensure adequate hydration and use mesna as the protocol requires.",
+          "Reconstituted and diluted solutions contain no preservative: use them immediately or store at 2-8 C for no more than 24 hours.",
+          "Myelosuppression, especially neutropenia, is dose limiting.",
+          "Single-dose vial: discard any unused solution."
+        ],
+
+        "source": "Cyclophosphamide powder for solution for injection or infusion SmPC (emc), sections 4.2, 6.3 and 6.6, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
     }
+  ],
+
+  "drug_class": "Alkylating agent (nitrogen mustard)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Hodgkin and non-Hodgkin lymphoma",
+    "Chronic lymphocytic leukaemia and acute lymphocytic leukaemia",
+    "Multiple myeloma",
+    "Breast and ovarian carcinoma",
+    "Small cell lung cancer",
+    "Ewing sarcoma and neuroblastoma",
+    "Conditioning before bone marrow transplantation",
+    "Severe autoimmune disease such as lupus nephritis"
+  ],
+
+  "routes": [
+    "Intravenous"
+  ],
+
+  "preparation": {
+    "status": "Powder for solution for injection or infusion: reconstitute to 20 mg/mL, then dilute before infusion.",
+
+    "dilution": "Reconstitute with Water for Injections or 0.9% sodium chloride, then dilute in 0.9% sodium chloride or 5% dextrose. The product information fixes no bag volume or final concentration.",
+
+    "infusion_time": "As the protocol specifies, with adequate hydration."
   },
 
-  "iv_preparation": {
-    "diluent_options": [
-      "0.45% Sodium Chloride",
-      "5% Dextrose in Water",
-      "5% Dextrose + 0.9% Sodium Chloride"
-    ],
+  "warnings": [
+    "Haemorrhagic cystitis and other urotoxicity; hydrate and use mesna as the protocol requires.",
+    "Myelosuppression, especially neutropenia.",
+    "Cardiotoxicity at high cumulative doses.",
+    "Secondary malignancies and gonadal suppression.",
+    "Severe hyponatraemia and the syndrome of inappropriate ADH secretion."
+  ],
 
-    "reconstitution_diluents": [
-      "0.9% Sodium Chloride",
-      "Sterile Water for Injection"
-    ],
+  "adverse_effects": [
+    "Neutropenia",
+    "Haemorrhagic cystitis",
+    "Nausea and vomiting",
+    "Alopecia",
+    "Hyponatraemia",
+    "Cardiotoxicity at high doses"
+  ],
 
-    "do_not_use": [
-      "For direct IV injection, do not use Sterile Water for Injection because it produces a hypotonic solution."
-    ],
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
 
-    "available_bag_sizes": [
-      100,
-      250,
-      500
-    ],
+  "references": [
+    {
+      "name": "Cyclophosphamide 1000 mg powder for solution for injection or infusion SmPC (emc)",
 
-   "bag_volume_rule": {
-  "type": "user_selected_range",
-  "minimum_volume": 100,
-  "maximum_volume": 500,
-  "unit": "mL",
-  "basis": "final_total",
-  "description": "Select a final total volume between 100 mL and 500 mL according to the prescribed regimen and institutional protocol. The final concentration must be at least 2 mg/mL."
-},
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
 
-    "concentration_requirement": {
-      "minimum": 2,
-      "unit": "mg/mL",
-      "description": "For IV infusion, further dilute the reconstituted solution to a minimum final concentration of 2 mg/mL."
+      "url": "https://www.medicines.org.uk/emc/product/3525/smpc"
     },
 
-    "administration": "Intravenous injection or intravenous infusion according to the prescribed regimen and institutional protocol",
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
 
-    "iv_push_or_bolus": "If administered by direct IV injection, use 0.9% Sodium Chloride for reconstitution and administer slowly according to the product-specific instructions and regimen.",
+      "type": "Market data derived from the EDA register; June 2026",
 
-    "mixing": "Add the appropriate diluent to the vial and shake or gently mix until the powder is completely dissolved. Allow the solution to become clear before administration.",
-
-    "line": "Administer through a secure, patent intravenous line. Verify venous access before and during administration.",
-
-    "compatibility": [
-      "0.45% Sodium Chloride",
-      "5% Dextrose in Water",
-      "5% Dextrose + 0.9% Sodium Chloride"
-    ],
-
-    "special_notes": [
-      "Powder for solution; reconstitution is required before administration.",
-      "Reconstituted concentration is 20 mg/mL.",
-      "For IV infusion, final concentration should be at least 2 mg/mL.",
-      "Administer slowly because rapid administration may increase rate-related adverse effects.",
-      "Use aseptic technique because the preparation contains no antimicrobial preservative.",
-      "Inspect the prepared solution for particulate matter and discoloration before administration.",
-      "Discard unused solution according to institutional cytotoxic-drug procedures.",
-      "Cyclophosphamide is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-      "Ensure adequate hydration according to the treatment protocol."
-    ],
-
-    "source": "Cyclophosphamide Injection Prescribing Information / DailyMed; Endoxan product information. Verify current local Endoxan product information before clinical use."
-  }
-}
-],
-
-"indications": [
-"Lymphomas",
-"Leukemias",
-"Breast cancer",
-"Ovarian cancer",
-"Multiple myeloma",
-"Sarcomas",
-"Other solid tumors according to regimen",
-"Conditioning regimens for hematopoietic stem cell transplantation"
-],
-
-"routes": [
-"Intravenous administration"
-],
-
-"preparation": {
-"status": "Powder for solution; reconstitution required",
-"reconstitution": "200 mg vial: add 10 mL diluent to obtain 20 mg/mL. 1 g vial: add 50 mL diluent to obtain 20 mg/mL.",
-"dilution": "For IV infusion, further dilute the reconstituted solution to a minimum final concentration of 2 mg/mL.",
-"infusion_time": "Regimen- and dose-dependent; administer slowly according to the prescribed protocol."
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 },
 
-"warnings": [
-"Severe myelosuppression may occur.",
-"Hemorrhagic cystitis and urotoxicity may occur.",
-"Adequate hydration and appropriate uroprotection should be considered according to the treatment regimen.",
-"Cardiotoxicity may occur, particularly with high-dose therapy.",
-"Severe infections may occur secondary to immunosuppression.",
-"Secondary malignancies may occur.",
-"Cyclophosphamide is a hazardous cytotoxic drug."
-],
-
-"adverse_effects": [
-"Myelosuppression",
-"Nausea",
-"Vomiting",
-"Alopecia",
-"Hemorrhagic cystitis",
-"Infertility / gonadal toxicity",
-"Infections",
-"Cardiotoxicity",
-"SIADH / hyponatremia",
-"Secondary malignancies"
-],
-
-"references": [
-{
-"name": "DailyMed — Cyclophosphamide Injection Prescribing Information",
-"type": "Regulatory"
-},
-{
-"name": "Endoxan Product Information",
-"type": "Manufacturer / Product Information"
-},
-{
-"name": "Egyptian Drug Authority — Conventional Anticancer Drugs Formulary",
-"type": "Regulatory"
-  }
- ]
-},
- "carboplatin": {
+"carboplatin": {
   "generic_name": "Carboplatin",
 
   "brand_names": [
@@ -3801,6 +4003,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -3879,6 +4082,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -3958,6 +4162,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -4035,6 +4240,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -4113,6 +4319,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -4191,6 +4398,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -4270,6 +4478,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -4348,6 +4557,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -4426,6 +4636,7 @@
         ],
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
