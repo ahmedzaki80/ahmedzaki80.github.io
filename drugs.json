@@ -18589,13 +18589,13 @@
         "bag_volume_rule": {
           "type": "fixed",
 
-          "value": 250,
+          "volume": 250,
 
           "unit": "mL",
 
-          "basis": "bag",
+          "basis": "final_total",
 
-          "description": "The product information fixes the final total volume in the container at 250 mL of 0.9% sodium chloride, and 250 mL is sold here."
+          "description": "The product information fixes the total volume in the container at 250 mL of 0.9% sodium chloride, so the 250 mL is the final total and the drug volume is taken out of the diluent. 250 mL is sold here."
         },
 
         "administration": "Intravenous infusion over approximately 60 minutes. The rate must not exceed 25 mg/minute; lengthen the infusion instead of speeding it up.",

@@ -1105,11 +1105,19 @@ async function searchDrug() {
                     ? parseFloat(rule.maximum)
                     : null;
 
-            let pick = null;
+            // Every bag that can physically hold the drug volume,
+            // with the concentration it would give. The preselected
+            // bag must sit inside the label's concentration range,
+            // so a bag that trips the warning is never chosen while
+            // another size would satisfy the label.
 
-            for (const size of sizes) {
+            const candidates = [];
 
-                if (size < drugVolume - 1e-9) { continue; }
+            for (const rawSize of sizes) {
+
+                const size = Number(rawSize);
+
+                if (!(size >= drugVolume - 1e-9)) { continue; }
 
                 const finalVolume =
                     basis === "final_total"
@@ -1119,15 +1127,56 @@ async function searchDrug() {
                 const finalConcentration =
                     numericDose / finalVolume;
 
-                if (min !== null &&
-                    finalConcentration < min - 1e-9) { continue; }
+                const belowMinimum =
+                    min !== null &&
+                    finalConcentration < min - 1e-9;
 
-                if (max !== null &&
-                    finalConcentration > max + 1e-9) { continue; }
+                const aboveMaximum =
+                    max !== null &&
+                    finalConcentration > max + 1e-9;
 
-                pick = size;
+                candidates.push({
+                    size: size,
+                    finalConcentration: finalConcentration,
+                    withinRange: !belowMinimum && !aboveMaximum
+                });
+            }
 
-                break;
+            let pick = null;
+
+            const withinRange =
+                candidates.find(c => c.withinRange);
+
+            if (withinRange) {
+
+                pick = withinRange.size;
+
+            } else if (candidates.length > 0) {
+
+                // No sold size meets the label range. Take the one
+                // closest to it and let the warning stand rather
+                // than hide the problem.
+
+                const distance = (c) => {
+
+                    if (max !== null &&
+                        c.finalConcentration > max) {
+
+                        return c.finalConcentration - max;
+                    }
+
+                    if (min !== null &&
+                        c.finalConcentration < min) {
+
+                        return min - c.finalConcentration;
+                    }
+
+                    return 0;
+                };
+
+                candidates.sort((a, b) => distance(a) - distance(b));
+
+                pick = candidates[0].size;
             }
 
             if (pick === null) {
