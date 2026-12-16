@@ -1034,6 +1034,94 @@ async function searchDrug() {
             field.style.display = "block";
         }
 
+        function preselectBag(selectedProduct, dose) {
+
+            const bagSelect =
+                document.getElementById("finalBagVolume");
+
+            if (!bagSelect || !selectedProduct) { return; }
+
+            if (bagSelect.dataset.userChosen === "1") { return; }
+
+            const iv =
+                selectedProduct.iv_preparation || {};
+
+            const sizes =
+                (iv.available_bag_sizes || [])
+                    .map(Number)
+                    .filter(n => !isNaN(n) && n > 0);
+
+            if (sizes.length === 0) { return; }
+
+            const concentration =
+                parseFloat(selectedProduct.concentration);
+
+            const numericDose =
+                parseFloat(dose);
+
+            if (!concentration || concentration <= 0 ||
+                isNaN(numericDose) || numericDose <= 0) {
+
+                return;
+            }
+
+            const drugVolume =
+                numericDose / concentration;
+
+            const basis =
+                iv.bag_volume_rule?.basis === "final_total"
+                    ? "final_total"
+                    : "bag";
+
+            const rule =
+                iv.target_concentration ||
+                iv.concentration_requirement;
+
+            const min =
+                rule && !isNaN(parseFloat(rule.minimum))
+                    ? parseFloat(rule.minimum)
+                    : null;
+
+            const max =
+                rule && !isNaN(parseFloat(rule.maximum))
+                    ? parseFloat(rule.maximum)
+                    : null;
+
+            let pick = null;
+
+            for (const size of sizes) {
+
+                if (size < drugVolume - 1e-9) { continue; }
+
+                const finalVolume =
+                    basis === "final_total"
+                        ? size
+                        : size + drugVolume;
+
+                const finalConcentration =
+                    numericDose / finalVolume;
+
+                if (min !== null &&
+                    finalConcentration < min - 1e-9) { continue; }
+
+                if (max !== null &&
+                    finalConcentration > max + 1e-9) { continue; }
+
+                pick = size;
+
+                break;
+            }
+
+            if (pick === null) {
+
+                pick =
+                    sizes.find(size => size >= drugVolume - 1e-9) ??
+                    sizes[0];
+            }
+
+            bagSelect.value = String(pick);
+        }
+
         function updateBagSizes() {
 
             // Direct intravenous injection products use no bag,
@@ -1103,6 +1191,24 @@ async function searchDrug() {
                     option
                 );
             });
+
+            bagSelect.dataset.userChosen = "";
+
+            preselectBag(
+                selectedProduct,
+                document.getElementById("calculatorDose").value
+            );
+
+            bagSelect.onchange = function () {
+                bagSelect.dataset.userChosen = "1";
+            };
+
+            const doseInput =
+                document.getElementById("calculatorDose");
+
+            doseInput.oninput = function () {
+                preselectBag(selectedProduct, doseInput.value);
+            };
         }
 
         // Prevent duplicate event listeners
