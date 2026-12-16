@@ -199,6 +199,111 @@
                 height: 50px;
             }
         }
+
+        /* Preparation label */
+        #labelPrint {
+            display: none;
+        }
+
+        .label {
+            box-sizing: border-box;
+            background: #fff;
+            color: #000;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.2;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 1.5mm;
+            overflow: hidden;
+        }
+
+        .label-patient {
+            border-bottom: 0.4mm solid #000;
+            padding-bottom: 1mm;
+        }
+
+        .label-drug {
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .label-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 2mm;
+            border-bottom: 0.2mm solid #bbb;
+            padding: 0.4mm 0;
+        }
+
+        .label-value {
+            font-weight: 700;
+            text-align: right;
+        }
+
+        .label-row-stack {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.5mm;
+        }
+
+        .label-row-stack .label-value {
+            text-align: left;
+        }
+
+        .label-stamp {
+            text-align: right;
+        }
+
+        .label-5x7 {
+            width: 50mm;
+            height: 70mm;
+            padding: 2.5mm;
+            font-size: 8.5pt;
+        }
+
+        .label-5x7 .label-drug {
+            font-size: 11pt;
+        }
+
+        .label-5x10 {
+            width: 50mm;
+            height: 100mm;
+            padding: 3mm;
+            font-size: 9.5pt;
+        }
+
+        .label-5x10 .label-drug {
+            font-size: 12pt;
+        }
+
+        .label-10x10 {
+            width: 100mm;
+            height: 100mm;
+            padding: 4mm;
+            font-size: 12pt;
+        }
+
+        .label-10x10 .label-drug {
+            font-size: 16pt;
+        }
+
+        @media print {
+            html,
+            body {
+                margin: 0 !important;
+                padding: 0 !important;
+                background: #fff !important;
+            }
+
+            body > * {
+                display: none !important;
+            }
+
+            #labelPrint {
+                display: flex !important;
+            }
+        }
     </style>
 </head>
 
@@ -3689,6 +3794,85 @@ ${
         "block";
 
 
+    // -------------------------------------------------
+    // Print label data and controls
+    // -------------------------------------------------
+
+    window.lastCalc = {
+        drugName:
+            window.currentDrug &&
+            window.currentDrug.generic_name
+                ? window.currentDrug.generic_name
+                : "",
+        brand:
+            product &&
+            product.brand_name
+                ? product.brand_name
+                : "",
+        dose: dose,
+        vials: vialSummary
+            .replace(/<[^>]+>/g, " ")
+            .replace(/\s+/g, " ")
+            .trim()
+            .split("Total vial amount")[0]
+            .trim(),
+        drugVolume: drugVolume.toFixed(2),
+        diluentVolume: diluentVolume.toFixed(2),
+        finalVolume:
+            volumeBasis === "final_total"
+                ? totalFinalVolume.toFixed(2)
+                : (finalBagVolume + drugVolume).toFixed(2),
+        finalConcentration: finalConcentration.toFixed(2),
+        diluents:
+            Array.isArray(ivPreparation.diluent_options)
+                ? ivPreparation.diluent_options
+                : ["0.9% Sodium Chloride"]
+    };
+
+    const printLabelSection = `
+        <div style="margin-top:20px; padding:16px; background:#f8fbff; border:1px solid #dce8f5; border-radius:12px;">
+            <h3 style="color:#0b5cab; margin-bottom:10px;">
+                Print a preparation label
+            </h3>
+
+            <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end;">
+                <label style="font-size:14px; color:#3d4858;">
+                    Patient name<br>
+                    <input id="labelPatientName" type="text" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px; min-width:180px;">
+                </label>
+
+                <label style="font-size:14px; color:#3d4858;">
+                    Patient ID<br>
+                    <input id="labelPatientId" type="text" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px; min-width:140px;">
+                </label>
+
+                <label style="font-size:14px; color:#3d4858;">
+                    Label size<br>
+                    <select id="labelSize" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px;">
+                        <option value="5x7">5 x 7 cm</option>
+                        <option value="5x10">5 x 10 cm</option>
+                        <option value="10x10">10 x 10 cm</option>
+                    </select>
+                </label>
+
+                <label style="font-size:14px; color:#3d4858;">
+                    Diluent<br>
+                    <select id="labelDiluent" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px;">
+                        ${window.lastCalc.diluents.map(name => `<option>${name}</option>`).join("")}
+                    </select>
+                </label>
+
+                <button onclick="printPreparationLabel()" style="padding:10px 18px; background:#0b5cab; color:#fff; border:none; border-radius:8px; font-weight:600; cursor:pointer;">
+                    Print label
+                </button>
+            </div>
+
+            <p style="margin-top:10px; font-size:13px; color:#687386;">
+                The print dialog opens next. Pick the label printer and switch off headers and footers in the dialog.
+            </p>
+        </div>
+    `;
+
     result.innerHTML = `
 
         <p>
@@ -3910,9 +4094,109 @@ ${
 
                ${bagOptionsHTML}
 
+        ${printLabelSection}
+
     `;
 }
 }
+
+// -------------------------------------------------
+// PREPARATION LABEL
+// -------------------------------------------------
+
+function escapeLabel(value) {
+    return String(value === undefined || value === null ? "" : value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+}
+
+function buildPreparationLabel() {
+
+    const calc = window.lastCalc;
+
+    if (!calc) {
+        return false;
+    }
+
+    const name = (document.getElementById("labelPatientName")?.value || "").trim();
+    const patientId = (document.getElementById("labelPatientId")?.value || "").trim();
+
+    if (!name || !patientId) {
+        alert("Enter the patient name and the patient ID before printing.");
+        return false;
+    }
+
+    const size = document.getElementById("labelSize").value;
+    const diluent = document.getElementById("labelDiluent").value;
+
+    const pageSizes = {
+        "5x7": ["50mm", "70mm"],
+        "5x10": ["50mm", "100mm"],
+        "10x10": ["100mm", "100mm"]
+    };
+
+    const dims = pageSizes[size] || pageSizes["5x7"];
+
+    let pageStyle = document.getElementById("labelPageStyle");
+
+    if (!pageStyle) {
+        pageStyle = document.createElement("style");
+        pageStyle.id = "labelPageStyle";
+        document.head.appendChild(pageStyle);
+    }
+
+    pageStyle.textContent = "@page { size: " + dims[0] + " " + dims[1] + "; margin: 0; }";
+
+    const now = new Date();
+    const stamp = now.toLocaleDateString("en-GB") + " " +
+        now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+
+    const rows = [
+        ["Dose", calc.dose + " mg", false],
+        ["Vials", calc.vials, false],
+        ["Drug volume", calc.drugVolume + " mL", false],
+        ["Diluent", diluent, true],
+        ["Diluent volume", calc.diluentVolume + " mL", false],
+        ["Final volume", calc.finalVolume + " mL", false],
+        ["Final conc.", calc.finalConcentration + " mg/mL", false]
+    ];
+
+    const label = document.getElementById("labelPrint");
+    label.className = "label label-" + size;
+
+    label.innerHTML = `
+        <div class="label-patient">
+            <div><span class="label-key">Patient:</span> ${escapeLabel(name)}</div>
+            <div><span class="label-key">ID:</span> ${escapeLabel(patientId)}</div>
+        </div>
+
+        <div class="label-drug">${escapeLabel(calc.drugName)}${calc.brand ? " (" + escapeLabel(calc.brand) + ")" : ""}</div>
+
+        <div class="label-rows">
+            ${rows.map(([key, value, stack]) => `
+                <div class="label-row${stack ? " label-row-stack" : ""}">
+                    <span class="label-key">${escapeLabel(key)}</span>
+                    <span class="label-value">${escapeLabel(value)}</span>
+                </div>
+            `).join("")}
+        </div>
+
+        <div class="label-stamp">${escapeLabel(stamp)}</div>
+    `;
+
+    return true;
+}
+
+function printPreparationLabel() {
+
+    if (!buildPreparationLabel()) {
+        return;
+    }
+
+    window.print();
+}
 </script>
+<div id="labelPrint" class="label"></div>
 </body>
 </html>
