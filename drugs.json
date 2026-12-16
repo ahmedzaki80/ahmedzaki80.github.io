@@ -9724,7 +9724,7 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     },
 
@@ -9803,7 +9803,7 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     },
 
@@ -9881,7 +9881,86 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Tabine",
+
+      "active_ingredient": "cytarabine",
+
+      "concentration": "100 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 g/10 mL vial",
+        "2 g/20 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water",
+          "Water for Injections"
+        ],
+
+        "do_not_use": [
+          "Never give the concentrate undiluted",
+          "Never give a product intended for intravenous use by the intrathecal route"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no infusion volume for an intravenous infusion of cytarabine, so every bag size sold here is offered. Cytarabine is also given by rapid intravenous injection and subcutaneously, which this calculator does not cover."
+        },
+
+        "administration": "By intravenous infusion, or by rapid intravenous injection according to the regimen. The infusion duration is set by the protocol, not by the product information.",
+
+        "iv_push_or_bolus": "Never give the concentrate undiluted; Never give a product intended for intravenous use by the intrathecal route",
+
+        "mixing": "Dilute with water for injections, 0.9% sodium chloride or 5% dextrose and mix. Prepared infusions should be used immediately.",
+
+        "compatibility": "Water for injections, 0.9% sodium chloride or 5% dextrose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "5% Dextrose in Water": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded.",
+
+          "Water for Injections": "Prepared infusions should be used immediately, or stored at 2-8 C protected from light, and any portion left after 24 hours must be discarded."
+        },
+
+        "vial_stability": "Unopened vial: 18 months. Do not store above 25 C, do not refrigerate or freeze, keep the vial in the outer carton. In-use stability of the vial has been demonstrated for 7 days at room temperature.",
+
+        "special_notes": [
+          "If crystals have formed, warm the vial to 55 C for 30 minutes with adequate shaking and let it cool to room temperature before use.",
+          "Prepared infusions are used immediately, or kept at 2-8 C protected from light for no more than 24 hours.",
+          "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
+        ],
+
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     },
 
@@ -9959,7 +10038,7 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     },
 
@@ -10037,7 +10116,7 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     },
 
@@ -10115,7 +10194,7 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     },
 
@@ -10194,7 +10273,7 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     },
 
@@ -10273,7 +10352,7 @@
           "The same product may be given intravenously, subcutaneously or intrathecally; check the route on the prescription before preparing."
         ],
 
-        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available. The Tabine 1 g, 2 g and 5 g vials are sold here but the market data gives no fill volume for them, so they are not listed."
+        "source": "Approved SmPC for cytarabine 100 mg/mL injection (Hospira UK, emc product 1570), sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The fill volume of the Tabine 1 g and 2 g vials comes from the international product information for cytarabine 100 mg/mL, not from an Egyptian leaflet: the local market data gives the strength without a volume. The Tabine 5 g vial is sold here, but no approved label found so far states its fill volume, so it is left out until one does. Brand-specific Egyptian leaflets not retrieved for the other brands; reconcile when one is available."
       }
     }
   ],
@@ -10788,6 +10867,745 @@
       "type": "Regulatory (UK); sections 4.2, 6.3, 6.4, 6.6; checked 16 Dec 2026",
 
       "url": "https://www.medicines.org.uk/emc/product/13242/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"vincristine": {
+  "generic_name": "Vincristine",
+
+  "brand_names": [
+    "Vincristine Sulphate",
+    "Vinracine"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Vincristine Sulphate",
+
+      "active_ingredient": "vincristine",
+
+      "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 mg/1 mL vial",
+        "2 mg/2 mL vial",
+        "5 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is fatal",
+          "Do not give intramuscularly or subcutaneously",
+          "Do not mix with any other drug in the same syringe or bag"
+        ],
+
+        "available_bag_sizes": [
+          50
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Vincristine is given undiluted by direct intravenous injection, so no bag is used. The product information also allows dilution in 0.9% sodium chloride or 5% glucose and administration as an infusion."
+        },
+
+        "administration": "Slow direct intravenous injection into a free-running line. The product information also allows it diluted in 0.9% sodium chloride or 5% glucose and given as an infusion. Either way the dose is given weekly.",
+
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously; Do not mix with any other drug in the same syringe or bag",
+
+        "mixing": "Draw up the volume the dose needs and give it directly. Do not mix it with anything other than 0.9% sodium chloride or 5% glucose, and do not put it in a solution outside pH 3.5 to 5.5.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose only, and never in the same syringe or bag as another drug.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in an infusion bag and protected from light: stable 24 hours at 2-8 C or at 25 C.",
+
+          "5% Dextrose in Water": "Diluted in an infusion bag and protected from light: stable 24 hours at 2-8 C or at 25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
+          "Vincristine is a vesicant: a misplaced needle or extravasation causes severe tissue damage.",
+          "Never mix vincristine with any other drug, and never prepare it at the same time and place as intrathecal medicines."
+        ],
+
+        "source": "Approved SmPC for vincristine sulfate 1 mg/mL injection (emc product 1501), sections 4.2, 4.4, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "administration_mode": "direct_injection",
+
+        "intrathecal_warning": true
+      }
+    },
+
+    {
+      "brand_name": "Vinracine",
+
+      "active_ingredient": "vincristine",
+
+      "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 mg/1 mL vial",
+        "2 mg/2 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is fatal",
+          "Do not give intramuscularly or subcutaneously",
+          "Do not mix with any other drug in the same syringe or bag"
+        ],
+
+        "available_bag_sizes": [
+          50
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Vincristine is given undiluted by direct intravenous injection, so no bag is used. The product information also allows dilution in 0.9% sodium chloride or 5% glucose and administration as an infusion."
+        },
+
+        "administration": "Slow direct intravenous injection into a free-running line. The product information also allows it diluted in 0.9% sodium chloride or 5% glucose and given as an infusion. Either way the dose is given weekly.",
+
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously; Do not mix with any other drug in the same syringe or bag",
+
+        "mixing": "Draw up the volume the dose needs and give it directly. Do not mix it with anything other than 0.9% sodium chloride or 5% glucose, and do not put it in a solution outside pH 3.5 to 5.5.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose only, and never in the same syringe or bag as another drug.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in an infusion bag and protected from light: stable 24 hours at 2-8 C or at 25 C.",
+
+          "5% Dextrose in Water": "Diluted in an infusion bag and protected from light: stable 24 hours at 2-8 C or at 25 C."
+        },
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
+          "Vincristine is a vesicant: a misplaced needle or extravasation causes severe tissue damage.",
+          "Never mix vincristine with any other drug, and never prepare it at the same time and place as intrathecal medicines."
+        ],
+
+        "source": "Approved SmPC for vincristine sulfate 1 mg/mL injection (emc product 1501), sections 4.2, 4.4, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "administration_mode": "direct_injection",
+
+        "intrathecal_warning": true
+      }
+    }
+  ],
+
+  "drug_class": "Vinca alkaloid",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Acute lymphoblastic leukaemia",
+    "Hodgkin and non-Hodgkin lymphoma",
+    "Wilms tumour",
+    "Neuroblastoma",
+    "Rhabdomyosarcoma",
+    "Small cell lung cancer"
+  ],
+
+  "routes": [
+    "Intravenous injection",
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 1 mg/mL: no reconstitution needed.",
+
+    "dilution": "Given undiluted by direct intravenous injection. If it is infused instead, it may be diluted in 0.9% sodium chloride or 5% glucose only.",
+
+    "infusion_time": "Direct injection; or an infusion, according to the protocol."
+  },
+
+  "warnings": [
+    "Fatal if given by the intrathecal route.",
+    "Vesicant: extravasation causes severe tissue necrosis.",
+    "Peripheral and autonomic neuropathy, dose-limiting and cumulative.",
+    "Constipation and ileus.",
+    "Jaw pain and myalgia.",
+    "SIADH with hyponatraemia."
+  ],
+
+  "adverse_effects": [
+    "Peripheral neuropathy",
+    "Constipation",
+    "Alopecia",
+    "Jaw pain",
+    "Hyponatraemia",
+    "Extravasation injury"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Vincristine Sulfate 1 mg/mL injection SmPC (emc product 1501)",
+
+      "type": "Regulatory (UK); sections 4.2, 4.4, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/1501/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"vinblastine": {
+  "generic_name": "Vinblastine",
+
+  "brand_names": [
+    "Velbastine",
+    "Cytoblastin"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Velbastine",
+
+      "active_ingredient": "vinblastine",
+
+      "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/10 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is fatal",
+          "Do not give intramuscularly or subcutaneously",
+          "Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion"
+        ],
+
+        "available_bag_sizes": [],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Vinblastine is given by direct intravenous injection, so no bag and no diluent are used. The product information warns against diluting the dose in 100 to 250 mL or giving it as a prolonged infusion."
+        },
+
+        "administration": "Injected directly into the vein, or into the injection site of a running intravenous infusion. The injection is completed in about one minute.",
+
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously; Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion",
+
+        "mixing": "Draw up the volume the dose needs and inject it over about a minute. Rinse the needle with venous blood before withdrawal.",
+
+        "compatibility": "Given undiluted. Do not mix with other drugs in the same syringe.",
+
+        "product_stability": {},
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
+          "Diluting the dose in a large volume and infusing it slowly irritates the vein and increases the risk of extravasation.",
+          "Vinblastine is a vesicant."
+        ],
+
+        "source": "Approved SmPC for vinblastine sulfate 1 mg/mL injection (emc product 1422), sections 4.2, 4.4, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "administration_mode": "direct_injection",
+
+        "intrathecal_warning": true
+      }
+    },
+
+    {
+      "brand_name": "Cytoblastin",
+
+      "active_ingredient": "vinblastine",
+
+      "concentration": "1 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/10 mL vial"
+      ],
+
+      "route": "Intravenous injection",
+
+      "iv_preparation": {
+        "diluent_options": [],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is fatal",
+          "Do not give intramuscularly or subcutaneously",
+          "Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion"
+        ],
+
+        "available_bag_sizes": [],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "Vinblastine is given by direct intravenous injection, so no bag and no diluent are used. The product information warns against diluting the dose in 100 to 250 mL or giving it as a prolonged infusion."
+        },
+
+        "administration": "Injected directly into the vein, or into the injection site of a running intravenous infusion. The injection is completed in about one minute.",
+
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is fatal; Do not give intramuscularly or subcutaneously; Do not dilute the dose in 100 to 250 mL or give it as a prolonged infusion",
+
+        "mixing": "Draw up the volume the dose needs and inject it over about a minute. Rinse the needle with venous blood before withdrawal.",
+
+        "compatibility": "Given undiluted. Do not mix with other drugs in the same syringe.",
+
+        "product_stability": {},
+
+        "vial_stability": "Unopened vial: 2 years. Store in a refrigerator at 2-8 C and keep the vial in the outer carton to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. Fatal if given by the intrathecal route.",
+          "Diluting the dose in a large volume and infusing it slowly irritates the vein and increases the risk of extravasation.",
+          "Vinblastine is a vesicant."
+        ],
+
+        "source": "Approved SmPC for vinblastine sulfate 1 mg/mL injection (emc product 1422), sections 4.2, 4.4, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "administration_mode": "direct_injection",
+
+        "intrathecal_warning": true
+      }
+    }
+  ],
+
+  "drug_class": "Vinca alkaloid",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Hodgkin lymphoma",
+    "Non-Hodgkin lymphoma",
+    "Testicular cancer",
+    "Kaposi sarcoma",
+    "Bladder cancer"
+  ],
+
+  "routes": [
+    "Intravenous injection"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 1 mg/mL: no reconstitution needed.",
+
+    "dilution": "None. It is given undiluted by direct intravenous injection.",
+
+    "infusion_time": "About one minute, as a direct injection."
+  },
+
+  "warnings": [
+    "Fatal if given by the intrathecal route.",
+    "Vesicant: extravasation causes severe tissue damage.",
+    "Myelosuppression, mainly leukopenia.",
+    "Peripheral neuropathy and constipation.",
+    "Nausea and vomiting."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Peripheral neuropathy",
+    "Constipation",
+    "Alopecia",
+    "Nausea and vomiting",
+    "Extravasation injury"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Vinblastine Sulfate 1 mg/mL injection SmPC (emc product 1422)",
+
+      "type": "Regulatory (UK); sections 4.2, 4.4, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/1422/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"vinorelbine": {
+  "generic_name": "Vinorelbine",
+
+  "brand_names": [
+    "Navelbine",
+    "Vinorelbin Ebewe",
+    "Vinorelbine Actavis"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Navelbine",
+
+      "active_ingredient": "vinorelbine",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/1 mL vial",
+        "50 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is contraindicated",
+          "Do not give as an intravenous bolus",
+          "Do not give extravasation-prone injections: check the cannula is properly in the vein"
+        ],
+
+        "available_bag_sizes": [
+          50
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 20 to 50 mL of 0.9% sodium chloride or 5% glucose, and 50 mL is the only size sold here that fits that range. The infusion is followed by a 250 mL sodium chloride flush of the vein, which is a separate bag and not part of the dose."
+        },
+
+        "administration": "Infused over 6 to 10 minutes after dilution in 20 to 50 mL. The vein is then flushed through with at least 250 mL of 0.9% sodium chloride.",
+
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is contraindicated; Do not give as an intravenous bolus; Do not give extravasation-prone injections: check the cannula is properly in the vein",
+
+        "mixing": "Add the concentrate to the bag and mix. Use immediately after opening and dilution.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemical and physical in-use stability demonstrated for 24 hours at 2-8 C and at 25 C. From a microbiological point of view use it immediately after opening and dilution.",
+
+          "5% Dextrose in Water": "After dilution: chemical and physical in-use stability demonstrated for 24 hours at 2-8 C and at 25 C. From a microbiological point of view use it immediately after opening and dilution."
+        },
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, and keep it in the original package to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. The intrathecal route is contraindicated.",
+          "Vinorelbine is a vesicant: make sure the cannula is properly in the vein before infusing.",
+          "Flush the vein with at least 250 mL of 0.9% sodium chloride after the dose."
+        ],
+
+        "source": "Approved SmPC for vinorelbine 10 mg/mL concentrate for solution for infusion (emc product 311), sections 4.2, 4.4, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "intrathecal_warning": true
+      }
+    },
+
+    {
+      "brand_name": "Vinorelbin Ebewe",
+
+      "active_ingredient": "vinorelbine",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/1 mL vial",
+        "50 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is contraindicated",
+          "Do not give as an intravenous bolus",
+          "Do not give extravasation-prone injections: check the cannula is properly in the vein"
+        ],
+
+        "available_bag_sizes": [
+          50
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 20 to 50 mL of 0.9% sodium chloride or 5% glucose, and 50 mL is the only size sold here that fits that range. The infusion is followed by a 250 mL sodium chloride flush of the vein, which is a separate bag and not part of the dose."
+        },
+
+        "administration": "Infused over 6 to 10 minutes after dilution in 20 to 50 mL. The vein is then flushed through with at least 250 mL of 0.9% sodium chloride.",
+
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is contraindicated; Do not give as an intravenous bolus; Do not give extravasation-prone injections: check the cannula is properly in the vein",
+
+        "mixing": "Add the concentrate to the bag and mix. Use immediately after opening and dilution.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemical and physical in-use stability demonstrated for 24 hours at 2-8 C and at 25 C. From a microbiological point of view use it immediately after opening and dilution.",
+
+          "5% Dextrose in Water": "After dilution: chemical and physical in-use stability demonstrated for 24 hours at 2-8 C and at 25 C. From a microbiological point of view use it immediately after opening and dilution."
+        },
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, and keep it in the original package to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. The intrathecal route is contraindicated.",
+          "Vinorelbine is a vesicant: make sure the cannula is properly in the vein before infusing.",
+          "Flush the vein with at least 250 mL of 0.9% sodium chloride after the dose."
+        ],
+
+        "source": "Approved SmPC for vinorelbine 10 mg/mL concentrate for solution for infusion (emc product 311), sections 4.2, 4.4, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "intrathecal_warning": true
+      }
+    },
+
+    {
+      "brand_name": "Vinorelbine Actavis",
+
+      "active_ingredient": "vinorelbine",
+
+      "concentration": "10 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "10 mg/1 mL vial",
+        "50 mg/5 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Never give by the intrathecal route: it is contraindicated",
+          "Do not give as an intravenous bolus",
+          "Do not give extravasation-prone injections: check the cannula is properly in the vein"
+        ],
+
+        "available_bag_sizes": [
+          50
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in 20 to 50 mL of 0.9% sodium chloride or 5% glucose, and 50 mL is the only size sold here that fits that range. The infusion is followed by a 250 mL sodium chloride flush of the vein, which is a separate bag and not part of the dose."
+        },
+
+        "administration": "Infused over 6 to 10 minutes after dilution in 20 to 50 mL. The vein is then flushed through with at least 250 mL of 0.9% sodium chloride.",
+
+        "iv_push_or_bolus": "Never give by the intrathecal route: it is contraindicated; Do not give as an intravenous bolus; Do not give extravasation-prone injections: check the cannula is properly in the vein",
+
+        "mixing": "Add the concentrate to the bag and mix. Use immediately after opening and dilution.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "After dilution: chemical and physical in-use stability demonstrated for 24 hours at 2-8 C and at 25 C. From a microbiological point of view use it immediately after opening and dilution.",
+
+          "5% Dextrose in Water": "After dilution: chemical and physical in-use stability demonstrated for 24 hours at 2-8 C and at 25 C. From a microbiological point of view use it immediately after opening and dilution."
+        },
+
+        "vial_stability": "Unopened vial: 3 years. Store in a refrigerator at 2-8 C, do not freeze, and keep it in the original package to protect from light.",
+
+        "special_notes": [
+          "FOR INTRAVENOUS USE ONLY. The intrathecal route is contraindicated.",
+          "Vinorelbine is a vesicant: make sure the cannula is properly in the vein before infusing.",
+          "Flush the vein with at least 250 mL of 0.9% sodium chloride after the dose."
+        ],
+
+        "source": "Approved SmPC for vinorelbine 10 mg/mL concentrate for solution for infusion (emc product 311), sections 4.2, 4.4, 6.3, 6.4 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available.",
+
+        "intrathecal_warning": true
+      }
+    }
+  ],
+
+  "drug_class": "Vinca alkaloid",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Non-small cell lung cancer",
+    "Metastatic breast cancer",
+    "Ovarian cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 10 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute in 20 to 50 mL of 0.9% sodium chloride or 5% glucose.",
+
+    "infusion_time": "6 to 10 minutes, then flush the vein with at least 250 mL of sodium chloride 0.9%."
+  },
+
+  "warnings": [
+    "Fatal if given by the intrathecal route, which is contraindicated.",
+    "Vesicant: extravasation causes tissue necrosis.",
+    "Myelosuppression, mainly neutropenia.",
+    "Peripheral neuropathy and constipation.",
+    "Bronchospasm and dyspnoea."
+  ],
+
+  "adverse_effects": [
+    "Neutropenia",
+    "Constipation",
+    "Peripheral neuropathy",
+    "Nausea and vomiting",
+    "Alopecia",
+    "Extravasation injury"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Vinorelbine 10 mg/mL concentrate for solution for infusion SmPC (emc product 311)",
+
+      "type": "Regulatory (UK); sections 4.2, 4.4, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/311/smpc"
     },
 
     {

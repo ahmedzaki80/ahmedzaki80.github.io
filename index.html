@@ -514,7 +514,7 @@
         >
 
     </div>
-<div style="margin-bottom:15px;">
+<div id="bagField" style="margin-bottom:15px;">
 
     <label style="
         display:block;
@@ -538,6 +538,10 @@
         <option value="">Select bag size</option>
     </select>
 
+</div>
+
+<div id="pushNote" style="display:none; margin-bottom:15px; padding:12px; background:#eef6ff; border:1px solid #bcd8f2; border-radius:8px; color:#0b4a86; font-size:14px;">
+    This product is given undiluted by direct intravenous injection. No infusion bag and no diluent are used, so there is no bag size to choose.
 </div>
 </div>
     <button
@@ -955,6 +959,26 @@ async function searchDrug() {
             );
 
         function updateBagSizes() {
+
+            // Direct intravenous injection products use no bag,
+            // so the bag field is hidden rather than left empty.
+
+            const selectedProductForMode =
+                drug.products?.[
+                    parseInt(calculatorProduct.value, 10)
+                ];
+
+            const isDirectInjection =
+                selectedProductForMode
+                    ?.iv_preparation
+                    ?.administration_mode ===
+                "direct_injection";
+
+            document.getElementById("bagField").style.display =
+                isDirectInjection ? "none" : "block";
+
+            document.getElementById("pushNote").style.display =
+                isDirectInjection ? "block" : "none";
 
             // Bag sizes are limited to the four sold here (50, 100,
             // 250, 500 mL) and each drug's list is the intersection
@@ -2044,6 +2068,26 @@ else if (
 
 
 // -------------------------------------------------
+// DIRECT INTRAVENOUS INJECTION
+//
+// Some products are given undiluted by direct
+// intravenous injection. There is no bag and no
+// diluent for those, so the bag step is skipped.
+// -------------------------------------------------
+
+const directInjection =
+    ivPreparation.administration_mode ===
+    "direct_injection";
+
+if (
+    directInjection
+) {
+
+    finalBagVolume = 0;
+}
+
+
+// -------------------------------------------------
 // USER SELECTED VOLUME
 // -------------------------------------------------
 
@@ -2467,17 +2511,22 @@ if (
 // volume.
 
 const diluentVolume =
-    volumeBasis === "final_total"
-        ? finalBagVolume - drugVolume
-        : finalBagVolume;
+    directInjection
+        ? 0
+        : volumeBasis === "final_total"
+            ? finalBagVolume - drugVolume
+            : finalBagVolume;
 
 
 // Safety check:
 // Diluent volume must be greater than zero.
 
 if (
-    !isFinite(diluentVolume) ||
-    diluentVolume <= 0
+    !directInjection &&
+    (
+        !isFinite(diluentVolume) ||
+        diluentVolume <= 0
+    )
 ) {
 
     // The chosen volume is a final total volume that
@@ -3884,6 +3933,116 @@ ${
         </div>
     `;
 
+    // =================================================
+    // DIRECT INTRAVENOUS INJECTION
+    //
+    // No bag, no diluent, no final volume. The result
+    // shows the dose, the vials, the volume to draw up
+    // and the route.
+    // =================================================
+
+    if (directInjection) {
+
+        window.lastCalc = {
+            mode: "push",
+            drugName:
+                window.currentDrug &&
+                window.currentDrug.generic_name
+                    ? window.currentDrug.generic_name
+                    : "",
+            brand:
+                product &&
+                product.brand_name
+                    ? product.brand_name
+                    : "",
+            dose: dose,
+            vials: vialSummary
+                .replace(/<[^>]+>/g, " ")
+                .replace(/\s+/g, " ")
+                .trim()
+                .split("Total vial amount")[0]
+                .trim(),
+            volumeToDraw: drugVolume.toFixed(2),
+            route: "Direct intravenous injection",
+            diluents: ["None (direct IV injection)"]
+        };
+
+        result.innerHTML = `
+
+            <p>
+                <strong>Product:</strong>
+                ${product.brand_name}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Prescribed dose:</strong>
+                ${dose} mg
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Product concentration:</strong>
+                ${product.concentration}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Vial selection:</strong>
+                <br>
+                ${vialSummary}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Volume to draw up:</strong>
+                ${drugVolume.toFixed(2)} mL
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Route:</strong>
+                Direct intravenous injection
+            </p>
+
+            <div style="
+                margin-top:15px;
+                padding:14px;
+                background:#eef6ff;
+                border:1px solid #bcd8f2;
+                border-radius:10px;
+                color:#0b4a86;
+            ">
+                <strong>
+                    This product is given undiluted by direct intravenous injection.
+                </strong>
+                <br>
+                Do not add it to an infusion bag and do not dilute it. Draw up the volume above and give it directly into the vein.
+                ${ivPreparation.administration ? `<br><br>${ivPreparation.administration}` : ""}
+            </div>
+
+            ${
+                ivPreparation.intrathecal_warning
+                    ? `
+                        <div style="
+                            margin-top:15px;
+                            padding:14px;
+                            background:#fdecec;
+                            border:2px solid #c62828;
+                            border-radius:10px;
+                            color:#8e1b1b;
+                        ">
+                            <strong style="font-size:16px;">
+                                FOR INTRAVENOUS USE ONLY
+                            </strong>
+                            <br>
+                            Fatal if given by the intrathecal route. Check the route on the prescription and the label on the syringe before it leaves the preparation area.
+                        </div>
+                    `
+                    : ""
+            }
+
+            ${printLabelSection}
+        `;
+
+        return;
+    }
+
     result.innerHTML = `
 
         <p>
@@ -4163,15 +4322,22 @@ function buildPreparationLabel() {
     const stamp = now.toLocaleDateString("en-GB") + " " +
         now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
 
-    const rows = [
-        ["Dose", calc.dose + " mg", false],
-        ["Vials", calc.vials, false],
-        ["Drug volume", calc.drugVolume + " mL", false],
-        ["Diluent", diluent, true],
-        ["Diluent volume", calc.diluentVolume + " mL", false],
-        ["Final volume", calc.finalVolume + " mL", false],
-        ["Final conc.", calc.finalConcentration + " mg/mL", false]
-    ];
+    const rows = calc.mode === "push"
+        ? [
+            ["Dose", calc.dose + " mg", false],
+            ["Vials", calc.vials, false],
+            ["Volume to draw up", calc.volumeToDraw + " mL", false],
+            ["Route", "Direct IV injection", true]
+        ]
+        : [
+            ["Dose", calc.dose + " mg", false],
+            ["Vials", calc.vials, false],
+            ["Drug volume", calc.drugVolume + " mL", false],
+            ["Diluent", diluent, true],
+            ["Diluent volume", calc.diluentVolume + " mL", false],
+            ["Final volume", calc.finalVolume + " mL", false],
+            ["Final conc.", calc.finalConcentration + " mg/mL", false]
+        ];
 
     const label = document.getElementById("labelPrint");
     label.className = "label label-" + size;
