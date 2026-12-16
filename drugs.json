@@ -20469,5 +20469,2523 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"abemaciclib": {
+  "generic_name": "Abemaciclib",
+
+  "brand_names": [
+    "VERZENIO"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "VERZENIO",
+
+      "strength": "100 MG 14 TABS.",
+
+      "company": "ELI LILLY"
+    },
+
+    {
+      "brand": "VERZENIO",
+
+      "strength": "150 MG 14 TABS.",
+
+      "company": "ELI LILLY"
+    },
+
+    {
+      "brand": "VERZENIO",
+
+      "strength": "200 MG 14 TABS.",
+
+      "company": "ELI LILLY"
+    },
+
+    {
+      "brand": "VERZENIO",
+
+      "strength": "50 MG 14 TABS.",
+
+      "company": "ELI LILLY"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"abiraterone": {
+  "generic_name": "Abiraterone",
+
+  "brand_names": [
+    "MANTROXATE",
+    "ZYTIGA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "MANTROXATE",
+
+      "strength": "250 MG 120 TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "ZYTIGA",
+
+      "strength": "250 MG 120 TABS.",
+
+      "company": "JANSSEN CILAG > SOFICOPHARM"
+    },
+
+    {
+      "brand": "ZYTIGA",
+
+      "strength": "500 MG 60 F.C.TABS.",
+
+      "company": "JANSSEN CILAG > SOFICOPHARM"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"afatinib": {
+  "generic_name": "Afatinib",
+
+  "brand_names": [
+    "GIOTRIF"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "GIOTRIF",
+
+      "strength": "30 MG 28 F.C. TABS.",
+
+      "company": "BOEHRINGER INGELHEIM > EGYPTIAN PHARMACEUTICAL TRADING COMPANY"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"alpelisib": {
+  "generic_name": "Alpelisib",
+
+  "brand_names": [
+    "PIQRAY"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "PIQRAY",
+
+      "strength": "150 MG 56 F.C.TABS.",
+
+      "company": "NOVARTIS > NOVARTIS PHARMA SCIENTIFIC OFFICE"
+    },
+
+    {
+      "brand": "PIQRAY",
+
+      "strength": "200 MG 28 F.C.TABS.",
+
+      "company": "NOVARTIS > NOVARTIS PHARMA SCIENTIFIC OFFICE"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"anastrozole": {
+  "generic_name": "Anastrozole",
+
+  "brand_names": [
+    "ANASTRODEX",
+    "ANASTRONATE",
+    "ANASTROZOL-SANDOZ",
+    "ANASTROZOL-SYNTHON",
+    "ARIMIDEX"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "ANASTRODEX",
+
+      "strength": "1 MG 30 F.C. TAB.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "ANASTRONATE",
+
+      "strength": "1 MG 28 F.C. TABS.",
+
+      "company": "HI-PHARM"
+    },
+
+    {
+      "brand": "ANASTROZOL-SANDOZ",
+
+      "strength": "1 MG 30 F.C. TAB.",
+
+      "company": "SANDOZ > NOVARTIS SCIENTIFIC OFFICE"
+    },
+
+    {
+      "brand": "ANASTROZOL-SYNTHON",
+
+      "strength": "1 MG 28 F.C.TABS.",
+
+      "company": "SYNTHON HISPANIA S.L. > ABOUKIR TRADING"
+    },
+
+    {
+      "brand": "ARIMIDEX",
+
+      "strength": "1 MG 28 TAB.",
+
+      "company": "ASTRA ZENECA"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"asciminib": {
+  "generic_name": "Asciminib",
+
+  "brand_names": [
+    "SCEMBLIX"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "SCEMBLIX",
+
+      "strength": "40 MG 60 F.C.TABS.",
+
+      "company": "NOVARTIS PHARMA"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"axitinib": {
+  "generic_name": "Axitinib",
+
+  "brand_names": [
+    "INLYTA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "INLYTA",
+
+      "strength": "1 MG 56 F.C.TABS.",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "INLYTA",
+
+      "strength": "5 MG 56 F.C.TABS.",
+
+      "company": "PFIZER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"bicalutamide": {
+  "generic_name": "Bicalutamide",
+
+  "brand_names": [
+    "BECALOCYRL",
+    "BILURON",
+    "CASODEX",
+    "MALIGNOMIDE"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "BECALOCYRL",
+
+      "strength": "50 MG 28 F.C. TABS.",
+
+      "company": "MARCYRL PHARMACEUTICAL INDUSTRIES (MPI)"
+    },
+
+    {
+      "brand": "BILURON",
+
+      "strength": "50 MG 28 F.C.TABS.(N/A YET)",
+
+      "company": "SYNTHON HISPANIA S.L. > ABOUKIR TRADING"
+    },
+
+    {
+      "brand": "CASODEX",
+
+      "strength": "50 MG 28 TABS.",
+
+      "company": "ASTRA ZENECA"
+    },
+
+    {
+      "brand": "MALIGNOMIDE",
+
+      "strength": "50 MG 28 F.C. TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"bosutinib": {
+  "generic_name": "Bosutinib",
+
+  "brand_names": [
+    "BOSULIF"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "BOSULIF",
+
+      "strength": "100 MG 28 F.C.TABS.",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "BOSULIF",
+
+      "strength": "400 MG 28 F.C.TABS.",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "BOSULIF",
+
+      "strength": "500 MG 28 F.C.TABS.",
+
+      "company": "PFIZER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"busulfan": {
+  "generic_name": "Busulfan",
+
+  "brand_names": [
+    "MYLERAN"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "MYLERAN",
+
+      "strength": "2 MG 100 F.C.TABS.",
+
+      "company": "ASPEN PHARMA > PHOENIX GROUP"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"capecitabine": {
+  "generic_name": "Capecitabine",
+
+  "brand_names": [
+    "CAPECITABINE PHARMACARE",
+    "CAPECITABINE-ACCORD",
+    "CAPECITABINE-VIATRIS",
+    "CAPECITAGIT",
+    "XELODA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "CAPECITABINE PHARMACARE",
+
+      "strength": "500 MG 120 F.C. TABS.",
+
+      "company": "PHARMACARE PREMIUM LTD. > PHARMA CRUISE MEDICAL"
+    },
+
+    {
+      "brand": "CAPECITABINE-ACCORD",
+
+      "strength": "500 MG 120 TABS.",
+
+      "company": "ACCORD HEALTHCARE LIMITED > UNITED GROUP UGP"
+    },
+
+    {
+      "brand": "CAPECITABINE-VIATRIS",
+
+      "strength": "500 MG 120 TABS.",
+
+      "company": "VIATRIS HEALTH CARE > ONE PHARMA MEDICS"
+    },
+
+    {
+      "brand": "CAPECITAGIT",
+
+      "strength": "500 MG 120 TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "XELODA",
+
+      "strength": "500 MG 120 TABS.",
+
+      "company": "SHANGHAI ROCHE PHARMACEUTICALS LTD > F.HOFFMAN LA ROCHE"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"chlorambucil": {
+  "generic_name": "Chlorambucil",
+
+  "brand_names": [
+    "LEUKERAN"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LEUKERAN",
+
+      "strength": "2 MG 25 F.C.TABS.",
+
+      "company": "ASPEN PHARMA TRADING LIMITED > PHOENIX GROUP"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"crizotinib": {
+  "generic_name": "Crizotinib",
+
+  "brand_names": [
+    "XALKORI"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "XALKORI",
+
+      "strength": "200 MG 60 CAPS",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "XALKORI",
+
+      "strength": "250 MG 60 CAPS",
+
+      "company": "PFIZER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"dacomitinib": {
+  "generic_name": "Dacomitinib",
+
+  "brand_names": [
+    "VIZIMPRO"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "VIZIMPRO",
+
+      "strength": "15 MG 30 TABS.",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "VIZIMPRO",
+
+      "strength": "30 MG 30 TABS.",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "VIZIMPRO",
+
+      "strength": "45 MG 30 TABS.",
+
+      "company": "PFIZER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"dasatinib": {
+  "generic_name": "Dasatinib",
+
+  "brand_names": [
+    "DASATINIB SANDOZ",
+    "DASATINIB SYNTHON",
+    "DASIWORD",
+    "SPRYCEL"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "DASATINIB SANDOZ",
+
+      "strength": "50 MG 60 F.C.TABS.",
+
+      "company": "SANDOZ"
+    },
+
+    {
+      "brand": "DASATINIB SANDOZ",
+
+      "strength": "70 MG 60 F.C.TABS.",
+
+      "company": "SANDOZ"
+    },
+
+    {
+      "brand": "DASATINIB SYNTHON",
+
+      "strength": "50 MG 60 F.C.TABS.",
+
+      "company": "SYNTHON BV > ABOUKIR TRADING"
+    },
+
+    {
+      "brand": "DASIWORD",
+
+      "strength": "20 MG 60 F.C.TABS.(N/A YET)",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS > HIKMA PHARMA"
+    },
+
+    {
+      "brand": "DASIWORD",
+
+      "strength": "50 MG 60 F.C.TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS > HIKMA PHARMA"
+    },
+
+    {
+      "brand": "DASIWORD",
+
+      "strength": "70 MG 60 F.C.TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS > HIKMA PHARMA"
+    },
+
+    {
+      "brand": "SPRYCEL",
+
+      "strength": "50 MG 60 F.C.TABS.",
+
+      "company": "BRISTOL-MYERS SQUIBB > BRISTOL-MYERS SQUIBB SCIENTIFIC OFFICE"
+    },
+
+    {
+      "brand": "SPRYCEL",
+
+      "strength": "70 MG 60 TABS. (ILLEGAL IMPORT)",
+
+      "company": "BRISTOL-MYERS SQUIBB"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"enzalutamide": {
+  "generic_name": "Enzalutamide",
+
+  "brand_names": [
+    "XTANDI"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "XTANDI",
+
+      "strength": "40 MG 112 SOFT CAPS.",
+
+      "company": "ASTELLAS PHARMA INC > MULTIPHARMA"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"erlotinib": {
+  "generic_name": "Erlotinib",
+
+  "brand_names": [
+    "LUNGITINIB",
+    "TARCEVA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LUNGITINIB",
+
+      "strength": "150 MG 30 F.C. TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "TARCEVA",
+
+      "strength": "100 MG 30 F.C. TABS.",
+
+      "company": "F.HOFFMAN LA ROCHE > MULTIPHARMA"
+    },
+
+    {
+      "brand": "TARCEVA",
+
+      "strength": "150 MG 30 F.C. TABS.",
+
+      "company": "F.HOFFMAN LA ROCHE > MULTIPHARMA"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"everolimus": {
+  "generic_name": "Everolimus",
+
+  "brand_names": [
+    "AFINITOR",
+    "CERTICAN",
+    "EVRALICARE"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "AFINITOR",
+
+      "strength": "10 MG 30 TABS.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "AFINITOR",
+
+      "strength": "5 MG 30 TABS.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "CERTICAN",
+
+      "strength": "0.25 MG 60 TAB",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "CERTICAN",
+
+      "strength": "0.5MG 60 TAB.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "CERTICAN",
+
+      "strength": "0.75MG 60TAB.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "CERTICAN",
+
+      "strength": "1 MG 60 TAB.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "EVRALICARE",
+
+      "strength": "5 MG 30 TABS.",
+
+      "company": "EVA PHARMA"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"exemestane": {
+  "generic_name": "Exemestane",
+
+  "brand_names": [
+    "AROMASIN"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "AROMASIN",
+
+      "strength": "25 MG 30 TABS.",
+
+      "company": "PFIZER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"flutamide": {
+  "generic_name": "Flutamide",
+
+  "brand_names": [
+    "ANDROXINE",
+    "CYTOMID"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "ANDROXINE",
+
+      "strength": "250MG 10 TAB.",
+
+      "company": "SIGMA"
+    },
+
+    {
+      "brand": "CYTOMID",
+
+      "strength": "250 MG 100 TABS.",
+
+      "company": "CIPLA LTD. - INDIA > STAR INTERNATIONAL COMPANY"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"gefitinib": {
+  "generic_name": "Gefitinib",
+
+  "brand_names": [
+    "GEFITINIB HEXAL",
+    "IRESSA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "GEFITINIB HEXAL",
+
+      "strength": "250MG 30 F.C.TABS",
+
+      "company": "HEXAL AG GERMANY > NOVARTIS PHARMA SANDOZ DIVISION"
+    },
+
+    {
+      "brand": "IRESSA",
+
+      "strength": "250MG 30 TABS.",
+
+      "company": "ASTRA ZENECA"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"hydroxyurea": {
+  "generic_name": "Hydroxyurea",
+
+  "brand_names": [
+    "CYTODROX",
+    "HYDREA",
+    "HYDROXYUREA-MEDAC"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "CYTODROX",
+
+      "strength": "500 MG 100 CAPS.",
+
+      "company": "CIPLA LTD. - INDIA > STAR INTERNATIONAL COMPANY"
+    },
+
+    {
+      "brand": "HYDREA",
+
+      "strength": "500 MG 20 CAPS.",
+
+      "company": "BRISTOL-MYERS SQUIBB > ONCO PHARM"
+    },
+
+    {
+      "brand": "HYDROXYUREA-MEDAC",
+
+      "strength": "500 MG 100 CAPS. SS",
+
+      "company": "MEDAC > EGYPTIAN PHARMACEUTICAL TRADING COMPANY"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"ibrutinib": {
+  "generic_name": "Ibrutinib",
+
+  "brand_names": [
+    "IMBRUVICA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "IMBRUVICA",
+
+      "strength": "140 MG 120 CAPS.",
+
+      "company": "CATALENT PHARMA SOLUTIONS > SOFICOPHARM"
+    },
+
+    {
+      "brand": "IMBRUVICA",
+
+      "strength": "140 MG 90 CAPS.",
+
+      "company": "CATALENT PHARMA SOLUTIONS > SOFICOPHARM"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"imatinib": {
+  "generic_name": "Imatinib",
+
+  "brand_names": [
+    "GLIVEC",
+    "CARCEMIA",
+    "EUROTINIB",
+    "IMATIB",
+    "IMATINIB EVAPHARMA",
+    "IMATINIB MYLAN"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "GLIVEC",
+
+      "strength": "400 MG 30 F.C.TABS.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "CARCEMIA",
+
+      "strength": "100 MG 10 TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "CARCEMIA",
+
+      "strength": "400 MG 10 TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "EUROTINIB",
+
+      "strength": "100 MG 10 TABS.(N/A YET)",
+
+      "company": "EUROPEAN EGYPTIAN PHARM. IND."
+    },
+
+    {
+      "brand": "GLIVEC",
+
+      "strength": "100 MG 120 CAPS.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "IMATIB",
+
+      "strength": "100 MG 10 CAPS.",
+
+      "company": "CIPLA LTD. - INDIA > STAR INTERNATIONAL COMPANY"
+    },
+
+    {
+      "brand": "IMATINIB EVAPHARMA",
+
+      "strength": "100 MG 30 F.C. TABS.",
+
+      "company": "EVA PHARMA"
+    },
+
+    {
+      "brand": "IMATINIB EVAPHARMA",
+
+      "strength": "400 MG 30 F.C. TABS.",
+
+      "company": "EVA PHARMA"
+    },
+
+    {
+      "brand": "IMATINIB MYLAN",
+
+      "strength": "100 MG 60 F.C. TABS.",
+
+      "company": "MYLAN > ONE PHARMA MEDICS"
+    },
+
+    {
+      "brand": "IMATINIB MYLAN",
+
+      "strength": "400 MG 30 F.C. TABS.",
+
+      "company": "MYLAN > ONE PHARMA MEDICS"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"lapatinib": {
+  "generic_name": "Lapatinib",
+
+  "brand_names": [
+    "TYKERB"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "TYKERB",
+
+      "strength": "250 MG 70 F.C.TABS.",
+
+      "company": "GLAXO SMITHKLINE > NOVARTIS"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"lenalidomide": {
+  "generic_name": "Lenalidomide",
+
+  "brand_names": [
+    "IMMUNOMIDE",
+    "LENALID",
+    "LENALIDOMIDE EVA",
+    "LENALIDOMIDE SYNTHON",
+    "REVLIMID"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "IMMUNOMIDE",
+
+      "strength": "10 MG 21 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "IMMUNOMIDE",
+
+      "strength": "15 MG 21 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "IMMUNOMIDE",
+
+      "strength": "25 MG 21 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "IMMUNOMIDE",
+
+      "strength": "5 MG 21 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "LENALID",
+
+      "strength": "10MG 30 CAPS.(ILLEGAL IMPORT)",
+
+      "company": "NATCO PHARMA LIMITED >"
+    },
+
+    {
+      "brand": "LENALID",
+
+      "strength": "25MG 30 CAPS.(ILLEGAL IMPORT)",
+
+      "company": "NATCO PHARMA LIMITED >"
+    },
+
+    {
+      "brand": "LENALIDOMIDE EVA",
+
+      "strength": "10 MG 21 CAPS.",
+
+      "company": "ADALVO LIMITED > EVA PHARMA"
+    },
+
+    {
+      "brand": "LENALIDOMIDE EVA",
+
+      "strength": "25 MG 21 CAPS.",
+
+      "company": "ADALVO LIMITED > EVA PHARMA"
+    },
+
+    {
+      "brand": "LENALIDOMIDE EVA",
+
+      "strength": "5 MG 21 CAPS.",
+
+      "company": "ADALVO LIMITED > EVA PHARMA"
+    },
+
+    {
+      "brand": "LENALIDOMIDE SYNTHON",
+
+      "strength": "25 MG 21 CAPS.",
+
+      "company": "SYNTHON BV > ABOUKIR TRADING"
+    },
+
+    {
+      "brand": "LENALIDOMIDE SYNTHON",
+
+      "strength": "5 MG 21 CAPS.",
+
+      "company": "SYNTHON BV > ABOUKIR TRADING"
+    },
+
+    {
+      "brand": "REVLIMID",
+
+      "strength": "10MG 21 CAPS. SS",
+
+      "company": "CELGENE CORPORATION > EGYPTIAN PHARMACEUTICAL TRADING COMPANY"
+    },
+
+    {
+      "brand": "REVLIMID",
+
+      "strength": "25MG 21 CAPS. SS",
+
+      "company": "CELGENE CORPORATION > EGYPTIAN PHARMACEUTICAL TRADING COMPANY"
+    },
+
+    {
+      "brand": "REVLIMID",
+
+      "strength": "5MG 21 CAPS. SS",
+
+      "company": "CELGENE CORPORATION > EGYPTIAN PHARMACEUTICAL TRADING COMPANY"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"lenvatinib": {
+  "generic_name": "Lenvatinib",
+
+  "brand_names": [
+    "LENVIMA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LENVIMA",
+
+      "strength": "10 MG 30 CAPS.",
+
+      "company": "EISAI > RAMCO"
+    },
+
+    {
+      "brand": "LENVIMA",
+
+      "strength": "4 MG 30 CAPS.",
+
+      "company": "EISAI > RAMCO"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"letrozole": {
+  "generic_name": "Letrozole",
+
+  "brand_names": [
+    "AROMALOCK",
+    "FEMAPENT",
+    "FEMARA",
+    "LETROTUME",
+    "LETROZOL",
+    "LETROZOLE",
+    "LETROZOLE PHARMACARE",
+    "OVUTROZ",
+    "TREXOZOLA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "AROMALOCK",
+
+      "strength": "2.5 MG 30 F.C. TABS",
+
+      "company": "MARCYRL PHARMACEUTICAL INDUSTRIES (MPI)"
+    },
+
+    {
+      "brand": "FEMAPENT",
+
+      "strength": "2.5 MG 14 F.C.TABS.",
+
+      "company": "CID > PENTA PHARMA"
+    },
+
+    {
+      "brand": "FEMAPENT",
+
+      "strength": "2.5 MG 30 F.C.TABS.",
+
+      "company": "CID > PENTA PHARMA"
+    },
+
+    {
+      "brand": "FEMARA",
+
+      "strength": "2.5 MG 30 F.C.TABS.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "LETROTUME",
+
+      "strength": "2.5 MG 28 F.C.TABS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "LETROZOL",
+
+      "strength": "2.5 MG 30 F.C.TABS.",
+
+      "company": "SYNTHON HISPANIA S.L. > ABOUKIR TRADING"
+    },
+
+    {
+      "brand": "LETROZOLE",
+
+      "strength": "2.5 MG 10 F.C.TABS.",
+
+      "company": "JIANGSU HENGRUI MEDICINE > TECHNOPHARMA"
+    },
+
+    {
+      "brand": "LETROZOLE PHARMACARE",
+
+      "strength": "2.5 MG 30 F.C.TABS.",
+
+      "company": "PHARMACARE PREMIUM LTD. > GLOBE ALLIANCE MEDICA"
+    },
+
+    {
+      "brand": "OVUTROZ",
+
+      "strength": "2.5 MG 10 F.C. TABS.",
+
+      "company": "ACDIMA INTERNATIONAL TRADING"
+    },
+
+    {
+      "brand": "TREXOZOLA",
+
+      "strength": "2.5 MG 10 F.C.TABS.",
+
+      "company": "TECHNOPHARMA"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"lomustine": {
+  "generic_name": "Lomustine",
+
+  "brand_names": [
+    "LOMUSTINE-MEDAC"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LOMUSTINE-MEDAC",
+
+      "strength": "40MG 20 CAPS. SS",
+
+      "company": "MEDAC > EGYPTIAN PHARMACEUTICAL TRADING COMPANY"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"melphalan": {
+  "generic_name": "Melphalan",
+
+  "brand_names": [
+    "ALKERAN"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "ALKERAN",
+
+      "strength": "2 MG 25 F.C.TABS.",
+
+      "company": "ASPEN PHARMA TRADING LIMITED > PHOENIX GROUP"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"mercaptopurine": {
+  "generic_name": "Mercaptopurine",
+
+  "brand_names": [
+    "PURI-NETHOL"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "PURI-NETHOL",
+
+      "strength": "50 MG 25 TABS.",
+
+      "company": "ASPEN PHARMA TRADING LIMITED > PHOENIX GROUP"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"mitotane": {
+  "generic_name": "Mitotane",
+
+  "brand_names": [
+    "LYSODREN"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LYSODREN",
+
+      "strength": "500MG 100 TAB.(ILLEGAL IMPORT)",
+
+      "company": "BRISTOL-MYERS SQUIBB >"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"nilotinib": {
+  "generic_name": "Nilotinib",
+
+  "brand_names": [
+    "TASIGNA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "TASIGNA",
+
+      "strength": "150 MG 28 CAPS.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "TASIGNA",
+
+      "strength": "200 MG 28 CAPS.",
+
+      "company": "NOVARTIS"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"niraparib": {
+  "generic_name": "Niraparib",
+
+  "brand_names": [
+    "ZEJULA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "ZEJULA",
+
+      "strength": "100 MG 56 F.C.TABS.",
+
+      "company": "GLAXO SMITHKLINE"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"olaparib": {
+  "generic_name": "Olaparib",
+
+  "brand_names": [
+    "LYNPARZA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LYNPARZA",
+
+      "strength": "100 MG  56 F.C.TABS.",
+
+      "company": "ASTRA ZENECA > ASTRAZENECA SCIENTIFIC OFFICE"
+    },
+
+    {
+      "brand": "LYNPARZA",
+
+      "strength": "150 MG  56 F.C.TABS.",
+
+      "company": "ASTRA ZENECA > ASTRAZENECA SCIENTIFIC OFFICE"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"osimertinib": {
+  "generic_name": "Osimertinib",
+
+  "brand_names": [
+    "TAGRISSO"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "TAGRISSO",
+
+      "strength": "40 MG  30 F.C.TABS.",
+
+      "company": "ASTRA ZENECA > ASTRAZENECA SCIENTIFIC OFFICE"
+    },
+
+    {
+      "brand": "TAGRISSO",
+
+      "strength": "80 MG  30 F.C.TABS.",
+
+      "company": "ASTRA ZENECA > ASTRAZENECA SCIENTIFIC OFFICE"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"palbociclib": {
+  "generic_name": "Palbociclib",
+
+  "brand_names": [
+    "IBRANCE"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "IBRANCE",
+
+      "strength": "100 MG 21 CAPS. (N/A)",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "IBRANCE",
+
+      "strength": "100 MG 21 F.C. TABS.",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "IBRANCE",
+
+      "strength": "125 MG 21 CAPS. (N/A)",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "IBRANCE",
+
+      "strength": "125 MG 21 F.C. TABS.",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "IBRANCE",
+
+      "strength": "75 MG 21 CAPS. (N/A)",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "IBRANCE",
+
+      "strength": "75 MG 21 F.C. TABS.",
+
+      "company": "PFIZER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"procarbazine": {
+  "generic_name": "Procarbazine",
+
+  "brand_names": [
+    "NATULAN"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "NATULAN",
+
+      "strength": "50 MG 50 CAPS.(ILLEGAL IMPORT)",
+
+      "company": "SIGMA-TAU >"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"ribociclib": {
+  "generic_name": "Ribociclib",
+
+  "brand_names": [
+    "KISQALI"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "KISQALI",
+
+      "strength": "200 MG 21 F.C.TABS.",
+
+      "company": "NOVARTIS"
+    },
+
+    {
+      "brand": "KISQALI",
+
+      "strength": "200 MG 63 F.C.TABS.",
+
+      "company": "NOVARTIS"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"ruxolitinib": {
+  "generic_name": "Ruxolitinib",
+
+  "brand_names": [
+    "JAKAVI"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "JAKAVI",
+
+      "strength": "15 MG 56 TABS.",
+
+      "company": "NOVARTIS > NOVARTIS PHARMA SCIENTIFIC OFFICE"
+    },
+
+    {
+      "brand": "JAKAVI",
+
+      "strength": "20 MG 56 TABS.(N/A YET)",
+
+      "company": "NOVARTIS > NOVARTIS PHARMA SCIENTIFIC OFFICE"
+    },
+
+    {
+      "brand": "JAKAVI",
+
+      "strength": "5 MG 56 TABS.",
+
+      "company": "NOVARTIS > NOVARTIS PHARMA SCIENTIFIC OFFICE"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"selpercatinib": {
+  "generic_name": "Selpercatinib",
+
+  "brand_names": [
+    "RETEVMO"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "RETEVMO",
+
+      "strength": "40 MG 60 CAPS.",
+
+      "company": "ELI LILLY"
+    },
+
+    {
+      "brand": "RETEVMO",
+
+      "strength": "80 MG 60 CAPS.",
+
+      "company": "ELI LILLY"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"sorafenib": {
+  "generic_name": "Sorafenib",
+
+  "brand_names": [
+    "NEXAVAR",
+    "SORANIB"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "NEXAVAR",
+
+      "strength": "200MG 60 F.C. TABS.",
+
+      "company": "BAYER SCHERING > BAYER HEALTHCARE"
+    },
+
+    {
+      "brand": "SORANIB",
+
+      "strength": "200MG 120 F.C. TABS. (ILLEGAL IMPORT)",
+
+      "company": "CIPLA LTD. - INDIA >"
+    },
+
+    {
+      "brand": "SORANIB",
+
+      "strength": "200MG 30 F.C. TABS.(ILLEGAL IMPORT)",
+
+      "company": "CIPLA LTD. - INDIA >"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"sunitinib": {
+  "generic_name": "Sunitinib",
+
+  "brand_names": [
+    "SUNINEVEL",
+    "SUTENT"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "SUNINEVEL",
+
+      "strength": "12.5MG 28 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "SUNINEVEL",
+
+      "strength": "25MG 28 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "SUNINEVEL",
+
+      "strength": "50MG 28 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "SUTENT",
+
+      "strength": "12.5MG 28 CAPSULES",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "SUTENT",
+
+      "strength": "25MG 28 CAPSULES",
+
+      "company": "PFIZER"
+    },
+
+    {
+      "brand": "SUTENT",
+
+      "strength": "50MG 28 CAPSULES",
+
+      "company": "PFIZER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"talazoparib": {
+  "generic_name": "Talazoparib",
+
+  "brand_names": [
+    "TALZENNA"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "TALZENNA",
+
+      "strength": "0.25 MG 30 CAPS.",
+
+      "company": "EXCELLA GMBH-GERMANY > PFIZER BIOPHARMACEUTICALS"
+    },
+
+    {
+      "brand": "TALZENNA",
+
+      "strength": "1 MG 30 CAPS.",
+
+      "company": "EXCELLA GMBH-GERMANY > PFIZER BIOPHARMACEUTICALS"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"tamoxifen": {
+  "generic_name": "Tamoxifen",
+
+  "brand_names": [
+    "NOLVADEX",
+    "TAMOXIFEN",
+    "TAMOXIFEN-ACDIMA",
+    "TAMOXIFEN-EBEWE"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "NOLVADEX",
+
+      "strength": "10 MG  30 TABS.",
+
+      "company": "ASTRA ZENECA"
+    },
+
+    {
+      "brand": "TAMOXIFEN",
+
+      "strength": "10 MG 30 TABS.",
+
+      "company": "TECHNOPHARMA"
+    },
+
+    {
+      "brand": "TAMOXIFEN",
+
+      "strength": "20 MG 20 TABS.",
+
+      "company": "TECHNOPHARMA"
+    },
+
+    {
+      "brand": "TAMOXIFEN",
+
+      "strength": "40 MG 20 TABS.",
+
+      "company": "AMRIYA"
+    },
+
+    {
+      "brand": "TAMOXIFEN-ACDIMA",
+
+      "strength": "10 MG 30 TABS.",
+
+      "company": "Y.R.P.G. CO. LTD. > ACDIMA INTERNATIONAL TRADING"
+    },
+
+    {
+      "brand": "TAMOXIFEN-EBEWE",
+
+      "strength": "20 MG 30 TABS.(CANCELLED)",
+
+      "company": "HAUPT PHARMA -GERMANY > NOVARTIS"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"tegafur_uracil": {
+  "generic_name": "Tegafur + Uracil",
+
+  "brand_names": [
+    "UFT"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "UFT",
+
+      "strength": "28 CAPSULES",
+
+      "company": "MERCK KGAA  F.R.GERMANY > MERCK KGAA  F.R-EGYPT"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"temozolomide": {
+  "generic_name": "Temozolomide",
+
+  "brand_names": [
+    "CHEMTHERAZ",
+    "TEMODAL",
+    "TEMOZOLOMIDE-ACCORD"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "CHEMTHERAZ",
+
+      "strength": "100 MG 5 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "CHEMTHERAZ",
+
+      "strength": "20 MG 5 CAPS.",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "CHEMTHERAZ",
+
+      "strength": "250MG 5CAPS.(N/A YET)",
+
+      "company": "HIKMA SPECIALIZED PHARMACEUTICALS"
+    },
+
+    {
+      "brand": "TEMODAL",
+
+      "strength": "100 MG 5 CAPS.",
+
+      "company": "SCHERING PLOUGH > RAMCO"
+    },
+
+    {
+      "brand": "TEMODAL",
+
+      "strength": "20 MG 5 CAPS.",
+
+      "company": "SCHERING PLOUGH > RAMCO"
+    },
+
+    {
+      "brand": "TEMODAL",
+
+      "strength": "250 MG 5 CAPS.",
+
+      "company": "SCHERING PLOUGH > RAMCO"
+    },
+
+    {
+      "brand": "TEMOZOLOMIDE-ACCORD",
+
+      "strength": "100MG 5CAPS.",
+
+      "company": "ACCORD HEALTHCARE LIMITED > UNITED GROUP UGP"
+    },
+
+    {
+      "brand": "TEMOZOLOMIDE-ACCORD",
+
+      "strength": "250MG 5CAPS.",
+
+      "company": "ACCORD HEALTHCARE LIMITED > UNITED GROUP UGP"
+    },
+
+    {
+      "brand": "TEMOZOLOMIDE-ACCORD",
+
+      "strength": "5MG 5CAPS.(N/A YET)",
+
+      "company": "ACCORD HEALTHCARE LIMITED > UNITED GROUP UGP"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"thioguanine": {
+  "generic_name": "Thioguanine",
+
+  "brand_names": [
+    "LANVIS"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LANVIS",
+
+      "strength": "40 MG 25 TABS.(N/A)",
+
+      "company": "DSM PHARMACEUTICALS INC > PHOENIX GROUP"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"tretinoin": {
+  "generic_name": "Tretinoin",
+
+  "brand_names": [
+    "VESANOID"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "VESANOID",
+
+      "strength": "10 MG 100 CAPS. SS",
+
+      "company": "CHEPLAPHARM > ONCO PHARM"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"trifluridine_tipiracil_tas_102": {
+  "generic_name": "Trifluridine + Tipiracil (tas-102)",
+
+  "brand_names": [
+    "LONSURF"
+  ],
+
+  "oral": true,
+
+  "oral_presentations": [
+    {
+      "brand": "LONSURF",
+
+      "strength": "15/6.14 MG 20 F.C. TABS.",
+
+      "company": "TAIHO PHARMACEUTICAL CO. LTD. > SERVIER"
+    },
+
+    {
+      "brand": "LONSURF",
+
+      "strength": "20/8.19 MG 20 F.C. TABS.",
+
+      "company": "TAIHO PHARMACEUTICAL CO. LTD. > SERVIER"
+    }
+  ],
+
+  "sourcing_note": "Brands, strengths and pack sizes come from the Egyptian market data. This entry states nothing about preparation or dilution because none applies to an oral product, and it carries no dosing, indication or safety text.",
+
+  "references": [
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
