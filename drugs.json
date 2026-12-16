@@ -12915,7 +12915,9 @@
 
           "basis": "bag",
 
-          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL."
+          "default_bag_volume": 250,
+
+          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL. A 250 mL bag is preselected because that is how this unit prepares ifosfamide; the product information fixes no volume, so the choice stays the protocol's."
         },
 
         "administration": "Infused in 0.9% sodium chloride over 30 to 120 minutes, or as a 24 hour infusion in 3 litres of sodium chloride given one litre every eight hours.",
@@ -13010,7 +13012,9 @@
 
           "basis": "bag",
 
-          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL."
+          "default_bag_volume": 250,
+
+          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL. A 250 mL bag is preselected because that is how this unit prepares ifosfamide; the product information fixes no volume, so the choice stays the protocol's."
         },
 
         "administration": "Infused in 0.9% sodium chloride over 30 to 120 minutes, or as a 24 hour infusion in 3 litres of sodium chloride given one litre every eight hours.",
@@ -13105,7 +13109,9 @@
 
           "basis": "bag",
 
-          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL."
+          "default_bag_volume": 250,
+
+          "description": "The product information dilutes the reconstituted solution in 0.9% sodium chloride to below 4% (40 mg/mL) and infuses it over 30 to 120 minutes, or in 3 litres over 24 hours. Every bag size sold here is offered, and the calculator checks that the final concentration stays under 40 mg/mL. A 250 mL bag is preselected because that is how this unit prepares ifosfamide; the product information fixes no volume, so the choice stays the protocol's."
         },
 
         "administration": "Infused in 0.9% sodium chloride over 30 to 120 minutes, or as a 24 hour infusion in 3 litres of sodium chloride given one litre every eight hours.",

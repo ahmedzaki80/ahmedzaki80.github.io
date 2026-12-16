@@ -1385,6 +1385,27 @@ async function searchDrug() {
             // so a bag that trips the warning is never chosen while
             // another size would satisfy the label.
 
+            // A unit's own habit for a drug whose label fixes
+            // no volume is recorded on the entry, so the bag
+            // the pharmacy actually uses is the one that comes
+            // up (ifosfamide: 250 mL).
+
+            const preferredBag =
+                parseFloat(
+                    iv.bag_volume_rule?.default_bag_volume
+                );
+
+            if (!isNaN(preferredBag) &&
+                preferredBag > 0 &&
+                sizes.includes(preferredBag) &&
+                preferredBag >= drugVolume - 1e-9) {
+
+                bagSelect.value = String(preferredBag);
+
+                return;
+            }
+
+
             // Some labels fix the bag volume by dose
             // (Gazyvaro: 100 mL for the 100 mg first dose,
             // 250 mL from 900 mg; Caelyx: 250/500 mL at 90 mg).
@@ -3202,6 +3223,16 @@ if (bagOptions.length > 0) {
         hasMinimum !== hasMaximum;
 
 
+    const unitDefaultBag =
+        (() => {
+            const v = parseFloat(
+                ivPreparation.bag_volume_rule
+                    ?.default_bag_volume
+            );
+            return !isNaN(v) && v > 0 ? v : null;
+        })();
+
+
     const singleBoundRuleText =
         singleBoundConcentration
             ? (hasMinimum
@@ -3533,7 +3564,7 @@ if (bagOptions.length > 0) {
                         color:#0b3f6b;
                         font-weight:500;
                     ">
-                        The product information fixes no bag volume: it sets only ${singleBoundRuleText}. Every size shown meets it, so the volume is the one your protocol specifies. The smallest size is selected by default.
+                        The product information fixes no bag volume: it sets only ${singleBoundRuleText}. Every size shown meets it, so the volume is the one your protocol specifies. ${unitDefaultBag !== null ? unitDefaultBag + " mL is selected by default, matching this unit's practice." : "The smallest size is selected by default."}
                     </div>
                     `
                     : ""
