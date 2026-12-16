@@ -1058,6 +1058,23 @@ function chooseSuggestion(position) {
 // bag marks.
 // =================================================
 
+// Concentrations below 0.1 are printed with enough digits to be
+// readable: 0.0028 mg/mL must never appear as 0.00 mg/mL.
+
+function formatConcentration(value) {
+
+    const n = parseFloat(value);
+
+    if (!isFinite(n)) { return String(value); }
+
+    if (n !== 0 && Math.abs(n) < 0.1) {
+
+        return String(Number(n.toPrecision(3)));
+    }
+
+    return n.toFixed(2);
+}
+
 function concentrationRuleText(rule) {
 
     if (!rule) { return ""; }
@@ -3172,6 +3189,30 @@ if (bagOptions.length > 0) {
 
 
     // -------------------------------------------------
+    // A rule with only one bound does not fix the bag
+    // volume. With a minimum only, every larger bag meets
+    // it; with a maximum only, every larger bag meets it
+    // as well. So no size is the label's own choice, none
+    // is marked recommended, and the volume stays the one
+    // the protocol specifies.
+    // -------------------------------------------------
+
+    const singleBoundConcentration =
+        hasConcentrationRequirement &&
+        hasMinimum !== hasMaximum;
+
+
+    const singleBoundRuleText =
+        singleBoundConcentration
+            ? (hasMinimum
+                ? "a minimum final concentration of " +
+                    minimum + " " + unit
+                : "a maximum final concentration of " +
+                    maximum + " " + unit)
+            : "";
+
+
+    // -------------------------------------------------
     // Evaluate every available bag option
     // -------------------------------------------------
 
@@ -3296,8 +3337,23 @@ if (bagOptions.length > 0) {
         null;
 
 
+    // Whether any sold size meets the requirement at all.
+    // A single-bound rule never produces a recommendation,
+    // but the warning that nothing reaches the range still
+    // has to fire when that is genuinely true.
+
+    const anyCompliantBag =
+        evaluatedBags.some(
+            bag =>
+                bag.withinRange === true &&
+                bag.bagSize >=
+                    drugVolume - 1e-9
+        );
+
+
     if (
-        hasConcentrationRequirement
+        hasConcentrationRequirement &&
+        !singleBoundConcentration
     ) {
 
         recommendedBag =
@@ -3345,7 +3401,7 @@ if (bagOptions.length > 0) {
 
     if (
         hasConcentrationRequirement &&
-        !recommendedBag &&
+        !anyCompliantBag &&
         !isNaN(dose) &&
         dose > 0
     ) {
@@ -3457,13 +3513,36 @@ if (bagOptions.length > 0) {
                 color:#0b5cab;
                 margin-bottom:15px;
             ">
-                Recommended Bag Options
+                ${
+                    singleBoundConcentration
+                        ? "Bag Options"
+                        : "Recommended Bag Options"
+                }
             </h3>
 
 
             ${
+                singleBoundConcentration
+                    ? `
+                    <div style="
+                        margin-bottom:15px;
+                        padding:12px 14px;
+                        background:#f4f8fc;
+                        border:1px solid #cfe0ef;
+                        border-radius:8px;
+                        color:#0b3f6b;
+                        font-weight:500;
+                    ">
+                        The product information fixes no bag volume: it sets only ${singleBoundRuleText}. Every size shown meets it, so the volume is the one your protocol specifies. The smallest size is selected by default.
+                    </div>
+                    `
+                    : ""
+            }
+
+
+            ${
                 hasConcentrationRequirement &&
-                !recommendedBag
+                !anyCompliantBag
                     ? `
                     <div style="
                         margin-bottom:15px;
@@ -3662,7 +3741,7 @@ if (bagOptions.length > 0) {
                                     margin-top:7px;
                                 ">
                                     Final concentration:
-                                    ${bag.concentration.toFixed(2)}
+                                    ${formatConcentration(bag.concentration)}
                                     ${unit}
                                 </div>
 
@@ -4562,7 +4641,7 @@ ${
             volumeBasis === "final_total"
                 ? totalFinalVolume.toFixed(2)
                 : (finalBagVolume + drugVolume).toFixed(2),
-        finalConcentration: finalConcentration.toFixed(2),
+        finalConcentration: formatConcentration(finalConcentration),
         diluents:
             Array.isArray(ivPreparation.diluent_options)
                 ? ivPreparation.diluent_options
@@ -5012,7 +5091,7 @@ ${
             <strong>
                 Calculated final concentration:
             </strong>
-            ${finalConcentration.toFixed(2)}
+            ${formatConcentration(finalConcentration)}
             ${doseUnit}/mL
         </p>
 
