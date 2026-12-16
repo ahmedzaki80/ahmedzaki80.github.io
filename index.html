@@ -2467,6 +2467,26 @@ if (bagOptions.length > 0) {
             </h3>
 
 
+            ${
+                hasConcentrationRequirement &&
+                !recommendedBag
+                    ? `
+                    <div style="
+                        margin-bottom:15px;
+                        padding:12px 14px;
+                        background:#fdf3f3;
+                        border:1px solid #e8b4b4;
+                        border-radius:8px;
+                        color:#9b3030;
+                        font-weight:600;
+                    ">
+                        ⚠ No available bag size reaches the required concentration range for this dose. Every option below is outside the range. Check the dose and the available bag sizes, or prepare a non-standard volume and verify it before use.
+                    </div>
+                    `
+                    : ""
+            }
+
+
             ${evaluatedBags
                 .map(
                     bag => {
