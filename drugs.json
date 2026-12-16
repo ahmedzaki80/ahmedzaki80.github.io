@@ -17283,5 +17283,651 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"eribulin": {
+  "generic_name": "Eribulin",
+
+  "brand_names": [
+    "Halaven"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Halaven",
+
+      "active_ingredient": "eribulin mesylate",
+
+      "concentration": "0.5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "1 mg/2 mL vial"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% glucose: eribulin must not be diluted in glucose",
+          "Intravenous bolus or push"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the dose in up to 100 mL of 0.9% sodium chloride, so 50 and 100 mL are the sold sizes offered."
+        },
+
+        "administration": "Intravenous infusion over 2 to 5 minutes after dilution, through good peripheral venous access or a patent central line.",
+
+        "iv_push_or_bolus": "Never as an undiluted bolus; the diluted dose is given over 2 to 5 minutes",
+
+        "mixing": "Add the dose to the saline bag and mix.",
+
+        "compatibility": "0.9% sodium chloride only. Never 5% glucose.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use within the period the product information states for storage at room temperature or refrigerated."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, do not freeze.",
+
+        "special_notes": [
+          "Never dilute eribulin in glucose; 0.9% sodium chloride only.",
+          "Give the diluted dose over 2 to 5 minutes.",
+          "Myelosuppression and peripheral neuropathy are the main dose-limiting effects."
+        ],
+
+        "source": "Approved SmPC for eribulin 0.44 mg/mL solution for injection (Halaven, emc product 100390), section 4.2 method of administration, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Microtubule inhibitor (halichondrin B analogue)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Metastatic breast cancer",
+    "Unresectable liposarcoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use solution, 0.5 mg/mL: no reconstitution needed.",
+
+    "dilution": "Dilute in up to 100 mL of 0.9% sodium chloride. Never glucose.",
+
+    "infusion_time": "2 to 5 minutes."
+  },
+
+  "warnings": [
+    "Neutropenia, dose-limiting.",
+    "Peripheral neuropathy.",
+    "QT prolongation.",
+    "Alopecia and fatigue."
+  ],
+
+  "adverse_effects": [
+    "Neutropenia",
+    "Peripheral neuropathy",
+    "Alopecia",
+    "Fatigue",
+    "Nausea",
+    "Constipation"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Eribulin 0.44 mg/mL solution for injection SmPC (Halaven, emc product 100390)",
+
+      "type": "Regulatory (UK); section 4.2; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/100390/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"zoledronic_acid": {
+  "generic_name": "Zoledronic acid",
+
+  "brand_names": [
+    "Zometa",
+    "Boneimc",
+    "Metadronic",
+    "Osteozomet",
+    "Sunnyshift",
+    "Zoledronic Acid Fresenius Kabi",
+    "Aclasta",
+    "Oprasta",
+    "Zolebonita"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Zometa",
+
+      "active_ingredient": "zoledronic acid",
+
+      "concentration": "0.8 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "4 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Calcium-containing or other divalent cation solutions, such as Ringer lactate",
+          "Rapid infusion: give it over at least 15 minutes"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the concentrate in 100 mL of 0.9% sodium chloride or 5% glucose, and 100 mL is the only size sold here."
+        },
+
+        "administration": "Single intravenous infusion over no less than 15 minutes.",
+
+        "iv_push_or_bolus": "Never give as a bolus: infuse over at least 15 minutes",
+
+        "mixing": "Withdraw the prescribed amount of concentrate and add it to the 100 mL bag, then mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose. Never mix with calcium-containing solutions such as Ringer lactate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature.",
+
+          "5% Dextrose in Water": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature."
+        },
+
+        "vial_stability": "Unopened vial: store below 25 C.",
+
+        "special_notes": [
+          "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
+          "Infuse over at least 15 minutes.",
+          "Check renal function and calcium before the dose."
+        ],
+
+        "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Boneimc",
+
+      "active_ingredient": "zoledronic acid",
+
+      "concentration": "0.8 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "4 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Calcium-containing or other divalent cation solutions, such as Ringer lactate",
+          "Rapid infusion: give it over at least 15 minutes"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the concentrate in 100 mL of 0.9% sodium chloride or 5% glucose, and 100 mL is the only size sold here."
+        },
+
+        "administration": "Single intravenous infusion over no less than 15 minutes.",
+
+        "iv_push_or_bolus": "Never give as a bolus: infuse over at least 15 minutes",
+
+        "mixing": "Withdraw the prescribed amount of concentrate and add it to the 100 mL bag, then mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose. Never mix with calcium-containing solutions such as Ringer lactate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature.",
+
+          "5% Dextrose in Water": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature."
+        },
+
+        "vial_stability": "Unopened vial: store below 25 C.",
+
+        "special_notes": [
+          "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
+          "Infuse over at least 15 minutes.",
+          "Check renal function and calcium before the dose."
+        ],
+
+        "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Metadronic",
+
+      "active_ingredient": "zoledronic acid",
+
+      "concentration": "0.8 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "4 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Calcium-containing or other divalent cation solutions, such as Ringer lactate",
+          "Rapid infusion: give it over at least 15 minutes"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the concentrate in 100 mL of 0.9% sodium chloride or 5% glucose, and 100 mL is the only size sold here."
+        },
+
+        "administration": "Single intravenous infusion over no less than 15 minutes.",
+
+        "iv_push_or_bolus": "Never give as a bolus: infuse over at least 15 minutes",
+
+        "mixing": "Withdraw the prescribed amount of concentrate and add it to the 100 mL bag, then mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose. Never mix with calcium-containing solutions such as Ringer lactate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature.",
+
+          "5% Dextrose in Water": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature."
+        },
+
+        "vial_stability": "Unopened vial: store below 25 C.",
+
+        "special_notes": [
+          "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
+          "Infuse over at least 15 minutes.",
+          "Check renal function and calcium before the dose."
+        ],
+
+        "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Osteozomet",
+
+      "active_ingredient": "zoledronic acid",
+
+      "concentration": "0.8 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "4 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Calcium-containing or other divalent cation solutions, such as Ringer lactate",
+          "Rapid infusion: give it over at least 15 minutes"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the concentrate in 100 mL of 0.9% sodium chloride or 5% glucose, and 100 mL is the only size sold here."
+        },
+
+        "administration": "Single intravenous infusion over no less than 15 minutes.",
+
+        "iv_push_or_bolus": "Never give as a bolus: infuse over at least 15 minutes",
+
+        "mixing": "Withdraw the prescribed amount of concentrate and add it to the 100 mL bag, then mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose. Never mix with calcium-containing solutions such as Ringer lactate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature.",
+
+          "5% Dextrose in Water": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature."
+        },
+
+        "vial_stability": "Unopened vial: store below 25 C.",
+
+        "special_notes": [
+          "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
+          "Infuse over at least 15 minutes.",
+          "Check renal function and calcium before the dose."
+        ],
+
+        "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Sunnyshift",
+
+      "active_ingredient": "zoledronic acid",
+
+      "concentration": "0.8 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "4 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Calcium-containing or other divalent cation solutions, such as Ringer lactate",
+          "Rapid infusion: give it over at least 15 minutes"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the concentrate in 100 mL of 0.9% sodium chloride or 5% glucose, and 100 mL is the only size sold here."
+        },
+
+        "administration": "Single intravenous infusion over no less than 15 minutes.",
+
+        "iv_push_or_bolus": "Never give as a bolus: infuse over at least 15 minutes",
+
+        "mixing": "Withdraw the prescribed amount of concentrate and add it to the 100 mL bag, then mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose. Never mix with calcium-containing solutions such as Ringer lactate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature.",
+
+          "5% Dextrose in Water": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature."
+        },
+
+        "vial_stability": "Unopened vial: store below 25 C.",
+
+        "special_notes": [
+          "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
+          "Infuse over at least 15 minutes.",
+          "Check renal function and calcium before the dose."
+        ],
+
+        "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    },
+
+    {
+      "brand_name": "Zoledronic Acid Fresenius Kabi",
+
+      "active_ingredient": "zoledronic acid",
+
+      "concentration": "0.8 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
+      "presentations": [
+        "4 mg/5 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Calcium-containing or other divalent cation solutions, such as Ringer lactate",
+          "Rapid infusion: give it over at least 15 minutes"
+        ],
+
+        "available_bag_sizes": [
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information dilutes the concentrate in 100 mL of 0.9% sodium chloride or 5% glucose, and 100 mL is the only size sold here."
+        },
+
+        "administration": "Single intravenous infusion over no less than 15 minutes.",
+
+        "iv_push_or_bolus": "Never give as a bolus: infuse over at least 15 minutes",
+
+        "mixing": "Withdraw the prescribed amount of concentrate and add it to the 100 mL bag, then mix.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose. Never mix with calcium-containing solutions such as Ringer lactate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature.",
+
+          "5% Dextrose in Water": "Diluted solution: use it within the period the product information states for storage at 2-8 C or room temperature."
+        },
+
+        "vial_stability": "Unopened vial: store below 25 C.",
+
+        "special_notes": [
+          "Never mix zoledronic acid with calcium-containing solutions; a precipitate forms.",
+          "Infuse over at least 15 minutes.",
+          "Check renal function and calcium before the dose."
+        ],
+
+        "source": "Approved SmPC for zoledronic acid 4 mg/5 mL concentrate for solution for infusion (emc product 2597), sections 4.2 and 6.6, checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Bisphosphonate",
+
+  "category": "Supportive care in oncology",
+
+  "indications": [
+    "Hypercalcaemia of malignancy",
+    "Bone metastases from solid tumours",
+    "Multiple myeloma bone disease"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Concentrate for solution for infusion, 0.8 mg/mL: it must be diluted before use.",
+
+    "dilution": "Dilute in 100 mL of 0.9% sodium chloride or 5% glucose.",
+
+    "infusion_time": "At least 15 minutes."
+  },
+
+  "warnings": [
+    "Renal impairment; check renal function before each dose.",
+    "Hypocalcaemia.",
+    "Osteonecrosis of the jaw.",
+    "Acute phase reaction with fever and flu-like symptoms.",
+    "Never mix with calcium-containing solutions."
+  ],
+
+  "adverse_effects": [
+    "Fever",
+    "Flu-like symptoms",
+    "Hypocalcaemia",
+    "Renal impairment",
+    "Bone pain",
+    "Osteonecrosis of the jaw"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Zoledronic acid 4 mg/5 mL concentrate for solution for infusion SmPC (emc product 2597)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/2597/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
