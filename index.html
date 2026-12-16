@@ -840,6 +840,15 @@ async function searchDrug() {
 
         function updateBagSizes() {
 
+            // Bag sizes are limited to the four sold here (50, 100,
+            // 250, 500 mL) and each drug's list is the intersection
+            // of that set with what its own product information
+            // allows. That list is a hard limit: a size the label
+            // does not permit is never offered, even when it would
+            // bring a small dose inside the concentration range. In
+            // that case the calculator warns and gives the diluent
+            // volume that does reach the range instead.
+
             bagSelect.innerHTML =
                 `<option value="">
                     Select bag size
