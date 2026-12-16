@@ -4880,99 +4880,86 @@
   "generic_name": "Gemcitabine",
 
   "brand_names": [
-    "Gemcitabine",
-    "Gemecitabine Ebewe",
-    "Eupizar"
-  ],
-
-  "drug_class": "Antimetabolite",
-
-  "category": "Oncology",
-
-  "indications": [
-    "Locally advanced or metastatic non-small cell lung cancer",
-    "Locally advanced or metastatic adenocarcinoma of the pancreas",
-    "Bladder cancer in combination with cisplatin",
-    "Unresectable, locally recurrent or metastatic breast cancer in combination with paclitaxel",
-    "Recurrent epithelial ovarian carcinoma in combination with carboplatin"
-  ],
-
-  "routes": [
-    "Intravenous"
-  ],
-
-  "preparation": {
-    "status": "Concentrate for solution for infusion; dilution is required before administration.",
-
-    "dilution": "Dilute the required dose according to the product-specific instructions using the approved diluent for the selected product.",
-
-    "infusion_time": "Administer by intravenous infusion, commonly over 30 minutes according to the prescribed regimen."
-  },
-
-  "warnings": [
-    "Must be diluted before intravenous administration.",
-    "Do not administer as an undiluted intravenous injection.",
-    "Gemcitabine is a hazardous cytotoxic drug; follow institutional hazardous-drug handling procedures.",
-    "Prolongation of infusion time and increased dosing frequency may increase toxicity.",
-    "Monitor complete blood counts before each dose.",
-    "Monitor renal and hepatic function according to the treatment protocol.",
-    "Inspect the solution for particulate matter and discoloration before administration."
-  ],
-
-  "adverse_effects": [
-    "Myelosuppression",
-    "Neutropenia",
-    "Thrombocytopenia",
-    "Anemia",
-    "Nausea and vomiting",
-    "Elevated liver enzymes",
-    "Rash",
-    "Dyspnea",
-    "Fever",
-    "Fatigue",
-    "Peripheral edema"
-  ],
-
-  "references": [
-    {
-      "name": "Gemcitabin Ebewe 40 mg/mL – Summary of Product Characteristics",
-      "type": "Product information"
-    },
-    {
-      "name": "Gemcitabine 38 mg/mL – Summary of Product Characteristics",
-      "type": "Product information"
-    }
+    "Gemzar",
+    "Gemcitabin-Ebewe",
+    "Gemcitabine Actavis",
+    "Gemcitabine Kabi",
+    "Eupizar",
+    "Kansotib"
   ],
 
   "products": [
     {
-      "brand_name": "Gemcitabin Ebewe",
+      "brand_name": "Gemzar",
 
-      "active_ingredient": "gemcitabine",
+      "active_ingredient": "gemcitabine hydrochloride",
 
-      "concentration": "40 mg/mL",
+      "concentration": "38 mg/mL after reconstitution (200 mg + 5 mL; 1 g + 25 mL; 2 g + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at room temperature; do not refrigerate the prepared solution.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused portion."
+      },
 
       "presentations": [
-        "200 mg/5 mL concentrate",
-        "1000 mg/25 mL concentrate",
-        "2000 mg/50 mL concentrate"
+        "200 mg powder for solution for infusion",
+        "1 g powder for solution for infusion"
       ],
 
-      "route": "Intravenous",
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "5 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 5
+          },
+
+          "1 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "25 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 25
+          },
+
+          "2 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
 
         "diluent_options": [
-          "0.9% Sodium Chloride",
-          "5% Glucose in Water"
+          "0.9% Sodium Chloride"
         ],
 
-        "do_not_use": [
-          "Do not administer undiluted",
-          "Do not administer as an intravenous push or bolus"
-        ],
+        "target_concentration": {
+          "minimum": 0.1,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted solution to be diluted with 0.9% sodium chloride to a final concentration of at least 0.1 mg/mL."
+        },
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -4980,62 +4967,446 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select the final total infusion volume according to the prescribed regimen and institutional protocol."
+
+          "basis": "bag",
+
+          "description": "The product information fixes no bag volume: it requires dilution to at least 0.1 mg/mL and a 30-minute infusion. The volume is the one the protocol specifies."
         },
 
-        "administration": "Intravenous infusion, commonly over 30 minutes according to the prescribed regimen.",
+        "administration": "Intravenous infusion over 30 minutes, once weekly or on the days of the cycle the protocol specifies.",
 
-        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
 
-        "mixing": "Transfer the required quantity aseptically into a suitable infusion bag or bottle and dilute with 0.9% Sodium Chloride or 5% Glucose. Mix thoroughly by gentle rotation.",
+        "mixing": "Reconstitute with 0.9% sodium chloride, then dilute in 0.9% sodium chloride and mix by gentle inversion.",
 
-        "line": "Use a suitable intravenous line and preferably a large vein to reduce the risk of vessel damage and extravasation.",
+        "compatibility": "0.9% sodium chloride only. No incompatibilities have been observed with infusion bottles, PVC bags or PVC administration sets.",
 
-        "compatibility": [
-          "0.9% Sodium Chloride",
-          "5% Glucose in Water"
-        ],
+        "product_stability": {
+          "0.9% Sodium Chloride": "Reconstituted and diluted solutions: store at 20-25 C. Do not refrigerate, because crystallisation can occur. Discard if not used within 24 hours after reconstitution."
+        },
+
+        "vial_stability": "Store the powder at room temperature. Reconstituted solutions are for single use: discard any unused portion.",
 
         "special_notes": [
-          "Ready-to-use concentrate; no reconstitution required.",
-          "The product must be diluted before use.",
-          "For single use only.",
-          "Inspect visually before administration.",
-          "Follow institutional hazardous-drug handling procedures.",
-          "Discard unused product according to cytotoxic-drug disposal procedures."
+          "Do not refrigerate the reconstituted or diluted solution: crystallisation can occur.",
+          "Discard the solution if it is not used within 24 hours after reconstitution.",
+          "Infusion times longer than 60 minutes and dosing more often than weekly increase toxicity.",
+          "Inspect for particulate matter and discolouration before use and discard if present.",
+          "Single-dose vial: withdraw the dose and discard the unused portion."
         ],
 
-        "source": "Gemcitabin Ebewe 40 mg/mL Summary of Product Characteristics."
+        "source": "Gemcitabine for injection US prescribing information (DailyMed), preparation, administration and storage sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Gemcitabin-Ebewe",
+
+      "active_ingredient": "gemcitabine hydrochloride",
+
+      "concentration": "38 mg/mL after reconstitution (200 mg + 5 mL; 1 g + 25 mL; 2 g + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at room temperature; do not refrigerate the prepared solution.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused portion."
+      },
+
+      "presentations": [
+        "200 mg powder for solution for infusion",
+        "1 g powder for solution for infusion",
+        "2 g powder for solution for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "5 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 5
+          },
+
+          "1 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "25 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 25
+          },
+
+          "2 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.1,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted solution to be diluted with 0.9% sodium chloride to a final concentration of at least 0.1 mg/mL."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no bag volume: it requires dilution to at least 0.1 mg/mL and a 30-minute infusion. The volume is the one the protocol specifies."
+        },
+
+        "administration": "Intravenous infusion over 30 minutes, once weekly or on the days of the cycle the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Reconstitute with 0.9% sodium chloride, then dilute in 0.9% sodium chloride and mix by gentle inversion.",
+
+        "compatibility": "0.9% sodium chloride only. No incompatibilities have been observed with infusion bottles, PVC bags or PVC administration sets.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Reconstituted and diluted solutions: store at 20-25 C. Do not refrigerate, because crystallisation can occur. Discard if not used within 24 hours after reconstitution."
+        },
+
+        "vial_stability": "Store the powder at room temperature. Reconstituted solutions are for single use: discard any unused portion.",
+
+        "special_notes": [
+          "Do not refrigerate the reconstituted or diluted solution: crystallisation can occur.",
+          "Discard the solution if it is not used within 24 hours after reconstitution.",
+          "Infusion times longer than 60 minutes and dosing more often than weekly increase toxicity.",
+          "Inspect for particulate matter and discolouration before use and discard if present.",
+          "Single-dose vial: withdraw the dose and discard the unused portion."
+        ],
+
+        "source": "Gemcitabine for injection US prescribing information (DailyMed), preparation, administration and storage sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Gemcitabine Actavis",
+
+      "active_ingredient": "gemcitabine hydrochloride",
+
+      "concentration": "38 mg/mL after reconstitution (200 mg + 5 mL; 1 g + 25 mL; 2 g + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at room temperature; do not refrigerate the prepared solution.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused portion."
+      },
+
+      "presentations": [
+        "200 mg powder for solution for infusion",
+        "1 g powder for solution for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "5 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 5
+          },
+
+          "1 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "25 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 25
+          },
+
+          "2 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.1,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted solution to be diluted with 0.9% sodium chloride to a final concentration of at least 0.1 mg/mL."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no bag volume: it requires dilution to at least 0.1 mg/mL and a 30-minute infusion. The volume is the one the protocol specifies."
+        },
+
+        "administration": "Intravenous infusion over 30 minutes, once weekly or on the days of the cycle the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Reconstitute with 0.9% sodium chloride, then dilute in 0.9% sodium chloride and mix by gentle inversion.",
+
+        "compatibility": "0.9% sodium chloride only. No incompatibilities have been observed with infusion bottles, PVC bags or PVC administration sets.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Reconstituted and diluted solutions: store at 20-25 C. Do not refrigerate, because crystallisation can occur. Discard if not used within 24 hours after reconstitution."
+        },
+
+        "vial_stability": "Store the powder at room temperature. Reconstituted solutions are for single use: discard any unused portion.",
+
+        "special_notes": [
+          "Do not refrigerate the reconstituted or diluted solution: crystallisation can occur.",
+          "Discard the solution if it is not used within 24 hours after reconstitution.",
+          "Infusion times longer than 60 minutes and dosing more often than weekly increase toxicity.",
+          "Inspect for particulate matter and discolouration before use and discard if present.",
+          "Single-dose vial: withdraw the dose and discard the unused portion."
+        ],
+
+        "source": "Gemcitabine for injection US prescribing information (DailyMed), preparation, administration and storage sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Gemcitabine Kabi",
+
+      "active_ingredient": "gemcitabine hydrochloride",
+
+      "concentration": "38 mg/mL after reconstitution (200 mg + 5 mL; 1 g + 25 mL; 2 g + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at room temperature; do not refrigerate the prepared solution.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused portion."
+      },
+
+      "presentations": [
+        "1 g powder for solution for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "5 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 5
+          },
+
+          "1 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "25 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 25
+          },
+
+          "2 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "target_concentration": {
+          "minimum": 0.1,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted solution to be diluted with 0.9% sodium chloride to a final concentration of at least 0.1 mg/mL."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no bag volume: it requires dilution to at least 0.1 mg/mL and a 30-minute infusion. The volume is the one the protocol specifies."
+        },
+
+        "administration": "Intravenous infusion over 30 minutes, once weekly or on the days of the cycle the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Reconstitute with 0.9% sodium chloride, then dilute in 0.9% sodium chloride and mix by gentle inversion.",
+
+        "compatibility": "0.9% sodium chloride only. No incompatibilities have been observed with infusion bottles, PVC bags or PVC administration sets.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Reconstituted and diluted solutions: store at 20-25 C. Do not refrigerate, because crystallisation can occur. Discard if not used within 24 hours after reconstitution."
+        },
+
+        "vial_stability": "Store the powder at room temperature. Reconstituted solutions are for single use: discard any unused portion.",
+
+        "special_notes": [
+          "Do not refrigerate the reconstituted or diluted solution: crystallisation can occur.",
+          "Discard the solution if it is not used within 24 hours after reconstitution.",
+          "Infusion times longer than 60 minutes and dosing more often than weekly increase toxicity.",
+          "Inspect for particulate matter and discolouration before use and discard if present.",
+          "Single-dose vial: withdraw the dose and discard the unused portion."
+        ],
+
+        "source": "Gemcitabine for injection US prescribing information (DailyMed), preparation, administration and storage sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
     },
 
     {
       "brand_name": "Eupizar",
 
-      "active_ingredient": "gemcitabine",
+      "active_ingredient": "gemcitabine hydrochloride",
 
-      "concentration": "38 mg/mL",
+      "concentration": "38 mg/mL after reconstitution (200 mg + 5 mL; 1 g + 25 mL; 2 g + 50 mL)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at room temperature; do not refrigerate the prepared solution.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused portion."
+      },
 
       "presentations": [
-        "1000 mg/26.3 mL concentrate"
+        "1 g powder for solution for infusion"
       ],
 
-      "route": "Intravenous",
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
+        "reconstitution": {
+          "200 mg": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "5 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 5
+          },
+
+          "1 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "25 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 25
+          },
+
+          "2 g": {
+            "diluent": "0.9% Sodium Chloride",
+
+            "volume_to_add": "50 mL",
+
+            "resulting_concentration": "38 mg/mL",
+
+            "resulting_volume": 50
+          }
+        },
 
         "diluent_options": [
           "0.9% Sodium Chloride"
         ],
 
-        "do_not_use": [
-          "Do not administer undiluted",
-          "Do not administer as an intravenous push or bolus"
-        ],
+        "target_concentration": {
+          "minimum": 0.1,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted solution to be diluted with 0.9% sodium chloride to a final concentration of at least 0.1 mg/mL."
+        },
 
         "available_bag_sizes": [
+          50,
           100,
           250,
           500
@@ -5043,38 +5414,186 @@
 
         "bag_volume_rule": {
           "type": "user_selected",
+
           "unit": "mL",
-          "basis": "final_total",
-          "description": "Select the final total infusion volume according to the prescribed regimen and institutional protocol."
+
+          "basis": "bag",
+
+          "description": "The product information fixes no bag volume: it requires dilution to at least 0.1 mg/mL and a 30-minute infusion. The volume is the one the protocol specifies."
         },
 
-        "administration": "Intravenous infusion, commonly over 30 minutes according to the prescribed regimen.",
+        "administration": "Intravenous infusion over 30 minutes, once weekly or on the days of the cycle the protocol specifies.",
 
-        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
 
-        "mixing": "Dilute the required dose aseptically with 0.9% Sodium Chloride according to the product-specific instructions and prescribed regimen.",
+        "mixing": "Reconstitute with 0.9% sodium chloride, then dilute in 0.9% sodium chloride and mix by gentle inversion.",
 
-        "line": "Use a suitable intravenous line and monitor the patient during infusion.",
+        "compatibility": "0.9% sodium chloride only. No incompatibilities have been observed with infusion bottles, PVC bags or PVC administration sets.",
 
-        "compatibility": [
+        "product_stability": {
+          "0.9% Sodium Chloride": "Reconstituted and diluted solutions: store at 20-25 C. Do not refrigerate, because crystallisation can occur. Discard if not used within 24 hours after reconstitution."
+        },
+
+        "vial_stability": "Store the powder at room temperature. Reconstituted solutions are for single use: discard any unused portion.",
+
+        "special_notes": [
+          "Do not refrigerate the reconstituted or diluted solution: crystallisation can occur.",
+          "Discard the solution if it is not used within 24 hours after reconstitution.",
+          "Infusion times longer than 60 minutes and dosing more often than weekly increase toxicity.",
+          "Inspect for particulate matter and discolouration before use and discard if present.",
+          "Single-dose vial: withdraw the dose and discard the unused portion."
+        ],
+
+        "source": "Gemcitabine for injection US prescribing information (DailyMed), preparation, administration and storage sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
+      }
+    },
+
+    {
+      "brand_name": "Kansotib",
+
+      "active_ingredient": "gemcitabine hydrochloride",
+
+      "concentration": "38 mg/mL concentrate solution",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store at room temperature; do not refrigerate the prepared solution.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused portion."
+      },
+
+      "presentations": [
+        "200 mg/5.26 mL concentrate for solution for infusion",
+        "1000 mg/26.3 mL concentrate for solution for infusion"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
           "0.9% Sodium Chloride"
         ],
 
-        "special_notes": [
-          "Gemcitabine 38 mg/mL concentrate.",
-          "Must be diluted before intravenous administration.",
-          "For single use only.",
-          "Inspect visually before administration.",
-          "Follow institutional hazardous-drug handling procedures.",
-          "Discard unused product according to cytotoxic-drug disposal procedures."
+        "target_concentration": {
+          "minimum": 0.1,
+
+          "unit": "mg/mL",
+
+          "description": "The product information requires the reconstituted solution to be diluted with 0.9% sodium chloride to a final concentration of at least 0.1 mg/mL."
+        },
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250,
+          500
         ],
 
-        "source": "Gemcitabine 38 mg/mL product information; verify the current local Eupizar leaflet before clinical use."
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes no bag volume: it requires dilution to at least 0.1 mg/mL and a 30-minute infusion. The volume is the one the protocol specifies."
+        },
+
+        "administration": "Intravenous infusion over 30 minutes, once weekly or on the days of the cycle the protocol specifies.",
+
+        "iv_push_or_bolus": "Do not give as an intravenous push or bolus.",
+
+        "mixing": "Reconstitute with 0.9% sodium chloride, then dilute in 0.9% sodium chloride and mix by gentle inversion.",
+
+        "compatibility": "0.9% sodium chloride only. No incompatibilities have been observed with infusion bottles, PVC bags or PVC administration sets.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Reconstituted and diluted solutions: store at 20-25 C. Do not refrigerate, because crystallisation can occur. Discard if not used within 24 hours after reconstitution."
+        },
+
+        "vial_stability": "Store the powder at room temperature. Reconstituted solutions are for single use: discard any unused portion.",
+
+        "special_notes": [
+          "Do not refrigerate the reconstituted or diluted solution: crystallisation can occur.",
+          "Discard the solution if it is not used within 24 hours after reconstitution.",
+          "Infusion times longer than 60 minutes and dosing more often than weekly increase toxicity.",
+          "Inspect for particulate matter and discolouration before use and discard if present.",
+          "Single-dose vial: withdraw the dose and discard the unused portion."
+        ],
+
+        "source": "Gemcitabine for injection US prescribing information (DailyMed), preparation, administration and storage sections, checked 16 December 2026. Brand names and presentations from the Egyptian market data."
       }
+    }
+  ],
+
+  "drug_class": "Antimetabolite (nucleoside analogue)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Pancreatic cancer",
+    "Non-small cell lung cancer",
+    "Ovarian cancer",
+    "Breast cancer",
+    "Bladder cancer"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for solution for infusion, reconstituted to 38 mg/mL, or a 38 mg/mL concentrate solution; both must be diluted before infusion.",
+
+    "dilution": "Dilute with 0.9% sodium chloride to a final concentration of at least 0.1 mg/mL. The product information fixes no bag volume.",
+
+    "infusion_time": "30 minutes. Longer infusions increase toxicity."
+  },
+
+  "warnings": [
+    "Myelosuppression, mainly neutropenia and thrombocytopenia.",
+    "Schedule-dependent toxicity: infusion times over 60 minutes or more frequent dosing increase toxicity.",
+    "Haemolytic uraemic syndrome and renal failure.",
+    "Capillary leak syndrome and posterior reversible encephalopathy syndrome.",
+    "Pulmonary toxicity, including interstitial pneumonitis.",
+    "Radiation recall and exacerbation of radiation toxicity."
+  ],
+
+  "adverse_effects": [
+    "Myelosuppression",
+    "Nausea and vomiting",
+    "Influenza-like symptoms",
+    "Rash",
+    "Peripheral oedema",
+    "Raised liver enzymes",
+    "Alopecia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Gemcitabine for injection, US prescribing information (DailyMed)",
+
+      "type": "Regulatory (US); preparation, administration and storage; checked 16 Dec 2026",
+
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44bcc16c-341d-49e8-a1c6-95d084667aca"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
-  "oxaliplatin": {
+
+"oxaliplatin": {
   "generic_name": "Oxaliplatin",
 
   "brand_names": [
