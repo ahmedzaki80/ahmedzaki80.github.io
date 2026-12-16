@@ -4651,7 +4651,7 @@ ${
                                         ">
                                             Resulting concentration:
                                             ${reconstitution.concentration.toFixed(2)}
-                                            mg/mL
+                                            ${doseUnit}/mL
                                         </div>
 
                                     </div>
@@ -4705,7 +4705,7 @@ ${
                 Calculated final concentration:
             </strong>
             ${finalConcentration.toFixed(2)}
-            mg/mL
+            ${doseUnit}/mL
         </p>
 
 
@@ -4799,7 +4799,7 @@ function buildPreparationLabel() {
             ["Diluent", diluent, true],
             ["Diluent volume", calc.diluentVolume + " mL", false],
             ["Final volume", calc.finalVolume + " mL", false],
-            ["Final conc.", calc.finalConcentration + " mg/mL", false]
+            ["Final conc.", calc.finalConcentration + " " + (calc.doseUnit || "mg") + "/mL", false]
         ];
 
     const label = document.getElementById("labelPrint");
