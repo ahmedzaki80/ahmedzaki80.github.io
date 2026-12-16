@@ -323,160 +323,618 @@
 },
 "trastuzumab": {
   "generic_name": "Trastuzumab",
+
   "brand_names": [
     "Herceptin",
-    "Herceptin Hylecta",
-    "Trastuza"
+    "Kanjinti",
+    "Ogivri",
+    "Hertraz",
+    "Hervive",
+    "Trastuthera"
   ],
-  "drug_class": "Monoclonal antibody",
-  "category": "Oncology",
+
   "products": [
     {
       "brand_name": "Herceptin",
+
       "active_ingredient": "trastuzumab",
-      "concentration": "21 mg/mL after reconstitution",
+
+      "concentration": "21 mg/mL after reconstitution (150 mg vial)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+        "reuse_after_first_puncture": false,
+        "storage_conditions": "Store in a refrigerator at 2-8 C; keep in the outer carton.",
+        "reuse_conditions": "Single-dose vial: discard any solution left after the dose is withdrawn."
+      },
+
       "presentations": [
-        "150 mg single-dose vial"
+        "150 mg powder for concentrate for solution for infusion (single-dose vial)"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
+
       "iv_preparation": {
         "reconstitution": {
-          "diluent": "Sterile Water for Injection (SWFI)",
-          "volume": "7.4 mL",
-          "resulting_concentration": "21 mg/mL",
-          "resulting_volume": 7.15,
-          "method": "Slowly inject 7.4 mL SWFI into the vial, directing the stream into the cake. Gently swirl to aid reconstitution; do not shake. Allow the vial to stand undisturbed for approximately 5 minutes if slight foaming is present."
+          "150 mg": {
+            "diluent": "Sterile Water for Injection",
+
+            "volume_to_add": "7.2 mL",
+
+            "resulting_concentration": "21 mg/mL",
+
+            "resulting_volume": 7.4
+          }
         },
+
         "diluent_options": [
           "0.9% Sodium Chloride"
         ],
+
         "do_not_use": [
-          "5% Dextrose in Water"
+          "5% Dextrose in Water",
+          "Any glucose-containing solution"
         ],
+
         "available_bag_sizes": [
           250
         ],
+
         "bag_volume_rule": {
           "type": "fixed",
+
           "volume": 250,
+
           "unit": "mL",
+
           "basis": "bag",
-          "description": "Add the required volume of reconstituted Herceptin to a 250 mL 0.9% Sodium Chloride infusion bag."
+
+          "description": "The product information fixes the infusion bag at 250 mL of 0.9% Sodium Chloride. The dose volume is added to that bag, so the final concentration is the dose divided by 250 mL plus the dose volume."
         },
-        "administration": "Intravenous infusion",
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
-        "mixing": "Gently invert the infusion bag to mix; do not shake",
+
+        "administration": "Intravenous infusion through a dedicated line. First dose over 90 minutes; if that is tolerated, later doses may be given over 30 minutes.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Gently invert the bag to mix; do not shake.",
+
+        "vial_stability": "Reconstituted solution: 48 hours at 2-8 C (EMA Herceptin SmPC 6.3).",
+
         "product_stability": {
-          "reconstituted_vial": "If not used immediately, store at 2–8°C for up to 24 hours. Do not freeze. Discard unused solution after 24 hours.",
-          "normal_saline": "Store diluted infusion at 2–8°C for no more than 24 hours prior to use. Do not freeze."
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: up to 30 days at 2-8 C plus 24 hours at or below 30 C (EMA Herceptin SmPC 6.3)."
         },
-        "source": "Herceptin FDA Prescribing Information — verify current product-specific information before clinical use"
+
+        "special_notes": [
+          "Powder for concentrate for solution for infusion: reconstitute first, then dilute.",
+          "Dilute the withdrawn dose in a 250 mL bag of 0.9% Sodium Chloride.",
+          "Do not use glucose (dextrose) solutions: they cause aggregation of the protein.",
+          "Do not administer as an intravenous push or bolus.",
+          "Do not freeze the reconstituted or the diluted solution.",
+          "The label fixes the infusion bag at 250 mL; it does not state a final concentration range.",
+          "The 150 mg vial is reconstituted with 7.2 mL of Sterile Water for Injection to give 7.4 mL at about 21 mg/mL."
+        ],
+
+        "source": "EMA Herceptin SmPC (150 mg vial), sections 4.2, 6.2, 6.3 and 6.6, checked 16 December 2026."
       }
     },
+
     {
-      "brand_name": "Herceptin Hylecta",
-      "active_ingredient": "trastuzumab + hyaluronidase-oysk",
-      "concentration": "120 mg trastuzumab + 2,000 units hyaluronidase per mL",
-      "presentations": [
-        "600 mg trastuzumab + 10,000 units hyaluronidase / 5 mL single-dose vial"
-      ],
-      "route": "Subcutaneous",
-      "sc_preparation": {
-        "dose": "600 mg trastuzumab + 10,000 units hyaluronidase",
-        "volume": "5 mL",
-        "frequency": "Every 3 weeks",
-        "administration": "Subcutaneous injection over approximately 2–5 minutes",
-        "iv_use": "Do not administer intravenously",
-        "preparation": "Ready-to-use solution; no reconstitution or dilution required",
-        "storage": "Store refrigerated at 2–8°C in the original carton and protect from light. Do not freeze or shake.",
-        "source": "Herceptin Hylecta FDA Prescribing Information — verify current product-specific information before clinical use"
-      }
-    },
-    {
-      "brand_name": "Trastuza",
+      "brand_name": "Herceptin",
+
       "active_ingredient": "trastuzumab",
-      "concentration": "21 mg/mL after reconstitution",
+
+      "concentration": "21 mg/mL after reconstitution (440 mg vial)",
+
+      "vial_use_policy": {
+        "container_type": "multi-dose vial, reconstituted with the bacteriostatic water supplied",
+        "reuse_after_first_puncture": true,
+        "in_use_period_days": 28,
+        "storage_conditions": "Reconstituted vial stored in a refrigerator at 2-8 C.",
+        "reuse_conditions": "Only when reconstituted with the bacteriostatic water supplied with the vial; write the 28-day discard date on the vial and discard it after that."
+      },
+
       "presentations": [
-        "440 mg multidose vial + 20 mL WFI"
+        "440 mg powder for concentrate for solution for infusion (multi-dose vial, with 20 mL bacteriostatic water for injection)"
       ],
-      "route": "Intravenous",
+
+      "route": "Intravenous infusion",
+
       "iv_preparation": {
         "reconstitution": {
-          "diluent": "Water for Injection (WFI) supplied with the product",
-          "volume": "20 mL",
-          "resulting_concentration": "21 mg/mL",
-          "resulting_volume": "Approximately 21 mL",
-          "method": "Slowly inject 20 mL of the supplied diluent into the vial, directing the stream into the lyophilized cake. Gently swirl to aid reconstitution; do not shake. Allow the vial to stand undisturbed for approximately 5 minutes if slight foaming is present."
+          "440 mg": {
+            "diluent": "Bacteriostatic Water for Injection (1.1% benzyl alcohol)",
+
+            "volume_to_add": "20 mL",
+
+            "resulting_concentration": "21 mg/mL",
+
+            "resulting_volume": 20
+          }
         },
+
         "diluent_options": [
           "0.9% Sodium Chloride"
         ],
+
         "do_not_use": [
-          "5% Dextrose in Water"
+          "5% Dextrose in Water",
+          "Any glucose-containing solution"
         ],
+
         "available_bag_sizes": [
           250
         ],
+
         "bag_volume_rule": {
           "type": "fixed",
+
           "volume": 250,
+
           "unit": "mL",
-          "description": "Add the required volume of reconstituted trastuzumab to a 250 mL 0.9% Sodium Chloride infusion bag."
+
+          "basis": "bag",
+
+          "description": "The product information fixes the infusion bag at 250 mL of 0.9% Sodium Chloride. The dose volume is added to that bag, so the final concentration is the dose divided by 250 mL plus the dose volume."
         },
-        "administration": "Intravenous infusion",
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
-        "mixing": "Gently invert the infusion bag to mix; do not shake",
+
+        "administration": "Intravenous infusion through a dedicated line. First dose over 90 minutes; if that is tolerated, later doses may be given over 30 minutes.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Gently invert the bag to mix; do not shake.",
+
+        "vial_stability": "Reconstituted with bacteriostatic water: 28 days at 2-8 C. Reconstituted with plain Sterile Water for Injection (if the patient cannot have benzyl alcohol): use immediately and discard what is left (FDA Herceptin label 2.3 and 16.2).",
+
         "product_stability": {
-          "reconstituted_vial": "Follow the current Trastuza product information for storage and in-use stability after reconstitution.",
-          "normal_saline": "Follow the current Trastuza product information for storage and in-use stability after dilution."
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: store at 2-8 C for no more than 24 hours before use (FDA Herceptin label 16.2)."
         },
-        "source": "Egyptian Drug Authority — Trastuza 440 mg registration information; verify current EIPICO product information before clinical use"
+
+        "special_notes": [
+          "Powder for concentrate for solution for infusion: reconstitute first, then dilute.",
+          "Dilute the withdrawn dose in a 250 mL bag of 0.9% Sodium Chloride.",
+          "Do not use glucose (dextrose) solutions: they cause aggregation of the protein.",
+          "Do not administer as an intravenous push or bolus.",
+          "Do not freeze the reconstituted or the diluted solution.",
+          "The label fixes the infusion bag at 250 mL; it does not state a final concentration range.",
+          "The 440 mg vial is reconstituted with 20 mL of the bacteriostatic water supplied with it to give 20 mL at about 21 mg/mL.",
+          "Use plain Sterile Water for Injection instead only when the patient cannot receive benzyl alcohol; that solution has no preservative and must be used at once."
+        ],
+
+        "source": "FDA Herceptin (trastuzumab) prescribing information, sections 2.3 and 16.2, checked 16 December 2026."
+      }
+    },
+
+    {
+      "brand_name": "Kanjinti",
+
+      "active_ingredient": "trastuzumab",
+
+      "concentration": "21 mg/mL after reconstitution (420 mg vial)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+        "reuse_after_first_puncture": false,
+        "storage_conditions": "Store in a refrigerator at 2-8 C; keep in the outer carton.",
+        "reuse_conditions": "Single-dose vial: discard any solution left after the dose is withdrawn."
+      },
+
+      "presentations": [
+        "420 mg powder for concentrate for solution for infusion (single-dose vial)"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "420 mg": {
+            "diluent": "Sterile Water for Injection",
+
+            "volume_to_add": "20 mL",
+
+            "resulting_concentration": "21 mg/mL",
+
+            "resulting_volume": 21
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% Dextrose in Water",
+          "Any glucose-containing solution"
+        ],
+
+        "available_bag_sizes": [
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 250,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the infusion bag at 250 mL of 0.9% Sodium Chloride. The dose volume is added to that bag, so the final concentration is the dose divided by 250 mL plus the dose volume."
+        },
+
+        "administration": "Intravenous infusion through a dedicated line. First dose over 90 minutes; if that is tolerated, later doses may be given over 30 minutes.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Gently invert the bag to mix; do not shake.",
+
+        "vial_stability": "Reconstituted solution: 48 hours at 2-8 C (EMA Kanjinti SmPC 6.3).",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: up to 30 days at 2-8 C plus 24 hours at or below 30 C (EMA Kanjinti SmPC 6.3)."
+        },
+
+        "special_notes": [
+          "Powder for concentrate for solution for infusion: reconstitute first, then dilute.",
+          "Dilute the withdrawn dose in a 250 mL bag of 0.9% Sodium Chloride.",
+          "Do not use glucose (dextrose) solutions: they cause aggregation of the protein.",
+          "Do not administer as an intravenous push or bolus.",
+          "Do not freeze the reconstituted or the diluted solution.",
+          "The label fixes the infusion bag at 250 mL; it does not state a final concentration range.",
+          "Prepare in a laminar flow hood or biological safety cabinet (Kanjinti SmPC 6.6).",
+          "A 5% volume overage means the full 420 mg can be withdrawn from the vial."
+        ],
+
+        "source": "EMA Kanjinti SmPC, sections 6.3 and 6.6, checked 16 December 2026."
+      }
+    },
+
+    {
+      "brand_name": "Ogivri",
+
+      "active_ingredient": "trastuzumab",
+
+      "concentration": "21 mg/mL after reconstitution (150 mg vial)",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+        "reuse_after_first_puncture": false,
+        "storage_conditions": "Store in a refrigerator at 2-8 C; keep in the outer carton.",
+        "reuse_conditions": "Single-dose vial: discard any solution left after the dose is withdrawn."
+      },
+
+      "presentations": [
+        "150 mg powder for concentrate for solution for infusion (single-dose vial)"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "150 mg": {
+            "diluent": "Sterile Water for Injection",
+
+            "volume_to_add": "7.2 mL",
+
+            "resulting_concentration": "21 mg/mL",
+
+            "resulting_volume": 7.4
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% Dextrose in Water",
+          "Any glucose-containing solution"
+        ],
+
+        "available_bag_sizes": [
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 250,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the infusion bag at 250 mL of 0.9% Sodium Chloride. The dose volume is added to that bag, so the final concentration is the dose divided by 250 mL plus the dose volume."
+        },
+
+        "administration": "Intravenous infusion through a dedicated line. First dose over 90 minutes; if that is tolerated, later doses may be given over 30 minutes.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Gently invert the bag to mix; do not shake.",
+
+        "vial_stability": "Reconstituted solution: 10 days at 2-8 C (EMA Ogivri SmPC 6.3).",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: up to 90 days at 2-8 C plus 24 hours at or below 30 C (EMA Ogivri SmPC 6.3)."
+        },
+
+        "special_notes": [
+          "Powder for concentrate for solution for infusion: reconstitute first, then dilute.",
+          "Dilute the withdrawn dose in a 250 mL bag of 0.9% Sodium Chloride.",
+          "Do not use glucose (dextrose) solutions: they cause aggregation of the protein.",
+          "Do not administer as an intravenous push or bolus.",
+          "Do not freeze the reconstituted or the diluted solution.",
+          "The label fixes the infusion bag at 250 mL; it does not state a final concentration range.",
+          "Ogivri's own stability limits are longer than the reference product's; use the figures for the brand in hand."
+        ],
+
+        "source": "EMA Ogivri SmPC, sections 6.3 and 6.6, checked 16 December 2026."
+      }
+    },
+
+    {
+      "brand_name": "Ogivri",
+
+      "active_ingredient": "trastuzumab",
+
+      "concentration": "21 mg/mL after reconstitution (440 mg vial)",
+
+      "vial_use_policy": {
+        "container_type": "multi-dose vial, reconstituted with the bacteriostatic water supplied",
+        "reuse_after_first_puncture": true,
+        "in_use_period_days": 28,
+        "storage_conditions": "Reconstituted vial stored in a refrigerator at 2-8 C.",
+        "reuse_conditions": "Only when reconstituted with the bacteriostatic water supplied with the vial; write the 28-day discard date on the vial and discard it after that."
+      },
+
+      "presentations": [
+        "440 mg powder for concentrate for solution for infusion (multi-dose vial, with bacteriostatic water for injection)"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "440 mg": {
+            "diluent": "Bacteriostatic Water for Injection (1.1% benzyl alcohol)",
+
+            "volume_to_add": "20 mL",
+
+            "resulting_concentration": "21 mg/mL",
+
+            "resulting_volume": 20
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% Dextrose in Water",
+          "Any glucose-containing solution"
+        ],
+
+        "available_bag_sizes": [
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 250,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the infusion bag at 250 mL of 0.9% Sodium Chloride. The dose volume is added to that bag, so the final concentration is the dose divided by 250 mL plus the dose volume."
+        },
+
+        "administration": "Intravenous infusion through a dedicated line. First dose over 90 minutes; if that is tolerated, later doses may be given over 30 minutes.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Gently invert the bag to mix; do not shake.",
+
+        "vial_stability": "Reconstituted with bacteriostatic water: 28 days at 2-8 C. Reconstituted with plain Sterile Water for Injection: use immediately (Ogivri product monograph, preparation and storage).",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride from a bacteriostatic-water vial: up to 24 hours at 2-8 C (Ogivri product monograph)."
+        },
+
+        "special_notes": [
+          "Powder for concentrate for solution for infusion: reconstitute first, then dilute.",
+          "Dilute the withdrawn dose in a 250 mL bag of 0.9% Sodium Chloride.",
+          "Do not use glucose (dextrose) solutions: they cause aggregation of the protein.",
+          "Do not administer as an intravenous push or bolus.",
+          "Do not freeze the reconstituted or the diluted solution.",
+          "The label fixes the infusion bag at 250 mL; it does not state a final concentration range.",
+          "Label the multi-dose vial with the date 28 days after reconstitution.",
+          "The 440 mg presentation follows the multi-dose instructions; the 150 mg presentation has its own limits."
+        ],
+
+        "source": "Ogivri (trastuzumab) product monograph, Biocon Biologics, 440 mg vial, checked 16 December 2026."
+      }
+    },
+
+    {
+      "brand_name": "Hertraz",
+
+      "active_ingredient": "trastuzumab",
+
+      "concentration": "21 mg/mL after reconstitution (440 mg vial)",
+
+      "vial_use_policy": {
+        "container_type": "multi-dose vial, reconstituted with the bacteriostatic water supplied",
+        "reuse_after_first_puncture": true,
+        "in_use_period_days": 28,
+        "storage_conditions": "Reconstituted vial stored in a refrigerator at 2-8 C.",
+        "reuse_conditions": "Only when reconstituted with the bacteriostatic water supplied with the vial; write the 28-day discard date on the vial and discard it after that."
+      },
+
+      "presentations": [
+        "440 mg powder for concentrate for solution for infusion (multi-dose vial, with bacteriostatic water for injection)"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "reconstitution": {
+          "440 mg": {
+            "diluent": "Bacteriostatic Water for Injection (1.1% benzyl alcohol)",
+
+            "volume_to_add": "20 mL",
+
+            "resulting_concentration": "21 mg/mL",
+
+            "resulting_volume": 20
+          }
+        },
+
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% Dextrose in Water",
+          "Any glucose-containing solution"
+        ],
+
+        "available_bag_sizes": [
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "fixed",
+
+          "volume": 250,
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the infusion bag at 250 mL of 0.9% Sodium Chloride. The dose volume is added to that bag, so the final concentration is the dose divided by 250 mL plus the dose volume."
+        },
+
+        "administration": "Intravenous infusion through a dedicated line. First dose over 90 minutes; if that is tolerated, later doses may be given over 30 minutes.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Gently invert the bag to mix; do not shake.",
+
+        "vial_stability": "Reconstituted with bacteriostatic water: 28 days at 2-8 C (Egyptian product listing for Hertraz).",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted in 0.9% sodium chloride: stable for 48 hours at or below 25 C (Egyptian product listing for Hertraz)."
+        },
+
+        "special_notes": [
+          "Powder for concentrate for solution for infusion: reconstitute first, then dilute.",
+          "Dilute the withdrawn dose in a 250 mL bag of 0.9% Sodium Chloride.",
+          "Do not use glucose (dextrose) solutions: they cause aggregation of the protein.",
+          "Do not administer as an intravenous push or bolus.",
+          "Do not freeze the reconstituted or the diluted solution.",
+          "The label fixes the infusion bag at 250 mL; it does not state a final concentration range.",
+          "This is the only brand here whose stability figures come from the Egyptian listing rather than a manufacturer or regulator document; confirm them against the box leaflet before relying on the 48-hour diluted limit."
+        ],
+
+        "source": "Egyptian product listing for Hertraz 440 mg (Mylan), which reproduces the leaflet storage section; secondary source, checked 16 December 2026."
       }
     }
   ],
+
+  "drug_class": "Monoclonal antibody",
+
+  "category": "Oncology",
+
   "indications": [
-    "HER2-positive breast cancer",
+    "HER2-positive early breast cancer",
+    "HER2-positive metastatic breast cancer",
     "HER2-positive metastatic gastric cancer"
   ],
+
   "routes": [
-    "Intravenous infusion",
-    "Subcutaneous administration for specific products"
+    "Intravenous infusion"
   ],
+
   "preparation": {
-    "status": "Product-specific preparation requirements apply",
-    "dilution": "Refer to the current official product information for the selected product",
-    "infusion_time": "Product- and regimen-dependent"
+    "status": "Lyophilised powder for concentrate for solution for infusion: reconstitute the vial, then dilute the dose before administration.",
+
+    "dilution": "Reconstitute with the volume of diluent for that vial strength to about 21 mg/mL, withdraw the dose and add it to a 250 mL bag of 0.9% Sodium Chloride. Do not use glucose solutions: they cause aggregation of the protein.",
+
+    "infusion_time": "First dose over 90 minutes; if tolerated, later doses may be infused over 30 minutes. Never as an IV push or bolus."
   },
+
   "warnings": [
-    "Cardiac function monitoring may be required.",
-    "Infusion-related reactions may occur.",
-    "Herceptin Hylecta is for subcutaneous use only and must not be administered intravenously."
+    "Cardiomyopathy and heart failure: check cardiac function before and during treatment.",
+    "Infusion-related reactions, including fever, chills and dyspnoea, mostly with the first dose.",
+    "Pulmonary toxicity and embryo-fetal toxicity are labelled risks.",
+    "Febrile neutropenia is more frequent when given with myelosuppressive chemotherapy."
   ],
+
   "adverse_effects": [
     "Infusion-related reactions",
-    "Diarrhea",
+    "Cardiotoxicity",
     "Fatigue",
-    "Cardiac dysfunction"
+    "Diarrhoea",
+    "Rash"
   ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
   "references": [
     {
-      "name": "FDA — Herceptin Prescribing Information",
-      "type": "Regulatory"
+      "name": "EMA - Herceptin SmPC (trastuzumab)",
+
+      "type": "Regulatory (EU); sections 4.2, 6.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/herceptin-epar-product-information_en.pdf"
     },
+
     {
-      "name": "FDA — Herceptin Hylecta Prescribing Information",
-      "type": "Regulatory"
+      "name": "FDA - Herceptin (trastuzumab) prescribing information",
+
+      "type": "Regulatory (US); sections 2.3, 16.2; checked 16 Dec 2026",
+
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/103792s5311lbl.pdf"
     },
+
     {
-      "name": "Egyptian Drug Authority — Trastuza 440 mg",
-      "type": "Regulatory"
+      "name": "EMA - Kanjinti SmPC (trastuzumab)",
+
+      "type": "Regulatory (EU); sections 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/kanjinti-epar-product-information_en.pdf"
     },
+
     {
-      "name": "Cancer Care Ontario — Trastuzumab",
-      "type": "Cancer Drug Monograph"
+      "name": "EMA - Ogivri SmPC (trastuzumab)",
+
+      "type": "Regulatory (EU); sections 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/ogivri-epar-product-information_en.pdf"
+    },
+
+    {
+      "name": "Ogivri product monograph (Biocon Biologics), 440 mg vial",
+
+      "type": "Manufacturer product monograph; checked 16 Dec 2026",
+
+      "url": "https://assets.bioconbiologics.com/asset/225989342563/document_vku0vduigh6sh5b8tcnncbb46t/product-monograph-ogivri-EN.pdf"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
-}, "pertuzumab": {
+},
+"pertuzumab": {
   "generic_name": "Pertuzumab",
   "brand_names": [
     "Perjeta"
