@@ -3,24 +3,35 @@
   "generic_name": "Rituximab",
 
   "brand_names": [
-    "Rituxan",
-    "Truxima",
-    "Riabni",
-    "Ruxience"
+    "MabThera",
+    "Rixathon",
+    "Rituxera"
   ],
 
   "products": [
     {
-      "brand_name": "Rituxan",
+      "brand_name": "MabThera",
+
       "active_ingredient": "rituximab",
+
       "concentration": "10 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store in a refrigerator at 2-8 C. Do not freeze. Keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/10 mL single-dose vial",
-        "500 mg/50 mL single-dose vial"
+        "100 mg/10 mL concentrate for solution for infusion (pack of 2 vials)",
+        "500 mg/50 mL concentrate for solution for infusion (pack of 1 vial)"
       ],
 
-      "route": "Intravenous",
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -30,7 +41,9 @@
 
         "target_concentration": {
           "minimum": 1,
+
           "maximum": 4,
+
           "unit": "mg/mL"
         },
 
@@ -39,33 +52,65 @@
           500
         ],
 
-        "administration": "Intravenous infusion",
+        "bag_volume_rule": {
+          "type": "user_selected",
 
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+          "unit": "mL",
 
-        "mixing": "Gently invert the infusion bag to mix. Do not shake.",
+          "basis": "bag",
 
-        "vial_stability": "Discard unused portion.",
-
-        "product_stability": {
-          "diluted_solution": "If not used immediately, store according to current product-specific stability requirements."
+          "description": "The selected volume is the volume of the infusion bag before the concentrate is added. Rituximab must end up at 1-4 mg/mL in the final bag, so the calculator checks the concentration for the bag you choose and recommends the bags that fit."
         },
 
-        "source": "FDA Rituxan Prescribing Information — verify current product-specific instructions before clinical use"
+        "administration": "Intravenous infusion through a dedicated line. First infusion: start at 50 mg/h and increase by 50 mg/h every 30 minutes to a maximum of 400 mg/h. Subsequent infusions: start at 100 mg/h and increase by 100 mg/h every 30 minutes to a maximum of 400 mg/h.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Aseptically withdraw the required volume of concentrate and add it to the infusion bag, then gently invert the bag to mix. Do not shake.",
+
+        "vial_stability": "Single-dose vial. Discard any unused concentrate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Physically and chemically stable for 30 days at 2-8 C plus a further 24 hours at 30 C or below after aseptic dilution (EMA MabThera SmPC 6.3).",
+
+          "5% Dextrose": "Physically and chemically stable for 24 hours at 2-8 C plus a further 12 hours at room temperature after aseptic dilution (EMA MabThera SmPC 6.3)."
+        },
+
+        "special_notes": [
+          "Concentrate for solution for infusion; it must be diluted before administration.",
+          "No antimicrobial preservative: prepare with aseptic technique and use the prepared bag immediately unless it was compounded under validated aseptic conditions.",
+          "Premedicate with an antipyretic and an antihistamine before each infusion.",
+          "Store unopened vials at 2-8 C, do not freeze, and keep the vial in the outer carton to protect it from light.",
+          "MabThera 1400 mg/11.7 mL solution for subcutaneous injection is also sold in Egypt. It is a fixed dose with no dilution step, so it is not part of this intravenous calculator."
+        ],
+
+        "source": "Roche MabThera product information (August 2022) and the EMA MabThera SmPC, sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The Egyptian package leaflet is not attached yet; confirm against it before use."
       }
     },
 
     {
-      "brand_name": "Truxima",
-      "active_ingredient": "rituximab-abbs",
+      "brand_name": "Rixathon",
+
+      "active_ingredient": "rituximab",
+
       "concentration": "10 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store in a refrigerator at 2-8 C. Do not freeze. Keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/10 mL single-dose vial",
-        "500 mg/50 mL single-dose vial"
+        "100 mg/10 mL concentrate for solution for infusion (pack of 2 vials)",
+        "500 mg/50 mL concentrate for solution for infusion (pack of 1 vial)"
       ],
 
-      "route": "Intravenous",
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -75,7 +120,9 @@
 
         "target_concentration": {
           "minimum": 1,
+
           "maximum": 4,
+
           "unit": "mg/mL"
         },
 
@@ -84,33 +131,66 @@
           500
         ],
 
-        "administration": "Intravenous infusion",
+        "bag_volume_rule": {
+          "type": "user_selected",
 
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+          "unit": "mL",
 
-        "mixing": "Gently invert the infusion bag to mix. Do not shake.",
+          "basis": "bag",
 
-        "vial_stability": "Discard unused portion.",
-
-        "product_stability": {
-          "diluted_solution": "Store refrigerated at 2–8°C for up to 24 hours according to current product information."
+          "description": "The selected volume is the volume of the infusion bag before the concentrate is added. Rituximab must end up at 1-4 mg/mL in the final bag, so the calculator checks the concentration for the bag you choose and recommends the bags that fit."
         },
 
-        "source": "Current FDA/DailyMed Truxima Prescribing Information — verify before clinical use"
+        "administration": "Intravenous infusion through a dedicated line. First infusion: start at 50 mg/h and increase by 50 mg/h every 30 minutes to a maximum of 400 mg/h. Subsequent infusions: start at 100 mg/h and increase by 100 mg/h every 30 minutes to a maximum of 400 mg/h.",
+
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
+
+        "mixing": "Aseptically withdraw the required volume of concentrate and add it to the infusion bag, then gently invert the bag to mix. Do not shake.",
+
+        "vial_stability": "Single-dose vial. Discard any unused concentrate.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Stable for 30 days at 2-8 C and then 24 hours at 25 C or below, or for 7 days at 30 C or below while protected from light, after aseptic dilution in 0.9% sodium chloride (Rixathon SmPC 6.3).",
+
+          "5% Dextrose": "Stable for 24 hours at 2-8 C and then 12 hours at 25 C or below after aseptic dilution in 5% glucose (Rixathon SmPC 6.3)."
+        },
+
+        "special_notes": [
+          "Concentrate for solution for infusion; it must be diluted before administration.",
+          "No antimicrobial preservative: prepare with aseptic technique and use the prepared bag immediately unless it was compounded under validated aseptic conditions.",
+          "Premedicate with an antipyretic and an antihistamine before each infusion.",
+          "Store unopened vials at 2-8 C, do not freeze, and keep the vial in the outer carton to protect it from light.",
+          "The Rixathon SmPC asks for preparation in a laminar flow hood or biological safety cabinet, using standard precautions for handling intravenous cytotoxics.",
+          "An unopened Rixathon vial may be kept at up to 30 C for a single period of up to 7 days, not beyond its original expiry date, and must not go back into the refrigerator afterwards."
+        ],
+
+        "source": "Rixathon (Sandoz) SmPC, emc product 2714, last updated 14 August 2025, checked 16 December 2026. The Egyptian package leaflet is not attached yet; confirm against it before use."
       }
     },
 
     {
-      "brand_name": "Riabni",
-      "active_ingredient": "rituximab-arrx",
+      "brand_name": "Rituxera",
+
+      "active_ingredient": "rituximab",
+
       "concentration": "10 mg/mL",
 
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "storage_conditions": "Store in a refrigerator at 2-8 C. Do not freeze. Keep the vial in the outer carton to protect it from light.",
+
+        "reuse_conditions": "Single-dose vial: discard any unused concentrate."
+      },
+
       "presentations": [
-        "100 mg/10 mL single-dose vial",
-        "500 mg/50 mL single-dose vial"
+        "100 mg/10 mL concentrate for solution for infusion (pack of 2 vials)",
+        "500 mg/50 mL concentrate for solution for infusion (pack of 1 vial)"
       ],
 
-      "route": "Intravenous",
+      "route": "Intravenous infusion",
 
       "iv_preparation": {
         "diluent_options": [
@@ -120,7 +200,9 @@
 
         "target_concentration": {
           "minimum": 1,
+
           "maximum": 4,
+
           "unit": "mg/mL"
         },
 
@@ -129,66 +211,45 @@
           500
         ],
 
-        "administration": "Intravenous infusion",
+        "bag_volume_rule": {
+          "type": "user_selected",
 
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+          "unit": "mL",
 
-        "mixing": "Gently invert the infusion bag to mix. Do not shake.",
+          "basis": "bag",
 
-        "vial_stability": "Discard unused portion.",
-
-        "source": "Current DailyMed RIABNI Prescribing Information — verify current product-specific instructions before clinical use"
-      }
-    },
-
-    {
-      "brand_name": "Ruxience",
-      "active_ingredient": "rituximab-pvvr",
-      "concentration": "10 mg/mL",
-
-      "presentations": [
-        "100 mg/10 mL single-dose vial",
-        "500 mg/50 mL single-dose vial"
-      ],
-
-      "route": "Intravenous",
-
-      "iv_preparation": {
-        "diluent_options": [
-          "0.9% Sodium Chloride",
-          "5% Dextrose in Water"
-        ],
-
-        "target_concentration": {
-          "minimum": 1,
-          "maximum": 4,
-          "unit": "mg/mL"
+          "description": "The selected volume is the volume of the infusion bag before the concentrate is added. Rituximab must end up at 1-4 mg/mL in the final bag, so the calculator checks the concentration for the bag you choose and recommends the bags that fit."
         },
 
-        "available_bag_sizes": [
-          250,
-          500
-        ],
+        "administration": "Intravenous infusion through a dedicated line. First infusion: start at 50 mg/h and increase by 50 mg/h every 30 minutes to a maximum of 400 mg/h. Subsequent infusions: start at 100 mg/h and increase by 100 mg/h every 30 minutes to a maximum of 400 mg/h.",
 
-        "administration": "Intravenous infusion",
+        "iv_push_or_bolus": "Do not administer as an intravenous push or bolus.",
 
-        "iv_push_or_bolus": "Do not administer as IV push or bolus",
+        "mixing": "Aseptically withdraw the required volume of concentrate and add it to the infusion bag, then gently invert the bag to mix. Do not shake.",
 
-        "mixing": "Gently invert the infusion bag to mix. Do not shake.",
-
-        "vial_stability": "Discard unused portion.",
+        "vial_stability": "Single-dose vial. Discard any unused concentrate.",
 
         "product_stability": {
-          "0.9% Sodium Chloride": "Store refrigerated at 2–8°C for up to 16 days according to current US prescribing information.",
-          "5% Dextrose": "Store refrigerated at 2–8°C for up to 24 hours according to current US prescribing information."
+          "0.9% Sodium Chloride": "Physically and chemically stable for 30 days at 2-8 C plus a further 24 hours at 30 C or below after aseptic dilution (EMA MabThera SmPC 6.3).",
+
+          "5% Dextrose": "Physically and chemically stable for 24 hours at 2-8 C plus a further 12 hours at room temperature after aseptic dilution (EMA MabThera SmPC 6.3)."
         },
 
-        "source": "Current DailyMed Ruxience Prescribing Information — verify current product-specific instructions before clinical use"
+        "special_notes": [
+          "Concentrate for solution for infusion; it must be diluted before administration.",
+          "No antimicrobial preservative: prepare with aseptic technique and use the prepared bag immediately unless it was compounded under validated aseptic conditions.",
+          "Premedicate with an antipyretic and an antihistamine before each infusion.",
+          "Store unopened vials at 2-8 C, do not freeze, and keep the vial in the outer carton to protect it from light.",
+          "Rituxera is Roche rituximab distributed in Egypt by Memphis; its preparation data here comes from the Roche MabThera information, pending the Rituxera package leaflet."
+        ],
+
+        "source": "Roche MabThera product information (August 2022) and the EMA MabThera SmPC, sections 4.2, 6.3, 6.4 and 6.6, checked 16 December 2026. The Egyptian package leaflet is not attached yet; confirm against it before use."
       }
     }
   ],
 
   "drug_class": "Monoclonal antibody",
+
   "category": "Oncology / Immunology",
 
   "indications": [
@@ -204,14 +265,17 @@
   ],
 
   "preparation": {
-    "status": "Verify current product-specific instructions before preparation",
-    "dilution": "Withdraw the required dose and dilute to a final concentration of 1–4 mg/mL using an approved diluent.",
-    "infusion_time": "Product- and regimen-dependent"
+    "status": "Concentrate for solution for infusion; it must be diluted before administration.",
+
+    "dilution": "Dilute to a final rituximab concentration of 1-4 mg/mL in 0.9% Sodium Chloride or 5% Dextrose in Water, then mix by gently inverting the bag.",
+
+    "infusion_time": "First infusion: 50 mg/h increasing by 50 mg/h every 30 minutes to a maximum of 400 mg/h. Subsequent infusions: 100 mg/h increasing by 100 mg/h every 30 minutes to a maximum of 400 mg/h."
   },
 
   "warnings": [
-    "Infusion-related reactions may occur.",
-    "Screening and monitoring requirements depend on the indication and clinical protocol."
+    "Infusion-related reactions are common, especially with the first infusion.",
+    "Hepatitis B reactivation and progressive multifocal leukoencephalopathy have been reported.",
+    "Screening and monitoring requirements depend on the indication and the clinical protocol."
   ],
 
   "adverse_effects": [
@@ -223,29 +287,35 @@
 
   "references": [
     {
-      "name": "FDA — Rituxan Prescribing Information",
-      "type": "Regulatory",
-      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/103705s5460lbl.pdf"
+      "name": "EMA - MabThera SmPC (rituximab)",
+
+      "type": "Regulatory (EU); sections 4.2, 6.3, 6.4, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.ema.europa.eu/en/documents/product-information/mabthera-epar-product-information_en.pdf"
     },
+
     {
-      "name": "DailyMed — Truxima",
-      "type": "Regulatory"
+      "name": "Roche - MabThera product information, August 2022",
+
+      "type": "Manufacturer product information; checked 16 Dec 2026",
+
+      "url": "https://assets.roche.com/f/170883/x/137419b9f6/mabthera-pi_aug-2022.pdf"
     },
+
     {
-      "name": "DailyMed — Riabni",
-      "type": "Regulatory"
+      "name": "Rixathon (Sandoz) SmPC - emc product 2714",
+
+      "type": "Regulatory (UK); updated 14 Aug 2025; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/2714/smpc"
     },
+
     {
-      "name": "DailyMed — Ruxience",
-      "type": "Regulatory"
-    },
-    {
-      "name": "BC Cancer — Cancer Drug Manual",
-      "type": "Cancer Drug Manual"
-    },
-    {
-      "name": "Cancer Care Ontario — Rituximab",
-      "type": "Cancer Drug Monograph"
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
 },
