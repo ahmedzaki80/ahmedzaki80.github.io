@@ -1111,6 +1111,36 @@ async function searchDrug() {
             // so a bag that trips the warning is never chosen while
             // another size would satisfy the label.
 
+            // Some labels fix the bag volume by dose
+            // (Gazyvaro: 100 mL for the 100 mg first dose,
+            // 250 mL from 900 mg; Caelyx: 250/500 mL at 90 mg).
+            // Honour that rule first so the preselected bag
+            // is the one the label asks for.
+
+            const doseBagRule =
+                iv.dose_bag_rule;
+
+            if (doseBagRule &&
+                !isNaN(parseFloat(doseBagRule.threshold_mg))) {
+
+                const thresholdMg =
+                    parseFloat(doseBagRule.threshold_mg);
+
+                const requiredVolume =
+                    numericDose >= thresholdMg
+                        ? parseFloat(doseBagRule.at_or_above_threshold_volume)
+                        : parseFloat(doseBagRule.below_threshold_volume);
+
+                if (!isNaN(requiredVolume) &&
+                    sizes.includes(requiredVolume) &&
+                    requiredVolume >= drugVolume - 1e-9) {
+
+                    bagSelect.value = String(requiredVolume);
+
+                    return;
+                }
+            }
+
             const candidates = [];
 
             for (const rawSize of sizes) {

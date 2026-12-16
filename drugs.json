@@ -18685,5 +18685,795 @@
       "url": "https://github.com/karem505/egyptian-drug-database"
     }
   ]
+},
+
+"obinutuzumab": {
+  "generic_name": "Obinutuzumab",
+
+  "brand_names": [
+    "Gazyvaro"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Gazyvaro",
+
+      "active_ingredient": "obinutuzumab",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "1000 mg/40 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride"
+        ],
+
+        "do_not_use": [
+          "5% glucose or any other diluent",
+          "Shaking the vial or the bag",
+          "Intravenous bolus or push"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the bag by dose: the 100 mg first dose of CLL cycle 1 goes in a 100 mL bag, and 900 mg or 1,000 mg go in a 250 mL bag. Both sizes are sold here."
+        },
+
+        "dose_bag_rule": {
+          "threshold_mg": 500,
+
+          "below_threshold_volume": 100,
+
+          "at_or_above_threshold_volume": 250
+        },
+
+        "administration": "Intravenous infusion through a line the patient has been premedicated for. Start at the rate the product information sets for the first infusion and increase it in steps if there is no reaction.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Withdraw 40 mL of concentrate for a 1,000 mg dose and add it to the saline bag, then invert the bag gently. Do not shake.",
+
+        "compatibility": "0.9% sodium chloride only. Never glucose. The diluted solution is compatible with PVC, polyethylene, polypropylene and polyolefin bags.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information allows for storage at 2-8 C or at room temperature."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, do not freeze, keep it in the outer carton.",
+
+        "special_notes": [
+          "Premedicate with a corticosteroid, an antihistamine and an analgesic before every infusion.",
+          "Hepatitis B reactivation: screen before starting and monitor.",
+          "Progressive multifocal leukoencephalopathy has been reported.",
+          "Never dilute in glucose; 0.9% sodium chloride only.",
+          "Do not shake the vial or the bag."
+        ],
+
+        "source": "Approved SmPC for Gazyvaro 25 mg/mL concentrate for solution for infusion (emc product 3279, sections 4.2 and 6.6 including the dilution table), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Monoclonal antibody (anti-CD20)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Chronic lymphocytic leukaemia",
+    "Follicular lymphoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use concentrate, 25 mg/mL: no reconstitution needed.",
+
+    "dilution": "Add the dose volume to 0.9% sodium chloride: 40 mL of concentrate in a 250 mL bag for 1,000 mg, 4 mL in a 100 mL bag for the 100 mg first dose.",
+
+    "infusion_time": "Set by the product information, starting slowly and increasing if tolerated."
+  },
+
+  "warnings": [
+    "Infusion-related reactions, which can be severe.",
+    "Hepatitis B reactivation.",
+    "Progressive multifocal leukoencephalopathy.",
+    "Neutropenia and infections.",
+    "Tumour lysis syndrome."
+  ],
+
+  "adverse_effects": [
+    "Infusion-related reactions",
+    "Neutropenia",
+    "Pyrexia",
+    "Cough",
+    "Diarrhoea",
+    "Anaemia",
+    "Thrombocytopenia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Gazyvaro 25 mg/mL concentrate for solution for infusion SmPC (emc product 3279)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/3279/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"brentuximab_vedotin": {
+  "generic_name": "Brentuximab vedotin",
+
+  "brand_names": [
+    "Adcetris"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Adcetris",
+
+      "active_ingredient": "brentuximab vedotin",
+
+      "concentration": "5 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "50 mg vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Shaking the vial or the bag",
+          "Adding any other drug to the bag or the line",
+          "Intravenous bolus or push"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information recommends a 150 mL diluent volume, which is not a size sold here; 100 and 250 mL are the sold sizes that reach the required 0.4 to 1.2 mg/mL final concentration."
+        },
+
+        "concentration_requirement": {
+          "minimum": 0.4,
+
+          "maximum": 1.2,
+
+          "unit": "mg/mL"
+        },
+
+        "administration": "Intravenous infusion over 30 minutes.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute the 50 mg vial with 10.5 mL of water for injections to 5 mg/mL and swirl gently; do not shake. Withdraw the dose volume and add it to the bag, then invert gently.",
+
+        "compatibility": "0.9% sodium chloride, 5% glucose or lactated Ringer's. Do not add other drugs to the bag or the line.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Use the diluted solution within the period the product information allows; it contains no preservative.",
+
+          "5% Dextrose in Water": "Use the diluted solution within the period the product information allows; it contains no preservative."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C. Reconstituted solution: use within the period the product information states when stored refrigerated.",
+
+        "special_notes": [
+          "Reconstitute with 10.5 mL of water for injections to 5 mg/mL; the vial contains an overfill of 55 mg.",
+          "The final concentration in the bag must be 0.4 to 1.2 mg/mL.",
+          "Never shake the vial or the bag.",
+          "Peripheral neuropathy is dose-limiting and can be irreversible.",
+          "Progressive multifocal leukoencephalopathy has been reported."
+        ],
+
+        "source": "Approved SmPC for Adcetris 50 mg powder for concentrate for solution for infusion (emc product 2859, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "reconstitution": {
+    "50 mg": {
+      "diluent": "Water for Injections",
+
+      "volume_to_add": "10.5 mL",
+
+      "resulting_concentration": "5 mg/mL",
+
+      "resulting_volume": 11
+    }
+  },
+
+  "drug_class": "Antibody-drug conjugate (anti-CD30)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Hodgkin lymphoma",
+    "Systemic anaplastic large cell lymphoma",
+    "Cutaneous T-cell lymphoma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for concentrate: reconstitute with 10.5 mL of water for injections to 5 mg/mL.",
+
+    "dilution": "Dilute the dose volume in 0.9% sodium chloride so the final concentration is 0.4 to 1.2 mg/mL.",
+
+    "infusion_time": "30 minutes."
+  },
+
+  "warnings": [
+    "Peripheral neuropathy, which can be irreversible.",
+    "Neutropenia and febrile neutropenia.",
+    "Infusion-related reactions.",
+    "Progressive multifocal leukoencephalopathy.",
+    "Stevens-Johnson syndrome."
+  ],
+
+  "adverse_effects": [
+    "Peripheral sensory neuropathy",
+    "Fatigue",
+    "Nausea",
+    "Neutropenia",
+    "Diarrhoea",
+    "Pyrexia",
+    "Alopecia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Adcetris 50 mg powder for concentrate for solution for infusion SmPC (emc product 2859)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/2859/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"polatuzumab_vedotin": {
+  "generic_name": "Polatuzumab vedotin",
+
+  "brand_names": [
+    "Polivy"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Polivy",
+
+      "active_ingredient": "polatuzumab vedotin",
+
+      "concentration": "20 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "140 mg vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Shaking the vial or the bag",
+          "Freezing the solution or exposing it to direct sunlight",
+          "Intravenous bolus or push"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100,
+          250
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information sets a minimum bag of 50 mL and a final concentration of 0.72 to 2.7 mg/mL, so any sold size that reaches that concentration can be used."
+        },
+
+        "concentration_requirement": {
+          "minimum": 0.72,
+
+          "maximum": 2.7,
+
+          "unit": "mg/mL"
+        },
+
+        "administration": "Intravenous infusion over 90 minutes for the first cycle; 30 minutes for later cycles if the first was tolerated.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Reconstitute the 140 mg vial with 7.2 mL of water for injections to 20 mg/mL and swirl gently; do not shake. Withdraw the dose volume and add it to the bag, then invert slowly.",
+
+        "compatibility": "0.9% sodium chloride, 0.45% sodium chloride or 5% glucose. Do not freeze it and keep it out of direct sunlight.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Use the diluted solution within the period the product information allows when stored refrigerated.",
+
+          "5% Dextrose in Water": "Use the diluted solution within the period the product information allows when stored refrigerated."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C. Reconstituted solution contains no preservative: use it as soon as possible after preparation.",
+
+        "special_notes": [
+          "Reconstitute the 140 mg vial with 7.2 mL of water for injections to 20 mg/mL.",
+          "The final concentration in the bag must be 0.72 to 2.7 mg/mL, with a minimum bag of 50 mL.",
+          "Give the first infusion over 90 minutes and watch for infusion reactions.",
+          "Peripheral neuropathy and myelosuppression are the main dose-limiting effects."
+        ],
+
+        "source": "Approved SmPC for Polivy 140 mg powder for concentrate for solution for infusion (emc product 11028, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "reconstitution": {
+    "140 mg": {
+      "diluent": "Water for Injections",
+
+      "volume_to_add": "7.2 mL",
+
+      "resulting_concentration": "20 mg/mL",
+
+      "resulting_volume": 7.2
+    }
+  },
+
+  "drug_class": "Antibody-drug conjugate (anti-CD79b)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Relapsed or refractory diffuse large B-cell lymphoma, with rituximab and bendamustine"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for concentrate: reconstitute with 7.2 mL of water for injections to 20 mg/mL.",
+
+    "dilution": "Dilute the dose volume in a bag of at least 50 mL so the final concentration is 0.72 to 2.7 mg/mL.",
+
+    "infusion_time": "90 minutes for the first infusion, 30 minutes afterwards."
+  },
+
+  "warnings": [
+    "Peripheral neuropathy.",
+    "Myelosuppression.",
+    "Infusion-related reactions.",
+    "Infections, including progressive multifocal leukoencephalopathy.",
+    "Tumour lysis syndrome."
+  ],
+
+  "adverse_effects": [
+    "Peripheral neuropathy",
+    "Neutropenia",
+    "Diarrhoea",
+    "Nausea",
+    "Fatigue",
+    "Thrombocytopenia",
+    "Pyrexia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Polivy 140 mg powder for concentrate for solution for infusion SmPC (emc product 11028)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/11028/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"carfilzomib": {
+  "generic_name": "Carfilzomib",
+
+  "brand_names": [
+    "Kyprolis"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Kyprolis",
+
+      "active_ingredient": "carfilzomib",
+
+      "concentration": "2 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "60 mg vial of powder"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "0.9% sodium chloride or any diluent other than 5% glucose for the bag",
+          "Shaking the vial",
+          "Intravenous push or bolus"
+        ],
+
+        "available_bag_sizes": [
+          50,
+          100
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "When it is given in a bag, the product information allows only a 50 or 100 mL bag of 5% glucose. It can also be given directly from the reconstituted vial without a bag."
+        },
+
+        "administration": "Intravenous infusion over 10 minutes in cycles 1, or 30 minutes from cycle 2 onwards, depending on the regimen.",
+
+        "iv_push_or_bolus": "Never as a push or bolus",
+
+        "mixing": "Reconstitute the 60 mg vial with 29 mL of water for injections to 2 mg/mL, swirling gently for about a minute; do not shake. Withdraw the dose and add it to a 50 or 100 mL bag of 5% glucose.",
+
+        "compatibility": "5% glucose only for the bag. Never 0.9% sodium chloride.",
+
+        "product_stability": {
+          "5% Dextrose in Water": "Use the diluted solution within the period the product information allows; it contains no preservative."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C. Reconstituted and diluted solution: use within the period the product information states when kept refrigerated.",
+
+        "special_notes": [
+          "Reconstitute with 29 mL of water for injections for the 60 mg vial to get 2 mg/mL.",
+          "If a bag is used it must be 5% glucose, 50 or 100 mL. Never saline.",
+          "Do not shake the vial; let the foam settle.",
+          "Premedicate with dexamethasone as the regimen requires, and give fluids for tumour lysis prophylaxis.",
+          "Cardiac events, including heart failure, have been reported."
+        ],
+
+        "source": "Approved SmPC for Kyprolis 60 mg powder for solution for infusion (emc product 5061, sections 4.2 and 6.6), checked 16 December 2026. The Egyptian market entry states the 60 mg vial; the reconstitution volumes for the smaller vials come from the same product information."
+      }
+    }
+  ],
+
+  "reconstitution": {
+    "60 mg": {
+      "diluent": "Water for Injections",
+
+      "volume_to_add": "29 mL",
+
+      "resulting_concentration": "2 mg/mL",
+
+      "resulting_volume": 29
+    }
+  },
+
+  "drug_class": "Proteasome inhibitor",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Relapsed or refractory multiple myeloma"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Powder for solution for infusion: reconstitute with 29 mL of water for injections to 2 mg/mL.",
+
+    "dilution": "Either give the reconstituted solution directly, or add the dose to a 50 or 100 mL bag of 5% glucose.",
+
+    "infusion_time": "10 minutes in cycle 1; 30 minutes from cycle 2."
+  },
+
+  "warnings": [
+    "Cardiac toxicity, including heart failure and ischaemia.",
+    "Pulmonary hypertension and dyspnoea.",
+    "Tumour lysis syndrome.",
+    "Thrombocytopenia and anaemia.",
+    "Infusion reactions.",
+    "Never dilute in saline."
+  ],
+
+  "adverse_effects": [
+    "Fatigue",
+    "Anaemia",
+    "Thrombocytopenia",
+    "Nausea",
+    "Diarrhoea",
+    "Pyrexia",
+    "Dyspnoea",
+    "Peripheral oedema"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Kyprolis 60 mg powder for solution for infusion SmPC (emc product 5061)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/5061/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
+},
+
+"aflibercept": {
+  "generic_name": "Aflibercept",
+
+  "brand_names": [
+    "Zaltrap"
+  ],
+
+  "products": [
+    {
+      "brand_name": "Zaltrap",
+
+      "active_ingredient": "aflibercept",
+
+      "concentration": "25 mg/mL",
+
+      "vial_use_policy": {
+        "container_type": "single-dose vial",
+
+        "reuse_after_first_puncture": false,
+
+        "reuse_conditions": "Single-dose vial: discard any unused contents."
+      },
+
+      "presentations": [
+        "100 mg/4 mL vial of concentrate",
+        "200 mg/8 mL vial of concentrate"
+      ],
+
+      "route": "Intravenous infusion",
+
+      "iv_preparation": {
+        "diluent_options": [
+          "0.9% Sodium Chloride",
+          "5% Dextrose in Water"
+        ],
+
+        "do_not_use": [
+          "Concentrations outside 0.6 to 8 mg/mL",
+          "Intravenous bolus or push",
+          "Re-entering the vial after the first puncture"
+        ],
+
+        "available_bag_sizes": [
+          100,
+          250,
+          500
+        ],
+
+        "bag_volume_rule": {
+          "type": "user_selected",
+
+          "unit": "mL",
+
+          "basis": "bag",
+
+          "description": "The product information fixes the concentration, not the bag: the diluted solution must contain 0.6 to 8 mg/mL of aflibercept, in a PVC-DEHP or polyolefin bag."
+        },
+
+        "concentration_requirement": {
+          "minimum": 0.6,
+
+          "maximum": 8,
+
+          "unit": "mg/mL"
+        },
+
+        "administration": "Intravenous infusion over 1 hour, before the FOLFIRI regimen.",
+
+        "iv_push_or_bolus": "Never as a bolus or push",
+
+        "mixing": "Withdraw the dose volume from the vial and add it to the bag, then mix. More than one vial may be needed.",
+
+        "compatibility": "0.9% sodium chloride or 5% glucose, in a PVC (DEHP) or polyolefin bag. Do not mix with other drugs in the same bag.",
+
+        "product_stability": {
+          "0.9% Sodium Chloride": "Diluted solution: use it within the period the product information allows when stored at 2-8 C.",
+
+          "5% Dextrose in Water": "Diluted solution: use it within the period the product information allows when stored at 2-8 C."
+        },
+
+        "vial_stability": "Unopened vial: store at 2-8 C, do not freeze, keep it in the outer carton to protect from light.",
+
+        "special_notes": [
+          "The final concentration in the bag must be 0.6 to 8 mg/mL.",
+          "Single-use vial: do not re-enter it after the first puncture.",
+          "It is an anti-angiogenic protein: watch for bleeding, perforation, hypertension and arterial thromboembolism.",
+          "Do not give it within 4 weeks of major surgery."
+        ],
+
+        "source": "Approved SmPC for Zaltrap 25 mg/mL concentrate for solution for infusion (emc product 2971, sections 4.2 and 6.6), checked 16 December 2026. Brand-specific Egyptian leaflets not retrieved; reconcile when one is available."
+      }
+    }
+  ],
+
+  "drug_class": "Recombinant fusion protein (VEGF trap)",
+
+  "category": "Oncology",
+
+  "indications": [
+    "Metastatic colorectal cancer, with FOLFIRI"
+  ],
+
+  "routes": [
+    "Intravenous infusion"
+  ],
+
+  "preparation": {
+    "status": "Ready-to-use concentrate, 25 mg/mL: no reconstitution needed.",
+
+    "dilution": "Dilute the dose volume in 0.9% sodium chloride or 5% glucose so the concentration is 0.6 to 8 mg/mL.",
+
+    "infusion_time": "1 hour."
+  },
+
+  "warnings": [
+    "Haemorrhage, including severe gastrointestinal bleeding.",
+    "Gastrointestinal perforation.",
+    "Compromised wound healing: stop at least 4 weeks before surgery.",
+    "Hypertension.",
+    "Arterial thromboembolic events.",
+    "Reversible posterior leukoencephalopathy syndrome."
+  ],
+
+  "adverse_effects": [
+    "Leucopenia",
+    "Diarrhoea",
+    "Neutropenia",
+    "Proteinuria",
+    "Hypertension",
+    "Stomatitis",
+    "Fatigue",
+    "Thrombocytopenia"
+  ],
+
+  "sourcing_note": "Preparation, dilution, stability and final concentration come from approved product information (EMA SmPC, the manufacturer's own product information, and the FDA label where relevant). Brand names and the presentations sold in Egypt come from the Egyptian market data. A local package leaflet is reconciled against these values when one turns up.",
+
+  "references": [
+    {
+      "name": "Zaltrap 25 mg/mL concentrate for solution for infusion SmPC (emc product 2971)",
+
+      "type": "Regulatory (UK); sections 4.2, 6.3, 6.6; checked 16 Dec 2026",
+
+      "url": "https://www.medicines.org.uk/emc/product/2971/smpc"
+    },
+
+    {
+      "name": "Egyptian registered-drug market dataset (brands, presentations, companies)",
+
+      "type": "Market data derived from the EDA register; June 2026",
+
+      "url": "https://github.com/karem505/egyptian-drug-database"
+    }
+  ]
 }
 }
