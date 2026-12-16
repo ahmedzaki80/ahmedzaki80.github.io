@@ -2449,6 +2449,118 @@ if (bagOptions.length > 0) {
     // Render
     // -------------------------------------------------
 
+    // -------------------------------------------------
+    // Diluent volume that does reach the range
+    //
+    // Final concentration = dose / total volume, so the
+    // total volume has to sit between dose/Cmax and
+    // dose/Cmin. The concentrate supplies part of that
+    // volume, so the diluent is that range minus the
+    // drug volume.
+    // -------------------------------------------------
+
+    let noBagGuidanceHTML = "";
+
+    if (
+        hasConcentrationRequirement &&
+        !recommendedBag &&
+        !isNaN(dose) &&
+        dose > 0
+    ) {
+
+        const diluentList =
+            Array.isArray(
+                ivPreparation.diluent_options
+            ) &&
+            ivPreparation.diluent_options.length
+                ? ivPreparation.diluent_options.join(", ")
+                : "the diluent named in the product information";
+
+        const hasMinimumLimit =
+            !isNaN(minimum) &&
+            minimum > 0;
+
+        const hasMaximumLimit =
+            !isNaN(maximum) &&
+            maximum > 0;
+
+        const minimumTotalVolume =
+            hasMaximumLimit
+                ? dose / maximum
+                : null;
+
+        const maximumTotalVolume =
+            hasMinimumLimit
+                ? dose / minimum
+                : null;
+
+
+        // ---------------------------------------------
+        // The concentrate alone already breaks the range
+        // ---------------------------------------------
+
+        if (
+            maximumTotalVolume !== null &&
+            drugVolume >= maximumTotalVolume
+        ) {
+
+            noBagGuidanceHTML = `
+                <div style="margin-top:10px; font-weight:500;">
+                    No amount of dilution reaches the range for this dose. The ${drugVolume.toFixed(2)} mL of concentrate needed for ${dose} mg is already at or above the ${maximumTotalVolume.toFixed(2)} mL total volume the range allows (${dose} mg ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL), so adding ${diluentList} would only dilute it further.
+                </div>
+            `;
+        }
+
+
+        // ---------------------------------------------
+        // A range of diluent volumes reaches the range
+        // ---------------------------------------------
+
+        else if (
+            minimumTotalVolume !== null &&
+            maximumTotalVolume !== null
+        ) {
+
+            const minimumDiluent =
+                Math.max(
+                    minimumTotalVolume - drugVolume,
+                    0
+                );
+
+            const maximumDiluent =
+                maximumTotalVolume - drugVolume;
+
+            noBagGuidanceHTML = `
+                <div style="margin-top:10px; font-weight:500;">
+                    A non-standard volume does reach it. Total volume ${minimumTotalVolume.toFixed(2)} to ${maximumTotalVolume.toFixed(2)} mL (${dose} mg ÷ ${maximum} ${unit} = ${minimumTotalVolume.toFixed(2)} mL; ${dose} mg ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL). The concentrate supplies ${drugVolume.toFixed(2)} mL of that, so add ${minimumDiluent.toFixed(2)} to ${maximumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
+                </div>
+            `;
+        }
+
+
+        // ---------------------------------------------
+        // Maximum concentration only
+        // ---------------------------------------------
+
+        else if (
+            minimumTotalVolume !== null
+        ) {
+
+            const minimumDiluent =
+                Math.max(
+                    minimumTotalVolume - drugVolume,
+                    0
+                );
+
+            noBagGuidanceHTML = `
+                <div style="margin-top:10px; font-weight:500;">
+                    A non-standard volume does reach it. Total volume of at least ${minimumTotalVolume.toFixed(2)} mL (${dose} mg ÷ ${maximum} ${unit}), so add at least ${minimumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
+                </div>
+            `;
+        }
+    }
+
+
     bagOptionsHTML = `
 
         <div style="
@@ -2480,7 +2592,8 @@ if (bagOptions.length > 0) {
                         color:#9b3030;
                         font-weight:600;
                     ">
-                        ⚠ No available bag size reaches the required concentration range for this dose. Every option below is outside the range. Check the dose and the available bag sizes, or prepare a non-standard volume and verify it before use.
+                        ⚠ No available bag size reaches the required concentration range for this dose. Every option below is outside the range. Check the dose and the available bag sizes.
+                        ${noBagGuidanceHTML}
                     </div>
                     `
                     : ""
