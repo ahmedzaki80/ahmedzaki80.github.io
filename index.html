@@ -3915,12 +3915,16 @@ ${
                     </select>
                 </label>
 
-                <label style="font-size:14px; color:#3d4858;">
+                ${
+                    directInjection
+                        ? ""
+                        : `<label style="font-size:14px; color:#3d4858;">
                     Diluent<br>
                     <select id="labelDiluent" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px;">
                         ${window.lastCalc.diluents.map(name => `<option>${name}</option>`).join("")}
                     </select>
-                </label>
+                </label>`
+                }
 
                 <button onclick="printPreparationLabel()" style="padding:10px 18px; background:#0b5cab; color:#fff; border:none; border-radius:8px; font-weight:600; cursor:pointer;">
                     Print label
@@ -4298,7 +4302,14 @@ function buildPreparationLabel() {
     }
 
     const size = document.getElementById("labelSize").value;
-    const diluent = document.getElementById("labelDiluent").value;
+
+    const diluentSelect =
+        document.getElementById("labelDiluent");
+
+    const diluent =
+        diluentSelect
+            ? diluentSelect.value
+            : "";
 
     const pageSizes = {
         "5x7": ["50mm", "70mm"],
