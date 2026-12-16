@@ -2309,6 +2309,35 @@ if (
     }
 
 
+    // ---------------------------------------------
+    // BAG SMALLER THAN THE DRUG VOLUME
+    //
+    // The concentrate has to fit in the bag. A bag
+    // whose volume is below the drug volume is never
+    // usable, whatever the label says about bag size.
+    // ---------------------------------------------
+
+    const bagTooSmallStatus =
+        finalBagVolume <
+        drugVolume - 1e-9
+            ? `
+
+                <p style="
+                    margin-top:12px;
+                    color:#9b3030;
+                    font-weight:bold;
+                ">
+
+                    ⚠ The selected bag (${finalBagVolume.toFixed(2)} mL)
+                    is smaller than the drug volume
+                    (${drugVolume.toFixed(2)} mL), so the concentrate
+                    cannot fit in it. Choose a larger bag.
+
+                </p>
+            `
+            : "";
+
+
  // =================================================
 // DILUENT VOLUME
 // =================================================
@@ -2504,6 +2533,9 @@ if (bagOptions.length > 0) {
     // -------------------------------------------------
     // Find recommendation ONLY when there is a
     // documented concentration requirement.
+    //
+    // A bag smaller than the drug volume can never
+    // be recommended: the concentrate would not fit.
     // -------------------------------------------------
 
     let recommendedBag =
@@ -2518,7 +2550,9 @@ if (bagOptions.length > 0) {
             evaluatedBags
                 .filter(
                     bag =>
-                        bag.withinRange === true
+                        bag.withinRange === true &&
+                        bag.bagSize >=
+                            drugVolume - 1e-9
                 )
                 .sort(
                     (a, b) =>
@@ -2712,10 +2746,30 @@ if (bagOptions.length > 0) {
 
 
                         // ---------------------------------
+                        // Bag smaller than the drug volume
+                        // ---------------------------------
+
+                        const bagTooSmall =
+                            bag.bagSize <
+                            drugVolume - 1e-9;
+
+                        if (
+                            bagTooSmall
+                        ) {
+
+                            statusText =
+                                `⚠ Smaller than the drug volume (${drugVolume.toFixed(2)} mL), not usable`;
+
+                            statusColor =
+                                "#9b3030";
+                        }
+
+
+                        // ---------------------------------
                         // Bag volume fixed by dose
                         // ---------------------------------
 
-                        if (
+                        else if (
                             requiredBagVolume !== null
                         ) {
 
@@ -3818,6 +3872,8 @@ ${
         ${concentrationStatus}
 
         ${doseBagStatus}
+
+        ${bagTooSmallStatus}
 
 
                ${bagOptionsHTML}
