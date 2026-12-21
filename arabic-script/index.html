@@ -38,7 +38,8 @@ ul.letters .t{flex:1;min-width:0}
 ul.letters .t .n{font-size:1.05rem}
 ul.letters .t .s{font-size:.85rem;color:var(--muted)}
 ul.letters .t .a{font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI","Traditional Arabic","Times New Roman",serif;
- font-size:1.1rem;direction:rtl;margin-inline-start:.4rem}
+ font-size:1.4rem;line-height:1.5;direction:rtl;unicode-bidi:isolate;margin-inline-start:.75rem;
+ padding-inline-start:.75rem;border-inline-start:1px solid var(--line);color:var(--ink)}
 ul.letters a:active{background:#f0efe9}
 </style>
 </head>
@@ -47,38 +48,38 @@ ul.letters a:active{background:#f0efe9}
 <h1>Arabic letters</h1>
 <p class="sub">All 32 letters. Tap a letter to hear it.</p>
 <ul class="letters">
-<li><a href="b/"><span class="g" lang="ar" dir="rtl">ب</span><span class="t"><span class="n">bāʾ<span class="a" lang="ar" dir="rtl">بَاء</span></span><br><span class="s">the b in bed</span></span></a></li>
-<li><a href="t/"><span class="g" lang="ar" dir="rtl">ت</span><span class="t"><span class="n">tāʾ<span class="a" lang="ar" dir="rtl">تَاء</span></span><br><span class="s">the t in table</span></span></a></li>
-<li><a href="th/"><span class="g" lang="ar" dir="rtl">ث</span><span class="t"><span class="n">thāʾ<span class="a" lang="ar" dir="rtl">ثَاء</span></span><br><span class="s">the th in think</span></span></a></li>
-<li><a href="n/"><span class="g" lang="ar" dir="rtl">ن</span><span class="t"><span class="n">nūn<span class="a" lang="ar" dir="rtl">نُون</span></span><br><span class="s">the n in no</span></span></a></li>
-<li><a href="y/"><span class="g" lang="ar" dir="rtl">ي</span><span class="t"><span class="n">yāʾ<span class="a" lang="ar" dir="rtl">يَاء</span></span><br><span class="s">the y in yes</span></span></a></li>
-<li><a href="j/"><span class="g" lang="ar" dir="rtl">ج</span><span class="t"><span class="n">jīm<span class="a" lang="ar" dir="rtl">جِيم</span></span><br><span class="s">the j in jam</span></span></a></li>
-<li><a href="h/"><span class="g" lang="ar" dir="rtl">ح</span><span class="t"><span class="n">ḥāʾ<span class="a" lang="ar" dir="rtl">حَاء</span></span><br><span class="s">a breathy h from the throat</span></span></a></li>
-<li><a href="kh/"><span class="g" lang="ar" dir="rtl">خ</span><span class="t"><span class="n">khāʾ<span class="a" lang="ar" dir="rtl">خَاء</span></span><br><span class="s">the ch in Scottish loch</span></span></a></li>
-<li><a href="d/"><span class="g" lang="ar" dir="rtl">د</span><span class="t"><span class="n">dāl<span class="a" lang="ar" dir="rtl">دَال</span></span><br><span class="s">the d in door</span></span></a></li>
-<li><a href="dh/"><span class="g" lang="ar" dir="rtl">ذ</span><span class="t"><span class="n">dhāl<span class="a" lang="ar" dir="rtl">ذَال</span></span><br><span class="s">the th in this</span></span></a></li>
-<li><a href="r/"><span class="g" lang="ar" dir="rtl">ر</span><span class="t"><span class="n">rāʾ<span class="a" lang="ar" dir="rtl">رَاء</span></span><br><span class="s">a lightly rolled r</span></span></a></li>
-<li><a href="z/"><span class="g" lang="ar" dir="rtl">ز</span><span class="t"><span class="n">zāy<span class="a" lang="ar" dir="rtl">زَاي</span></span><br><span class="s">the z in zoo</span></span></a></li>
-<li><a href="w/"><span class="g" lang="ar" dir="rtl">و</span><span class="t"><span class="n">wāw<span class="a" lang="ar" dir="rtl">وَاو</span></span><br><span class="s">the w in water</span></span></a></li>
-<li><a href="s/"><span class="g" lang="ar" dir="rtl">س</span><span class="t"><span class="n">sīn<span class="a" lang="ar" dir="rtl">سِين</span></span><br><span class="s">the s in sun</span></span></a></li>
-<li><a href="sh/"><span class="g" lang="ar" dir="rtl">ش</span><span class="t"><span class="n">shīn<span class="a" lang="ar" dir="rtl">شِين</span></span><br><span class="s">the sh in ship</span></span></a></li>
-<li><a href="sad/"><span class="g" lang="ar" dir="rtl">ص</span><span class="t"><span class="n">ṣād<span class="a" lang="ar" dir="rtl">صَاد</span></span><br><span class="s">a heavy s, deeper in the mouth</span></span></a></li>
-<li><a href="dad/"><span class="g" lang="ar" dir="rtl">ض</span><span class="t"><span class="n">ḍād<span class="a" lang="ar" dir="rtl">ضَاد</span></span><br><span class="s">a heavy d, the sound that names the language</span></span></a></li>
-<li><a href="ta/"><span class="g" lang="ar" dir="rtl">ط</span><span class="t"><span class="n">ṭāʾ<span class="a" lang="ar" dir="rtl">طَاء</span></span><br><span class="s">a heavy t</span></span></a></li>
-<li><a href="dha/"><span class="g" lang="ar" dir="rtl">ظ</span><span class="t"><span class="n">ẓāʾ<span class="a" lang="ar" dir="rtl">ظَاء</span></span><br><span class="s">a heavy th, as in this said deep</span></span></a></li>
-<li><a href="ayn/"><span class="g" lang="ar" dir="rtl">ع</span><span class="t"><span class="n">ʿayn<span class="a" lang="ar" dir="rtl">عَيْن</span></span><br><span class="s">a deep sound from the throat</span></span></a></li>
-<li><a href="ghayn/"><span class="g" lang="ar" dir="rtl">غ</span><span class="t"><span class="n">ghayn<span class="a" lang="ar" dir="rtl">غَيْن</span></span><br><span class="s">the French r in Paris</span></span></a></li>
-<li><a href="f/"><span class="g" lang="ar" dir="rtl">ف</span><span class="t"><span class="n">fāʾ<span class="a" lang="ar" dir="rtl">فَاء</span></span><br><span class="s">the f in fan</span></span></a></li>
-<li><a href="qaf/"><span class="g" lang="ar" dir="rtl">ق</span><span class="t"><span class="n">qāf<span class="a" lang="ar" dir="rtl">قَاف</span></span><br><span class="s">a k made far back in the throat</span></span></a></li>
-<li><a href="kaf/"><span class="g" lang="ar" dir="rtl">ك</span><span class="t"><span class="n">kāf<span class="a" lang="ar" dir="rtl">كَاف</span></span><br><span class="s">the k in kite</span></span></a></li>
-<li><a href="lam/"><span class="g" lang="ar" dir="rtl">ل</span><span class="t"><span class="n">lām<span class="a" lang="ar" dir="rtl">لَام</span></span><br><span class="s">the l in lamp</span></span></a></li>
-<li><a href="mim/"><span class="g" lang="ar" dir="rtl">م</span><span class="t"><span class="n">mīm<span class="a" lang="ar" dir="rtl">مِيم</span></span><br><span class="s">the m in man</span></span></a></li>
-<li><a href="lam-alif/"><span class="g" lang="ar" dir="rtl">لا</span><span class="t"><span class="n">lām-alif<span class="a" lang="ar" dir="rtl">لَام أَلِف</span></span><br><span class="s">the two letters l and a drawn as one</span></span></a></li>
-<li><a href="ha/"><span class="g" lang="ar" dir="rtl">ه</span><span class="t"><span class="n">hāʾ<span class="a" lang="ar" dir="rtl">هَاء</span></span><br><span class="s">the h in house</span></span></a></li>
-<li><a href="ta-marbuta/"><span class="g" lang="ar" dir="rtl">ة</span><span class="t"><span class="n">tāʾ marbūṭa<span class="a" lang="ar" dir="rtl">تَاء مَرْبُوطَة</span></span><br><span class="s">a t that ends a word softly</span></span></a></li>
-<li><a href="hamza/"><span class="g" lang="ar" dir="rtl">ء</span><span class="t"><span class="n">hamza<span class="a" lang="ar" dir="rtl">هَمْزَة</span></span><br><span class="s">a catch in the throat</span></span></a></li>
-<li><a href="ya-hamza/"><span class="g" lang="ar" dir="rtl">ئ</span><span class="t"><span class="n">yāʾ with hamza<span class="a" lang="ar" dir="rtl">يَاء بِهَمْزَة</span></span><br><span class="s">a catch seated on yāʾ</span></span></a></li>
-<li><a href="alif-maqsura/"><span class="g" lang="ar" dir="rtl">ى</span><span class="t"><span class="n">alif maqṣūra<span class="a" lang="ar" dir="rtl">أَلِف مَقْصُورَة</span></span><br><span class="s">a long a written as a dotless yāʾ</span></span></a></li>
+<li><a href="b/"><span class="g" lang="ar" dir="rtl">ب</span><span class="t"><span class="n">bāʾ</span><br><span class="s">the b in bed</span></span><span class="a" lang="ar" dir="rtl">بَاء</span></a></li>
+<li><a href="t/"><span class="g" lang="ar" dir="rtl">ت</span><span class="t"><span class="n">tāʾ</span><br><span class="s">the t in table</span></span><span class="a" lang="ar" dir="rtl">تَاء</span></a></li>
+<li><a href="th/"><span class="g" lang="ar" dir="rtl">ث</span><span class="t"><span class="n">thāʾ</span><br><span class="s">the th in think</span></span><span class="a" lang="ar" dir="rtl">ثَاء</span></a></li>
+<li><a href="n/"><span class="g" lang="ar" dir="rtl">ن</span><span class="t"><span class="n">nūn</span><br><span class="s">the n in no</span></span><span class="a" lang="ar" dir="rtl">نُون</span></a></li>
+<li><a href="y/"><span class="g" lang="ar" dir="rtl">ي</span><span class="t"><span class="n">yāʾ</span><br><span class="s">the y in yes</span></span><span class="a" lang="ar" dir="rtl">يَاء</span></a></li>
+<li><a href="j/"><span class="g" lang="ar" dir="rtl">ج</span><span class="t"><span class="n">jīm</span><br><span class="s">the j in jam</span></span><span class="a" lang="ar" dir="rtl">جِيم</span></a></li>
+<li><a href="h/"><span class="g" lang="ar" dir="rtl">ح</span><span class="t"><span class="n">ḥāʾ</span><br><span class="s">a breathy h from the throat</span></span><span class="a" lang="ar" dir="rtl">حَاء</span></a></li>
+<li><a href="kh/"><span class="g" lang="ar" dir="rtl">خ</span><span class="t"><span class="n">khāʾ</span><br><span class="s">the ch in Scottish loch</span></span><span class="a" lang="ar" dir="rtl">خَاء</span></a></li>
+<li><a href="d/"><span class="g" lang="ar" dir="rtl">د</span><span class="t"><span class="n">dāl</span><br><span class="s">the d in door</span></span><span class="a" lang="ar" dir="rtl">دَال</span></a></li>
+<li><a href="dh/"><span class="g" lang="ar" dir="rtl">ذ</span><span class="t"><span class="n">dhāl</span><br><span class="s">the th in this</span></span><span class="a" lang="ar" dir="rtl">ذَال</span></a></li>
+<li><a href="r/"><span class="g" lang="ar" dir="rtl">ر</span><span class="t"><span class="n">rāʾ</span><br><span class="s">a lightly rolled r</span></span><span class="a" lang="ar" dir="rtl">رَاء</span></a></li>
+<li><a href="z/"><span class="g" lang="ar" dir="rtl">ز</span><span class="t"><span class="n">zāy</span><br><span class="s">the z in zoo</span></span><span class="a" lang="ar" dir="rtl">زَاي</span></a></li>
+<li><a href="w/"><span class="g" lang="ar" dir="rtl">و</span><span class="t"><span class="n">wāw</span><br><span class="s">the w in water</span></span><span class="a" lang="ar" dir="rtl">وَاو</span></a></li>
+<li><a href="s/"><span class="g" lang="ar" dir="rtl">س</span><span class="t"><span class="n">sīn</span><br><span class="s">the s in sun</span></span><span class="a" lang="ar" dir="rtl">سِين</span></a></li>
+<li><a href="sh/"><span class="g" lang="ar" dir="rtl">ش</span><span class="t"><span class="n">shīn</span><br><span class="s">the sh in ship</span></span><span class="a" lang="ar" dir="rtl">شِين</span></a></li>
+<li><a href="sad/"><span class="g" lang="ar" dir="rtl">ص</span><span class="t"><span class="n">ṣād</span><br><span class="s">a heavy s, deeper in the mouth</span></span><span class="a" lang="ar" dir="rtl">صَاد</span></a></li>
+<li><a href="dad/"><span class="g" lang="ar" dir="rtl">ض</span><span class="t"><span class="n">ḍād</span><br><span class="s">a heavy d, the sound that names the language</span></span><span class="a" lang="ar" dir="rtl">ضَاد</span></a></li>
+<li><a href="ta/"><span class="g" lang="ar" dir="rtl">ط</span><span class="t"><span class="n">ṭāʾ</span><br><span class="s">a heavy t</span></span><span class="a" lang="ar" dir="rtl">طَاء</span></a></li>
+<li><a href="dha/"><span class="g" lang="ar" dir="rtl">ظ</span><span class="t"><span class="n">ẓāʾ</span><br><span class="s">a heavy th, as in this said deep</span></span><span class="a" lang="ar" dir="rtl">ظَاء</span></a></li>
+<li><a href="ayn/"><span class="g" lang="ar" dir="rtl">ع</span><span class="t"><span class="n">ʿayn</span><br><span class="s">a deep sound from the throat</span></span><span class="a" lang="ar" dir="rtl">عَيْن</span></a></li>
+<li><a href="ghayn/"><span class="g" lang="ar" dir="rtl">غ</span><span class="t"><span class="n">ghayn</span><br><span class="s">the French r in Paris</span></span><span class="a" lang="ar" dir="rtl">غَيْن</span></a></li>
+<li><a href="f/"><span class="g" lang="ar" dir="rtl">ف</span><span class="t"><span class="n">fāʾ</span><br><span class="s">the f in fan</span></span><span class="a" lang="ar" dir="rtl">فَاء</span></a></li>
+<li><a href="qaf/"><span class="g" lang="ar" dir="rtl">ق</span><span class="t"><span class="n">qāf</span><br><span class="s">a k made far back in the throat</span></span><span class="a" lang="ar" dir="rtl">قَاف</span></a></li>
+<li><a href="kaf/"><span class="g" lang="ar" dir="rtl">ك</span><span class="t"><span class="n">kāf</span><br><span class="s">the k in kite</span></span><span class="a" lang="ar" dir="rtl">كَاف</span></a></li>
+<li><a href="lam/"><span class="g" lang="ar" dir="rtl">ل</span><span class="t"><span class="n">lām</span><br><span class="s">the l in lamp</span></span><span class="a" lang="ar" dir="rtl">لَام</span></a></li>
+<li><a href="mim/"><span class="g" lang="ar" dir="rtl">م</span><span class="t"><span class="n">mīm</span><br><span class="s">the m in man</span></span><span class="a" lang="ar" dir="rtl">مِيم</span></a></li>
+<li><a href="lam-alif/"><span class="g" lang="ar" dir="rtl">لا</span><span class="t"><span class="n">lām-alif</span><br><span class="s">the two letters l and a drawn as one</span></span><span class="a" lang="ar" dir="rtl">لَام أَلِف</span></a></li>
+<li><a href="ha/"><span class="g" lang="ar" dir="rtl">ه</span><span class="t"><span class="n">hāʾ</span><br><span class="s">the h in house</span></span><span class="a" lang="ar" dir="rtl">هَاء</span></a></li>
+<li><a href="ta-marbuta/"><span class="g" lang="ar" dir="rtl">ة</span><span class="t"><span class="n">tāʾ marbūṭa</span><br><span class="s">a t that ends a word softly</span></span><span class="a" lang="ar" dir="rtl">تَاء مَرْبُوطَة</span></a></li>
+<li><a href="hamza/"><span class="g" lang="ar" dir="rtl">ء</span><span class="t"><span class="n">hamza</span><br><span class="s">a catch in the throat</span></span><span class="a" lang="ar" dir="rtl">هَمْزَة</span></a></li>
+<li><a href="ya-hamza/"><span class="g" lang="ar" dir="rtl">ئ</span><span class="t"><span class="n">yāʾ with hamza</span><br><span class="s">a catch seated on yāʾ</span></span><span class="a" lang="ar" dir="rtl">يَاء بِهَمْزَة</span></a></li>
+<li><a href="alif-maqsura/"><span class="g" lang="ar" dir="rtl">ى</span><span class="t"><span class="n">alif maqṣūra</span><br><span class="s">a long a written as a dotless yāʾ</span></span><span class="a" lang="ar" dir="rtl">أَلِف مَقْصُورَة</span></a></li>
 </ul>
 
 </main>
