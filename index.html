@@ -304,6 +304,186 @@
                 display: flex !important;
             }
         }
+
+        /* ---------------- Premedication label ---------------- */
+        .pm-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .pm-section .pm-box {
+            background: #fff;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            border: 1px solid #e2eaf3;
+        }
+        .pm-section h2 {
+            color: #172033;
+            font-size: 26px;
+            margin-bottom: 6px;
+        }
+        .pm-section .pm-lead {
+            font-size: 14px;
+            color: #52606f;
+            margin: 0 0 18px;
+            line-height: 1.55;
+        }
+        .pm-section .pm-grid {
+            display: grid;
+            grid-template-columns: minmax(0,1fr) 260px;
+            gap: 20px;
+            align-items: start;
+        }
+        .pm-section .pm-card {
+            background: #f8fbff;
+            border: 1px solid #dce8f5;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-bottom: 14px;
+        }
+        .pm-section .pm-card h3 {
+            color: #0b5cab;
+            font-size: 16px;
+            margin: 0 0 12px;
+        }
+        .pm-section .pm-row {
+            display: grid;
+            grid-template-columns: 22px minmax(0,1.4fr) minmax(0,1fr);
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .pm-section .pm-num { font-size: 12.5px; font-weight: 700; color: #8a97a5; text-align: center; }
+        .pm-section label.pm-field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 13px;
+            color: #3d4858;
+        }
+        .pm-section input[type="text"], .pm-section select {
+            width: 100%;
+            padding: 10px 11px;
+            border: 1px solid #ccd8e5;
+            border-radius: 8px;
+            font-size: 14px;
+            background: #fff;
+            color: #172033;
+        }
+        .pm-section .pm-fields {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+        .pm-section .pm-fields label.pm-field { flex: 1; min-width: 160px; }
+        .pm-section .pm-hint { font-size: 13px; color: #687386; margin: 0 0 12px; line-height: 1.5; }
+        .pm-section button.pm-print {
+            padding: 12px 22px;
+            background: #0b5cab;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .pm-section button.pm-clear {
+            padding: 12px 18px;
+            background: #fff;
+            color: #1d2b3a;
+            border: 1px solid #ccd8e5;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-left: 8px;
+        }
+        .pm-section .pm-preview {
+            background: #fff;
+            border: 1px solid #e2eaf3;
+            border-radius: 12px;
+            padding: 14px;
+        }
+        .pm-section .pm-preview-head {
+            font-size: 11.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #8a97a5;
+            margin-bottom: 10px;
+        }
+        .pm-section .pm-empty { font-size: 12.5px; color: #8a97a5; margin: 0; line-height: 1.5; }
+        #pmPreview { box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
+        @media (max-width: 900px) {
+            .pm-section .pm-grid { grid-template-columns: 1fr; }
+        }
+/* Premedication label. A separate label type: no dose calculation, no vials,
+   no concentration. The black band is there so it can never be mistaken for a
+   chemotherapy preparation label at a glance.
+   The block runs from the top and the time sits directly under the drugs, so a
+   bag with two drugs reads as a finished label rather than one with a gap in
+   the middle. The space that is left stays at the bottom, deliberately. */
+.label-premed {
+    justify-content: flex-start;
+}
+
+.label-premed .label-stamp {
+    margin-top: 2mm;
+    padding-top: 1mm;
+    border-top: 0.2mm solid #bbb;
+}
+.label-premed .premed-band {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    padding: 1mm 0 0.9mm 0;
+}
+
+.label-premed .premed-bag {
+    font-weight: 700;
+    border-bottom: 0.4mm solid #000;
+    padding-bottom: 0.8mm;
+}
+
+.label-premed .premed-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4mm;
+}
+
+.label-premed .premed-item {
+    display: flex;
+    align-items: baseline;
+    gap: 1.2mm;
+    border-bottom: 0.2mm solid #bbb;
+    padding: 0.5mm 0;
+}
+
+.label-premed .premed-n {
+    font-weight: 700;
+    min-width: 3mm;
+}
+
+.label-premed .premed-drug {
+    flex: 1;
+}
+
+.label-premed .premed-dose {
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.label-premed .premed-empty {
+    font-style: italic;
+}
+
+.label-5x7.label-premed .premed-band { font-size: 9.5pt; }
+.label-5x10.label-premed .premed-band { font-size: 10.5pt; }
+.label-10x10.label-premed .premed-band { font-size: 14pt; }
     </style>
 </head>
 
@@ -316,6 +496,7 @@
 
     <nav>
         <a href="#">Home</a>
+        <a href="#premed">Premed label</a>
         <a href="#categories">Categories</a>
         <a href="#references">References</a>
     </nav>
@@ -365,6 +546,82 @@
         </button>
     </div>
 
+</section>
+
+
+<!-- Premedication label. A separate label type: a list of what is in the bag,
+     with no dose calculation, so it cannot be read as a chemotherapy preparation. -->
+<section class="pm-section" id="premed">
+    <div class="pm-box">
+        <h2>Premedication label</h2>
+        <p class="pm-lead">
+            For the premedication bag given before chemotherapy. This is a list of what is in the bag:
+            it does not calculate anything, and it is not a chemotherapy preparation label.
+        </p>
+
+        <div class="pm-grid">
+            <div>
+                <div class="pm-card">
+                    <h3>Patient</h3>
+                    <div class="pm-fields">
+                        <label class="pm-field">Patient name
+                            <input id="pmPatientName" type="text" autocomplete="off" placeholder="Full name">
+                        </label>
+                        <label class="pm-field">Patient ID
+                            <input id="pmPatientId" type="text" autocomplete="off" placeholder="Hospital or file number">
+                        </label>
+                    </div>
+                    <div class="pm-fields">
+                        <label class="pm-field">Bag
+                            <select id="pmBag">
+                                <option value="100">100 mL</option>
+                                <option value="250" selected>250 mL</option>
+                            </select>
+                        </label>
+                        <label class="pm-field">Label size
+                            <select id="pmSize">
+                                <option value="5x7" selected>5 x 7 cm</option>
+                                <option value="5x10">5 x 10 cm</option>
+                                <option value="10x10">10 x 10 cm</option>
+                            </select>
+                        </label>
+                    </div>
+                    <p class="pm-hint">The bag is 0.9% Sodium Chloride.</p>
+                </div>
+
+                <div class="pm-card">
+                    <h3>What is in the bag</h3>
+                    <p class="pm-hint">Up to four drugs. Type each drug and the dose exactly as it should read on the label.</p>
+                    <div class="pm-row"><span class="pm-num">1</span>
+                        <input class="pm-drug" data-row="1" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="1" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                    <div class="pm-row"><span class="pm-num">2</span>
+                        <input class="pm-drug" data-row="2" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="2" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                    <div class="pm-row"><span class="pm-num">3</span>
+                        <input class="pm-drug" data-row="3" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="3" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                    <div class="pm-row"><span class="pm-num">4</span>
+                        <input class="pm-drug" data-row="4" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="4" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                </div>
+
+                <div>
+                    <button class="pm-print" id="pmPrint" type="button">Print label</button>
+                    <button class="pm-clear" id="pmClear" type="button">Clear the form</button>
+                </div>
+            </div>
+
+            <div class="pm-preview">
+                <div class="pm-preview-head">Preview at actual size</div>
+                <div id="pmPreviewWrap"></div>
+            </div>
+        </div>
+    </div>
 </section>
 
 <section id="drugResult" style="display:none; max-width:1000px; margin:40px auto; padding:0 20px;">
@@ -5337,6 +5594,203 @@ function printPreparationLabel() {
             hideSuggestions();
         }
     });
+})();
+
+</script>
+<script>
+    // plain page: messages go to a small note under the button
+    window.chemoToast = function (msg, kind) {
+        var box = document.getElementById("pmToast");
+        if (!box) {
+            box = document.createElement("div");
+            box.id = "pmToast";
+            box.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);" +
+                "background:#14324f;color:#fff;padding:12px 18px;border-radius:10px;font-size:14px;" +
+                "z-index:500;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:80vw;text-align:center;";
+            document.body.appendChild(box);
+        }
+        box.style.background = kind === "error" ? "#8f2320" : "#14324f";
+        box.textContent = msg;
+        box.style.display = "block";
+        clearTimeout(box._t);
+        box._t = setTimeout(function () { box.style.display = "none"; }, kind === "error" ? 6000 : 4000);
+    };
+</script>
+<script>
+/* Premedication label.
+   Deliberately separate from the chemotherapy calculator: this is a list of
+   what is in the bag, printed on its own label type. No dose calculation, no
+   vials, no concentration. */
+(function () {
+    'use strict';
+
+    var SIZES = {
+        '5x7': { widthMm: 50, heightMm: 70 },
+        '5x10': { widthMm: 50, heightMm: 100 },
+        '10x10': { widthMm: 100, heightMm: 100 }
+    };
+
+    function el(id) { return document.getElementById(id); }
+
+    function esc(s) {
+        return String(s == null ? '' : s)
+            .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function collect() {
+        var drugs = [];
+        for (var i = 1; i <= 4; i++) {
+            var nameEl = document.querySelector('.pm-drug[data-row="' + i + '"]');
+            var doseEl = document.querySelector('.pm-dose[data-row="' + i + '"]');
+            var name = nameEl ? nameEl.value.trim() : '';
+            var dose = doseEl ? doseEl.value.trim() : '';
+            if (name || dose) drugs.push({ name: name, dose: dose });
+        }
+        return {
+            name: el('pmPatientName') ? el('pmPatientName').value.trim() : '',
+            id: el('pmPatientId') ? el('pmPatientId').value.trim() : '',
+            bag: el('pmBag') ? el('pmBag').value : '250',
+            size: el('pmSize') ? el('pmSize').value : '5x7',
+            drugs: drugs
+        };
+    }
+
+    function stamp() {
+        var now = new Date();
+        return now.toLocaleDateString('en-GB') + ' ' +
+            now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+    }
+
+    // Builds the label. Returns null when there is nothing worth previewing.
+    function buildLabel(data, quiet) {
+        if (!data.name || !data.id) {
+            if (!quiet) window.chemoToast('Enter the patient name and the patient ID.', 'error');
+            return null;
+        }
+        if (!data.drugs.length) {
+            if (!quiet) window.chemoToast('Add at least one drug to the bag.', 'error');
+            return null;
+        }
+        var missing = data.drugs.filter(function (d) { return !d.name || !d.dose; });
+        if (missing.length) {
+            if (!quiet) window.chemoToast('Every drug needs a name and a dose.', 'error');
+            return null;
+        }
+
+        var dims = SIZES[data.size] || SIZES['5x7'];
+        var items = data.drugs.map(function (d, i) {
+            return '<div class="premed-item">' +
+                '<span class="premed-n">' + (i + 1) + '</span>' +
+                '<span class="premed-drug">' + esc(d.name) + '</span>' +
+                '<span class="premed-dose">' + esc(d.dose) + '</span>' +
+                '</div>';
+        }).join('');
+
+        var html =
+            '<div id="labelPrint" class="label label-premed label-' + data.size + '">' +
+            '<div class="premed-band">Premedication</div>' +
+            '<div class="label-patient">' +
+            '<div><span class="label-key">Patient:</span> ' + esc(data.name) + '</div>' +
+            '<div><span class="label-key">ID:</span> ' + esc(data.id) + '</div>' +
+            '</div>' +
+            '<div class="premed-bag">in ' + esc(data.bag) + ' mL 0.9% Sodium Chloride</div>' +
+            '<div class="premed-items">' + items + '</div>' +
+            '<div class="label-stamp">' + esc(stamp()) + '</div>' +
+            '</div>';
+
+        return { html: html, widthMm: dims.widthMm, heightMm: dims.heightMm, size: data.size };
+    }
+
+    function updatePreview() {
+        var wrap = el('pmPreviewWrap');
+        if (!wrap) return;
+        var data = collect();
+
+        if (!data.name || !data.id || !data.drugs.length) {
+            wrap.innerHTML = '<p class="pm-empty">Enter the patient name and ID, and at least one drug, to see the label.</p>';
+            return;
+        }
+
+        var built = buildLabel(data, true);
+        if (!built) {
+            wrap.innerHTML = '<p class="pm-empty">Every drug needs a name and a dose.</p>';
+            return;
+        }
+        wrap.innerHTML = built.html;
+        var label = wrap.querySelector('#labelPrint');
+        if (label) {
+            label.id = 'pmPreview';
+            label.style.display = 'flex';
+        }
+    }
+
+    async function printPremed() {
+        var data = collect();
+        var built = buildLabel(data, false);
+        if (!built) return;
+
+        var record = {
+            kind: 'premed',
+            patientName: data.name,
+            patientId: data.id,
+            bagVolume: data.bag,
+            drugs: data.drugs,
+            labelSize: built.size,
+            pageWidthMm: built.widthMm,
+            pageHeightMm: built.heightMm
+        };
+
+        if (window.chemoLabel && typeof window.chemoLabel.printLabel === 'function') {
+            try {
+                var res = await window.chemoLabel.printLabel({ record: record, labelHtml: built.html });
+                if (res && res.ok) {
+                    window.chemoToast('Premedication label sent to the printer and saved as record #' + res.id);
+                } else {
+                    window.chemoToast('Saved as record #' + (res && res.id ? res.id : '?') +
+                        ', but it did not reach the printer: ' + ((res && res.error) || 'unknown error'), 'error');
+                }
+                document.dispatchEvent(new CustomEvent('chemo:printed'));
+            } catch (err) {
+                window.chemoToast('Could not print: ' + (err && err.message ? err.message : err), 'error');
+            }
+            return;
+        }
+
+        // plain browser: the phone's own print dialog
+        var holder = el('labelPrint');
+        if (holder) holder.outerHTML = built.html;
+        window.print();
+    }
+
+    function clearForm() {
+        el('pmPatientName').value = '';
+        el('pmPatientId').value = '';
+        el('pmBag').value = '250';
+        el('pmSize').value = '5x7';
+        document.querySelectorAll('.pm-drug, .pm-dose').forEach(function (i) { i.value = ''; });
+        updatePreview();
+        el('pmPatientName').focus();
+    }
+
+    function init() {
+        if (!el('pmPrint')) return;
+        el('pmPrint').addEventListener('click', printPremed);
+        el('pmClear').addEventListener('click', clearForm);
+        ['pmPatientName', 'pmPatientId', 'pmBag', 'pmSize'].forEach(function (id) {
+            var node = el(id);
+            if (node) node.addEventListener(node.tagName === 'SELECT' ? 'change' : 'input', updatePreview);
+        });
+        document.querySelectorAll('.pm-drug, .pm-dose').forEach(function (node) {
+            node.addEventListener('input', updatePreview);
+        });
+        updatePreview();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
 })();
 
 </script>
