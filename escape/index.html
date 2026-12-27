@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101c22">
+<title>أوضة المكتب | لعبة هروب</title>
+<style>
+:root{
+  --bg:#101c22; --bg2:#16272f; --ink:#f4ead9; --ink-dim:#b9a992;
+  --cream:#fbf5e9; --cream2:#f2e8d6; --dark:#241c14; --dark2:#4a3d2f;
+  --brass:#e0b95c; --brass-dim:#a8863c; --teal:#4f8f8a; --red:#c2554a; --green:#4f8f5e;
+  --line:rgba(224,185,92,.35);
+  --font:"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:radial-gradient(120% 90% at 50% 0%,#1b3038 0%,var(--bg) 55%,#0a1418 100%);
+  color:var(--ink); font-family:var(--font); font-size:17px; line-height:1.65;
+  min-height:100vh; min-height:100dvh; padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+h1,h2,h3{margin:0 0 .5em; line-height:1.25; font-weight:700}
+p{margin:0 0 .8em}
+b,strong{font-weight:700}
+.screen{display:none; animation:fade .35s ease}
+.screen.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wrap{max-width:960px;margin:0 auto;padding:18px 16px 28px}
+
+/* ---------- intro ---------- */
+#screen-intro .wrap{max-width:620px;padding-top:34px}
+.badge{display:inline-block;font-size:.78rem;letter-spacing:.06em;color:var(--brass);
+  border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin-bottom:14px}
+#screen-intro h1{font-size:2.1rem;letter-spacing:.01em}
+#screen-intro h1 span{color:var(--brass)}
+.lead{color:var(--ink-dim);font-size:1.02rem}
+.story{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  border-radius:14px;padding:14px 16px;margin:16px 0}
+.story p:last-child{margin-bottom:0}
+.small{font-size:.88rem;color:var(--ink-dim)}
+.btn{font-family:inherit;font-size:1.02rem;font-weight:700;border:0;border-radius:14px;
+  padding:14px 22px;min-height:50px;cursor:pointer;color:#1b1408;
+  background:linear-gradient(180deg,#f0cd7d,#d9ab4c);box-shadow:0 6px 0 #8a6a2a,0 8px 18px rgba(0,0,0,.35);
+  transition:transform .08s ease, box-shadow .08s ease}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #8a6a2a,0 4px 10px rgba(0,0,0,.35)}
+.btn.wide{width:100%;margin-top:8px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.22);
+  box-shadow:none;font-weight:400;font-size:.92rem;padding:9px 14px;min-height:40px;border-radius:11px}
+.btn.ghost:active{transform:none;background:rgba(255,255,255,.06)}
+.btn.dark{background:linear-gradient(180deg,#3a2f22,#2a2118);color:var(--cream);box-shadow:0 4px 0 #171009}
+
+/* ---------- room screen ---------- */
+.topbar{position:sticky;top:0;z-index:20;display:flex;gap:8px;align-items:center;
+  justify-content:space-between;padding:8px 14px;
+  background:linear-gradient(180deg,rgba(16,28,34,.97),rgba(16,28,34,.82));backdrop-filter:blur(6px);
+  border-bottom:1px solid rgba(224,185,92,.16)}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.pill{font-size:.9rem;border:1px solid rgba(255,255,255,.14);border-radius:999px;
+  padding:5px 12px;background:rgba(255,255,255,.05);white-space:nowrap}
+.pill b{color:var(--brass);font-variant-numeric:tabular-nums}
+.roombox{position:relative;margin:0 auto;max-width:1020px;padding:10px 8px 0;display:flex;flex-direction:column;justify-content:center;min-height:calc(100dvh - 74px)}
+.room{width:100%;height:auto;display:block;border-radius:16px;overflow:hidden;
+  box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 1px rgba(224,185,92,.14) inset}
+.hot{cursor:pointer;outline:none}
+.hot .hit{fill:transparent}
+.hot .pulse{fill:none;stroke:#e8c46a;stroke-width:2;stroke-dasharray:7 9;opacity:.5;
+  animation:dash 4s linear infinite;rx:10}
+@keyframes dash{to{stroke-dashoffset:-64}}
+.hot:focus-visible .pulse,.hot:hover .pulse{opacity:.95;stroke-width:3}
+.hot.done .pulse{display:none}
+.hintline{text-align:center;color:var(--ink-dim);font-size:.9rem;margin:10px 4px 0}
+.inv{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:10px;min-height:8px}
+.goal{display:flex;gap:10px;align-items:center;justify-content:center;margin:12px auto 0;max-width:420px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:9px 14px}
+.goal .k{font-size:.8rem;color:var(--ink-dim)}
+.goal .v{font-weight:700;color:var(--brass);font-size:.98rem}
+.chip{font-size:.85rem;border:1px solid var(--line);color:var(--brass);
+  background:rgba(224,185,92,.09);border-radius:999px;padding:4px 12px}
+
+/* ---------- sheet / panels ---------- */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(6,12,15,.72);
+  display:flex;align-items:flex-end;justify-content:center;padding:0}
+.overlay[hidden]{display:none}
+.sheet{width:100%;max-width:580px;max-height:90vh;max-height:90dvh;overflow-y:auto;
+  -webkit-overflow-scrolling:touch;background:var(--cream);color:var(--dark);
+  border-radius:20px 20px 0 0;padding:0 0 22px;box-shadow:0 -10px 40px rgba(0,0,0,.5);
+  animation:up .25s ease}
+@keyframes up{from{transform:translateY(30px);opacity:.4}to{transform:none;opacity:1}}
+@media(min-width:720px){
+  .overlay{align-items:center;padding:24px}
+  .sheet{border-radius:18px;max-height:86vh}
+}
+.sheet-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;
+  gap:10px;padding:14px 16px 10px;background:linear-gradient(180deg,var(--cream) 70%,rgba(251,245,233,.85));
+  border-bottom:1px solid rgba(36,28,20,.12)}
+.sheet-head h2{font-size:1.22rem;margin:0}
+.xbtn{font-family:inherit;font-size:1.5rem;line-height:1;border:0;background:rgba(36,28,20,.08);
+  color:var(--dark);width:40px;height:40px;border-radius:50%;cursor:pointer;flex:0 0 auto}
+.sheet-body{padding:14px 16px 4px}
+.sheet-body p{color:#3a3025}
+.sheet-body .muted{color:#6b5d4a;font-size:.92rem}
+.frame{background:#fffdf8;border:1px solid rgba(36,28,20,.14);border-radius:12px;padding:12px;margin:12px 0}
+.caption{font-size:.85rem;color:#6b5d4a;margin-top:6px}
+
+/* symbols + grid */
+.sym{width:26px;height:26px;display:inline-block;vertical-align:middle;fill:currentColor}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;direction:rtl}
+.cell{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;border-radius:10px;
+  background:#efe2c9;border:1px solid rgba(36,28,20,.16);color:#4a3a22}
+.cell .sym{width:min(34px,9vw);height:min(34px,9vw)}
+.cell.blank{background:#e5d6b8;border-style:dashed;border-color:#a98f5f;color:#a98f5f;
+  font-weight:700;font-size:1.25rem}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.legend .item{display:flex;align-items:center;gap:6px;background:#efe2c9;border:1px solid rgba(36,28,20,.14);
+  border-radius:10px;padding:6px 10px;color:#4a3a22;font-weight:700}
+.legend .item .num{color:#8a5a1e;font-size:1.05rem}
+
+/* clocks */
+.clockface{display:block;margin:6px auto}
+.watchrow{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:center}
+
+/* locks */
+.lock{margin:14px 0 4px}
+.dots{display:flex;gap:10px;justify-content:center;direction:ltr;margin-bottom:12px}
+.dot{width:44px;height:52px;border-radius:10px;background:#e9dcc2;border:1px solid rgba(36,28,20,.2);
+  display:flex;align-items:center;justify-content:center;font-size:1.35rem;font-weight:700;
+  color:#2a2118;font-variant-numeric:tabular-nums}
+.dot.filled{background:#fffdf8;border-color:#b08f45;box-shadow:0 0 0 2px rgba(176,143,69,.18) inset}
+.dots.shake{animation:shake .4s}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-8px)}40%{transform:translateX(7px)}
+  60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;direction:ltr;max-width:320px;margin:0 auto}
+.key{font-family:inherit;font-size:1.28rem;font-weight:700;min-height:54px;border-radius:12px;cursor:pointer;
+  border:1px solid rgba(36,28,20,.18);background:#fffdf8;color:#241c14;
+  box-shadow:0 2px 0 rgba(36,28,20,.16)}
+.key:active{transform:translateY(2px);box-shadow:none}
+.key.del{background:#e9dcc2;font-size:1rem}
+.msg{min-height:1.6em;text-align:center;font-size:.95rem;font-weight:700;margin-top:10px}
+.msg.err{color:var(--red)}
+.msg.ok{color:var(--green)}
+.panel-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.panel-actions .btn{flex:1 1 auto}
+
+/* hint block */
+.hintbox{margin-top:14px;border-top:1px dashed rgba(36,28,20,.22);padding-top:12px}
+.hintlist{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.hintlist li{background:#fff6de;border:1px solid #e4cf9a;border-radius:10px;padding:9px 12px;
+  font-size:.95rem;color:#4a3a22;animation:fade .25s ease}
+.hintbtn{font-family:inherit;font-size:.95rem;border:1px solid #b08f45;background:#fdf3d9;color:#7a5a18;
+  border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer;font-weight:700}
+.hintbtn[disabled]{opacity:.45;cursor:default}
+
+/* paper / note */
+.paper{background:#fdf8ea;border:1px solid #d9c9a6;border-radius:8px;padding:14px;
+  box-shadow:0 6px 16px rgba(36,28,20,.12);position:relative}
+.paper:before{content:"";position:absolute;inset:6px;border:1px solid #e8dcc0;border-radius:5px;pointer-events:none}
+.paper p{position:relative;margin:0 0 .6em}
+.paper .sig{font-size:.85rem;color:#7a6a52;text-align:left;direction:ltr}
+.hand{font-family:var(--font);font-size:1.02rem}
+.cipher{display:flex;flex-direction:column;align-items:center;gap:10px;margin:10px 0}
+.cword{display:flex;gap:6px;direction:rtl;justify-content:center;flex-wrap:wrap}
+.lt{min-width:34px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:8px;
+  background:#efe2c9;border:1px solid rgba(36,28,20,.18);font-size:1.15rem;font-weight:700;color:#3a2c18}
+.gap{width:10px}
+.alphabet{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:4px;direction:rtl;margin-top:8px}
+.al{background:#efe2c9;border:1px solid rgba(36,28,20,.12);border-radius:6px;text-align:center;
+  padding:3px 0;font-size:.95rem;color:#3a2c18;line-height:1.35}
+.al i{display:block;font-style:normal;font-size:.7rem;color:#8a6a3a}
+
+/* books */
+.shelf{border:3px solid #6b4a2f;border-radius:8px;background:#efe2c9;padding:8px;margin-top:8px}
+.shelfrow{display:flex;gap:5px;align-items:flex-end;justify-content:center;padding:6px 2px;
+  border-bottom:6px solid #8a5f3a}
+.shelfrow:last-child{border-bottom:0}
+.book{width:30px;border-radius:3px 3px 0 0;cursor:pointer;border:0;padding:0;
+  box-shadow:inset -3px 0 0 rgba(0,0,0,.15)}
+.book:active{transform:translateY(-4px)}
+.book:focus-visible{outline:2px solid #b08f45;outline-offset:2px}
+.shelf .book{height:70px}
+.booklab{font-size:.8rem;color:#6b5d4a;text-align:center;margin-top:6px}
+
+/* finish */
+#screen-finish .wrap{max-width:560px;text-align:center;padding-top:26px;display:flex;flex-direction:column;justify-content:center;min-height:calc(100dvh - 40px)}
+.big{font-size:2.6rem;margin:6px 0 2px;color:var(--brass);font-variant-numeric:tabular-nums}
+.scorecard{display:flex;gap:12px;justify-content:center;margin:18px 0 6px;flex-wrap:wrap}
+.score{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;padding:12px 18px;min-width:130px}
+.score .k{font-size:.82rem;color:var(--ink-dim)}
+.score .v{font-size:1.5rem;font-weight:700;color:var(--brass);font-variant-numeric:tabular-nums}
+.modal{position:fixed;inset:0;z-index:70;background:rgba(6,12,15,.8);display:flex;align-items:center;
+  justify-content:center;padding:20px}
+.modal[hidden]{display:none}
+.modal .box{background:var(--cream);color:var(--dark);border-radius:16px;padding:20px;max-width:380px;width:100%}
+.modal .box p{color:#3a3025}
+.modal .row{display:flex;gap:10px;margin-top:14px}
+.modal .row .btn{flex:1;font-size:.98rem;padding:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <symbol id="sym-sun" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="4.6"/>
+    <g stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+      <path d="M12 1.6v2.6M12 19.8v2.6M1.6 12h2.6M19.8 12h2.6M4.6 4.6l1.9 1.9M17.5 17.5l1.9 1.9M19.4 4.6l-1.9 1.9M6.5 17.5l-1.9 1.9"/>
+    </g>
+  </symbol>
+  <symbol id="sym-moon" viewBox="0 0 24 24">
+    <path d="M15.4 2.2a9.9 9.9 0 1 0 6.3 15.1A8.4 8.4 0 0 1 15.4 2.2z"/>
+  </symbol>
+  <symbol id="sym-star" viewBox="0 0 24 24">
+    <path d="M12 1.8l3.1 6.6 7.2 1-5.2 5.1 1.3 7.2L12 18.3l-6.4 3.4 1.3-7.2L1.7 9.4l7.2-1z"/>
+  </symbol>
+  <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22404a"/><stop offset="1" stop-color="#16262d"/>
+  </linearGradient>
+  <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#ffd98a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+  </radialGradient>
+</defs></svg>
+
+<!-- ===================== INTRO ===================== -->
+<section id="screen-intro" class="screen active">
+  <div class="wrap">
+    <span class="badge">لعبة هروب قصيرة</span>
+    <h1>أوضة <span>المكتب</span></h1>
+    <p class="lead">أوضة واحدة، خمس ألغاز، وباب مقفول بكود.</p>
+    <div class="story">
+      <p>صباح الخير. باب أوضة المكتب اتقفل عليك، والأستاذ سليم سافر بدري وما سابش غير أوضته اللي بيشتغل فيها.</p>
+      <p>قبل ما تمشي لقيته سايب كل حاجة زي ما هي: المكتب ودرجه، دولاب الكتب، اللوحة اللي على الحيطة، والساعة الواقفة. الباب عليه قفل بكود أربع أرقام، والكود مش مكتوب في أي مكان لوحده.</p>
+      <p>الأوضة فيها اللي يكفي، بس محتاج ترتّب الأفكار.</p>
+    </div>
+    <p class="small">الوقت بيبدأ لما تدوس «ابدأ». في كل مكان تلميح، وكل تلميح بيتحسب في آخر اللعبة. اللعبة بتشتغل من غير نت.</p>
+    <button class="btn wide" id="btn-start">ابدأ</button>
+  </div>
+</section>
+
+<!-- ===================== ROOM ===================== -->
+<section id="screen-room" class="screen">
+  <div class="topbar">
+    <div class="stats">
+      <span class="pill">الوقت <b id="timer">٠٠:٠٠</b></span>
+      <span class="pill">تلميحات <b id="hintcount">0</b></span>
+    </div>
+    <button class="btn ghost" id="btn-reset">من الأول</button>
+  </div>
+
+  <div class="roombox">
+    <svg class="room" id="room" viewBox="0 0 1000 620" role="img" aria-label="أوضة المكتب: دولاب كتب، لوحة، ساعة، مكتب بدرج، سجادة، وباب مقفول">
+      <rect x="0" y="0" width="1000" height="470" fill="url(#wallGrad)"/>
+      <rect x="0" y="452" width="1000" height="20" fill="#2c211a"/>
+      <rect x="0" y="470" width="1000" height="150" fill="#241a14"/>
+      <g stroke="#33251b" stroke-width="3">
+        <path d="M0 510h1000M0 556h1000M0 604h1000"/>
+        <path d="M120 470v150M330 470v150M560 470v150M790 470v150"/>
+      </g>
+
+      <!-- rug -->
+      <g id="g-rug">
+        <ellipse cx="500" cy="548" rx="205" ry="58" fill="#472c29"/>
+        <ellipse cx="500" cy="548" rx="205" ry="58" fill="none" stroke="#6d443a" stroke-width="7"/>
+        <ellipse cx="500" cy="548" rx="168" ry="43" fill="none" stroke="#6d443a" stroke-width="3" stroke-dasharray="14 10"/>
+        <ellipse cx="500" cy="548" rx="86" ry="20" fill="none" stroke="#5b382f" stroke-width="3"/>
+      </g>
+
+      <!-- bookshelf -->
+      <g id="g-shelf">
+        <rect x="26" y="62" width="228" height="382" rx="7" fill="#4a3324"/>
+        <rect x="38" y="74" width="204" height="358" fill="#2a1d15"/>
+        <!-- books -->
+        <g id="books">
+          <rect x="44" y="104" width="26" height="86" fill="#7b4b3a"/><rect x="74" y="118" width="22" height="72" fill="#3f6b63"/>
+          <rect x="100" y="96" width="30" height="94" fill="#8a6a3a"/><rect x="134" y="112" width="24" height="78" fill="#5a4a6b"/>
+          <rect x="162" y="100" width="28" height="90" fill="#6b3f45"/><rect x="194" y="122" width="22" height="68" fill="#41607a"/>
+          <rect x="44" y="212" width="24" height="80" fill="#3f6b63"/><rect x="72" y="200" width="30" height="92" fill="#7b4b3a"/>
+          <rect x="106" y="218" width="22" height="74" fill="#8a6a3a"/><rect x="132" y="204" width="26" height="88" fill="#41607a"/>
+          <rect x="162" y="216" width="24" height="76" fill="#5a4a6b"/><rect x="190" y="208" width="26" height="84" fill="#6b3f45"/>
+          <rect x="44" y="318" width="26" height="76" fill="#8a6a3a"/><rect x="74" y="330" width="22" height="64" fill="#6b3f45"/>
+          <rect x="100" y="312" width="28" height="82" fill="#41607a"/><rect x="132" y="326" width="24" height="68" fill="#7b4b3a"/>
+          <rect x="160" y="314" width="26" height="80" fill="#3f6b63"/><rect x="190" y="330" width="24" height="64" fill="#5a4a6b"/>
+        </g>
+        <g stroke="#6b4a2f" stroke-width="7">
+          <path d="M38 196h204M38 306h204M38 424h204"/>
+        </g>
+        <!-- glass doors -->
+        <g id="glass">
+          <rect x="38" y="74" width="204" height="358" fill="#9fb7bd" opacity=".13"/>
+          <rect x="38" y="74" width="204" height="358" fill="none" stroke="#9fb7bd" stroke-width="2" opacity=".45"/>
+          <path d="M140 74v358" stroke="#9fb7bd" stroke-width="2" opacity=".4"/>
+          <circle cx="132" cy="253" r="4" fill="#d9c9a3" opacity=".8"/>
+          <circle cx="148" cy="253" r="4" fill="#d9c9a3" opacity=".8"/>
+        </g>
+      </g>
+
+      <!-- painting -->
+      <g id="g-paint">
+        <rect x="318" y="66" width="188" height="150" rx="5" fill="#8a6b2f"/>
+        <rect x="326" y="74" width="172" height="134" fill="#efe6d2"/>
+        <g>
+          <rect x="446" y="80" width="52" height="34" rx="4" fill="#e6d8ba" stroke="#c2a97c" stroke-width="1.6" stroke-dasharray="4 3"/>
+          <rect x="388" y="80" width="52" height="34" rx="4" fill="#f6efdd"/>
+          <use href="#sym-moon" x="403" y="86" width="22" height="22" fill="#6b4a2f"/>
+          <rect x="330" y="80" width="52" height="34" rx="4" fill="#f6efdd"/>
+          <use href="#sym-star" x="345" y="86" width="22" height="22" fill="#6b4a2f"/>
+          <rect x="446" y="126" width="52" height="34" rx="4" fill="#f6efdd"/>
+          <use href="#sym-moon" x="461" y="132" width="22" height="22" fill="#6b4a2f"/>
+          <rect x="388" y="126" width="52" height="34" rx="4" fill="#e6d8ba" stroke="#c2a97c" stroke-width="1.6" stroke-dasharray="4 3"/>
+          <rect x="330" y="126" width="52" height="34" rx="4" fill="#f6efdd"/>
+          <use href="#sym-sun" x="345" y="132" width="22" height="22" fill="#6b4a2f"/>
+          <rect x="446" y="172" width="52" height="34" rx="4" fill="#f6efdd"/>
+          <use href="#sym-star" x="461" y="178" width="22" height="22" fill="#6b4a2f"/>
+          <rect x="388" y="172" width="52" height="34" rx="4" fill="#f6efdd"/>
+          <use href="#sym-sun" x="403" y="178" width="22" height="22" fill="#6b4a2f"/>
+          <rect x="330" y="172" width="52" height="34" rx="4" fill="#e6d8ba" stroke="#c2a97c" stroke-width="1.6" stroke-dasharray="4 3"/>
+        </g>
+      </g>
+
+      <!-- clock -->
+      <g id="g-clock">
+        <circle cx="612" cy="140" r="60" fill="#f3e9d8"/>
+        <circle cx="612" cy="140" r="60" fill="none" stroke="#8a6b2f" stroke-width="8"/>
+        <g stroke="#6b5a3a" stroke-width="3" stroke-linecap="round">
+          <path d="M612 88v8M612 184v8M560 140h8M656 140h8"/>
+        </g>
+        <path d="M612 140L650 118" stroke="#2a2118" stroke-width="6" stroke-linecap="round"/>
+        <path d="M612 140L637 157" stroke="#2a2118" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="612" cy="140" r="5" fill="#2a2118"/>
+      </g>
+
+      <!-- desk -->
+      <g id="g-desk">
+        <rect x="300" y="352" width="380" height="20" rx="4" fill="#7a5433"/>
+        <rect x="308" y="372" width="364" height="74" rx="4" fill="#5a3c26"/>
+        <rect x="322" y="384" width="170" height="50" rx="4" fill="#4a2f1d" stroke="#33200f" stroke-width="2"/>
+        <circle cx="407" cy="409" r="6" fill="#d9c9a3"/>
+        <rect x="510" y="384" width="150" height="50" rx="4" fill="#4a2f1d" stroke="#33200f" stroke-width="2"/>
+        <circle cx="585" cy="409" r="6" fill="#d9c9a3"/>
+        <rect x="316" y="446" width="18" height="30" fill="#3f2a1a"/>
+        <rect x="646" y="446" width="18" height="30" fill="#3f2a1a"/>
+        <!-- papers on desk -->
+        <rect x="440" y="336" width="60" height="16" rx="2" fill="#efe6d2" transform="rotate(-4 470 344)"/>
+        <rect x="444" y="330" width="60" height="16" rx="2" fill="#fdf8ea" transform="rotate(3 474 338)"/>
+      </g>
+
+      <!-- door -->
+      <g id="g-door">
+        <rect x="742" y="30" width="222" height="442" rx="4" fill="#33241a"/>
+        <rect x="752" y="40" width="202" height="428" rx="3" fill="#432e20"/>
+        <rect x="766" y="56" width="174" height="150" rx="3" fill="#3a2719" stroke="#2a1a10" stroke-width="2"/>
+        <rect x="766" y="220" width="174" height="230" rx="3" fill="#3a2719" stroke="#2a1a10" stroke-width="2"/>
+        <circle cx="790" cy="300" r="8" fill="#d9c9a3"/>
+        <rect x="884" y="196" width="66" height="104" rx="7" fill="#d9c9a3" stroke="#8a6b2f" stroke-width="3"/>
+        <g fill="#5a4a2a">
+          <circle cx="900" cy="218" r="3"/><circle cx="916" cy="218" r="3"/><circle cx="932" cy="218" r="3"/>
+          <circle cx="900" cy="238" r="3"/><circle cx="916" cy="238" r="3"/><circle cx="932" cy="238" r="3"/>
+          <circle cx="900" cy="258" r="3"/><circle cx="916" cy="258" r="3"/><circle cx="932" cy="258" r="3"/>
+          <circle cx="916" cy="278" r="3"/>
+        </g>
+        <circle cx="932" cy="286" r="4" fill="#c2554a"/>
+      </g>
+
+      <!-- hotspots -->
+      <g class="hot" id="hot-shelf" data-obj="shelf" role="button" tabindex="0" aria-label="دولاب الكتب">
+        <rect class="hit" x="26" y="62" width="228" height="382" rx="8"/>
+        <rect class="pulse" x="26" y="62" width="228" height="382" rx="8"/>
+      </g>
+      <g class="hot" id="hot-paint" data-obj="paint" role="button" tabindex="0" aria-label="اللوحة">
+        <rect class="hit" x="318" y="66" width="188" height="150" rx="6"/>
+        <rect class="pulse" x="318" y="66" width="188" height="150" rx="6"/>
+      </g>
+      <g class="hot" id="hot-clock" data-obj="clock" role="button" tabindex="0" aria-label="الساعة">
+        <rect class="hit" x="550" y="78" width="124" height="124" rx="8"/>
+        <rect class="pulse" x="550" y="78" width="124" height="124" rx="8"/>
+      </g>
+      <g class="hot" id="hot-desk" data-obj="desk" role="button" tabindex="0" aria-label="المكتب والدرج">
+        <rect class="hit" x="300" y="328" width="380" height="150" rx="8"/>
+        <rect class="pulse" x="300" y="328" width="380" height="150" rx="8"/>
+      </g>
+      <g class="hot" id="hot-door" data-obj="door" role="button" tabindex="0" aria-label="الباب">
+        <rect class="hit" x="742" y="30" width="222" height="442" rx="6"/>
+        <rect class="pulse" x="742" y="30" width="222" height="442" rx="6"/>
+      </g>
+      <g class="hot" id="hot-rug" data-obj="rug" role="button" tabindex="0" aria-label="السجادة">
+        <rect class="hit" x="300" y="492" width="400" height="112" rx="50"/>
+        <rect class="pulse" x="300" y="492" width="400" height="112" rx="50"/>
+      </g>
+    </svg>
+    <p class="hintline">دوس على أي حاجة في الأوضة تشوفها قريب.</p>
+    <div class="goal"><span class="k">المطلوب</span><span class="v">كود الباب، أربع أرقام</span></div>
+    <div class="inv" id="inv"></div>
+  </div>
+</section>
+
+<!-- ===================== FINISH ===================== -->
+<section id="screen-finish" class="screen">
+  <div class="wrap">
+    <span class="badge">خلصت</span>
+    <h1>طلعت من الأوضة</h1>
+    <p class="lead">الباب اتفتح، والكود كان صح من أول مرة.</p>
+    <div class="big" id="fin-time">00:00</div>
+    <p class="small" style="margin-top:-6px">الوقت اللي خدته</p>
+    <div class="scorecard">
+      <div class="score"><div class="k">تلميحات</div><div class="v" id="fin-hints">0</div></div>
+      <div class="score"><div class="k">ألغاز</div><div class="v">٥</div></div>
+    </div>
+    <p class="small" id="fin-note"></p>
+    <button class="btn wide" id="btn-again">العب تاني</button>
+  </div>
+</section>
+
+<!-- ===================== OVERLAY ===================== -->
+<div class="overlay" id="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <div class="sheet-head">
+      <h2 id="sheet-title">‏</h2>
+      <button class="xbtn" id="sheet-close" aria-label="اقفل">×</button>
+    </div>
+    <div class="sheet-body" id="sheet-body"></div>
+  </div>
+</div>
+
+<div class="modal" id="confirm" hidden>
+  <div class="box">
+    <h2>تبدأ من الأول؟</h2>
+    <p>الوقت والتلميحات هيرجعوا صفر، وكل حاجة في الأوضة هتقفل تاني.</p>
+    <div class="row">
+      <button class="btn dark" id="confirm-yes">أيوه، من الأول</button>
+      <button class="btn dark" id="confirm-no">لا، أكمل</button>
+    </div>
+  </div>
+</div>
+<style>
+#room.cab-open #glass{display:none}
+#room.door-open #g-door{transform-box:fill-box;transform-origin:right center;transform:rotateY(-22deg)}
+</style>
+<script>
+(function(){
+"use strict";
+
+/* ---------------- helpers ---------------- */
+var ARD = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+function ar(n){ return String(n).split("").map(function(c){ return ARD[+c]; }).join(""); }
+function pad2(n){ return (n<10?"0":"")+n; }
+function fmt(ms){
+  var t = Math.floor(ms/1000), m = Math.floor(t/60), s = t%60;
+  return ar(pad2(m))+":"+ar(pad2(s));
+}
+function $(sel, root){ return (root||document).querySelector(sel); }
+function el(id){ return document.getElementById(id); }
+var ALPH = "ابتثجحخدذرزسشصضطظعغفقكلمنهوي";
+var CODES = { drawer:"572", box:"0410", door:"7391" };
+
+/* ---------------- state ---------------- */
+var S = {
+  started:false, t0:0, tick:null, hints:0, finished:false,
+  drawer:false, box:false, key:false, cabinet:false,
+  cipherSeen:false, card:false, door:false,
+  used:{}, pad:{}, cur:null, bookMsg:""
+};
+
+/* ---------------- hints ---------------- */
+var HINTS = {
+  paint:[
+    "الكود مش مخبّي في الدرج نفسه. بص على الحيطة: فيه حاجة فيها أرقام مستخبية.",
+    "اللوحة تلات صفوف وتلات أعمدة، وفيها تلات خانات فاضية. البرواز مكتوب عليه القاعدة، وتحته الأرقام اللي بتاعة كل شكل.",
+    "اقرا الخانات الفاضية من فوق لتحت، وكل خانة شوف الشكل الناقص في صفها، وخد رقمه."
+  ],
+  clock:[
+    "الساعة واقفة على ٤:١٠. الوقت لوحده مش كود، بس ممكن تحتاجه بعدين.",
+    "في الدرج ورقة بتقول أنهي ساعة فيهم مظبوطة، والفرق بينهم كام."
+  ],
+  desk:[
+    "الدرج عايز تلات أرقام، والأرقام مش في الدرج. بص على الحيطة.",
+    "بعد ما تفتح الدرج، اقرا الورقة الأول: فيها الفرق بين الساعة اللي على الحيطة والساعة اللي في إيدك.",
+    "الصندوق عايز الوقت الصح بأربع أرقام: الساعة الأولى وبعدها الدقايق، من غير نقط ولا مسافات."
+  ],
+  shelf:[
+    "الدولاب مقفول بكالون صغير، والمفتاح في الصندوق اللي في الدرج.",
+    "بعد ما تفتح الدولاب، خد الورقة المطوية الأول قبل ما تدوس على الكتب."
+  ],
+  cipher:[
+    "الورقة مش بلغة تانية، هي عربي متزحزح. في ركنها مكتوب «إزاحة ٣».",
+    "الأبجدية تحت الورقة مرقّمة من ١ لـ ٢٨. كل حرف في الورقة هو حرف متزحزح تلاتة لقدام، فرجّعه تلاتة لورا.",
+    "أول كلمة بتطلع «خلف»، والتانية «الكتاب». التالتة اسم لون."
+  ],
+  card:[
+    "الكارت ده هو مصدر كود الباب، مفيش كود تاني مخبّي في الأوضة.",
+    "ابدأ بالمجموع: الأرقام الفردية المختلفة اللي مجموعها ٢٠ مفيش غيرهم مجموعة واحدة."
+  ],
+  door:[
+    "كود الباب جاي من الكارت اللي ورا الكتاب الأزرق.",
+    "الأرقام الفردية المختلفة اللي مجموعها ٢٠ هي ١ و٣ و٧ و٩. مفيش مجموعة تانية.",
+    "التالتة أكبر خانة، يعني ٩. فاضل ١ و٣ و٧، والأولى أكبر من الرابعة بـ ٦."
+  ]
+};
+
+/* ---------------- symbols ---------------- */
+function sym(name){
+  return '<svg class="sym" aria-hidden="true"><use href="#sym-'+name+'"/></svg>';
+}
+var SYMNAME = { sun:"شمس", moon:"هلال", star:"نجمة" };
+var SYMNUM  = { sun:"٥", moon:"٢", star:"٧" };
+
+/* ---------------- lock widget ---------------- */
+function lockHTML(name, len){
+  var buf = S.pad[name] || "";
+  var dots = "";
+  for(var i=0;i<len;i++){ dots += '<div class="dot'+(i<buf.length?' filled':'')+'">'+(i<buf.length?ar(buf[i]):"")+'</div>'; }
+  var keys = "";
+  for(var d=1; d<=9; d++){ keys += '<button class="key" data-act="key" data-key="'+d+'">'+ar(d)+'</button>'; }
+  keys += '<button class="key del" data-act="del">حذف</button>';
+  keys += '<button class="key" data-act="key" data-key="0">٠</button>';
+  keys += '<button class="key del" data-act="clear">مسح</button>';
+  return '<div class="lock" data-lock="'+name+'" data-len="'+len+'">'
+    + '<div class="dots">'+dots+'</div>'
+    + '<div class="pad">'+keys+'</div>'
+    + '<div class="msg" id="msg-'+name+'"></div></div>';
+}
+
+function refreshDots(name){
+  var wrap = $('.lock[data-lock="'+name+'"]');
+  if(!wrap) return;
+  var len = +wrap.getAttribute("data-len"), buf = S.pad[name] || "";
+  var dots = wrap.querySelectorAll(".dot");
+  for(var i=0;i<len;i++){
+    dots[i].textContent = i<buf.length ? ar(buf[i]) : "";
+    dots[i].classList.toggle("filled", i<buf.length);
+  }
+}
+
+function setMsg(name, text, kind){
+  var m = el("msg-"+name);
+  if(!m) return;
+  m.textContent = text || "";
+  m.className = "msg" + (kind ? " "+kind : "");
+}
+
+/* ---------------- hint block ---------------- */
+function hintBlock(p){
+  var list = HINTS[p] || [];
+  var used = S.used[p] || 0;
+  var items = "";
+  for(var i=0;i<used && i<list.length;i++){ items += "<li>"+list[i]+"</li>"; }
+  var left = list.length - used;
+  var label = left>0 ? "تلميح ("+ar(left)+" فاضل)" : "مفيش تلميحات تانية";
+  return '<div class="hintbox">'
+    + '<button class="hintbtn" data-act="hint" data-p="'+p+'"'+(left>0?'':' disabled')+'>'+label+'</button>'
+    + '<ul class="hintlist">'+items+'</ul></div>';
+}
+
+/* ---------------- clock drawing ---------------- */
+function clockSVG(size, h, m){
+  var cx = size/2, cy = size/2, r = size/2 - 8;
+  function pt(deg, len){
+    var a = (deg - 90) * Math.PI/180;
+    return [cx + Math.cos(a)*len, cy + Math.sin(a)*len];
+  }
+  var ma = m/60*360, ha = ((h%12) + m/60)/12*360;
+  var ticks = "";
+  for(var i=0;i<12;i++){
+    var p1 = pt(i*30, r-1), p2 = pt(i*30, i%3===0 ? r-11 : r-6);
+    ticks += '<line x1="'+p1[0].toFixed(1)+'" y1="'+p1[1].toFixed(1)+'" x2="'+p2[0].toFixed(1)+'" y2="'+p2[1].toFixed(1)
+      + '" stroke="#8a7756" stroke-width="'+(i%3===0?2.6:1.4)+'" stroke-linecap="round"/>';
+  }
+  var hm = pt(ha, r*0.46), mm = pt(ma, r*0.76);
+  var wH = Math.max(4.5, size*0.035), wM = Math.max(2.2, size*0.016);
+  return '<svg class="clockface" width="'+size+'" height="'+size+'" viewBox="0 0 '+size+' '+size+'" aria-hidden="true">'
+    + '<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="#f3e9d8" stroke="#8a6b2f" stroke-width="'+Math.max(5,size*0.04)+'"/>'
+    + ticks
+    + '<line x1="'+cx+'" y1="'+cy+'" x2="'+hm[0].toFixed(1)+'" y2="'+hm[1].toFixed(1)+'" stroke="#241c14" stroke-width="'+wH+'" stroke-linecap="round"/>'
+    + '<line x1="'+cx+'" y1="'+cy+'" x2="'+mm[0].toFixed(1)+'" y2="'+mm[1].toFixed(1)+'" stroke="#241c14" stroke-width="'+wM+'" stroke-linecap="round"/>'
+    + '<circle cx="'+cx+'" cy="'+cy+'" r="'+Math.max(2.5,size*0.02)+'" fill="#241c14"/></svg>';
+}
+
+/* ---------------- panels ---------------- */
+var GRID = [["sun","moon","star"],["moon","star","sun"],["star","sun","moon"]];
+var BLANK = { "0,0":1, "1,1":1, "2,2":1 };
+
+var BOOKROWS = [
+  ["#7b4b3a","#8a6a3a","#6b3f45","#5a4a6b","#3f6b63"],
+  ["#7b4b3a","#6b3f45","#2f6fb0","#8a6a3a","#5a4a6b"],
+  ["#3f6b63","#7b4b3a","#8a6a3a","#6b3f45","#5a4a6b"]
+];
+var FLAVOR = {
+  "0-0":"كتاب عن النباتات، ورق مصفر وريحته قديمة.",
+  "0-1":"دفتر فاضي، أول صفحة فيها تاريخ من سنين.",
+  "0-2":"مصحف صغير، متفتح على نفس الصفحة من زمان.",
+  "0-3":"رواية بوليسية، الصفحة الأولى فيها إهداء بخط رفيع.",
+  "0-4":"كتاب محاسبة، فيه أرقام كتير وملاحظات بالقلم.",
+  "1-0":"أطلس قديم، فيه خرايط مطوية.",
+  "1-1":"كتاب طب، فيه أسماء أدوية بخط اليد على الهامش.",
+  "1-3":"قاموس إنجليزي عربي، متبهدل من كتر الاستعمال.",
+  "1-4":"كتاب فلسفة، فيه ورقة صغيرة حشرها حد بين الصفحات.",
+  "2-0":"كتاب شعر، فيه قصيدة متحدبة بالقلم.",
+  "2-1":"كتالوج أجهزة قديم، صوره باهتة.",
+  "2-2":"كتاب تاريخ، فيه خرايط صغيرة للأندلس.",
+  "2-3":"دفتر ملاحظات لصقه شريط لاصق، فاضي.",
+  "2-4":"كتاب طباعة، فيه نماذج خطوط عربية."
+};
+
+var PANELS = {
+  paint:{ title:"اللوحة", render:function(){
+    var g = "";
+    for(var r=0;r<3;r++){
+      for(var c=0;c<3;c++){
+        if(BLANK[r+","+c]){ g += '<div class="cell blank">؟</div>'; }
+        else { g += '<div class="cell">'+sym(GRID[r][c])+'</div>'; }
+      }
+    }
+    var legend = "";
+    ["sun","moon","star"].forEach(function(k){
+      legend += '<div class="item">'+sym(k)+'<span>'+SYMNAME[k]+'</span><span class="num">'+SYMNUM[k]+'</span></div>';
+    });
+    return '<p>لوحة قديمة معلقة على الحيطة: تلات صفوف وتلات أعمدة، وكل خانة فيها شمس أو هلال أو نجمة. تلات خانات فاضية.</p>'
+      + '<div class="frame" style="max-width:360px;margin:12px auto"><div class="grid3">'+g+'</div><div class="legend">'+legend+'</div></div>'
+      + '<p class="muted">على البرواز مكتوب: «كل صف وكل عمود فيهم الشكل التلاتة، كل شكل مرة واحدة بس. اقرا الخانات الفاضية من فوق لتحت، وكل شكل خد رقمه.»</p>'
+      + hintBlock("paint");
+  }},
+
+  clock:{ title:"الساعة", render:function(){
+    return '<p>ساعة حيطة واقفة، البطارية خلصت من زمان ومحدش ظبطها.</p>'
+      + '<div class="frame" style="text-align:center;max-width:300px;margin:12px auto">'+clockSVG(190,4,10)+'<div class="caption">العقارب واقفة على ٤:١٠</div></div>'
+      + '<p class="muted">الساعة دي مش لغز لوحدها، بس وقتها ممكن يبقى مهم بعدين.</p>'
+      + hintBlock("clock");
+  }},
+
+  desk:{ title:"المكتب", render:function(){
+    if(!S.drawer){
+      return '<p>مكتب خشب قديم، والدرج اللي على الشمال مقفول بقفل بثلاث أرقام.</p>'
+        + lockHTML("drawer",3) + hintBlock("desk");
+    }
+    var box;
+    if(!S.box){
+      box = '<p>صندوق معدني صغير، محفور على غطاه: «الكود: الوقت الصح، أربع أرقام».</p>' + lockHTML("box",4);
+    } else if(!S.key){
+      box = '<p>الصندوق مفتوح، وجواه مفتاح نحاسي صغير لامع.</p>'
+        + '<div class="panel-actions"><button class="btn dark" data-act="takekey">خد المفتاح النحاسي</button></div>';
+    } else {
+      box = '<p>الصندوق فاضي، والمفتاح بقى معاك.</p>';
+    }
+    return '<p>الدرج مفتوح. جواه تلات حاجات: ورقة مطوية، ساعة يد، وصندوق معدني.</p>'
+      + '<div class="paper"><p class="hand">ساعة إيدي دايمًا متأخرة ٢٥ دقيقة، وأنا مسحت على كده سنين. اللي على الحيطة هي اللي مظبوطة، وهي مرجعي في كل حاجة.</p>'
+      + '<p class="sig">سليم</p></div>'
+      + '<div class="frame watchrow">'+clockSVG(140,3,45)+'<div class="caption">ساعة اليد واقفة على ٣:٤٥</div></div>'
+      + '<div class="frame">'+box+'</div>'
+      + hintBlock("desk");
+  }},
+
+  shelf:{ title:"دولاب الكتب", render:function(){
+    if(!S.cabinet){
+      var act = S.key
+        ? '<div class="panel-actions"><button class="btn dark" data-act="opcab">افتح الدولاب بالمفتاح النحاسي</button></div>'
+        : '<p class="muted">الكالون صغير ومحتاج مفتاح.</p>';
+      return '<p>دولاب كتب بباب زجاج، والكالون بتاعه مقفول.</p>' + act + hintBlock("shelf");
+    }
+    var rows = "";
+    BOOKROWS.forEach(function(row, ri){
+      rows += '<div class="shelfrow">';
+      row.forEach(function(col, ci){
+        rows += '<button class="book" data-act="book" data-i="'+ri+"-"+ci+'" style="background:'+col+'" aria-label="كتاب"></button>';
+      });
+      rows += '</div>';
+    });
+    return '<p>باب الدولاب مفتوح، والكتب قدامك.</p>'
+      + '<div class="panel-actions"><button class="btn dark" data-act="cipher">الورقة المطوية اللي بين الكتب</button></div>'
+      + '<div class="shelf">'+rows+'</div>'
+      + '<div class="booklab">'+(S.bookMsg || "دوس على أي كتاب تشوفه.")+'</div>'
+      + hintBlock("shelf");
+  }},
+
+  cipher:{ title:"الورقة المطوية", render:function(){
+    var words = "رهل ثهنحثج ثهثصشم".split(" ");
+    var tiles = "";
+    words.forEach(function(w){
+      tiles += '<div class="cword">';
+      w.split("").forEach(function(ch){ tiles += '<div class="lt">'+ch+'</div>'; });
+      tiles += '</div>';
+    });
+    var al = "";
+    for(var i=0;i<ALPH.length;i++){ al += '<div class="al">'+ALPH[i]+'<i>'+ar(i+1)+'</i></div>'; }
+    return '<p>ورقة مطوية بين الكتب، مكتوبة بحروف عربي مش مفهومة. في ركنها مكتوب بالقلم: «إزاحة ٣».</p>'
+      + '<div class="frame"><div class="cipher">'+tiles+'</div></div>'
+      + '<p class="muted">وتحت الورقة الأبجدية مرقّمة من ١ لـ ٢٨:</p>'
+      + '<div class="alphabet">'+al+'</div>'
+      + hintBlock("cipher");
+  }},
+
+  card:{ title:"الكارت", render:function(){
+    return '<div class="paper">'
+      + '<p><b>كود الباب أربع خانات.</b></p>'
+      + '<p>مفيش رقم بيتكرر، وكل الخانات أرقام فردية، ومجموعهم ٢٠.</p>'
+      + '<p>الخانة الأولى أكبر من الرابعة بـ ٦.</p>'
+      + '<p>الخانة التالتة أكبر خانة في الأربعة.</p>'
+      + '</div>'
+      + '<p class="muted">كارت مقوى بخط اليد، كان مستخبي ورا الكتاب الأزرق في الدولاب.</p>'
+      + hintBlock("card");
+  }},
+
+  door:{ title:"الباب", render:function(){
+    return '<p>باب أوضة المكتب. عليه قفل بكود من أربع أرقام، والكود مش مكتوب عليه.</p>'
+      + lockHTML("door",4) + hintBlock("door");
+  }},
+
+  rug:{ title:"السجادة", render:function(){
+    return '<p>سجادة قديمة مرفوعة من طرفها. رفعتها وبصيت تحتها، مفيش غير البلاط.</p>'
+      + '<p class="muted">حاجة تخليك تفتكر إن الأوضة دي فيها أسرار أكتر مما هي فيها.</p>';
+  }}
+};
+
+/* ---------------- ui glue ---------------- */
+var OBJMAP = { shelf:"shelf", paint:"paint", clock:"clock", desk:"desk", door:"door", rug:"rug" };
+
+function updateHud(){
+  el("hintcount").textContent = ar(S.hints);
+}
+function tickTimer(){
+  if(S.started && !S.finished){ el("timer").textContent = fmt(Date.now()-S.t0); }
+}
+function startTimer(){
+  if(S.tick) return;
+  S.tick = setInterval(tickTimer, 500);
+}
+function updateInv(){
+  var items = [];
+  if(S.key) items.push("مفتاح نحاسي");
+  if(S.cipherSeen) items.push("ورقة مشفرة");
+  if(S.card) items.push("كارت اللغز");
+  el("inv").innerHTML = items.map(function(t){ return '<span class="chip">'+t+'</span>'; }).join("");
+}
+function markSeen(obj){
+  var g = el("hot-"+obj);
+  if(g) g.classList.add("done");
+}
+function renderPanel(keepScroll){
+  var p = PANELS[S.cur]; if(!p) return;
+  var sheet = $(".sheet");
+  var st = sheet ? sheet.scrollTop : 0;
+  el("sheet-title").textContent = p.title;
+  el("sheet-body").innerHTML = p.render();
+  if(sheet){ sheet.scrollTop = keepScroll ? st : 0; }
+}
+function openPanel(id){
+  S.cur = id;
+  if(id === "cipher" && !S.cipherSeen){ S.cipherSeen = true; updateInv(); }
+  markSeen(OBJMAP[id] || id);
+  el("overlay").hidden = false;
+  document.body.style.overflow = "hidden";
+  renderPanel(false);
+}
+function closePanel(){
+  el("overlay").hidden = true;
+  S.cur = null;
+  document.body.style.overflow = "";
+}
+
+/* ---------------- lock checking ---------------- */
+function checkLock(name){
+  var val = S.pad[name] || "";
+  if(val === CODES[name]){
+    setMsg(name, "الكود صح.", "ok");
+    S.pad[name] = "";
+    if(name === "drawer"){ S.drawer = true; setTimeout(function(){ renderPanel(true); }, 750); }
+    else if(name === "box"){ S.box = true; setTimeout(function(){ renderPanel(true); }, 750); }
+    else if(name === "door"){ S.door = true; setTimeout(finish, 650); }
+  } else {
+    var dots = $('.lock[data-lock="'+name+'"] .dots');
+    if(dots){
+      dots.classList.add("shake");
+      setTimeout(function(){ dots.classList.remove("shake"); }, 460);
+    }
+    setMsg(name, "الكود مش صح. جرّب تاني.", "err");
+    setTimeout(function(){ S.pad[name] = ""; refreshDots(name); }, 420);
+  }
+}
+
+/* ---------------- sheet events ---------------- */
+el("sheet-body").addEventListener("click", function(e){
+  var t = e.target.closest("[data-act]");
+  if(!t) return;
+  var act = t.getAttribute("data-act");
+
+  if(act === "key"){
+    var wrap = t.closest(".lock");
+    var name = wrap.getAttribute("data-lock"), len = +wrap.getAttribute("data-len");
+    var buf = S.pad[name] || "";
+    if(buf.length < len){
+      S.pad[name] = buf + t.getAttribute("data-key");
+      refreshDots(name);
+      setMsg(name, "", "");
+      if(S.pad[name].length === len){ setTimeout(function(){ checkLock(name); }, 260); }
+    }
+    return;
+  }
+  if(act === "del"){
+    var w2 = t.closest(".lock"), n2 = w2.getAttribute("data-lock");
+    S.pad[n2] = (S.pad[n2] || "").slice(0, -1);
+    refreshDots(n2);
+    setMsg(n2, "", "");
+    return;
+  }
+  if(act === "clear"){
+    var w3 = t.closest(".lock"), n3 = w3.getAttribute("data-lock");
+    S.pad[n3] = "";
+    refreshDots(n3);
+    setMsg(n3, "", "");
+    return;
+  }
+  if(act === "hint"){
+    var p = t.getAttribute("data-p");
+    var list = HINTS[p] || [];
+    var used = S.used[p] || 0;
+    if(used < list.length){
+      S.used[p] = used + 1;
+      S.hints++;
+      updateHud();
+      renderPanel(true);
+    }
+    return;
+  }
+  if(act === "takekey"){
+    S.key = true;
+    updateInv();
+    renderPanel(true);
+    return;
+  }
+  if(act === "opcab"){
+    S.cabinet = true;
+    el("room").classList.add("cab-open");
+    renderPanel(true);
+    return;
+  }
+  if(act === "cipher"){ openPanel("cipher"); return; }
+  if(act === "book"){
+    var i = t.getAttribute("data-i");
+    if(i === "1-2"){
+      S.card = true;
+      S.bookMsg = "ورا الكتاب الأزرق كارت مقوى.";
+      updateInv();
+      openPanel("card");
+    } else {
+      S.bookMsg = FLAVOR[i] || "كتاب عادي، مفيش حاجة وراه.";
+      renderPanel(true);
+    }
+    return;
+  }
+});
+
+/* ---------------- room hotspots ---------------- */
+["shelf","paint","clock","desk","door","rug"].forEach(function(obj){
+  var g = el("hot-"+obj);
+  if(!g) return;
+  g.addEventListener("click", function(){ openPanel(obj); });
+  g.addEventListener("keydown", function(e){
+    if(e.key === "Enter" || e.key === " "){ e.preventDefault(); openPanel(obj); }
+  });
+});
+
+el("sheet-close").addEventListener("click", closePanel);
+el("overlay").addEventListener("click", function(e){ if(e.target === el("overlay")) closePanel(); });
+document.addEventListener("keydown", function(e){ if(e.key === "Escape") closePanel(); });
+
+/* ---------------- screens ---------------- */
+function show(id){
+  var scr = document.querySelectorAll(".screen");
+  for(var i=0;i<scr.length;i++){ scr[i].classList.remove("active"); }
+  el(id).classList.add("active");
+  window.scrollTo(0,0);
+}
+function startGame(){
+  S.started = true;
+  S.t0 = Date.now();
+  el("timer").textContent = "٠٠:٠٠";
+  startTimer();
+  show("screen-room");
+}
+function finish(){
+  S.finished = true;
+  var ms = Date.now() - S.t0;
+  el("fin-time").textContent = fmt(ms);
+  el("fin-hints").textContent = ar(S.hints);
+  el("fin-note").textContent = S.hints === 0
+    ? "من غير ولا تلميح. كده تمام."
+    : (S.hints <= 2 ? "بتلميحات قليلة، شغل نضيف." : "وصلت للباب، والتلميحات ساعدت.");
+  el("room").classList.add("door-open");
+  closePanel();
+  show("screen-finish");
+}
+function resetAll(){
+  if(S.tick){ clearInterval(S.tick); S.tick = null; }
+  S.started = false; S.finished = false; S.t0 = 0;
+  S.hints = 0; S.used = {}; S.pad = {};
+  S.drawer = false; S.box = false; S.key = false; S.cabinet = false;
+  S.cipherSeen = false; S.card = false; S.door = false;
+  S.cur = null; S.bookMsg = "";
+  el("timer").textContent = "٠٠:٠٠";
+  updateHud();
+  updateInv();
+  el("room").classList.remove("cab-open");
+  el("room").classList.remove("door-open");
+  ["shelf","paint","clock","desk","door","rug"].forEach(function(o){
+    var g = el("hot-"+o); if(g) g.classList.remove("done");
+  });
+  closePanel();
+  el("confirm").hidden = true;
+  show("screen-intro");
+}
+
+el("btn-start").addEventListener("click", startGame);
+el("btn-again").addEventListener("click", function(){ resetAll(); startGame(); });
+el("btn-reset").addEventListener("click", function(){ el("confirm").hidden = false; });
+el("confirm-no").addEventListener("click", function(){ el("confirm").hidden = true; });
+el("confirm-yes").addEventListener("click", resetAll);
+
+updateHud();
+updateInv();
+})();
+</script>
+</body>
+</html>
