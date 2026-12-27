@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14100c">
+<title>مكتبة النيل — أوضة هروب 2</title>
+<style>
+:root{
+  --bg:#14100c; --card:#241a12; --card2:#2e2116; --line:#4a3524;
+  --brass:#c9a227; --cream:#f3e7cf; --dim:#b7a48a; --warm:#ffcf7a;
+  --ok:#5fbf7f; --bad:#e0644f;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(120% 80% at 50% 0%, #2a1d12 0%, #14100c 60%, #0d0a07 100%);
+  color:var(--cream);
+  font-family: "Segoe UI", system-ui, -apple-system, Tahoma, "Noto Naskh Arabic", "Arial", sans-serif;
+  min-height:100vh; min-height:100dvh;
+  line-height:1.55;
+}
+#app{max-width:820px;margin:0 auto;padding:0 10px 96px}
+header#hud{
+  position:sticky; top:0; z-index:20;
+  display:flex; align-items:center; justify-content:space-between; gap:6px;
+  padding:8px 2px; margin-bottom:6px;
+  background:linear-gradient(#14100c 70%, rgba(20,16,12,0));
+  font-size:13px;
+}
+.hud-c{font-weight:700; letter-spacing:.2px; color:#e8d5b0; font-size:14px}
+.badge{
+  display:inline-block; padding:4px 9px; border-radius:999px;
+  background:#2b2016; border:1px solid var(--line); color:#e9d9bd;
+  font-variant-numeric:tabular-nums; font-size:13px;
+}
+.badge.time{color:var(--warm); border-color:#6b4f22}
+.mini{
+  background:#2b2016; color:#e9d9bd; border:1px solid var(--line);
+  border-radius:999px; padding:4px 10px; font:inherit; font-size:12px; cursor:pointer;
+}
+.mini:active{transform:scale(.97)}
+#room{display:grid; grid-template-columns:repeat(2,1fr); gap:10px}
+@media(min-width:620px){ #room{grid-template-columns:repeat(3,1fr)} }
+.zone{
+  background:linear-gradient(#2b1f16,#20170f);
+  border:1px solid var(--line); border-radius:14px;
+  padding:7px 7px 9px; display:flex; flex-direction:column; gap:5px;
+  cursor:pointer; position:relative; overflow:hidden; text-align:center;
+  transition:transform .08s ease, border-color .2s ease;
+}
+.zone:active{transform:scale(.98)}
+.zone.wide{grid-column:1/-1; display:grid; grid-template-columns:96px 1fr; align-items:center; text-align:right; gap:10px; padding:8px 10px}
+.zone svg{width:100%; height:auto; display:block; border-radius:9px}
+.zone.wide svg{width:96px}
+.zname{font-size:13.5px; color:#e8d5b0; font-weight:600}
+.zstat{font-size:11.5px; color:var(--dim); min-height:16px}
+.zone.done{border-color:#3f6b4d}
+.zone.done .zstat{color:var(--ok)}
+.zone.locked{opacity:.92}
+.zone.locked .zstat{color:#9a8467}
+.dot{position:absolute; top:7px; left:7px; width:8px; height:8px; border-radius:50%; background:#6b4f22}
+.zone.done .dot{background:var(--ok)}
+#invwrap{position:fixed; bottom:0; right:0; left:0; z-index:15; padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+  background:linear-gradient(rgba(20,16,12,0), #14100c 55%); pointer-events:none}
+#inv{display:flex; gap:7px; overflow-x:auto; max-width:800px; margin:0 auto; padding:2px; pointer-events:auto}
+#inv::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto; display:flex; align-items:center; gap:6px;
+  background:#2e2116; border:1px solid #5a422a; border-radius:11px;
+  padding:7px 11px; font-size:12.5px; color:#f0dfc0; cursor:pointer; white-space:nowrap;
+}
+.chip .ic{width:15px; height:15px; border-radius:3px; background:var(--brass); opacity:.85; display:inline-block}
+.chip:active{transform:scale(.97)}
+/* overlay + sheet */
+#overlay{position:fixed; inset:0; z-index:40; background:rgba(8,6,4,.78);
+  display:flex; align-items:flex-end; justify-content:center; padding:0}
+@media(min-width:620px){ #overlay{align-items:center; padding:18px} }
+#overlay.hidden{display:none}
+#sheet{
+  width:100%; max-width:560px; max-height:93vh; overflow-y:auto;
+  background:linear-gradient(#2a1e15,#1d150f);
+  border:1px solid #563d26; border-radius:18px 18px 0 0;
+  padding:12px 14px calc(18px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 40px rgba(0,0,0,.6);
+  animation:up .18s ease-out;
+}
+@media(min-width:620px){ #sheet{border-radius:18px} }
+@keyframes up{from{transform:translateY(18px); opacity:.6} to{transform:none; opacity:1}}
+.ptop{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px; position:sticky; top:-12px; background:linear-gradient(#2a1e15 70%, rgba(42,30,21,0)); padding:4px 0 8px; z-index:2}
+.ptitle{font-size:17px; font-weight:700; color:#f4e3c3}
+.x{background:#3a2a1c; border:1px solid #5a422a; color:#e9d9bd; width:34px; height:34px; border-radius:50%; font-size:17px; line-height:1; cursor:pointer}
+#sheet .narrow svg{width:74%;margin:0 auto 6px;display:block}
+#sheet svg.art{width:100%; height:auto; display:block; border-radius:12px; margin:4px 0 8px}
+.lead{margin:6px 0; font-size:14px; color:#e6d4b6}
+.small{font-size:12.5px; color:var(--dim); margin:6px 0}
+.plaque{
+  background:linear-gradient(#3a2c1a,#2b2015); border:1px solid #6b4f22;
+  border-radius:10px; padding:9px 11px; font-size:13px; color:#f0dcb4; margin:8px 0;
+}
+.plaque b{color:var(--warm)}
+.btn{
+  display:block; width:100%; padding:13px; margin:8px 0 0; border-radius:12px;
+  background:linear-gradient(#c9a227,#a5841b); color:#22190c; border:0;
+  font:inherit; font-weight:700; font-size:15px; cursor:pointer;
+}
+.btn:active{transform:scale(.985)}
+.btn.ghost{background:#33261a; color:#e9d9bd; border:1px solid #5a422a; font-weight:600}
+.btn:disabled{opacity:.45}
+.slots{display:flex; gap:8px; justify-content:center; margin:10px 0 4px; direction:ltr}
+.slot{width:46px; height:56px; border-radius:10px; background:#191209; border:1px solid #5a422a;
+  display:flex; align-items:center; justify-content:center; font-size:24px; color:var(--warm)}
+.pad{display:grid; grid-template-columns:repeat(3,1fr); gap:7px; margin-top:8px}
+.key{
+  padding:14px 0; border-radius:11px; background:#33261a; color:#f2e2c4;
+  border:1px solid #5a422a; font:inherit; font-size:20px; cursor:pointer;
+}
+.key:active{background:#40301f}
+.key.go{background:linear-gradient(#7bbf8a,#4e9c63); color:#0f1a10; font-weight:700; font-size:16px; border-color:#3f7a50}
+.key.ghost{font-size:17px; color:#c9b48e}
+.letters{display:grid; grid-template-columns:repeat(7,1fr); gap:5px; margin-top:8px}
+.letter{padding:9px 0; border-radius:9px; background:#33261a; border:1px solid #5a422a; color:#f2e2c4; font:inherit; font-size:17px; cursor:pointer}
+.letter:active{background:#40301f}
+.tries{text-align:center; font-size:12.5px; color:#c9a97f; margin-top:6px}
+.blocked{text-align:center; padding:16px 10px; border:1px dashed #7a3a2a; border-radius:12px; background:#2a1712; color:#f0b9a6; font-size:14px}
+.ok{color:var(--ok)}
+.bad{color:var(--bad)}
+.msg{min-height:20px; text-align:center; font-size:13px; margin-top:6px}
+.hintbox{background:#1d2a22; border:1px solid #35543f; border-radius:11px; padding:10px 12px; margin-top:10px; font-size:13.5px; color:#d8ead9}
+.hintbox .n{color:#8fd3a2; font-weight:700}
+.hintbtn{width:100%; margin-top:10px; padding:11px; border-radius:11px; background:#1e2a24; color:#bfe0c8; border:1px solid #35543f; font:inherit; font-size:13.5px; cursor:pointer}
+.paper{background:linear-gradient(#f6ecd6,#e8dbc0); color:#241a10; border-radius:8px; padding:14px; margin:8px 0; box-shadow:0 6px 18px rgba(0,0,0,.35); font-size:14px}
+.paper .big{font-size:34px; letter-spacing:6px; text-align:center; margin:10px 0; font-weight:700; direction:ltr}
+.paper .mir{display:inline-block; transform:scaleX(-1)}
+.ledger{background:linear-gradient(#f6ecd6,#e6d8bb); color:#2a1d10; border-radius:8px; padding:12px 14px; margin:8px 0; box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.ledger h4{margin:0 0 8px; font-size:15px; border-bottom:1px solid #b9a681; padding-bottom:6px}
+.lrow{display:flex; justify-content:space-between; gap:10px; padding:5px 0; border-bottom:1px dotted #bfae8b; font-size:13.5px}
+.lrow:last-of-type{border-bottom:0}
+.lnum{font-variant-numeric:tabular-nums; font-weight:700; color:#5a3a18}
+.pencil{margin-top:10px; font-size:13px; color:#4a3a24; transform:rotate(-1.2deg); font-style:italic}
+.alpha{display:grid; grid-template-columns:repeat(7,1fr); gap:4px; margin-top:8px; font-size:12.5px}
+.acell{background:#efe3c9; color:#2a1d10; border-radius:6px; padding:4px 0; text-align:center}
+.acell b{display:block; font-size:11px; color:#7a5a2a}
+.card{background:linear-gradient(#f7eeda,#e9dcc2); color:#241a10; border-radius:9px; padding:12px 14px; margin:8px 0; box-shadow:0 6px 18px rgba(0,0,0,.35); font-size:13.5px}
+.card h4{margin:0 0 6px; font-size:15px}
+.card .code{font-size:26px; letter-spacing:8px; text-align:center; margin:8px 0; font-weight:700}
+.itemrow{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+.item{flex:1 1 40%; background:#2e2116; border:1px solid #5a422a; border-radius:11px; padding:10px; font-size:13px; color:#f0dfc0; text-align:center}
+.cover{position:fixed; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; padding:18px;
+  background:radial-gradient(120% 80% at 50% 0%, #2e2013 0%, #100c08 70%)}
+.cover.hidden{display:none}
+.coverbox{max-width:520px; width:100%; text-align:center}
+.coverbox h1{font-size:27px; margin:0 0 4px; color:#f6e6c6; letter-spacing:.5px}
+.coverbox .sub{color:var(--brass); font-size:14px; margin-bottom:14px; letter-spacing:2px}
+.coverbox p{color:#ddc9a8; font-size:14.5px; margin:10px 0}
+.coverbox .rule{font-size:12.5px; color:#a9917a; border-top:1px solid #3a2b1d; padding-top:12px; margin-top:16px; text-align:right}
+.big-btn{display:inline-block; margin-top:16px; padding:14px 34px; border-radius:14px; border:0;
+  background:linear-gradient(#d8b23a,#a5841b); color:#241a0c; font:inherit; font-weight:800; font-size:17px; cursor:pointer}
+.big-btn:active{transform:scale(.98)}
+.fstats{display:flex; gap:10px; justify-content:center; margin:16px 0}
+.fstat{background:#241a12; border:1px solid #4a3524; border-radius:12px; padding:12px 18px; min-width:96px}
+.fstat .k{font-size:11.5px; color:#a9917a}
+.fstat .v{font-size:22px; color:var(--warm); font-variant-numeric:tabular-nums}
+.hidden{display:none !important}
+</style>
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <span class="badge time" id="timer">00:00</span>
+    <span class="hud-c">مكتبة النيل</span>
+    <span style="display:flex;gap:6px;align-items:center">
+      <span class="badge" id="hintcount">تلميحات 0</span>
+      <button class="mini" data-act="reset">من الأول</button>
+    </span>
+  </header>
+  <main id="room"></main>
+</div>
+<div id="invwrap"><div id="inv"></div></div>
+<div id="overlay" class="hidden"><div id="sheet" role="dialog" aria-modal="true" aria-label="لوحة"></div></div>
+<div id="intro" class="cover">
+  <div class="coverbox">
+    <h1>مكتبة النيل</h1>
+    <div class="sub">أوضة هروب — الجزء التاني</div>
+    <p>دخلت المكتبة قبل القفل بشوية تدور على كتاب. الباب اتقفل، وأبو سيف مش هنا.</p>
+    <p>بس أبو سيف راجل منظم: سايب ورا كل درج ولغز حاجة توصلك للباب. المرة دي مش سايب حاجة سهلة.</p>
+    <button class="big-btn" data-act="start">ابدأ</button>
+    <div class="rule">
+      كل قفل بيفتح بحاجة تشوفها في الأوضة — مفيش تخمين.<br>
+      التلميحات موجودة، كل تلميح بيتحسب. الباب عايز كود ومفتاح.
+    </div>
+  </div>
+</div>
+<div id="finish" class="cover hidden">
+  <div class="coverbox">
+    <h1>خرجت</h1>
+    <div class="sub">الباب اتفتح</div>
+    <p>بره المكتبة الهوا بارد، وعلى أول رصيف فيه كوباية شاي وورقة مكتوبة بخط أبو سيف:</p>
+    <p style="color:#e8d5b0">«وصلت؟ يبقى المكتبة محتاجة أمين جديد.»</p>
+    <div class="fstats">
+      <div class="fstat"><div class="k">الوقت</div><div class="v" id="ftime">00:00</div></div>
+      <div class="fstat"><div class="k">التلميحات</div><div class="v" id="fhints">0</div></div>
+    </div>
+    <button class="big-btn" data-act="replay">العب تاني</button>
+  </div>
+</div>
+<script>
+(function(){
+"use strict";
+
+/* ---------- helpers ---------- */
+var AD="0123456789";
+function AR(n){ return String(n).replace(/[0-9]/g,function(d){return AD[+d];}); }
+function $(s,r){ return (r||document).querySelector(s); }
+function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+/* ---------- state ---------- */
+var S;
+function fresh(){
+  return {
+    started:false, t0:0, t1:0, hints:0, panel:null,
+    inv:{},                       // item -> true
+    done:{drawer:false,box:false,safe:false,cabinet:false,globe:false,doorCode:false,doorKey:false,door:false},
+    mirrorSeen:false,
+    buf:{drawer:"",safe:"",globe:"",door:"",cabinet:""},
+    tries:{drawer:0,safe:0,cabinet:0,globe:0,door:0},
+    block:{drawer:0,safe:0,cabinet:0,globe:0,door:0},
+    hintLevel:{painting:0,shelf:0,drawer:0,box:0,safe:0,cabinet:0,globe:0,door:0}
+  };
+}
+S = fresh();
+
+var ITEMS = {
+  brassKey:{name:"مفتاح نحاسي", note:"مفتاح صغير من درج المكتب. بيفتح حاجة نحاس."},
+  mirror:{name:"مرآة", note:"مرآة يد صغيرة. لو حطيتها قصاد ورقة مقلوبة، هتقراها."},
+  paper:{name:"قصاصة ورق", note:"قصاصة من الصندوق النحاسي. مكتوب عليها بحاجة مش طبيعية."},
+  cipherCard:{name:"بطاقة الشيفرة", note:"بطاقة كتالوج فيها كلمة متشفّرة وجدول الحروف."},
+  brass47:{name:"قطعة نحاس «47»", note:"قطعة نحاس مدوّر عليها 47. من الخزنة."},
+  atlasCard:{name:"بطاقة أطلس", note:"بطاقة كتاب أطلس فيها إحداثيات القاهرة."},
+  pin:{name:"محور الكرة", note:"محور نحاسي رفيع. شكل الكرة الأرضية ناقصه."},
+  ironKey:{name:"مفتاح حديدي", note:"مفتاح حديدي تقيل. القفل التاني بتاع الباب."},
+  brass19:{name:"قطعة نحاس «19»", note:"قطعة نحاس مدوّر عليها 19. من جوه الكرة."}
+};
+
+/* ---------- art ---------- */
+function doorSVG(){
+  return '<svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="باب المكتبة">'
+  +'<rect width="200" height="240" fill="#1b1410"/>'
+  +'<rect x="6" y="8" width="188" height="232" rx="6" fill="#2a1e15" stroke="#4a3524"/>'
+  +'<rect x="22" y="22" width="120" height="214" rx="4" fill="#5b3a24"/>'
+  +'<rect x="22" y="22" width="120" height="214" rx="4" fill="none" stroke="#7a5334"/>'
+  +'<rect x="34" y="40" width="96" height="70" rx="3" fill="#4a2f1d" stroke="#6d472c"/>'
+  +'<rect x="34" y="126" width="96" height="88" rx="3" fill="#4a2f1d" stroke="#6d472c"/>'
+  +'<circle cx="128" cy="126" r="5" fill="#c9a227"/>'
+  +'<rect x="150" y="96" width="42" height="60" rx="6" fill="#33302b" stroke="#5a544a"/>'
+  +'<rect x="157" y="104" width="28" height="12" rx="2" fill="#0f1a12"/>'
+  +'<text x="171" y="113" font-size="8" fill="#7bd39a" text-anchor="middle" font-family="monospace">----</text>'
+  +'<g fill="#6a645a">'
+  +'<rect x="157" y="122" width="7" height="6" rx="1"/><rect x="167" y="122" width="7" height="6" rx="1"/><rect x="177" y="122" width="7" height="6" rx="1"/>'
+  +'<rect x="157" y="132" width="7" height="6" rx="1"/><rect x="167" y="132" width="7" height="6" rx="1"/><rect x="177" y="132" width="7" height="6" rx="1"/>'
+  +'<rect x="157" y="142" width="7" height="6" rx="1"/><rect x="167" y="142" width="7" height="6" rx="1"/><rect x="177" y="142" width="7" height="6" rx="1"/>'
+  +'</g>'
+  +'<rect x="150" y="168" width="42" height="26" rx="4" fill="#c9a227" opacity="0.9"/>'
+  +'<circle cx="171" cy="181" r="4" fill="#2a1e15"/>'
+  +'</svg>';
+}
+
+function paintingSVG(){
+  var rows=[
+    {y:30, xs:[30,78,126,174,222], lit:[1,1,1,0,1]},
+    {y:96, xs:[44,92,140,188,236], lit:[1,0,1,1,0]},
+    {y:162, xs:[62,116,170,224],   lit:[1,1,0,0]}
+  ];
+  var out='<svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="لوحة سوق الفوانيس">';
+  out+='<defs><radialGradient id="glow"><stop offset="0" stop-color="#ffe3a3" stop-opacity="0.85"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient></defs>';
+  out+='<rect width="300" height="250" fill="#8a6a2c"/>';
+  out+='<rect x="7" y="7" width="286" height="236" fill="#101a2b"/>';
+  out+='<circle cx="252" cy="34" r="13" fill="#f2e6c0" opacity="0.85"/>';
+  out+='<circle cx="248" cy="30" r="13" fill="#101a2b" opacity="0.9"/>';
+  out+='<g fill="#1b2a3f">';
+  out+='<rect x="12" y="196" width="30" height="42"/><rect x="44" y="182" width="24" height="56"/>';
+  out+='<rect x="248" y="188" width="36" height="50"/><rect x="222" y="200" width="24" height="38"/>';
+  out+='</g>';
+  out+='<g fill="#16233a"><rect x="70" y="206" width="52" height="32"/><rect x="150" y="200" width="60" height="38"/></g>';
+  rows.forEach(function(r){
+    out+='<line x1="8" y1="'+r.y+'" x2="292" y2="'+r.y+'" stroke="#3a2a1c" stroke-width="2"/>';
+    r.xs.forEach(function(x,i){
+      var lit=r.lit[i], bodyY=r.y+9;
+      out+='<line x1="'+x+'" y1="'+r.y+'" x2="'+x+'" y2="'+bodyY+'" stroke="#3a2a1c" stroke-width="2"/>';
+      if(lit){ out+='<circle cx="'+x+'" cy="'+(bodyY+11)+'" r="17" fill="url(#glow)"/>'; }
+      out+='<rect x="'+(x-8)+'" y="'+bodyY+'" width="16" height="24" rx="5" fill="'+(lit?"#e0a94a":"#3b2c1e")+'" stroke="'+(lit?"#f3cf86":"#2b2016")+'"/>';
+      out+='<rect x="'+(x-10)+'" y="'+(bodyY-3)+'" width="20" height="4" rx="2" fill="#b9932f"/>';
+      out+='<rect x="'+(x-6)+'" y="'+(bodyY+24)+'" width="12" height="3" rx="1.5" fill="#b9932f"/>';
+      if(lit){ out+='<ellipse cx="'+x+'" cy="'+(bodyY+11)+'" rx="3.4" ry="5" fill="#fff2c4"/>'; }
+      else { out+='<rect x="'+(x-4)+'" y="'+(bodyY+8)+'" width="8" height="9" rx="2" fill="#1d150e"/>'; }
+    });
+  });
+  out+='<g><rect x="144" y="204" width="150" height="28" rx="3" fill="#6b4a1f" stroke="#8a6528"/>';
+  out+='<text x="219" y="223" font-size="12.5" fill="#f4e2b6" text-anchor="middle" font-family="Tahoma, Arial">سوق الفوانيس — 14</text></g>';
+  out+='<g fill="#0c1526"><rect x="16" y="216" width="42" height="22" rx="2"/></g>';
+  out+='<text x="37" y="231" font-size="10" fill="#c9a227" text-anchor="middle" font-family="Tahoma, Arial">مكتبة</text>';
+  out+='</svg>';
+  return out;
+}
+
+function shelfSVG(){
+  var row1=[["259","#7a3b2e"],["304","#3f5d4a"],["618","#6b4a1f"],["925","#43325a"],["117","#7a5a2e"],["550","#2f4a5a"]];
+  var row2=[["206","#5a3a4a"],["731","#3b4a2e"],null,["494","#6a3a2e"],["813","#2e4a4a"],["136","#5a4a1e"]];
+  var out='<svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="رف الكتب">';
+  out+='<rect width="300" height="250" fill="#241a12"/>';
+  out+='<rect x="8" y="12" width="284" height="226" rx="4" fill="#3a2718" stroke="#57391f"/>';
+  [[34,124],[140,232]].forEach(function(sh,ri){
+    var books = ri===0?row1:row2;
+    out+='<rect x="14" y="'+(sh[1]-4)+'" width="272" height="8" fill="#57391f"/>';
+    books.forEach(function(b,i){
+      var x=22+i*44;
+      if(!b){
+        out+='<rect x="'+x+'" y="'+(sh[0])+'" width="38" height="'+(sh[1]-sh[0]-4)+'" fill="#241a12" opacity="0.55"/>';
+        out+='<ellipse cx="'+(x+19)+'" cy="'+(sh[1]-6)+'" rx="17" ry="4" fill="#8a7a5e" opacity="0.35"/>';
+        out+='<rect x="'+(x+12)+'" y="'+(sh[1]-16)+'" width="14" height="10" rx="1" fill="#8a6a2c" transform="rotate(-8 '+(x+19)+' '+(sh[1]-11)+')" opacity="0.8"/>';
+        return;
+      }
+      out+='<rect x="'+x+'" y="'+(sh[0])+'" width="38" height="'+(sh[1]-sh[0]-4)+'" rx="3" fill="'+b[1]+'" stroke="#1d150e"/>';
+      out+='<rect x="'+(x+4)+'" y="'+(sh[0]+8)+'" width="30" height="15" rx="2" fill="#e8dcc0" opacity="0.92"/>';
+      out+='<text x="'+(x+19)+'" y="'+(sh[0]+19)+'" font-size="11" fill="#241a10" text-anchor="middle" font-family="Tahoma, Arial">'+b[0]+'</text>';
+    });
+  });
+  out+='</svg>';
+  return out;
+}
+
+function deskSVG(){
+  return '<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مكتب أبو سيف">'
+  +'<rect width="300" height="200" fill="#241a12"/>'
+  +'<rect x="10" y="118" width="280" height="16" rx="3" fill="#5b3a24"/>'
+  +'<rect x="24" y="134" width="14" height="60" fill="#4a2f1d"/><rect x="262" y="134" width="14" height="60" fill="#4a2f1d"/>'
+  +'<rect x="120" y="134" width="70" height="56" rx="3" fill="#4a2f1d" stroke="#6d472c"/>'
+  +'<circle cx="155" cy="162" r="9" fill="#c9a227"/><circle cx="155" cy="162" r="4" fill="#2a1e15"/>'
+  +'<g transform="rotate(-3 90 100)"><rect x="34" y="72" width="86" height="50" rx="2" fill="#f0e4c8"/>'
+  +'<line x1="77" y1="74" x2="77" y2="120" stroke="#c8b48c"/></g>'
+  +'<g fill="#8a7a5e" opacity="0.8"><rect x="42" y="82" width="28" height="2"/><rect x="42" y="90" width="30" height="2"/><rect x="42" y="98" width="24" height="2"/>'
+  +'<rect x="84" y="82" width="28" height="2"/><rect x="84" y="90" width="22" height="2"/><rect x="84" y="98" width="30" height="2"/></g>'
+  +'<path d="M212 118 L212 74 Q212 60 226 60 Q240 60 240 74 L240 118 Z" fill="#c9a227" opacity="0.85"/>'
+  +'<circle cx="226" cy="60" r="18" fill="#ffcf7a" opacity="0.25"/>'
+  +'<rect x="222" y="112" width="8" height="8" fill="#8a6a2c"/>'
+  +'</svg>';
+}
+
+function boxSVG(){
+  return '<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="صندوق نحاسي">'
+  +'<rect width="300" height="200" fill="#241a12"/>'
+  +'<rect x="0" y="150" width="300" height="12" fill="#57391f"/>'
+  +'<rect x="52" y="72" width="196" height="78" rx="6" fill="#a5841b" stroke="#d8b23a"/>'
+  +'<rect x="52" y="72" width="196" height="26" rx="6" fill="#c9a227"/>'
+  +'<rect x="52" y="98" width="196" height="3" fill="#7a5f14"/>'
+  +'<rect x="132" y="88" width="36" height="30" rx="4" fill="#6b5310" stroke="#e2c86a"/>'
+  +'<circle cx="150" cy="103" r="6" fill="#2a1e15"/>'
+  +'<text x="150" y="140" font-size="12" fill="#3a2c08" text-anchor="middle" font-family="Tahoma, Arial">مكتبة النيل</text>'
+  +'</svg>';
+}
+
+function safeSVG(){
+  return '<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خزنة على الحيطة">'
+  +'<rect width="300" height="200" fill="#241a12"/>'
+  +'<rect x="58" y="26" width="184" height="150" rx="6" fill="#3b3a36" stroke="#5f5d56"/>'
+  +'<rect x="70" y="38" width="160" height="126" rx="4" fill="#4a4944" stroke="#6f6d64"/>'
+  +'<circle cx="196" cy="101" r="26" fill="#2e2d29" stroke="#8a877c"/>'
+  +'<circle cx="196" cy="101" r="16" fill="#1e1d1a"/>'
+  +'<line x1="196" y1="101" x2="196" y2="88" stroke="#c9a227" stroke-width="3"/>'
+  +'<rect x="110" y="92" width="12" height="18" rx="3" fill="#8a877c"/>'
+  +'<rect x="76" y="138" width="120" height="21" rx="3" fill="#c9a227" opacity="0.85"/>'
+  +'<text x="136" y="153" font-size="10.5" fill="#2a1e15" text-anchor="middle" font-family="Tahoma, Arial">تأسيس المكتبة 1952</text>'
+  +'</svg>';
+}
+
+function cabinetSVG(){
+  var out='<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خزانة الكتالوج">';
+  out+='<rect width="300" height="200" fill="#241a12"/>';
+  out+='<rect x="52" y="16" width="196" height="172" rx="5" fill="#5b3a24" stroke="#7a5334"/>';
+  for(var r=0;r<3;r++){ for(var c=0;c<2;c++){
+    var x=62+c*92, y=26+r*54;
+    out+='<rect x="'+x+'" y="'+y+'" width="82" height="46" rx="3" fill="#6b4a2c" stroke="#8a6538"/>';
+    out+='<rect x="'+(x+26)+'" y="'+(y+17)+'" width="30" height="13" rx="2" fill="#e8dcc0" opacity="0.9"/>';
+    out+='<circle cx="'+(x+41)+'" cy="'+(y+34)+'" r="3.5" fill="#c9a227"/>';
+  }}
+  out+='<text x="103" y="47" font-size="8" fill="#3a2a14" text-anchor="middle" font-family="Tahoma, Arial">أ - ج</text>';
+  out+='<text x="195" y="47" font-size="8" fill="#3a2a14" text-anchor="middle" font-family="Tahoma, Arial">ح - ز</text>';
+  out+='<text x="103" y="101" font-size="8" fill="#3a2a14" text-anchor="middle" font-family="Tahoma, Arial">س - ص</text>';
+  out+='<text x="195" y="101" font-size="8" fill="#3a2a14" text-anchor="middle" font-family="Tahoma, Arial">ض - ع</text>';
+  out+='<text x="103" y="155" font-size="8" fill="#3a2a14" text-anchor="middle" font-family="Tahoma, Arial">غ - ل</text>';
+  out+='<text x="195" y="155" font-size="8" fill="#3a2a14" text-anchor="middle" font-family="Tahoma, Arial">م - ي</text>';
+  out+='</svg>';
+  return out;
+}
+
+function globeSVG(){
+  return '<svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="كرة أرضية">'
+  +'<rect width="300" height="220" fill="#241a12"/>'
+  +'<rect x="132" y="176" width="36" height="26" fill="#5b3a24"/>'
+  +'<rect x="104" y="198" width="92" height="12" rx="5" fill="#6b4a2c"/>'
+  +'<circle cx="150" cy="108" r="72" fill="#20415c" stroke="#c9a227" stroke-width="3"/>'
+  +'<path d="M96 78 q26 -14 44 2 q10 10 -6 16 q-24 8 -38 -6 z" fill="#3f6b4d"/>'
+  +'<path d="M150 130 q30 -10 46 6 q6 12 -14 16 q-28 4 -32 -10 z" fill="#3f6b4d"/>'
+  +'<path d="M92 118 q16 4 18 18 q-2 12 -16 8 q-10 -8 -2 -26 z" fill="#3f6b4d"/>'
+  +'<ellipse cx="150" cy="108" rx="72" ry="72" fill="none" stroke="#e8dcc0" stroke-width="0.8" opacity="0.35"/>'
+  +'<path d="M78 108 a72 72 0 0 1 144 0" fill="none" stroke="#e8dcc0" stroke-width="0.8" opacity="0.35"/>'
+  +'<path d="M78 108 a72 72 0 0 0 144 0" fill="none" stroke="#e8dcc0" stroke-width="0.8" opacity="0.35"/>'
+  +'<path d="M150 36 v-12" stroke="#c9a227" stroke-width="4"/>'
+  +'<circle cx="150" cy="20" r="7" fill="#3b3a36" stroke="#8a877c"/>'
+  +'<circle cx="150" cy="20" r="3" fill="#1e1d1a"/>'
+  +'<rect x="112" y="206" width="76" height="2" fill="#c9a227" opacity="0.5"/>'
+  +'</svg>';
+}
+
+/* ---------- hints ---------- */
+var HINTS={
+  painting:[
+    "اللوحة فيها فوانيس كتير، بس مش كلها ولعان.",
+    "عدّ الفوانيس اللي فيها لهب بس — اللي منوّرة. اللي مطفّي مش بيتعدّ.",
+    "الفوانيس معلّقة على تلات حبال. عدّ الولعان في كل حبل لوحده، واجمعهم."
+  ],
+  shelf:[
+    "الرف فيه مكان فاضي. بص على الفراغ اللي فيه تراب.",
+    "قارن الأرقام اللي على كعب الكتب بالأربعة اللي في دفتر المكتب.",
+    "واحد من الأربعة مش موجود على الرف خالص. ده اللي الدفتر بيقصدك عليه."
+  ],
+  drawer:[
+    "الدرج بيتفتح بكود من 3 أرقام، والدفتر هو اللي بيقولك منين تجيبه.",
+    "الكتاب الناقص من الرف، رقمه هو اللي هتشتغل بيه.",
+    "رقم الكتاب الناقص مقلوب. اقلبه زي ما الدفتر بيقول، واكتبه."
+  ],
+  box:[
+    "الصندوق ده مش بيتفتح بكود، بيتفتح بمفتاح.",
+    "المفتاح النحاسي جوه درج المكتب.",
+    "بعد ما تفتحه، بص على اللي جواه: حاجة بتوريك اللي مش باين."
+  ],
+  safe:[
+    "الكود مش سنة التأسيس المكتوبة على الباب. دي مجرد سنة.",
+    "شوف القصاصة اللي طلعت من الصندوق النحاسي.",
+    "القصاصة مكتوبة بالمقلوب. المرآة اللي في الصندوق هي اللي هتقراها."
+  ],
+  cabinet:[
+    "الكلمة مش تخمين. هي مكتوبة على بطاقة الشيفرة اللي في الخزنة.",
+    "بطاقة الشيفرة فيها الحروف الـ28 مرقّمة من 1 لـ28. رجّع كل حرف ورا بنفس العدد.",
+    "العدد اللي هتزحزح بيه هو عدد الفوانيس الولعانة في اللوحة."
+  ],
+  globe:[
+    "الكرة مخلوعة من محورها، مش بتلف.",
+    "المحور النحاسي جوه خزانة الكتالوج.",
+    "البطاقة بتقول 30 شمال و31 شرق، والكورة بتطلب الترتيب التاني الأول."
+  ],
+  door:[
+    "الباب عايز حاجتين مع بعض: كود 4 أرقام ومفتاح حديدي.",
+    "الأرقام مكتوبة على قطعتين نحاس. واحدة في الخزنة والتانية جوه الكرة.",
+    "القطعة اللي من الخزنة هي الأول، واللي من الكرة بعدها."
+  ]
+};
+
+function hintBlock(zone){
+  var lvl=S.hintLevel[zone]||0, H=HINTS[zone]||[], html="";
+  for(var i=0;i<lvl && i<H.length;i++){
+    html+='<div class="hintbox"><span class="n">تلميح '+(i+1)+':</span> '+H[i]+'</div>';
+  }
+  if(lvl<H.length){
+    html+='<button class="hintbtn" data-act="hint" data-zone="'+zone+'">'+(lvl?"تلميح تاني":"محتاج تلميح؟")+'</button>';
+  }
+  return html;
+}
+
+/* ---------- input widgets ---------- */
+function pad(lock,len){
+  var now=Date.now();
+  if(S.block[lock]>now){
+    return '<div class="blocked" data-block="'+lock+'">قفل الأمان قفل المكان.<br>ارجع للدليل واستنى <b data-cd>'+Math.ceil((S.block[lock]-now)/1000)+'</b> ثانية.</div>';
+  }
+  var buf=S.buf[lock]||"", slots="";
+  for(var i=0;i<len;i++){ slots+='<span class="slot">'+(buf[i]?AR(buf[i]):"")+'</span>'; }
+  var keys="";
+  for(var d=1;d<=9;d++){ keys+='<button class="key" data-act="key" data-lock="'+lock+'" data-val="'+d+'">'+AR(d)+'</button>'; }
+  keys+='<button class="key ghost" data-act="back" data-lock="'+lock+'">⌫</button>';
+  keys+='<button class="key" data-act="key" data-lock="'+lock+'" data-val="0">0</button>';
+  keys+='<button class="key go" data-act="submit" data-lock="'+lock+'">افتح</button>';
+  var left=3-S.tries[lock];
+  return '<div class="slots" style="direction:ltr">'+slots+'</div>'
+    +'<div class="pad">'+keys+'</div>'
+    +'<div class="tries">فاضل '+(left>0?AR(left):"0")+' محاولة قبل ما القفل يقفل</div>'
+    +'<div class="msg" data-msg="'+lock+'"></div>';
+}
+
+function lettersPad(){
+  var now=Date.now();
+  if(S.block.cabinet>now){
+    return '<div class="blocked" data-block="cabinet">قفل الأمان قفل الخزانة.<br>ارجع للبطاقة واستنى <b data-cd>'+Math.ceil((S.block.cabinet-now)/1000)+'</b> ثانية.</div>';
+  }
+  var buf=S.buf.cabinet||"", slots="";
+  for(var i=0;i<Math.max(5,buf.length);i++){ slots+='<span class="slot" style="width:38px;height:48px;font-size:20px">'+(buf[i]||"")+'</span>'; }
+  var L="ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split(""), tiles="";
+  L.forEach(function(ch){ tiles+='<button class="letter" data-act="letter" data-val="'+ch+'">'+ch+'</button>'; });
+  return '<div class="slots" style="direction:rtl">'+slots+'</div>'
+    +'<div class="letters">'+tiles+'</div>'
+    +'<div class="pad" style="grid-template-columns:1fr 1fr;margin-top:8px">'
+    +'<button class="key ghost" data-act="back" data-lock="cabinet">⌫</button>'
+    +'<button class="key go" data-act="submit" data-lock="cabinet">افتح</button></div>'
+    +'<div class="tries">فاضل '+AR(3-S.tries.cabinet)+' محاولة قبل ما الخزانة تقفل</div>'
+    +'<div class="msg" data-msg="cabinet"></div>';
+}
+
+/* ---------- panels ---------- */
+function head(t){ return '<div class="ptop"><div class="ptitle">'+t+'</div><button class="x" data-act="close" aria-label="قفل">✕</button></div>'; }
+
+function itemsRow(list){
+  return '<div class="itemrow">'+list.map(function(k){
+    return '<div class="item"><div style="color:#e6c66a">'+ITEMS[k].name+'</div><div class="small" style="margin:4px 0 0">'+ITEMS[k].note+'</div><button class="btn ghost" style="margin-top:8px;padding:8px" data-act="item" data-item="'+k+'">بص عليه</button></div>';
+  }).join('')+'</div>';
+}
+
+function panelHTML(kind){
+  if(kind.indexOf("item:")===0){ return itemPanel(kind.slice(5)); }
+  switch(kind){
+    case "painting": return head("اللوحة")
+      + paintingSVG()
+      + '<div class="plaque">تحت اللوحة لوحة نحاس صغيرة:<br>«الليلة دي، الفوانيس اللي <b>ولّعت</b> بس هي اللي بتتعدّ. عدّها كويس — العدد ده هو مفتاح شيفرة المكتبة.»</div>'
+      + '<p class="small">اللوحة مرسومة بإيد حد بيحب التفاصيل. بص على الفوانيس واحدة واحدة.</p>'
+      + hintBlock("painting");
+
+    case "shelf": return head("الرف")
+      + shelfSVG()
+      + '<p class="small">كل كتاب على الرف ليه رقم مطبوع على كعبه. الأرقام مش بالترتيب، بس الرف كله متصور في الدفتر.</p>'
+      + hintBlock("shelf");
+
+    case "desk": return head("مكتب أبو سيف")
+      + deskSVG()
+      + '<p class="lead">مكتب قديم، عليه دفتر مفتوح، وفيه درج مقفول بثلاث أرقام.</p>'
+      + '<button class="btn" data-act="open" data-zone="ledger">اقرا الدفتر</button>'
+      + '<button class="btn ghost" data-act="open" data-zone="drawer">الدرج المقفول</button>';
+
+    case "ledger": return head("الدفتر")
+      + '<div class="ledger"><h4>كشف الكتب المطلوبة للترميم</h4>'
+      + '<div class="lrow"><span>تاريخ النيل</span><span class="lnum">259</span></div>'
+      + '<div class="lrow"><span>فلك البدوي</span><span class="lnum">472</span></div>'
+      + '<div class="lrow"><span>ديوان الفقرا</span><span class="lnum">813</span></div>'
+      + '<div class="lrow"><span>أسرار النحاس</span><span class="lnum">136</span></div>'
+      + '<div class="pencil">اللي ناقص من الرف، اقلب أرقامه، وافتح بيه الدرج.</div></div>'
+      + '<p class="small">الدفتر بيقول أربعة كتب. الرف قدامك.</p>'
+      + hintBlock("drawer");
+
+    case "drawer":
+      if(S.done.drawer){
+        return head("الدرج") + '<p class="lead ok">الدرج مفتوح.</p>' + itemsRow(["brassKey"])
+          + '<div class="plaque">على ورقة مطوية جوه الدرج، بخط اليد:<br>«الصندوق النحاسي اللي فوق الرف: جواه اللي يوريك اللي مش باين.»</div>';
+      }
+      return head("الدرج") + '<p class="lead">الدرج مقفول بقفل من 3 أرقام.</p>' + pad("drawer",3) + hintBlock("drawer");
+
+    case "box":
+      if(!S.inv.brassKey){
+        return head("الصندوق النحاسي") + boxSVG()
+          + '<p class="lead">صندوق نحاسي تقيل، مقفول بقفل صغير. محتاج مفتاح نحاسي.</p>'
+          + '<div class="plaque">القفل مخلوع من غير مفتاح. الحلقة فاضية.</div>' + hintBlock("box");
+      }
+      if(!S.done.box){
+        return head("الصندوق النحاسي") + boxSVG()
+          + '<p class="lead">القفل النحاسي صغير، والمفتاح اللي في جيبك على قده.</p>'
+          + '<button class="btn" data-act="useKey">افتح الصندوق بالمفتاح</button>' + hintBlock("box");
+      }
+      return head("الصندوق النحاسي") + '<p class="lead ok">الصندوق مفتوح.</p>' + itemsRow(["mirror","paper"]) + hintBlock("box");
+
+    case "paper": return paperPanel();
+    case "mirror": return head("المرآة") + '<p class="lead">مرآة يد صغيرة، إطارها نحاس. الوش لامع ونضيف.</p>'
+      + '<div class="plaque">لو حطيتها قصاد ورقة مكتوبة بالمقلوب، هتقراها عادي.</div>';
+
+    case "safe":
+      if(S.done.safe){
+        return head("الخزنة") + '<p class="lead ok">الخزنة مفتوحة.</p>' + itemsRow(["cipherCard","brass47"]);
+      }
+      return head("الخزنة") + safeSVG()
+        + '<p class="lead">خزنة حيطة بأربع أرقام. على بابها محفور: «تأسيس المكتبة 1952».</p>'
+        + pad("safe",4) + hintBlock("safe");
+
+    case "cabinet":
+      if(S.done.cabinet){
+        return head("خزانة الكتالوج") + '<p class="lead ok">الخزانة مفتوحة.</p>' + itemsRow(["atlasCard","pin"]);
+      }
+      return head("خزانة الكتالوج") + cabinetSVG()
+        + '<p class="lead">درج الكتالوج الأخير مقفول بكلمة، مش بأرقام. على الدرج مكتوب: «كلمة السر: اللي مكتوب في البطاقة، بعد ما ترجّعه.»</p>'
+        + (S.inv.cipherCard ? '<button class="btn ghost" data-act="item" data-item="cipherCard">شوف بطاقة الشيفرة</button>' : '<div class="plaque">معاك البطاقة اللي فيها الكلمة؟ لأ.</div>')
+        + lettersPad() + hintBlock("cabinet");
+
+    case "globe":
+      if(!S.inv.pin){
+        return head("الكرة الأرضية") + globeSVG()
+          + '<p class="lead">كرة أرضية قديمة، بس مخلوعة من محورها. مش بتلف ومش بتفتح.</p>'
+          + '<div class="plaque">في قاعدة الكرة محفور: «الكرة دي بتقفل بالترتيب: الشرق الأول، وبعده الشمال.»</div>'
+          + hintBlock("globe");
+      }
+      if(!S.done.globe){
+        return head("الكرة الأرضية") + globeSVG()
+          + '<p class="lead">حطيت المحور، والكرة بقت بتلف. في القاعدة فتحة صغيرة لأربع أرقام.</p>'
+          + '<div class="plaque">«الكرة دي بتقفل بالترتيب: <b>الشرق الأول</b>، وبعده <b>الشمال</b>.»</div>'
+          + pad("globe",4) + hintBlock("globe");
+      }
+      return head("الكرة الأرضية") + '<p class="lead ok">الكرة اتفتحت من نصها.</p>' + itemsRow(["ironKey","brass19"]);
+
+    case "resetconfirm": return head("من الأول")
+      + '<p class="lead">تبدأ من الأول؟ كل حاجة هترجع زي ما كانت، والوقت والتلميحات هيتصفّروا.</p>'
+      + '<button class="btn" data-act="resetYes">أيوه، من الأول</button>'
+      + '<button class="btn ghost" data-act="close">لأ، أكمل</button>';
+
+    case "door": return doorPanel();
+  }
+  return head("؟") + '<p>مفيش حاجة هنا.</p>';
+}
+
+function paperPanel(){
+  var mir = S.mirrorSeen;
+  var inner = mir
+    ? '<div class="big">6051</div><div class="small" style="text-align:center;color:#5a4a30">اللي في المرآة: أربع أرقام، واضحة.</div>'
+    : '<div class="big"><span class="mir">6051</span></div><div class="small" style="text-align:center;color:#5a4a30">الأرقام مكتوبة بالمقلوب. مش مقروءة كده.</div>';
+  return head("القصاصة")
+    + '<div class="paper"><div style="font-size:13px">ورقة مطوية، بخط أبو سيف:</div>'
+    + '<div style="font-size:13px;margin-top:6px">«الخزنة. أربع أرقام. اللي تحت.»</div>'
+    + inner + '</div>'
+    + (S.inv.mirror && !mir ? '<button class="btn" data-act="mirror">شوفها في المرآة</button>' : '')
+    + (!S.inv.mirror ? '<p class="small">محتاج حاجة تقرا بيها اللي مكتوب بالمقلوب.</p>' : '');
+}
+
+function doorPanel(){
+  var codeDone=S.done.doorCode, keyDone=S.done.doorKey;
+  var h = head("الباب") + '<div class="narrow">'+doorSVG()+'</div>';
+  if(S.done.door){ h+='<p class="lead ok">الباب اتفتح.</p>'; return h; }
+  h += '<div class="plaque">على الباب لوحة نحاس: «الكود 4 أرقام: القطعة اللي من <b>الخزنة</b> الأول، وبعدها القطعة اللي من <b>الكرة</b>.»</div>';
+  h += '<p class="small">قفل الكهربا: '+(codeDone?'<span class="ok">اتفتح</span>':'<span class="bad">مقفول</span>')
+     + ' &nbsp;•&nbsp; القفل الحديدي: '+(keyDone?'<span class="ok">اتفتح</span>':'<span class="bad">مقفول</span>')+'</p>';
+  if(!codeDone){ h += pad("door",4); }
+  else if(!keyDone){
+    h += S.inv.ironKey
+      ? '<button class="btn" data-act="useIron">حط المفتاح الحديدي في القفل التاني</button>'
+      : '<div class="plaque">القفل التاني محتاج مفتاح حديدي. لسه معاكش.</div>';
+  }
+  h += hintBlock("door");
+  return h;
+}
+
+function itemPanel(k){
+  var it=ITEMS[k]; if(!it) return head("حاجة")+'<p>-</p>';
+  if(k==="paper") return paperPanel();
+  if(k==="cipherCard") return head("بطاقة الشيفرة")
+    + '<div class="card"><h4>شيفرة المكتبة</h4>'
+    + '<div>كل حرف في الكلمة اتزحزح <b>قدام</b> بعدد معيّن في الأبجدية. عشان تقراها، رجّع كل حرف <b>ورا</b> بنفس العدد.</div>'
+    + '<div class="small" style="color:#5a4a30">العدد مش مكتوب هنا. العدد موجود في حاجة معلّقة على الحيطة.</div>'
+    + '<div class="code">ارحدق</div>'
+    + '<div class="alpha">'
+    + "ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("").map(function(ch,i){ return '<div class="acell">'+ch+'<b>'+AR(i+1)+'</b></div>'; }).join("")
+    + '</div></div>'
+    + hintBlock("cabinet");
+  if(k==="atlasCard") return head("بطاقة الأطلس")
+    + '<div class="card"><h4>أطلس النيل — بطاقة كتاب</h4>'
+    + '<div>العنوان: «رحلة إلى أرض النيل».</div>'
+    + '<div style="margin-top:6px">على الخريطة: <b>القاهرة — 30 شمال / 31 شرق</b>.</div>'
+    + '<div class="small" style="color:#5a4a30">وتحت، بخط صغير: «الكرة اللي في الأوضة متظبطة على نفس الإحداثيات.»</div></div>';
+  if(k==="brass47"||k==="brass19") return head(it.name)
+    + '<div class="card"><div class="big" style="font-size:40px;letter-spacing:8px;text-align:center">'+(k==="brass47"?"47":"19")+'</div>'
+    + '<div class="small" style="text-align:center;color:#5a4a30">قطعة نحاس مدوّرة، مكتوب عليها رقمين.</div></div>';
+  return head(it.name) + '<p class="lead">'+it.note+'</p>';
+}
+
+/* ---------- room ---------- */
+var ZONES=[
+  {id:"door", name:"الباب", art:doorSVG, wide:true},
+  {id:"painting", name:"اللوحة", art:paintingSVG},
+  {id:"shelf", name:"الرف", art:shelfSVG},
+  {id:"desk", name:"مكتب أبو سيف", art:deskSVG},
+  {id:"box", name:"الصندوق النحاسي", art:boxSVG},
+  {id:"safe", name:"الخزنة", art:safeSVG},
+  {id:"cabinet", name:"خزانة الكتالوج", art:cabinetSVG},
+  {id:"globe", name:"الكرة الأرضية", art:globeSVG}
+];
+
+function statusOf(id){
+  switch(id){
+    case "door": return S.done.door?"اتفتح":(S.done.doorCode||S.done.doorKey?"نصه اتفتح":"مقفول بكود ومفتاح");
+    case "painting": return "لوحة سوق الفوانيس";
+    case "shelf": return "كتب و أرقام";
+    case "desk": return S.done.drawer?"الدرج مفتوح":"دفتر و درج مقفول";
+    case "box": return S.done.box?"مفتوح":(S.inv.brassKey?"مقفول — المفتاح معاك":"مقفول بمفتاح");
+    case "safe": return S.done.safe?"مفتوحة":"4 أرقام";
+    case "cabinet": return S.done.cabinet?"مفتوحة":"مقفولة بكلمة";
+    case "globe": return S.done.globe?"مفتوحة":(S.inv.pin?"محتاجة ظبط":"مخلوعة من محورها");
+  }
+  return "";
+}
+function isDone(id){
+  return !!(S.done[id]||(id==="desk"&&S.done.drawer));
+}
+
+function renderRoom(){
+  var html="";
+  ZONES.forEach(function(z){
+    html+='<div class="zone'+(z.wide?" wide":"")+(isDone(z.id)?" done":"")+'" data-act="open" data-zone="'+z.id+'" role="button" tabindex="0" aria-label="'+z.name+'">'
+      +'<span class="dot"></span>'
+      + z.art()
+      +'<div><div class="zname">'+z.name+'</div><div class="zstat">'+statusOf(z.id)+'</div></div>'
+      +'</div>';
+  });
+  $("#room").innerHTML=html;
+}
+
+function renderInv(){
+  var keys=Object.keys(ITEMS).filter(function(k){ return S.inv[k]; });
+  $("#inv").innerHTML = keys.map(function(k){
+    return '<div class="chip" data-act="item" data-item="'+k+'"><span class="ic"></span>'+ITEMS[k].name+'</div>';
+  }).join("");
+  $("#invwrap").style.display = keys.length?"block":"none";
+}
+
+/* ---------- timer ---------- */
+function elapsed(){ return S.t0 ? (S.t1||Date.now())-S.t0 : 0; }
+function fmt(ms){
+  var s=Math.floor(ms/1000), m=Math.floor(s/60);
+  s=s%60;
+  return AR(("0"+m).slice(-2))+":"+AR(("0"+s).slice(-2));
+}
+function tick(){
+  if(S.started && !S.t1){ $("#timer").textContent=fmt(elapsed()); }
+  var now=Date.now(), changed=false;
+  $$("[data-block]").forEach(function(el){
+    var lock=el.getAttribute("data-block"), left=Math.ceil((S.block[lock]-now)/1000);
+    var cd=el.querySelector("[data-cd]");
+    if(left<=0){ changed=true; }
+    else if(cd){ cd.textContent=left; }
+  });
+  if(changed){ renderSheet(); }
+}
+
+/* ---------- sheet ---------- */
+function renderSheet(){
+  if(!S.panel) return;
+  $("#sheet").innerHTML=panelHTML(S.panel);
+}
+function openPanel(kind){
+  S.panel=kind;
+  $("#overlay").classList.remove("hidden");
+  $("#sheet").scrollTop=0;
+  renderSheet();
+}
+function closePanel(){
+  S.panel=null;
+  $("#overlay").classList.add("hidden");
+  $("#sheet").innerHTML="";
+}
+
+/* ---------- locks ---------- */
+var CODES={drawer:"274", safe:"6051", globe:"3130", door:"4719"};
+var LEN={drawer:3, safe:4, globe:4, door:4};
+
+function reward(lock){
+  if(lock==="drawer"){ S.done.drawer=true; S.inv.brassKey=true; }
+  if(lock==="safe"){ S.done.safe=true; S.inv.cipherCard=true; S.inv.brass47=true; }
+  if(lock==="globe"){ S.done.globe=true; S.inv.ironKey=true; S.inv.brass19=true; }
+  if(lock==="door"){ S.done.doorCode=true; }
+}
+
+function wrong(lock){
+  S.tries[lock]=(S.tries[lock]||0)+1;
+  S.buf[lock]="";
+  if(S.tries[lock]>=3){
+    S.tries[lock]=0;
+    S.block[lock]=Date.now()+30000;
+    renderSheet();
+    return;
+  }
+  renderSheet();
+  var m=$('[data-msg="'+lock+'"]');
+  if(m) m.innerHTML='<span class="bad">الكود غلط. فاضل '+AR(3-S.tries[lock])+' محاولة.</span>';
+}
+
+function submit(lock){
+  if(lock==="cabinet"){
+    var w=S.buf.cabinet||"";
+    if(w==="فانوس"){
+      S.done.cabinet=true; S.inv.atlasCard=true; S.inv.pin=true;
+      S.buf.cabinet=""; renderAll(); return;
+    }
+    S.tries.cabinet=(S.tries.cabinet||0)+1;
+    S.buf.cabinet="";
+    if(S.tries.cabinet>=3){ S.tries.cabinet=0; S.block.cabinet=Date.now()+30000; renderSheet(); return; }
+    renderSheet();
+    var m2=$('[data-msg="cabinet"]');
+    if(m2) m2.innerHTML='<span class="bad">الكلمة غلط. فاضل '+AR(3-S.tries.cabinet)+' محاولة.</span>';
+    return;
+  }
+  var buf=S.buf[lock]||"";
+  if(buf.length<LEN[lock]){ 
+    var mm=$('[data-msg="'+lock+'"]'); if(mm) mm.innerHTML='<span class="bad">ناقص أرقام.</span>'; return;
+  }
+  if(buf===CODES[lock]){
+    S.buf[lock]=""; S.tries[lock]=0;
+    reward(lock);
+    renderAll();
+    if(lock==="door"){ setTimeout(maybeFinish,600); }
+    return;
+  }
+  wrong(lock);
+}
+
+function maybeFinish(){
+  if(S.done.doorCode && S.done.doorKey && !S.done.door){
+    S.done.door=true;
+    S.t1=Date.now();
+    $("#timer").textContent=fmt(elapsed());
+    $("#ftime").textContent=fmt(elapsed());
+    $("#fhints").textContent=AR(S.hints);
+    $("#finish").classList.remove("hidden");
+    renderAll();
+  }
+}
+
+/* ---------- actions ---------- */
+function act(el){
+  var a=el.getAttribute("data-act");
+  if(a==="open"){ openPanel(el.getAttribute("data-zone")); return; }
+  if(a==="close"){ closePanel(); return; }
+  if(a==="item"){ openPanel("item:"+el.getAttribute("data-item")); return; }
+  if(a==="hint"){
+    var z=el.getAttribute("data-zone");
+    if((S.hintLevel[z]||0) < (HINTS[z]||[]).length){ S.hintLevel[z]=(S.hintLevel[z]||0)+1; S.hints++; }
+    $("#hintcount").textContent="تلميحات "+AR(S.hints);
+    renderSheet(); return;
+  }
+  if(a==="key"){
+    var lk=el.getAttribute("data-lock"), v=el.getAttribute("data-val");
+    if(S.block[lk]>Date.now()) return;
+    if((S.buf[lk]||"").length<LEN[lk]) S.buf[lk]=(S.buf[lk]||"")+v;
+    renderSheet(); return;
+  }
+  if(a==="letter"){
+    if(S.block.cabinet>Date.now()) return;
+    if((S.buf.cabinet||"").length<8) S.buf.cabinet=(S.buf.cabinet||"")+el.getAttribute("data-val");
+    renderSheet(); return;
+  }
+  if(a==="back"){
+    var lb=el.getAttribute("data-lock");
+    S.buf[lb]=(S.buf[lb]||"").slice(0,-1);
+    renderSheet(); return;
+  }
+  if(a==="submit"){ submit(el.getAttribute("data-lock")); return; }
+  if(a==="useKey"){
+    if(S.inv.brassKey){ S.done.box=true; S.inv.mirror=true; S.inv.paper=true; renderAll(); }
+    return;
+  }
+  if(a==="useIron"){
+    if(S.inv.ironKey){ S.done.doorKey=true; renderAll(); maybeFinish(); }
+    return;
+  }
+  if(a==="mirror"){ S.mirrorSeen=true; renderSheet(); return; }
+  if(a==="start"){ startGame(); return; }
+  if(a==="replay"){ $("#finish").classList.add("hidden"); resetGame(true); return; }
+  if(a==="reset"){ openPanel("resetconfirm"); return; }
+  if(a==="resetYes"){ resetGame(false); return; }
+}
+
+function renderAll(){ renderRoom(); renderInv(); renderSheet(); }
+
+/* ---------- lifecycle ---------- */
+function startGame(){
+  S.started=true; S.t0=Date.now(); S.t1=0;
+  $("#intro").classList.add("hidden");
+  $("#timer").textContent="00:00";
+  renderAll();
+}
+function resetGame(autostart){
+  S=fresh();
+  $("#finish").classList.add("hidden");
+  $("#hintcount").textContent="تلميحات 0";
+  $("#timer").textContent="00:00";
+  closePanel();
+  if(autostart){ startGame(); }
+  else { $("#intro").classList.remove("hidden"); renderAll(); }
+}
+
+document.addEventListener("click",function(e){
+  var el=e.target.closest("[data-act]");
+  if(!el) return;
+  e.preventDefault();
+  act(el);
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape" && S.panel) closePanel();
+});
+$("#overlay").addEventListener("click",function(e){
+  if(e.target.id==="overlay") closePanel();
+});
+
+renderRoom(); renderInv();
+setInterval(tick,500);
+})();
+</script>
+</body>
+</html>
