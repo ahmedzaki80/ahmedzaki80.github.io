@@ -1018,3 +1018,16 @@ table.rec-table tr:last-child td {
 .dose-row #ivDoseUnit {
     flex: 0 0 88px;
 }
+
+/* Values that belong to one product, shown side by side with the others. */
+.by-product {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid #eef2f7;
+}
+
+.by-product-lead {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 8px;
+}

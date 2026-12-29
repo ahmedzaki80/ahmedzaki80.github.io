@@ -107,6 +107,58 @@
             });
         })();
 
+        // Where a value belongs to one manufacturer's product and not another's,
+        // every line must name its own product and its own document.
+        (function () {
+            var found = 0;
+            Object.keys(data.drugs).forEach(function (id) {
+                (function walk(node, path) {
+                    if (!node || typeof node !== 'object') return;
+                    if (Array.isArray(node)) { node.forEach(function (x) { walk(x, path); }); return; }
+                    if (Array.isArray(node.by_product)) {
+                        found += 1;
+                        var tag = 'per product: ' + id + '.' + path;
+                        ok(tag + ' lists more than one product', node.by_product.length > 1, String(node.by_product.length));
+                        var names = {};
+                        node.by_product.forEach(function (p, i) {
+                            var t = tag + ' line ' + (i + 1);
+                            ok(t + ' names its product', typeof p.product === 'string' && p.product.length > 0, String(p.product));
+                            ok(t + ' names its manufacturer', typeof p.manufacturer === 'string' && p.manufacturer.length > 0, String(p.manufacturer));
+                            ok(t + ' names a document that exists', !!data.sources[p.source], String(p.source));
+                            ok(t + ' states what that product says', typeof p.value === 'string' && p.value.length > 0, String(p.value));
+                            names[p.product + '|' + p.manufacturer] = true;
+                        });
+                        // Two lines may share a generic name, but never a manufacturer as well:
+                        // that would be the same product stated twice.
+                        ok(tag + ' does not repeat one product', Object.keys(names).length === node.by_product.length, Object.keys(names).join(', '));
+                    }
+                    Object.keys(node).forEach(function (k) { walk(node[k], path ? path + '.' + k : k); });
+                })(data.drugs[id], '');
+            });
+            ok('per product: the record carries per-product values', found >= 9, String(found));
+        })();
+
+        // Every document a per-product line points at names its holder and its read date,
+        // so a reader can tell which company's leaflet the figure came from.
+        (function () {
+            var ids = {};
+            Object.keys(data.drugs).forEach(function (id) {
+                (function walk(node) {
+                    if (!node || typeof node !== 'object') return;
+                    if (Array.isArray(node)) { node.forEach(walk); return; }
+                    (node.by_product || []).forEach(function (p) { ids[p.source] = true; });
+                    Object.keys(node).forEach(function (k) { if (k !== 'by_product') walk(node[k]); });
+                })(data.drugs[id]);
+            });
+            Object.keys(ids).forEach(function (id) {
+                var s = data.sources[id];
+                if (!s) return;
+                ok('per-product source ' + id + ': names its holder', typeof s.holder === 'string' && s.holder.length > 0, String(s.holder));
+                ok('per-product source ' + id + ': has a url', /^https:\/\//.test(s.url || ''), String(s.url));
+                ok('per-product source ' + id + ': has a read date', /^\d{4}-\d{2}-\d{2}$/.test(s.read || ''), String(s.read));
+            });
+        })();
+
         // The stored counts must equal the fields they claim to count.
         (function () {
             function tally(node, acc) {

@@ -118,7 +118,8 @@
    "type": "uk_smpc",
    "title": "Renapime 1 g powder for solution for injection or infusion - Summary of Product Characteristics",
    "url": "https://www.medicines.org.uk/emc/product/9671/smpc",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "holder": "Renascience Pharma Limited"
   },
   "cefepime-2g": {
    "type": "uk_smpc",
@@ -130,7 +131,8 @@
    "type": "uk_smpc",
    "title": "Ceftazidime 1 g powder for solution for injection or infusion - Summary of Product Characteristics",
    "url": "https://www.medicines.org.uk/emc/product/6346/smpc",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "holder": "Wockhardt UK Ltd"
   },
   "ceftazidime-2g": {
    "type": "uk_smpc",
@@ -164,13 +166,15 @@
    "type": "uk_smpc",
    "title": "Levofloxacin 500 mg/100 ml solution for infusion - Summary of Product Characteristics",
    "url": "https://www.medicines.org.uk/emc/product/14270/smpc",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "holder": "Istituto Biochimico Italiano G. Lorenzini SpA"
   },
   "colistin-1": {
    "type": "uk_smpc",
    "title": "Colomycin 1 million IU powder for solution for injection, infusion or inhalation - Summary of Product Characteristics",
    "url": "https://www.medicines.org.uk/emc/product/1094/smpc",
-   "read": "2026-12-29"
+   "read": "2026-12-29",
+   "holder": "Teva UK Limited"
   },
   "colistin-2": {
    "type": "uk_smpc",
@@ -256,6 +260,41 @@
    "url": "https://www.ashp.org/-/media/assets/policy-guidelines/docs/therapeutic-guidelines/therapeutic-guidelines-monitoring-vancomycin-ASHP-IDSA-PIDS.pdf",
    "read": "2026-12-29",
    "note": "Read from the published PDF. The AUC target is quoted from the sections on the exposure target; the sampling and assay recommendations have not been extracted yet."
+  },
+  "smpc-meropenem-milpharm": {
+   "type": "uk_smpc",
+   "title": "Meropenem 1 g powder for solution for injection or infusion - Summary of Product Characteristics",
+   "holder": "Milpharm Limited (Aurobindo Pharma)",
+   "url": "https://www.medicines.org.uk/emc/product/5067/smpc",
+   "read": "2026-12-30"
+  },
+  "smpc-ceftazidime-venus": {
+   "type": "uk_smpc",
+   "title": "Ceftazidime Venus Pharma 1 g powder for solution for injection/infusion - Summary of Product Characteristics",
+   "holder": "Venus Pharma GmbH",
+   "url": "https://www.medicines.org.uk/emc/product/15079/smpc",
+   "read": "2026-12-30"
+  },
+  "smpc-gentamicin-panpharma": {
+   "type": "uk_smpc",
+   "title": "Gentamicin 40 mg/ml Solution for Injection/Infusion - Summary of Product Characteristics",
+   "holder": "Panpharma UK Ltd",
+   "url": "https://www.medicines.org.uk/emc/product/12877/smpc",
+   "read": "2026-12-30"
+  },
+  "smpc-levofloxacin-mercury": {
+   "type": "uk_smpc",
+   "title": "Levofloxacin 5 mg/ml solution for infusion - Summary of Product Characteristics",
+   "holder": "Mercury Pharmaceuticals Limited",
+   "url": "https://www.medicines.org.uk/emc/product/11107/smpc",
+   "read": "2026-12-30"
+  },
+  "smpc-amikacin-hospira": {
+   "type": "uk_smpc",
+   "title": "Amikacin 250 mg/ml Injection - Summary of Product Characteristics",
+   "holder": "Hospira UK Limited",
+   "url": "https://www.medicines.org.uk/emc/product/3784/smpc",
+   "read": "2026-12-30"
   }
  },
  "drug_order": [
@@ -580,12 +619,42 @@
     "bolus_solution_50mg_ml": {
      "value": "Chemical and physical in-use stability demonstrated for 3 hours at up to 25°C or 12 hours at 2-8°C.",
      "source": "smpc-meropenem-1g",
-     "status": "verified"
+     "status": "verified",
+     "by_product": [
+      {
+       "product": "Meronem IV 1 g",
+       "manufacturer": "Pfizer Limited",
+       "value": "3 hours at up to 25 °C or 12 hours at 2-8 °C",
+       "source": "smpc-meropenem-1g"
+      },
+      {
+       "product": "Meropenem 1 g",
+       "manufacturer": "Milpharm Limited",
+       "value": "3 hours at 15-25 °C or 8 hours at 2-8 °C",
+       "source": "smpc-meropenem-milpharm"
+      }
+     ],
+     "note": "The value above is Meronem IV 1 g (Pfizer Limited). Milpharm's product states a different in-use period, shown on the second line from its own document. Neither figure is carried across."
     },
     "infusion_in_sodium_chloride": {
      "value": "Chemical and physical in-use stability demonstrated for 3 hours at up to 25°C or 24 hours at 2-8°C.",
      "source": "smpc-meropenem-1g",
-     "status": "verified"
+     "status": "verified",
+     "by_product": [
+      {
+       "product": "Meronem IV 1 g",
+       "manufacturer": "Pfizer Limited",
+       "value": "3 hours at up to 25 °C or 24 hours at 2-8 °C",
+       "source": "smpc-meropenem-1g"
+      },
+      {
+       "product": "Meropenem 1 g",
+       "manufacturer": "Milpharm Limited",
+       "value": "6 hours at 15-25 °C or up to 12 hours at 2-8 °C",
+       "source": "smpc-meropenem-milpharm"
+      }
+     ],
+     "note": "The value above is Meronem IV 1 g (Pfizer Limited). Milpharm's product states different periods, shown on the second line from its own document. Neither figure is carried across."
     },
     "infusion_in_dextrose": {
      "value": "A reconstituted solution in 5% dextrose should be used immediately.",
@@ -3931,12 +4000,42 @@
     "unopened": {
      "value": "Shelf life 3 years. Do not store above 25°C; keep the vials in the outer carton.",
      "source": "ceftazidime-1g",
-     "status": "verified"
+     "status": "verified",
+     "by_product": [
+      {
+       "product": "Ceftazidime 1 g",
+       "manufacturer": "Wockhardt UK Ltd",
+       "value": "Shelf life 3 years. Do not store above 25 °C; keep the vials in the outer carton.",
+       "source": "ceftazidime-1g"
+      },
+      {
+       "product": "Ceftazidime Venus Pharma 1 g",
+       "manufacturer": "Venus Pharma GmbH",
+       "value": "Shelf life 2 years. No special storage condition; keep the vials in the outer carton to protect from light.",
+       "source": "smpc-ceftazidime-venus"
+      }
+     ],
+     "note": "The value above is Wockhardt UK Ltd's product. Venus Pharma's product states a different shelf life and different storage conditions, shown on the second line from its own document."
     },
     "reconstituted": {
      "value": "Chemical and physical in-use stability demonstrated for 8 hours at 25°C and 24 hours at 4°C.",
      "source": "ceftazidime-1g",
-     "status": "verified"
+     "status": "verified",
+     "by_product": [
+      {
+       "product": "Ceftazidime 1 g",
+       "manufacturer": "Wockhardt UK Ltd",
+       "value": "8 hours at 25 °C and 24 hours at 4 °C.",
+       "source": "ceftazidime-1g"
+      },
+      {
+       "product": "Ceftazidime Venus Pharma 1 g",
+       "manufacturer": "Venus Pharma GmbH",
+       "value": "9 hours at 25 °C and 6 days at 2-8 °C.",
+       "source": "smpc-ceftazidime-venus"
+      }
+     ],
+     "note": "The value above is Wockhardt UK Ltd's product. Venus Pharma's product states a longer reconstituted stability, shown on the second line from its own document."
     },
     "microbiological": {
      "value": "Use immediately from a microbiological point of view; otherwise normally not longer than 24 hours at 2-8°C.",
@@ -4846,7 +4945,22 @@
     "unopened": {
      "value": "Shelf life 24 months. No special storage conditions required.",
      "source": "amikacin",
-     "status": "verified"
+     "status": "verified",
+     "by_product": [
+      {
+       "product": "Amikacin 250 mg/ml",
+       "manufacturer": "hameln pharma ltd",
+       "value": "Shelf life 24 months. No special storage conditions required.",
+       "source": "amikacin"
+      },
+      {
+       "product": "Amikacin 250 mg/ml",
+       "manufacturer": "Hospira UK Limited",
+       "value": "Do not store above 25 °C before first use.",
+       "source": "smpc-amikacin-hospira"
+      }
+     ],
+     "note": "The value above is hameln pharma ltd's product. Hospira's product states a different storage condition, shown on the second line from its own document."
     },
     "after_dilution": {
      "value": "In 0.9% sodium chloride or 5% glucose, chemical and physical in-use stability demonstrated for 24 hours at not more than 25°C.",
@@ -4895,7 +5009,21 @@
      "value": null,
      "source": null,
      "status": "pending",
-     "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
+     "note": "Only one of the two products carries a named incompatibility list. Nothing is copied across: each line names the product it belongs to.",
+     "by_product": [
+      {
+       "product": "Amikacin 250 mg/ml",
+       "manufacturer": "hameln pharma ltd",
+       "value": "No named list. Aminoglycosides must be administered separately, and penicillins can inactivate them in vitro.",
+       "source": "amikacin"
+      },
+      {
+       "product": "Amikacin 250 mg/ml",
+       "manufacturer": "Hospira UK Limited",
+       "value": "Named list: some penicillins and cephalosporins, amphotericin, chlorothiazide sodium, erythromycin gluceptate, heparin, nitrofurantoin sodium, phenytoin sodium, thiopentone sodium and warfarin sodium.",
+       "source": "smpc-amikacin-hospira"
+      }
+     ]
     }
    },
    "dosing": {
@@ -5239,7 +5367,21 @@
      "value": null,
      "source": null,
      "status": "no_data",
-     "note": "The SmPC gives no in-use stability period for a diluted infusion solution."
+     "note": "The product in this record states no in-use stability after dilution. Another manufacturer's product does. Nothing is copied across: each line names the product it belongs to.",
+     "by_product": [
+      {
+       "product": "Cidomycin 80 mg/2 ml",
+       "manufacturer": "ADVANZ Pharma",
+       "value": "Not stated in the product information.",
+       "source": "gentamicin"
+      },
+      {
+       "product": "Gentamicin 40 mg/ml",
+       "manufacturer": "Panpharma UK Ltd",
+       "value": "24 hours at 25 °C when diluted with the infusion fluids listed in section 6.6.",
+       "source": "smpc-gentamicin-panpharma"
+      }
+     ]
     },
     "light_protection": {
      "value": null,
@@ -5259,7 +5401,21 @@
      "value": null,
      "source": null,
      "status": "no_data",
-     "note": "The SmPC does not list compatible infusion fluids in the sections read; the infusion volume is limited to 100 mL."
+     "note": "The product in this record lists no compatible infusion fluids. Another manufacturer's product refers to its own list. Nothing is copied across.",
+     "by_product": [
+      {
+       "product": "Cidomycin 80 mg/2 ml",
+       "manufacturer": "ADVANZ Pharma",
+       "value": "No list is given; an infusion is limited to no more than 100 mL.",
+       "source": "gentamicin"
+      },
+      {
+       "product": "Gentamicin 40 mg/ml",
+       "manufacturer": "Panpharma UK Ltd",
+       "value": "Dilute in up to 100 mL of one of the infusion fluids listed in section 6.6.",
+       "source": "smpc-gentamicin-panpharma"
+      }
+     ]
     },
     "mixing": {
      "value": null,
@@ -5577,12 +5733,42 @@
     "unopened": {
      "value": "Shelf life 2 years. Store in the original package to protect from light. Do not freeze.",
      "source": "levofloxacin",
-     "status": "verified"
+     "status": "verified",
+     "by_product": [
+      {
+       "product": "Levofloxacin 5 mg/ml, 100 mL bag",
+       "manufacturer": "Istituto Biochimico Italiano G. Lorenzini SpA",
+       "value": "Shelf life 2 years. Store in the original package to protect from light. Do not freeze.",
+       "source": "levofloxacin"
+      },
+      {
+       "product": "Levofloxacin 5 mg/ml, 100 mL bottle",
+       "manufacturer": "Mercury Pharmaceuticals Limited",
+       "value": "Shelf life 36 months, and 24 hours after removal of the outer packaging under indoor light.",
+       "source": "smpc-levofloxacin-mercury"
+      }
+     ],
+     "note": "The value above is the Lorenzini bag (Istituto Biochimico Italiano G. Lorenzini SpA). Mercury Pharmaceuticals' bottle states a different shelf life and light instruction, shown on the second line from its own document."
     },
     "in_use": {
      "value": "Use immediately from a microbiological point of view unless the method of opening precludes contamination.",
      "source": "levofloxacin",
-     "status": "verified"
+     "status": "verified",
+     "by_product": [
+      {
+       "product": "Levofloxacin 5 mg/ml, 100 mL bag",
+       "manufacturer": "Istituto Biochimico Italiano G. Lorenzini SpA",
+       "value": "Use immediately from a microbiological point of view; no diluted-solution period is stated.",
+       "source": "levofloxacin"
+      },
+      {
+       "product": "Levofloxacin 5 mg/ml, 100 mL bottle",
+       "manufacturer": "Mercury Pharmaceuticals Limited",
+       "value": "8 hours at 25 °C after further dilution with compatible solutions.",
+       "source": "smpc-levofloxacin-mercury"
+      }
+     ],
+     "note": "The value above is the Lorenzini bag's, from its own document. Mercury Pharmaceuticals' bottle states a period after further dilution; that figure is its own and is not applied to the bag."
     },
     "light_protection": {
      "value": "Store in the original package to protect from light.",

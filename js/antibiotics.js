@@ -80,6 +80,8 @@
         name: 'Name',
         name_ar: 'Arabic name',
         manufacturer: 'Manufacturer',
+        product: 'Product',
+        value: 'What that product states',
         price_egp: 'Official price (EGP)',
         availability: 'Availability',
         strength: 'Strength',
@@ -214,6 +216,16 @@
         return '<p>' + esc(v) + '</p>';
     }
 
+    // Some values belong to one manufacturer's product and not to another's.
+    // Where the record holds more than one, they are shown side by side, each
+    // with the product and the document it came from.
+    function renderByProduct(field, data) {
+        if (!field || !field.by_product || !field.by_product.length) return '';
+        return '<div class="by-product"><p class="by-product-lead">Stated per product. ' +
+            'Nothing here is carried from one manufacturer\u2019s product to another.</p>' +
+            renderTable(field.by_product, data) + '</div>';
+    }
+
     function renderField(key, field, data) {
         if (field === null || field === undefined) return '';
         if (!isField(field)) {
@@ -225,7 +237,8 @@
             var st = STATE_META[field.status] || STATE_META.pending;
             return '<div class="field ' + st.cls + '">' +
                 '<div class="field-title">' + esc(label(key)) + '<span class="tag ' + st.tag + '">' + st.label + '</span></div>' +
-                '<p>' + esc(field.note || st.fallback) + '</p></div>';
+                '<p>' + esc(field.note || st.fallback) + '</p>' +
+                renderByProduct(field, data) + '</div>';
         }
         var body = renderValue(field.value, data);
         if (!body) return '';
@@ -233,6 +246,7 @@
             '<div class="field-title">' + esc(label(key)) + sourceChip(field.source, data) + '</div>' +
             body +
             (field.note ? '<p class="field-note">' + esc(field.note) + '</p>' : '') +
+            renderByProduct(field, data) +
             '</div>';
     }
 
