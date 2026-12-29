@@ -4035,10 +4035,17 @@
      "status": "verified"
     },
     "paediatric": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The label gives a weight-based table for children (Table 2, section 2.2) that was not reliably extracted from the label text. Consult the label table before use; the recorded rules are: not recommended for CNS infections in children, not recommended below 30 kg with renal impairment, maximum 4 g/day."
+     "value": [
+      "3 months of age and older: 15 to 25 mg/kg every 6 hours.",
+      "4 weeks to 3 months of age (1,500 g body weight or more): 25 mg/kg every 6 hours.",
+      "1 to 4 weeks of age: 25 mg/kg every 8 hours.",
+      "Under 1 week of age: 25 mg/kg every 12 hours.",
+      "Maximum total daily dose 4 g. Doses of 500 mg or less are infused over 20 to 30 minutes; doses above 500 mg over 40 to 60 minutes.",
+      "Not recommended for CNS infections in children, and not recommended below 30 kg with renal impairment."
+     ],
+     "source": "imipenem-fda",
+     "status": "verified",
+     "note": "Table 2 of the label, section 2.2, read 2026-12-29."
     },
     "duration": {
      "value": null,
@@ -4082,10 +4089,10 @@
      "status": "verified"
     },
     "haemodialysis": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The label has a separate haemodialysis section (2.4) whose content was not captured in this record; it requires verification before use."
+     "value": "Use the Table 3 row for a creatinine clearance of 15 to under 30 mL/min. Give the dose after haemodialysis and time the intervals from the end of that session, because both imipenem and cilastatin are cleared by haemodialysis. Recommended only when the benefit outweighs the potential risk of seizures.",
+     "source": "imipenem-fda",
+     "status": "verified",
+     "note": "Section 2.4 of the label, read 2026-12-29."
     },
     "hepatic": {
      "value": null,
@@ -4133,7 +4140,8 @@
     "vial_strengths": [
      500
     ],
-    "reconstituted_concentration": null,
+    "reconstituted_concentration": 50,
+    "reconstituted_concentration_derivation": "500 mg in the approximately 10 mL the label directs is 50 mg/mL. The label states the two figures, not the quotient.",
     "infusion_min": null,
     "infusion_max": null,
     "diluents": [
@@ -4142,7 +4150,7 @@
      "5% dextrose with 0.9% sodium chloride"
     ],
     "source": "imipenem-fda",
-    "note": "The label reconstitutes the 500 mg vial with about 10 mL and then transfers it into 100 mL of infusion solution; it does not state a single reconstituted concentration or a concentration range, so those fields are left empty."
+    "note": "The label reconstitutes the 500 mg vial with about 10 mL, transfers the suspension into 100 mL of infusion solution and rinses with a further 10 mL, so the final volume is about 120 mL. The 50 mg/mL above is arithmetic on the label's own two figures (section 2.5). The label states no concentration range."
    }
   },
   "amikacin": {
@@ -4541,10 +4549,10 @@
      "status": "verified"
     },
     "maintenance_formula": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The SmPC prints a maintenance-dose equation for fixed-interval dosing that could not be extracted from the text; use the formula in section 4.2 of the SmPC directly."
+     "value": "Maintenance dose every 12 hours = (observed creatinine clearance in mL/min x calculated loading dose in mg) / normal creatinine clearance in mL/min. The loading dose is the usual 7.5 mg/kg. The SmPC prints this equation as an image, which is why the text extraction missed it.",
+     "source": "amikacin",
+     "status": "verified",
+     "note": "Section 4.2 of the SmPC; the equation is an embedded image, read 2026-12-29."
     },
     "haemodialysis": {
      "value": "Commonly used dose 5 mg/kg after each dialysis session; the documentation for dialysis dosing is described in the SmPC as deficient.",
@@ -5622,7 +5630,8 @@
      1000000,
      2000000
     ],
-    "reconstituted_concentration": null,
+    "reconstituted_concentration": 333333,
+    "reconstituted_concentration_derivation": "1,000,000 IU dissolved in the 3 mL of 0.9% sodium chloride the SmPC directs is 333,333 IU/mL. The SmPC states the two figures, not the quotient, and gives the technique for the 1 million IU vial.",
     "infusion_min": null,
     "infusion_max": null,
     "diluents": [
@@ -5630,7 +5639,7 @@
      "Water for injections"
     ],
     "source": "colistin-1",
-    "note": "Dose is in IU of colistimethate sodium. The vial is reconstituted in not more than 10 mL and usually diluted in 50 mL; the SmPC does not state a reconstituted concentration, and solutions below about 80,000 IU/mL must be used immediately."
+    "note": "Dose is in IU of colistimethate sodium. Section 6.6 directs 3 mL of 0.9% sodium chloride into the 1 million IU vial; the 2 million IU vial is not covered by that sentence. Solutions below about 80,000 IU/mL must be used immediately. The SmPC states no concentration range for the infusion."
    }
   }
  },

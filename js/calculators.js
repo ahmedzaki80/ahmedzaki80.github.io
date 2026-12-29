@@ -76,7 +76,10 @@
             return '<option value="' + v + '">' + (c.unit === 'IU' ? (v / 1000000) + ' million IU' : v + ' mg') + '</option>';
         }).join('');
         var note = $('ivSource');
-        note.innerHTML = 'Values used: ' + esc(c.note) + ' ' + chip(c.source);
+        note.innerHTML = 'Values used: ' + esc(c.note) + ' ' + chip(c.source) +
+            (c.reconstituted_concentration_derivation
+                ? '<br><strong>Derived, not stated:</strong> ' + esc(c.reconstituted_concentration_derivation)
+                : '');
     }
 
     function runIv() {
