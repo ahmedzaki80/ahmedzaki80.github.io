@@ -159,6 +159,34 @@
         var r5 = C.ivPreparation({ dose: 500, vialStrength: 500, reconstitutedConcentration: 0, finalVolume: 100 });
         ok('iv: refuses a zero concentration', !r5.ok);
 
+        // Dose units: a gram is a thousand milligrams, and IU never converts to
+        // anything. The selector offers only the units the drug carries.
+        var u1 = C.convertDose('1', 'g', 'mg');
+        ok('units: 1 g is 1000 mg', u1.ok && u1.value === 1000, JSON.stringify(u1));
+        var u2 = C.convertDose('1000', 'mg', 'mg');
+        ok('units: milligrams pass through unchanged', u2.ok && u2.value === 1000);
+        var u3 = C.convertDose('1', 'IU', 'mg');
+        ok('units: IU does not convert to mg', !u3.ok);
+        var u4 = C.convertDose('1000000', 'IU', 'IU');
+        ok('units: IU passes through unchanged', u4.ok && u4.value === 1000000);
+        ok('units: a zero dose is refused', !C.convertDose('0', 'g', 'mg').ok);
+        ok('units: an unknown unit is refused', !C.convertDose('1', 'g', 'drams').ok);
+        (data.drug_order || Object.keys(data.drugs)).forEach(function (id) {
+            var c = data.drugs[id].calc || {};
+            var units = c.dose_units || [];
+            ok('units: ' + id + ' offers at least one dose unit', units.length > 0);
+            ok('units: ' + id + ' offers only units the record can convert',
+                units.every(function (u) { return !!C.DOSE_UNITS[u]; }), JSON.stringify(units));
+            ok('units: ' + id + ' can convert its own unit list to the record unit',
+                units.every(function (u) { return C.convertDose('1', u, c.unit).ok; }), JSON.stringify(units) + ' -> ' + c.unit);
+            if (c.unit === 'IU') {
+                ok('units: ' + id + ' does not offer grams', units.indexOf('g') < 0, JSON.stringify(units));
+            }
+        });
+        var conv1g = C.ivPreparation({ dose: C.convertDose('1', 'g', 'mg').value, vialStrength: 500, reconstitutedConcentration: 50, finalVolume: 100, concentrationRange: { min: 1, max: 20 }, unit: 'mg' });
+        close('units: meropenem 1 g gives a 20 mL drug volume', conv1g.drugVolume, 20);
+        eq('units: meropenem 1 g needs two 500 mg vials', conv1g.vials, 2);
+
         // Every drug must be preparable from the values its own record carries.
         // This is the guard for the two drugs that could not calculate at all
         // before the audit.

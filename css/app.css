@@ -1003,3 +1003,18 @@ table.rec-table tr:last-child td {
     border-left: 3px solid var(--amber-line);
     padding-left: 10px;
 }
+
+/* Dose and its unit sit on one line; the unit is chosen, never remembered. */
+.dose-row {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+}
+
+.dose-row #ivDose {
+    flex: 1 1 auto;
+}
+
+.dose-row #ivDoseUnit {
+    flex: 0 0 88px;
+}

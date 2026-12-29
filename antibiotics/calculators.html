@@ -58,9 +58,12 @@
             <label class="field-label" for="ivVial">Vial strength</label>
             <select id="ivVial" class="calc-input"><option value="">Select a vial</option></select>
 
-            <label class="field-label" for="ivDose">Prescribed dose in <span id="ivUnit" class="muted">mg</span></label>
-            <input id="ivDose" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 1000">
-            <p class="calc-hint">Enter the dose in the unit shown. 1 g is entered as 1000, not as 1.</p>
+            <label class="field-label" for="ivDose">Prescribed dose</label>
+            <div class="dose-row">
+                <input id="ivDose" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 1000">
+                <select id="ivDoseUnit" class="calc-input" aria-label="Dose unit"><option value="mg">mg</option></select>
+            </div>
+            <p class="calc-hint">Pick the unit you were given: <span id="ivUnit" class="muted">mg</span>. Each drug offers only the units that belong to it, and the conversion is done for you.</p>
 
             <label class="field-label" for="ivVolume">Total volume after the drug is added (mL)</label>
             <input id="ivVolume" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 100">

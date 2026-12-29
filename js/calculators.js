@@ -72,6 +72,13 @@
         }
         var c = drug.calc;
         unitEl.textContent = c.unit;
+        var unitSel = $('ivDoseUnit');
+        if (unitSel) {
+            var units = c.dose_units && c.dose_units.length ? c.dose_units : [c.unit];
+            unitSel.innerHTML = units.map(function (u) {
+                return '<option value="' + esc(u) + '">' + esc(u) + '</option>';
+            }).join('');
+        }
         sel.innerHTML = '<option value="">Select a vial</option>' + c.vial_strengths.map(function (v) {
             return '<option value="' + v + '">' + (c.unit === 'IU' ? (v / 1000000) + ' million IU' : v + ' mg') + '</option>';
         }).join('');
@@ -96,8 +103,18 @@
             return;
         }
 
+        // The dose is entered in whatever unit the prescriber used, and the
+        // record's own unit is what the arithmetic runs in.
+        var enteredUnit = ($('ivDoseUnit') && $('ivDoseUnit').value) || c.unit;
+        var conv = window.CalcCore.convertDose($('ivDose').value, enteredUnit, c.unit);
+        if (!conv.ok) {
+            box.innerHTML = '<p class="error">' + esc(conv.error) + '</p>';
+            return;
+        }
+        var doseInRecordUnit = conv.value;
+
         var res = window.CalcCore.ivPreparation({
-            dose: $('ivDose').value,
+            dose: doseInRecordUnit,
             vialStrength: $('ivVial').value,
             reconstitutedConcentration: c.reconstituted_concentration,
             finalVolume: $('ivVolume').value,
@@ -121,7 +138,9 @@
             var rate = window.CalcCore.infusionRate({
                 volume: $('ivVolume').value,
                 durationMinutes: minutes,
-                dose: $('ivDose').value,
+                dose: doseInRecordUnit,
+            doseUnit: c.unit,
+            enteredUnit: enteredUnit,
             });
             if (!rate.ok) {
                 rateHtml = '<p class="calc-warn">' + rate.errors.map(esc).join('<br>') + '</p>';
@@ -138,6 +157,9 @@
         box.innerHTML =
             '<p class="calc-ok">Preparation summary</p>' +
             '<ul class="plain">' +
+            '<li>Dose used: <strong>' + window.CalcCore.round(doseInRecordUnit, 3) + ' ' + esc(c.unit) + '</strong>' +
+            (enteredUnit !== c.unit ? '<span class="calc-hint"> (entered as ' + window.CalcCore.round(parseFloat($('ivDose').value), 3) + ' ' + esc(enteredUnit) + ')</span>' : '') +
+            '</li>' +
             '<li>Drug volume: <strong>' + window.CalcCore.round(res.drugVolume, 2) + ' mL</strong></li>' +
             '<li>Vials needed: <strong>' + res.vials + '</strong></li>' +
             '<li>Diluent volume: <strong>' + window.CalcCore.round(res.diluentVolume, 2) + ' mL</strong></li>' +

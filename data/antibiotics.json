@@ -840,7 +840,11 @@
      "5% dextrose"
     ],
     "source": "smpc-meropenem-1g",
-    "note": "The 50 mg/mL is the bolus concentration printed in section 6.3; for infusion the SmPC states a final concentration of 1 to 20 mg/mL."
+    "note": "The 50 mg/mL is the bolus concentration printed in section 6.3; for infusion the SmPC states a final concentration of 1 to 20 mg/mL.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "piperacillin-tazobactam": {
@@ -1285,7 +1289,11 @@
      "5% dextrose in 0.9% sodium chloride"
     ],
     "source": "smpc-piptazo-4-05",
-    "note": "4 g in 20 mL gives 200 mg/mL piperacillin (2 g in 10 mL is the same concentration). The SmPC gives the dilution range as 13.33 to 80 mg/mL piperacillin."
+    "note": "4 g in 20 mL gives 200 mg/mL piperacillin (2 g in 10 mL is the same concentration). The SmPC gives the dilution range as 13.33 to 80 mg/mL piperacillin.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "vancomycin": {
@@ -1961,7 +1969,11 @@
      "0.9% sodium chloride with 5% dextrose"
     ],
     "source": "smpc-vancomycin-1g",
-    "note": "Reconstituted at 50 mg/mL, then diluted to at least 100 mL per 500 mg or 200 mL per 1000 mg; the stability data cover 5 to 10 mg/mL."
+    "note": "Reconstituted at 50 mg/mL, then diluted to at least 100 mL per 500 mg or 200 mL per 1000 mg; the stability data cover 5 to 10 mg/mL.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "ceftriaxone": {
@@ -2788,7 +2800,11 @@
      "5% or 10% glucose"
     ],
     "source": "ceftriaxone-1g",
-    "note": "1 g in 10 mL water for injections gives 100 mg/mL for slow injection; the infusion concentration stated is 50 mg/mL. Calcium-containing diluents are excluded."
+    "note": "1 g in 10 mL water for injections gives 100 mg/mL for slow injection; the infusion concentration stated is 50 mg/mL. Calcium-containing diluents are excluded.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "cefepime": {
@@ -3431,7 +3447,11 @@
      "Ringer's lactate"
     ],
     "source": "cefepime-1g",
-    "note": "1 g in 10 mL gives about 90 mg/mL and 2 g in 10 mL about 160 mg/mL for injection; in 50 mL for infusion the concentrations are about 19 and 38 mg/mL."
+    "note": "1 g in 10 mL gives about 90 mg/mL and 2 g in 10 mL about 160 mg/mL for injection; in 50 mL for infusion the concentrations are about 19 and 38 mg/mL.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "ceftazidime": {
@@ -4131,7 +4151,11 @@
      "Ringer's lactate"
     ],
     "source": "ceftazidime-1g",
-    "note": "1 g in 10 mL gives about 92 mg/mL; 1 g in a total of 50 mL gives about 20 mg/mL. The SmPC states compatibility between 1 and 40 mg/mL."
+    "note": "1 g in 10 mL gives about 92 mg/mL; 1 g in a total of 50 mL gives about 20 mg/mL. The SmPC states compatibility between 1 and 40 mg/mL.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "imipenem-cilastatin": {
@@ -4507,7 +4531,11 @@
      "5% dextrose with 0.9% sodium chloride"
     ],
     "source": "imipenem-fda",
-    "note": "The label reconstitutes the 500 mg vial with about 10 mL, transfers the suspension into 100 mL of infusion solution and rinses with a further 10 mL, so the final volume is about 120 mL. The 50 mg/mL above is arithmetic on the label's own two figures (section 2.5). The label states no concentration range."
+    "note": "The label reconstitutes the 500 mg vial with about 10 mL, transfers the suspension into 100 mL of infusion solution and rinses with a further 10 mL, so the final volume is about 120 mL. The 50 mg/mL above is arithmetic on the label's own two figures (section 2.5). The label states no concentration range.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "amikacin": {
@@ -5012,7 +5040,11 @@
      "5% glucose"
     ],
     "source": "amikacin",
-    "note": "The vial is a ready 250 mg/mL solution; the dose is added to 100 mL or 200 mL for infusion. The SmPC gives no concentration range."
+    "note": "The vial is a ready 250 mg/mL solution; the dose is added to 100 mL or 200 mL for infusion. The SmPC gives no concentration range.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "gentamicin": {
@@ -5385,7 +5417,11 @@
     "infusion_max": null,
     "diluents": [],
     "source": "gentamicin",
-    "note": "80 mg in 2 mL is 40 mg/mL. The SmPC limits an infusion to no more than 100 mL but gives no concentration range and no list of compatible fluids."
+    "note": "80 mg in 2 mL is 40 mg/mL. The SmPC limits an infusion to no more than 100 mL but gives no concentration range and no list of compatible fluids.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "levofloxacin": {
@@ -5705,7 +5741,11 @@
     "diluents": [],
     "source": "levofloxacin",
     "note": "Supplied ready to infuse at 5 mg/mL: 250 mg in 50 mL and 500 mg in 100 mL. There is nothing to reconstitute.",
-    "ready_to_use": true
+    "ready_to_use": true,
+    "dose_units": [
+     "mg",
+     "g"
+    ]
    }
   },
   "colistin": {
@@ -6089,7 +6129,10 @@
      "Water for injections"
     ],
     "source": "colistin-1",
-    "note": "Dose is in IU of colistimethate sodium. Section 6.6 directs 3 mL of 0.9% sodium chloride into the 1 million IU vial; the 2 million IU vial is not covered by that sentence. Solutions below about 80,000 IU/mL must be used immediately. The SmPC states no concentration range for the infusion."
+    "note": "Dose is in IU of colistimethate sodium. Section 6.6 directs 3 mL of 0.9% sodium chloride into the 1 million IU vial; the 2 million IU vial is not covered by that sentence. Solutions below about 80,000 IU/mL must be used immediately. The SmPC states no concentration range for the infusion.",
+    "dose_units": [
+     "IU"
+    ]
    }
   }
  },

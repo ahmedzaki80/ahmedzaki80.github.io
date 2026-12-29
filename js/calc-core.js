@@ -8,6 +8,34 @@
         return isFinite(n) ? n : NaN;
     }
 
+    // Dose units convert only inside one family. IU of colistimethate sodium is
+    // not interchangeable with mg of the same salt, and mg of colistimethate is
+    // not mg of colistin base activity, so nothing crosses those boundaries here.
+    var DOSE_UNITS = {
+        'mg': { base: 'mg', factor: 1 },
+        'mg imipenem': { base: 'mg', factor: 1 },
+        'mg piperacillin': { base: 'mg', factor: 1 },
+        'g': { base: 'mg', factor: 1000 },
+        'microgram': { base: 'mg', factor: 0.001 },
+        'IU': { base: 'IU', factor: 1 }
+    };
+
+    function convertDose(value, fromUnit, toUnit) {
+        var n = num(value);
+        var from = DOSE_UNITS[fromUnit];
+        var to = DOSE_UNITS[toUnit];
+        if (!from || !to) {
+            return { ok: false, error: 'This calculator does not know the unit ' + (from ? toUnit : fromUnit) + '.' };
+        }
+        if (from.base !== to.base) {
+            return { ok: false, error: 'A dose in ' + fromUnit + ' cannot be converted to ' + toUnit + ': they measure different things.' };
+        }
+        if (!(n > 0)) {
+            return { ok: false, error: 'Enter a dose greater than zero.' };
+        }
+        return { ok: true, value: n * from.factor / to.factor, factor: from.factor / to.factor };
+    }
+
     function ivPreparation(input) {
         var dose = num(input.dose);
         var vial = num(input.vialStrength);
@@ -130,6 +158,8 @@
 
     global.CalcCore = {
         ivPreparation: ivPreparation,
+        convertDose: convertDose,
+        DOSE_UNITS: DOSE_UNITS,
         creatinineClearance: creatinineClearance,
         infusionRate: infusionRate,
         round: round,
