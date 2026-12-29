@@ -1031,3 +1031,86 @@ table.rec-table tr:last-child td {
     color: var(--muted);
     margin: 0 0 8px;
 }
+
+/* Y-site results from the compatibility database, one study per row. */
+.y-site {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #eef2f7;
+}
+
+.y-site .rec-table td {
+    vertical-align: top;
+}
+
+.citations {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.citations summary {
+    cursor: pointer;
+    color: var(--muted);
+}
+
+.citations .plain li {
+    margin: 6px 0;
+}
+
+.ys-group {
+    margin: 0 0 14px;
+}
+
+.ys-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #24303f;
+    margin: 0 0 6px;
+}
+
+.ys-title .muted {
+    font-weight: 400;
+    font-size: 12.5px;
+}
+
+.ys-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ys-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eef2f7;
+    font-size: 13.5px;
+    line-height: 1.45;
+}
+
+.ys-list li:last-child {
+    border-bottom: none;
+}
+
+.ys-verdict {
+    display: inline-block;
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.ys-ok {
+    color: #1f7a4d;
+}
+
+.ys-bad {
+    color: #a3352b;
+}
+
+.ys-cond {
+    color: #3d4858;
+    margin-right: 8px;
+}
+
+.ys-ref {
+    color: var(--muted);
+    font-size: 12.5px;
+    white-space: nowrap;
+}

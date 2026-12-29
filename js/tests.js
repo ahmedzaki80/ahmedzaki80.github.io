@@ -159,6 +159,56 @@
             });
         })();
 
+        // Y-site compatibility is held as results from one named database, one row per study,
+        // and the summary counts on each field are recomputed here from the rows themselves.
+        (function () {
+            var allNames = Object.keys(data.drugs).map(function (k) { return data.drugs[k].generic_name; });
+            ok('y-site: the database is a source in the record', !!data.sources.stabilis, 'stabilis');
+            ok('y-site: the database source has a url and a read date',
+                /^https:\/\//.test((data.sources.stabilis || {}).url || '') && /^\d{4}-\d{2}-\d{2}$/.test((data.sources.stabilis || {}).read || ''));
+            Object.keys(data.drugs).forEach(function (id) {
+                var dr = data.drugs[id];
+                var f = (dr.compatibility || {}).y_site;
+                var tag = 'y-site ' + id;
+                if (!f) { ok(tag + ': present', false); return; }
+                ok(tag + ': is verified from the database', f.status === 'verified' && f.source === 'stabilis', f.status + '/' + f.source);
+                var studies = f.studies || [];
+                ok(tag + ': carries results', studies.length > 0, String(studies.length));
+                var citedIds = {};
+                (f.citations || []).forEach(function (c) {
+                    ok(tag + ': citation ' + c.record + ' names its record and its text',
+                        !!c.record && typeof c.citation === 'string' && c.citation.length > 0, String(c.record));
+                    citedIds[c.record] = true;
+                });
+                var comp = 0, others = {};
+                studies.forEach(function (s, i) {
+                    var t = tag + ' row ' + (i + 1);
+                    ok(t + ': names another drug', allNames.indexOf(s.other_drug) >= 0 && s.other_drug !== dr.generic_name, String(s.other_drug));
+                    ok(t + ': gives a result', /^(Compatible|Incompatible)/.test(s.y_site_result || ''), String(s.y_site_result));
+                    ok(t + ': names the study it came from', typeof s.reference === 'string' && s.reference.length > 0, String(s.reference));
+                    ok(t + ': a concentration is a number when present',
+                        s.this_concentration === null || /^[<>]?\s*[\d.]+/.test(s.this_concentration), String(s.this_concentration));
+                    ok(t + ': carries a short reference for the table', typeof s.reference_short === 'string' && s.reference_short.length > 0, String(s.reference_short));
+                    (s.stabilis_bibliography || []).forEach(function (r) {
+                        ok(t + ': its record ' + r + ' has a citation listed', citedIds[r] === true, String(r));
+                    });
+                    if (s.y_site_result.indexOf('Compatible') === 0) comp += 1;
+                    others[s.other_drug] = true;
+                });
+                var cov = f.coverage || {};
+                ok(tag + ': the stated number of results matches the rows', cov.entries === studies.length, cov.entries + ' vs ' + studies.length);
+                ok(tag + ': the stated compatible count matches the rows', cov.compatible === comp, cov.compatible + ' vs ' + comp);
+                ok(tag + ': the stated incompatible count matches the rows', cov.incompatible === studies.length - comp, String(cov.incompatible));
+                ok(tag + ': the stated number of pairs matches the rows', cov.pairs_with_data === Object.keys(others).length, cov.pairs_with_data + ' vs ' + Object.keys(others).length);
+                var without = cov.pairs_without_data || [];
+                var expectedWithout = allNames.filter(function (n) { return n !== dr.generic_name && !others[n]; }).sort();
+                ok(tag + ': the pairs without a study are exactly the ones missing from the rows',
+                    JSON.stringify(without.slice().sort()) === JSON.stringify(expectedWithout), JSON.stringify(without));
+                var overlaps = expectedWithout.filter(function (n) { return Object.keys(others).indexOf(n) >= 0; });
+                ok(tag + ': no pair is both listed and missing', overlaps.length === 0, overlaps.join(', '));
+            });
+        })();
+
         // The stored counts must equal the fields they claim to count.
         (function () {
             function tally(node, acc) {

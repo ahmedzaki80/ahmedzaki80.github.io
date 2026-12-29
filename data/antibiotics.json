@@ -12,7 +12,8 @@
   "presentations": "Egyptian market presentations are listed as sold, with the manufacturer and the official public price where the listing gives one.",
   "not_cited": "Lexicomp, AHFS, Sanford, Micromedex and UpToDate are not cited anywhere in this file because their content was not read.",
   "use": "Clinical decision support only. Every value must be checked against the current product information and local policy before preparation or administration.",
-  "states": "Every field carries one of four states. Verified: the value comes from the named source. Data pending verification: a source exists but has not been read or could not be read, so the field is empty. No available data: the source was read and states nothing on this point, so the field is empty because the answer is not in the document. Not applicable: the question does not apply to this product. A field is never left looking merely blank."
+  "states": "Every field carries one of four states. Verified: the value comes from the named source. Data pending verification: a source exists but has not been read or could not be read, so the field is empty. No available data: the source was read and states nothing on this point, so the field is empty because the answer is not in the document. Not applicable: the question does not apply to this product. A field is never left looking merely blank.",
+  "y_site": "Y-site compatibility is the one field not taken from the product label: the labels state no Y-site data, so it comes from Stabilis 4.0, with the record and citation named on every line. It is never inferred from infusion-fluid compatibility, and a pair Stabilis has no study for is listed as no data rather than as compatible."
  },
  "sources": {
   "smpc-meropenem-500": {
@@ -295,6 +296,14 @@
    "holder": "Hospira UK Limited",
    "url": "https://www.medicines.org.uk/emc/product/3784/smpc",
    "read": "2026-12-30"
+  },
+  "stabilis": {
+   "type": "database",
+   "title": "Stabilis 4.0 — search for compatibilities and incompatibilities between injectable drugs",
+   "publisher": "Infostab (Stabilis 4.0), last update 11/12/2026",
+   "url": "https://www.stabilis.org/RechercheIncompatibilites.php?codeLangue=EN-en",
+   "read": "2026-12-30",
+   "note": "Public search page, no account needed. Each result names both molecules with their concentrations, the verdict, the diluent and a bibliography record; the citation behind each record was read at https://www.stabilis.org/Bibliographie.php?IdBiblio=<n>."
   }
  },
  "drug_order": [
@@ -699,10 +708,252 @@
      "status": "verified"
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data. Any Y-site administration requires verification against a compatibility reference."
+     "value": "Stabilis 4.0 holds Y-site results for 8 of the 10 other antibiotics in this module (15 compatible, 2 incompatible entries). No study is recorded for: Cefepime, Levofloxacin.",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "250 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "250 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Côté 2019 (4389)",
+       "reference": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213",
+       "stabilis_bibliography": [
+        "4389"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Côté 2019 (4389)",
+       "reference": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213",
+       "stabilis_bibliography": [
+        "4389"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium (colistin)",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "1.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium (colistin)",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "75 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "1 & 20 mg/ml",
+       "other_concentration": "0.8 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "1 & 50 mg/ml",
+       "other_concentration": "4 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "30 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Canann 2009 (2335)",
+       "reference": "Canann D, Tyler L.S, Barker B, Condie C. Am J Health-Syst Pharm 2009;66, 8:727-729",
+       "stabilis_bibliography": [
+        "2335"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "200 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 & 20 mg/ml",
+       "other_concentration": "1 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 & 50 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 17,
+      "compatible": 15,
+      "incompatible": 2,
+      "pairs_with_data": 8,
+      "pairs_without_data": [
+       "Cefepime",
+       "Levofloxacin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "266",
+       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
+      },
+      {
+       "record": "2335",
+       "citation": "Canann D, Tyler L.S, Barker B, Condie C. Am J Health-Syst Pharm 2009;66, 8:727-729"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3997",
+       "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "4389",
+       "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213"
+      }
+     ]
     },
     "incompatibilities": {
      "value": null,
@@ -880,14 +1131,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 37,
-    "fields_pending": 4,
+    "fields_verified": 38,
+    "fields_pending": 3,
     "fields_no_data": 1,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
-     "compatibility.y_site",
      "compatibility.incompatibilities"
     ],
     "no_data_fields": [
@@ -1175,10 +1425,429 @@
      "status": "verified"
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data. Y-site administration requires verification against a compatibility reference."
+     "value": "Stabilis 4.0 holds Y-site results for 5 of the 10 other antibiotics in this module (13 compatible, 15 incompatible entries). No study is recorded for: Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin.",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC +1 (3549, 3586)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012; Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010",
+       "stabilis_bibliography": [
+        "3549",
+        "3586"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium (colistin)",
+       "this_concentration": "40/0.5 mg/ml",
+       "other_concentration": "1.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Piperacilline SmPC (3586)",
+       "reference": "Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010",
+       "stabilis_bibliography": [
+        "3586"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +1 (3520, 3643)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3520",
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "200 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1/0.125 >> 200/25 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1/0.125 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "16 >> 100 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "16 >> 100 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "16 >> 30 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "16 >> 40 mg/ml",
+       "other_concentration": "4 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "28 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Hosp Pharm 2017;52;3:221-228",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "30/3.75 mg/ml",
+       "other_concentration": "4 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Leung 2013 (3421)",
+       "reference": "Leung E, Venkatesan N, Ly S.C, Scheetz M.H. Am J Health-Syst Pharm 2013;70:1163-1166.",
+       "stabilis_bibliography": [
+        "3421"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "33.75 >> 67.5 mg/ml",
+       "other_concentration": "8 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "33.75 >> 90 mg/ml",
+       "other_concentration": "4 >> 7 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "40/5 mg/ml",
+       "other_concentration": "4 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Leung 2013 (3421)",
+       "reference": "Leung E, Venkatesan N, Ly S.C, Scheetz M.H. Am J Health-Syst Pharm 2013;70:1163-1166.",
+       "stabilis_bibliography": [
+        "3421"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "10/1.25 >> 200/25 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "100/12.5 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Nichols 2013 (3365)",
+       "reference": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;1:44-47",
+       "stabilis_bibliography": [
+        "3365"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "112.5 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Nichols 2013 (3428)",
+       "reference": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;48, 1: 44-47.",
+       "stabilis_bibliography": [
+        "3428"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "16 >> 100 mg/ml",
+       "other_concentration": "8 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "28 mg/ml",
+       "other_concentration": "10 & 15 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Hosp Pharm 2017;52;3:221-228",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "40 >> 100 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "67.5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Kufel 2017 (3960)",
+       "reference": "Kufel W.D, Miller C.D, Johnson P.R, Reid K., Zahra J.J, Seabury R.W. Hosp Pharm 2017;52,2:132-137.",
+       "stabilis_bibliography": [
+        "3960"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "80 & 90 mg/ml",
+       "other_concentration": "8 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "80 >> 100 mg/ml",
+       "other_concentration": "4 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": null,
+       "other_concentration": ">8 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "40/5 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — immediate turbidity",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1994 (81)",
+       "reference": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678.",
+       "stabilis_bibliography": [
+        "81"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "200 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 28,
+      "compatible": 13,
+      "incompatible": 15,
+      "pairs_with_data": 5,
+      "pairs_without_data": [
+       "Ceftriaxone",
+       "Cefepime",
+       "Ceftazidime",
+       "Imipenem / Cilastatin",
+       "Levofloxacin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "81",
+       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678."
+      },
+      {
+       "record": "1674",
+       "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522."
+      },
+      {
+       "record": "2475",
+       "citation": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379."
+      },
+      {
+       "record": "3365",
+       "citation": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;1:44-47"
+      },
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182."
+      },
+      {
+       "record": "3421",
+       "citation": "Leung E, Venkatesan N, Ly S.C, Scheetz M.H. Am J Health-Syst Pharm 2013;70:1163-1166."
+      },
+      {
+       "record": "3428",
+       "citation": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;48, 1: 44-47."
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3586",
+       "citation": "Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3841",
+       "citation": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246"
+      },
+      {
+       "record": "3960",
+       "citation": "Kufel W.D, Miller C.D, Johnson P.R, Reid K., Zahra J.J, Seabury R.W. Hosp Pharm 2017;52,2:132-137."
+      },
+      {
+       "record": "3984",
+       "citation": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Hosp Pharm 2017;52;3:221-228"
+      },
+      {
+       "record": "3997",
+       "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      }
+     ]
     },
     "incompatibilities": {
      "value": null,
@@ -1325,15 +1994,14 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 28,
-    "fields_pending": 5,
+    "fields_verified": 29,
+    "fields_pending": 4,
     "fields_no_data": 2,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
      "administration.warnings",
      "stability.container_specific",
-     "compatibility.y_site",
      "compatibility.incompatibilities"
     ],
     "no_data_fields": [
@@ -1759,10 +2427,795 @@
      "status": "verified"
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data. Y-site administration requires verification against a compatibility reference."
+     "value": "Stabilis 4.0 holds Y-site results for 9 of the 10 other antibiotics in this module (28 compatible, 27 incompatible entries). No study is recorded for: Imipenem / Cilastatin.",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "83.33 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "31.25 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Stabilis newsletter 69 (4957)",
+       "reference": "Stabilis newsletter 69 (June 2025), no primary study cited",
+       "stabilis_bibliography": [
+        "4957"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "4 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Berti 2015 (3542)",
+       "reference": "Berti A.D, Hutson P.R, Schulz L.T, Webb A.P, Rose W.E. Am J Health-Syst Pharm 2015;72:390-395",
+       "stabilis_bibliography": [
+        "3542"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "200 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cefepime SmPC (3548)",
+       "reference": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007",
+       "stabilis_bibliography": [
+        "3548"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "0.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® PD2 4.25% glucose (Baxter)",
+       "reference_short": "Stamatakis 1999 (1416)",
+       "reference": "Stamatakis MK, Leader G, Tracy TS. Am J Health-Syst Pharm 1999;56: 246-248.",
+       "stabilis_bibliography": [
+        "1416"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "1 >> 200 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "1 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® 4.25% glucose (Baxter)",
+       "reference_short": "Wazny 2002 (3101)",
+       "reference": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94.",
+       "stabilis_bibliography": [
+        "3101"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® 1.5% glucose (Baxter) ",
+       "reference_short": "Wazny 2002 (3101)",
+       "reference": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94.",
+       "stabilis_bibliography": [
+        "3101"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® 2.5% glucose (Baxter) ",
+       "reference_short": "Wazny 2002 (3101)",
+       "reference": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94.",
+       "stabilis_bibliography": [
+        "3101"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "10 & 100 mg/ml",
+       "other_concentration": "22 & 200 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Lifshitz 2000 (1877)",
+       "reference": "Lifshitz T, Lapid-Gortzak R, Finkelman Y, Klemperer I. Br Ophtalmol 2000;84: 117.",
+       "stabilis_bibliography": [
+        "1877"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Cairns 1987 (1399)",
+       "reference": "Cairns CJ, Robertson J. Pharm J 1987;238: 577.",
+       "stabilis_bibliography": [
+        "1399"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Mac Lellan 2005 (1959)",
+       "reference": "Mac Lellan C, Papadopoulos A. Hosp Pharm 2005;40, 2: 154-155.",
+       "stabilis_bibliography": [
+        "1959"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "10 >> 200 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "83.3 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Servais 2001 (1759)",
+       "reference": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647.",
+       "stabilis_bibliography": [
+        "1759"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Ceftazidime SmPC (3543)",
+       "reference": "Ceftazidime – Summary of Product Characteristics 2013",
+       "stabilis_bibliography": [
+        "3543"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftazidime SmPC (3883)",
+       "reference": "Ceftazidime - Résumé des caractéristiques du produit 2016",
+       "stabilis_bibliography": [
+        "3883"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "1 >> 250 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Water for Injection",
+       "reference_short": "Pritts 1991 (95)",
+       "reference": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77.",
+       "stabilis_bibliography": [
+        "95"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "1 >> 250 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftriaxone SmPC (3523)",
+       "reference": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018",
+       "stabilis_bibliography": [
+        "3523"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium (colistin)",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "1.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Levofloxacin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Saltsmann 1999 (1072)",
+       "reference": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459.",
+       "stabilis_bibliography": [
+        "1072"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "1 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "1 & 50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "16 >> 30 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "16 >> 100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "1/0.125 >> 200/25 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "1/0.125 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "4 >> 7 mg/ml",
+       "other_concentration": "33.75 >> 90 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "4 mg/ml",
+       "other_concentration": "30/3.75 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Leung 2013 (3421)",
+       "reference": "Leung E, Venkatesan N, Ly S.C, Scheetz M.H. Am J Health-Syst Pharm 2013;70:1163-1166.",
+       "stabilis_bibliography": [
+        "3421"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "4 mg/ml",
+       "other_concentration": "40/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Leung 2013 (3421)",
+       "reference": "Leung E, Venkatesan N, Ly S.C, Scheetz M.H. Am J Health-Syst Pharm 2013;70:1163-1166.",
+       "stabilis_bibliography": [
+        "3421"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "4 mg/ml",
+       "other_concentration": "16 >> 40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "16 >> 100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "28 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Hosp Pharm 2017;52;3:221-228",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "8 mg/ml",
+       "other_concentration": "33.75 >> 67.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10 & 15 mg/ml",
+       "other_concentration": "28 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Hosp Pharm 2017;52;3:221-228",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "112.5 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Nichols 2013 (3428)",
+       "reference": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;48, 1: 44-47.",
+       "stabilis_bibliography": [
+        "3428"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40 >> 100 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "100/12.5 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Nichols 2013 (3365)",
+       "reference": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;1:44-47",
+       "stabilis_bibliography": [
+        "3365"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "10/1.25 >> 200/25 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "4 mg/ml",
+       "other_concentration": "80 >> 100 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "67.5 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Kufel 2017 (3960)",
+       "reference": "Kufel W.D, Miller C.D, Johnson P.R, Reid K., Zahra J.J, Seabury R.W. Hosp Pharm 2017;52,2:132-137.",
+       "stabilis_bibliography": [
+        "3960"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "8 mg/ml",
+       "other_concentration": "80 & 90 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "8 mg/ml",
+       "other_concentration": "16 >> 100 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Wade 2015 (2475)",
+       "reference": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379.",
+       "stabilis_bibliography": [
+        "2475"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": ">8 mg/ml",
+       "other_concentration": null,
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Nicholas 2016 (3841)",
+       "reference": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246",
+       "stabilis_bibliography": [
+        "3841"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40/5 mg/ml",
+       "y_site_result": "Incompatible — immediate turbidity",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1994 (81)",
+       "reference": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678.",
+       "stabilis_bibliography": [
+        "81"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "200 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 55,
+      "compatible": 28,
+      "incompatible": 27,
+      "pairs_with_data": 9,
+      "pairs_without_data": [
+       "Imipenem / Cilastatin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "81",
+       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678."
+      },
+      {
+       "record": "95",
+       "citation": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77."
+      },
+      {
+       "record": "266",
+       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
+      },
+      {
+       "record": "1072",
+       "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459."
+      },
+      {
+       "record": "1399",
+       "citation": "Cairns CJ, Robertson J. Pharm J 1987;238: 577."
+      },
+      {
+       "record": "1416",
+       "citation": "Stamatakis MK, Leader G, Tracy TS. Am J Health-Syst Pharm 1999;56: 246-248."
+      },
+      {
+       "record": "1674",
+       "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522."
+      },
+      {
+       "record": "1759",
+       "citation": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647."
+      },
+      {
+       "record": "1877",
+       "citation": "Lifshitz T, Lapid-Gortzak R, Finkelman Y, Klemperer I. Br Ophtalmol 2000;84: 117."
+      },
+      {
+       "record": "1959",
+       "citation": "Mac Lellan C, Papadopoulos A. Hosp Pharm 2005;40, 2: 154-155."
+      },
+      {
+       "record": "2141",
+       "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
+      },
+      {
+       "record": "2475",
+       "citation": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379."
+      },
+      {
+       "record": "3101",
+       "citation": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94."
+      },
+      {
+       "record": "3365",
+       "citation": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;1:44-47"
+      },
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182."
+      },
+      {
+       "record": "3421",
+       "citation": "Leung E, Venkatesan N, Ly S.C, Scheetz M.H. Am J Health-Syst Pharm 2013;70:1163-1166."
+      },
+      {
+       "record": "3428",
+       "citation": "Nichols K.R, DeMarco M.W, Vertin M.D, Knoderer C.A. Hosp Pharm 2013;48, 1: 44-47."
+      },
+      {
+       "record": "3523",
+       "citation": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018"
+      },
+      {
+       "record": "3542",
+       "citation": "Berti A.D, Hutson P.R, Schulz L.T, Webb A.P, Rose W.E. Am J Health-Syst Pharm 2015;72:390-395"
+      },
+      {
+       "record": "3543",
+       "citation": "Ceftazidime – Summary of Product Characteristics 2013"
+      },
+      {
+       "record": "3548",
+       "citation": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007"
+      },
+      {
+       "record": "3841",
+       "citation": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246"
+      },
+      {
+       "record": "3883",
+       "citation": "Ceftazidime - Résumé des caractéristiques du produit 2016"
+      },
+      {
+       "record": "3960",
+       "citation": "Kufel W.D, Miller C.D, Johnson P.R, Reid K., Zahra J.J, Seabury R.W. Hosp Pharm 2017;52,2:132-137."
+      },
+      {
+       "record": "3984",
+       "citation": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Hosp Pharm 2017;52;3:221-228"
+      },
+      {
+       "record": "3997",
+       "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "4957",
+       "citation": "Stabilis newsletter 69 (June 2025), no primary study cited"
+      }
+     ]
     },
     "incompatibilities": {
      "value": null,
@@ -2008,14 +3461,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 39,
-    "fields_pending": 4,
+    "fields_verified": 40,
+    "fields_pending": 3,
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
-     "compatibility.y_site",
      "compatibility.incompatibilities"
     ],
     "no_data_fields": [],
@@ -2715,10 +4167,154 @@
      "status": "verified"
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 4 of the 10 other antibiotics in this module (2 compatible, 6 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium (colistin).",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftriaxone SmPC (3523)",
+       "reference": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018",
+       "stabilis_bibliography": [
+        "3523"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +2 (3520, 3523, 3643)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3520",
+        "3523",
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 >> 250 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 >> 250 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Water for Injection",
+       "reference_short": "Pritts 1991 (95)",
+       "reference": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77.",
+       "stabilis_bibliography": [
+        "95"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftriaxone SmPC (3523)",
+       "reference": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018",
+       "stabilis_bibliography": [
+        "3523"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 8,
+      "compatible": 2,
+      "incompatible": 6,
+      "pairs_with_data": 4,
+      "pairs_without_data": [
+       "Piperacillin / Tazobactam",
+       "Cefepime",
+       "Ceftazidime",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Colistimethate sodium (colistin)"
+      ]
+     },
+     "citations": [
+      {
+       "record": "95",
+       "citation": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77."
+      },
+      {
+       "record": "1674",
+       "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522."
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3523",
+       "citation": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      }
+     ]
     }
    },
    "dosing": {
@@ -2842,14 +4438,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 28,
-    "fields_pending": 3,
+    "fields_verified": 29,
+    "fields_pending": 2,
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.y_site"
+     "stability.container_specific"
     ],
     "no_data_fields": [],
     "not_applicable_fields": []
@@ -3346,10 +4941,207 @@
      "status": "verified"
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 3 of the 10 other antibiotics in this module (8 compatible, 4 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium (colistin).",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Cefepime SmPC (3548)",
+       "reference": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007",
+       "stabilis_bibliography": [
+        "3548"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Cefepime SmPC (3548)",
+       "reference": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007",
+       "stabilis_bibliography": [
+        "3548"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +2 (3520, 3548, 3643)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Cefepime (Maxipime®) - Summary of Product caracteristics 2007; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3520",
+        "3548",
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "31.25 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Stabilis newsletter 69 (4957)",
+       "reference": "Stabilis newsletter 69 (June 2025), no primary study cited",
+       "stabilis_bibliography": [
+        "4957"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "30 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "4 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Berti 2015 (3542)",
+       "reference": "Berti A.D, Hutson P.R, Schulz L.T, Webb A.P, Rose W.E. Am J Health-Syst Pharm 2015;72:390-395",
+       "stabilis_bibliography": [
+        "3542"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "83.33 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "200 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cefepime SmPC (3548)",
+       "reference": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007",
+       "stabilis_bibliography": [
+        "3548"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 12,
+      "compatible": 8,
+      "incompatible": 4,
+      "pairs_with_data": 3,
+      "pairs_without_data": [
+       "Meropenem",
+       "Piperacillin / Tazobactam",
+       "Ceftriaxone",
+       "Ceftazidime",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Colistimethate sodium (colistin)"
+      ]
+     },
+     "citations": [
+      {
+       "record": "2141",
+       "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
+      },
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182."
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3542",
+       "citation": "Berti A.D, Hutson P.R, Schulz L.T, Webb A.P, Rose W.E. Am J Health-Syst Pharm 2015;72:390-395"
+      },
+      {
+       "record": "3548",
+       "citation": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "4957",
+       "citation": "Stabilis newsletter 69 (June 2025), no primary study cited"
+      }
+     ]
     },
     "incompatibilities": {
      "value": null,
@@ -3487,14 +5279,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 29,
-    "fields_pending": 4,
+    "fields_verified": 30,
+    "fields_pending": 3,
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
-     "compatibility.y_site",
      "compatibility.incompatibilities"
     ],
     "no_data_fields": [],
@@ -4069,10 +5860,399 @@
      "note": "Compatible at concentrations between 1 and 40 mg/mL."
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 5 of the 10 other antibiotics in this module (13 compatible, 12 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Imipenem / Cilastatin, Levofloxacin.",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "83.3 mg/ml",
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Servais 2001 (1759)",
+       "reference": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647.",
+       "stabilis_bibliography": [
+        "1759"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftazidime SmPC +1 (3543, 3883)",
+       "reference": "Ceftazidime – Summary of Product Characteristics 2013; Ceftazidime - Résumé des caractéristiques du produit 2016",
+       "stabilis_bibliography": [
+        "3543",
+        "3883"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium (colistin)",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "1.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "83.3 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Servais 2001 (1759)",
+       "reference": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647.",
+       "stabilis_bibliography": [
+        "1759"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +3 (3520, 3543, 3643, 3883)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Ceftazidime – Summary of Product Characteristics 2013; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015; Ceftazidime - Résumé des caractéristiques du produit 2016",
+       "stabilis_bibliography": [
+        "3520",
+        "3543",
+        "3643",
+        "3883"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Côté 2019 (4389)",
+       "reference": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213",
+       "stabilis_bibliography": [
+        "4389"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "0.5 mg/ml",
+       "other_concentration": "1 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® PD2 4.25% glucose (Baxter)",
+       "reference_short": "Stamatakis 1999 (1416)",
+       "reference": "Stamatakis MK, Leader G, Tracy TS. Am J Health-Syst Pharm 1999;56: 246-248.",
+       "stabilis_bibliography": [
+        "1416"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 >> 200 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® 4.25% glucose (Baxter)",
+       "reference_short": "Wazny 2002 (3101)",
+       "reference": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94.",
+       "stabilis_bibliography": [
+        "3101"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® 1.5% glucose (Baxter) ",
+       "reference_short": "Wazny 2002 (3101)",
+       "reference": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94.",
+       "stabilis_bibliography": [
+        "3101"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Dianéal® 2.5% glucose (Baxter) ",
+       "reference_short": "Wazny 2002 (3101)",
+       "reference": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94.",
+       "stabilis_bibliography": [
+        "3101"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "10 >> 200 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "30 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Mac Lellan 2005 (1959)",
+       "reference": "Mac Lellan C, Papadopoulos A. Hosp Pharm 2005;40, 2: 154-155.",
+       "stabilis_bibliography": [
+        "1959"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "22 & 200 mg/ml",
+       "other_concentration": "10 & 100 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Lifshitz 2000 (1877)",
+       "reference": "Lifshitz T, Lapid-Gortzak R, Finkelman Y, Klemperer I. Br Ophtalmol 2000;84: 117.",
+       "stabilis_bibliography": [
+        "1877"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Cairns 1987 (1399)",
+       "reference": "Cairns CJ, Robertson J. Pharm J 1987;238: 577.",
+       "stabilis_bibliography": [
+        "1399"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "83.3 mg/ml",
+       "other_concentration": "30 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Servais 2001 (1759)",
+       "reference": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647.",
+       "stabilis_bibliography": [
+        "1759"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Ceftazidime SmPC (3543)",
+       "reference": "Ceftazidime – Summary of Product Characteristics 2013",
+       "stabilis_bibliography": [
+        "3543"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "125 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftazidime SmPC (3883)",
+       "reference": "Ceftazidime - Résumé des caractéristiques du produit 2016",
+       "stabilis_bibliography": [
+        "3883"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 25,
+      "compatible": 13,
+      "incompatible": 12,
+      "pairs_with_data": 5,
+      "pairs_without_data": [
+       "Piperacillin / Tazobactam",
+       "Ceftriaxone",
+       "Cefepime",
+       "Imipenem / Cilastatin",
+       "Levofloxacin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1399",
+       "citation": "Cairns CJ, Robertson J. Pharm J 1987;238: 577."
+      },
+      {
+       "record": "1416",
+       "citation": "Stamatakis MK, Leader G, Tracy TS. Am J Health-Syst Pharm 1999;56: 246-248."
+      },
+      {
+       "record": "1674",
+       "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522."
+      },
+      {
+       "record": "1759",
+       "citation": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647."
+      },
+      {
+       "record": "1877",
+       "citation": "Lifshitz T, Lapid-Gortzak R, Finkelman Y, Klemperer I. Br Ophtalmol 2000;84: 117."
+      },
+      {
+       "record": "1959",
+       "citation": "Mac Lellan C, Papadopoulos A. Hosp Pharm 2005;40, 2: 154-155."
+      },
+      {
+       "record": "2141",
+       "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
+      },
+      {
+       "record": "3101",
+       "citation": "Wazny LD, Blake PG. Perit Dial Int 2002;22: 93-94."
+      },
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182."
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3543",
+       "citation": "Ceftazidime – Summary of Product Characteristics 2013"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3883",
+       "citation": "Ceftazidime - Résumé des caractéristiques du produit 2016"
+      },
+      {
+       "record": "3997",
+       "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "4389",
+       "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213"
+      }
+     ]
     },
     "incompatibilities": {
      "value": null,
@@ -4219,14 +6399,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 27,
-    "fields_pending": 4,
+    "fields_verified": 28,
+    "fields_pending": 3,
     "fields_no_data": 1,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
-     "compatibility.y_site",
      "compatibility.incompatibilities"
     ],
     "no_data_fields": [
@@ -4471,10 +6650,77 @@
      "status": "verified"
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The label gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 3 of the 10 other antibiotics in this module (2 compatible, 1 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Ceftazidime, Gentamicin, Levofloxacin.",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium (colistin)",
+       "this_concentration": "5/5 mg/ml",
+       "other_concentration": "1.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 3,
+      "compatible": 2,
+      "incompatible": 1,
+      "pairs_with_data": 3,
+      "pairs_without_data": [
+       "Piperacillin / Tazobactam",
+       "Vancomycin",
+       "Ceftriaxone",
+       "Cefepime",
+       "Ceftazidime",
+       "Gentamicin",
+       "Levofloxacin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3997",
+       "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      }
+     ]
     },
     "incompatibilities": {
      "value": "Do not mix the product with, or physically add it to, other antibacterial drugs. Concomitant administration with other antibacterials, such as aminoglycosides, is permitted.",
@@ -4600,14 +6846,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 26,
-    "fields_pending": 3,
+    "fields_verified": 27,
+    "fields_pending": 2,
     "fields_no_data": 2,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.y_site"
+     "stability.container_specific"
     ],
     "no_data_fields": [
      "stability.light_protection",
@@ -5000,10 +7245,278 @@
      "status": "verified"
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 8 of the 10 other antibiotics in this module (9 compatible, 8 incompatible entries). No study is recorded for: Gentamicin, Colistimethate sodium (colistin).",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Cefepime SmPC (3548)",
+       "reference": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007",
+       "stabilis_bibliography": [
+        "3548"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Cefepime SmPC (3548)",
+       "reference": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007",
+       "stabilis_bibliography": [
+        "3548"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "83.3 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Servais 2001 (1759)",
+       "reference": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647.",
+       "stabilis_bibliography": [
+        "1759"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftazidime SmPC +1 (3543, 3883)",
+       "reference": "Ceftazidime – Summary of Product Characteristics 2013; Ceftazidime - Résumé des caractéristiques du produit 2016",
+       "stabilis_bibliography": [
+        "3543",
+        "3883"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ceftriaxone SmPC (3523)",
+       "reference": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018",
+       "stabilis_bibliography": [
+        "3523"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Levofloxacin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Saltsmann 1999 (1072)",
+       "reference": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459.",
+       "stabilis_bibliography": [
+        "1072"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "250 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "250 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Côté 2019 (4389)",
+       "reference": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213",
+       "stabilis_bibliography": [
+        "4389"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC +1 (3549, 3586)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012; Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010",
+       "stabilis_bibliography": [
+        "3549",
+        "3586"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 17,
+      "compatible": 9,
+      "incompatible": 8,
+      "pairs_with_data": 8,
+      "pairs_without_data": [
+       "Gentamicin",
+       "Colistimethate sodium (colistin)"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1072",
+       "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459."
+      },
+      {
+       "record": "1759",
+       "citation": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647."
+      },
+      {
+       "record": "2141",
+       "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
+      },
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182."
+      },
+      {
+       "record": "3523",
+       "citation": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018"
+      },
+      {
+       "record": "3543",
+       "citation": "Ceftazidime – Summary of Product Characteristics 2013"
+      },
+      {
+       "record": "3548",
+       "citation": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3586",
+       "citation": "Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010"
+      },
+      {
+       "record": "3883",
+       "citation": "Ceftazidime - Résumé des caractéristiques du produit 2016"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "4389",
+       "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213"
+      }
+     ]
     },
     "incompatibilities": {
      "value": null,
@@ -5142,14 +7655,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 29,
-    "fields_pending": 4,
+    "fields_verified": 30,
+    "fields_pending": 3,
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
-     "compatibility.y_site",
      "compatibility.incompatibilities"
     ],
     "no_data_fields": [],
@@ -5424,10 +7936,257 @@
      "note": "No mixing statement was captured from the SmPC sections read."
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 7 of the 10 other antibiotics in this module (9 compatible, 5 incompatible entries). No study is recorded for: Imipenem / Cilastatin, Amikacin, Colistimethate sodium (colistin).",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +2 (3520, 3548, 3643)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Cefepime (Maxipime®) - Summary of Product caracteristics 2007; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3520",
+        "3548",
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "125 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Barinian 2003 (2141)",
+       "reference": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658.",
+       "stabilis_bibliography": [
+        "2141"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "83.3 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Servais 2001 (1759)",
+       "reference": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647.",
+       "stabilis_bibliography": [
+        "1759"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +3 (3520, 3543, 3643, 3883)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Ceftazidime – Summary of Product Characteristics 2013; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015; Ceftazidime - Résumé des caractéristiques du produit 2016",
+       "stabilis_bibliography": [
+        "3520",
+        "3543",
+        "3643",
+        "3883"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +2 (3520, 3523, 3643)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3520",
+        "3523",
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Levofloxacin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Saltsmann 1999 (1072)",
+       "reference": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459.",
+       "stabilis_bibliography": [
+        "1072"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "0.8 mg/ml",
+       "other_concentration": "1 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Canann 2009 (2335)",
+       "reference": "Canann D, Tyler L.S, Barker B, Condie C. Am J Health-Syst Pharm 2009;66, 8:727-729",
+       "stabilis_bibliography": [
+        "2335"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "4 mg/ml",
+       "other_concentration": "1 & 50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Patel 1996 (266)",
+       "reference": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855.",
+       "stabilis_bibliography": [
+        "266"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Piperacilline SmPC (3586)",
+       "reference": "Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010",
+       "stabilis_bibliography": [
+        "3586"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC +1 (3520, 3643)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011; Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3520",
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182.",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 14,
+      "compatible": 9,
+      "incompatible": 5,
+      "pairs_with_data": 7,
+      "pairs_without_data": [
+       "Imipenem / Cilastatin",
+       "Amikacin",
+       "Colistimethate sodium (colistin)"
+      ]
+     },
+     "citations": [
+      {
+       "record": "266",
+       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
+      },
+      {
+       "record": "1072",
+       "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459."
+      },
+      {
+       "record": "1759",
+       "citation": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647."
+      },
+      {
+       "record": "2141",
+       "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
+      },
+      {
+       "record": "2335",
+       "citation": "Canann D, Tyler L.S, Barker B, Condie C. Am J Health-Syst Pharm 2009;66, 8:727-729"
+      },
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother 2013;68: 1179-1182."
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3523",
+       "citation": "Ceftriaxone (Rocephin®) - Summary of Product Characteristics 2018"
+      },
+      {
+       "record": "3543",
+       "citation": "Ceftazidime – Summary of Product Characteristics 2013"
+      },
+      {
+       "record": "3548",
+       "citation": "Cefepime (Maxipime®) - Summary of Product caracteristics 2007"
+      },
+      {
+       "record": "3586",
+       "citation": "Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3883",
+       "citation": "Ceftazidime - Résumé des caractéristiques du produit 2016"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      }
+     ]
     }
    },
    "dosing": {
@@ -5546,14 +8305,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 22,
-    "fields_pending": 3,
+    "fields_verified": 23,
+    "fields_pending": 2,
     "fields_no_data": 4,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.y_site"
+     "stability.container_specific"
     ],
     "no_data_fields": [
      "stability.after_dilution",
@@ -5799,10 +8557,69 @@
      "note": "Section 6.2, read 2026-12-29."
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 3 of the 10 other antibiotics in this module (3 compatible, 0 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Colistimethate sodium (colistin).",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Saltsmann 1999 (1072)",
+       "reference": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459.",
+       "stabilis_bibliography": [
+        "1072"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Saltsmann 1999 (1072)",
+       "reference": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459.",
+       "stabilis_bibliography": [
+        "1072"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Saltsmann 1999 (1072)",
+       "reference": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459.",
+       "stabilis_bibliography": [
+        "1072"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 3,
+      "compatible": 3,
+      "incompatible": 0,
+      "pairs_with_data": 3,
+      "pairs_without_data": [
+       "Meropenem",
+       "Piperacillin / Tazobactam",
+       "Ceftriaxone",
+       "Cefepime",
+       "Ceftazidime",
+       "Imipenem / Cilastatin",
+       "Colistimethate sodium (colistin)"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1072",
+       "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459."
+      }
+     ]
     },
     "incompatibilities": {
      "value": "Must not be mixed with other medicinal products except those listed under compatible infusion fluids. Heparins and alkaline solutions must not be administered simultaneously because of physical incompatibility.",
@@ -5903,14 +8720,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 22,
-    "fields_pending": 3,
+    "fields_verified": 23,
+    "fields_pending": 2,
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.note",
-     "reconstitution.manufacturer_differences",
-     "compatibility.y_site"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [],
     "not_applicable_fields": []
@@ -6132,10 +8948,107 @@
      "note": "The SmPC does not state a general mixing rule for colistimethate in the sections read."
     },
     "y_site": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
+     "value": "Stabilis 4.0 holds Y-site results for 5 of the 10 other antibiotics in this module (6 compatible, 0 incompatible entries). No study is recorded for: Ceftriaxone, Cefepime, Amikacin, Gentamicin, Levofloxacin.",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "1.5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": "1.5 mg/ml",
+       "other_concentration": "5/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "1.5 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "75 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337.",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "1.5 mg/ml",
+       "other_concentration": "40/0.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1.5 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 6,
+      "compatible": 6,
+      "incompatible": 0,
+      "pairs_with_data": 5,
+      "pairs_without_data": [
+       "Ceftriaxone",
+       "Cefepime",
+       "Amikacin",
+       "Gentamicin",
+       "Levofloxacin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3997",
+       "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      }
+     ]
     }
    },
    "dosing": {
@@ -6285,14 +9198,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 30,
-    "fields_pending": 3,
+    "fields_verified": 31,
+    "fields_pending": 2,
     "fields_no_data": 2,
     "fields_not_applicable": 0,
     "pending_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.y_site"
+     "stability.container_specific"
     ],
     "no_data_fields": [
      "compatibility.mixing",
@@ -6325,8 +9237,8 @@
  "summary": {
   "drugs": 11,
   "egyptian_products": 198,
-  "fields_verified": 317,
-  "fields_pending": 40,
+  "fields_verified": 328,
+  "fields_pending": 29,
   "fields_no_data": 12,
   "fields_not_applicable": 0
  },

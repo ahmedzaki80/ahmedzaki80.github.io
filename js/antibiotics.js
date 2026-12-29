@@ -58,6 +58,13 @@
         infusion_fluids: 'Compatible infusion fluids',
         mixing: 'Mixing rule',
         y_site: 'Y-site compatibility',
+        other_drug: 'Other drug',
+        this_concentration: "This drug's concentration",
+        other_concentration: "Other drug's concentration",
+        y_site_result: 'Y-site result',
+        diluent: 'Diluent',
+        reference: 'Reference',
+        reference_short: 'Reference',
         incompatibilities: 'Drug incompatibilities',
         adult: 'Adults',
         paediatric: 'Children',
@@ -226,6 +233,50 @@
             renderTable(field.by_product, data) + '</div>';
     }
 
+    // Y-site results come from one compatibility database, one study per row.
+    // They are grouped by the other drug so the verdict is readable at a glance,
+    // and the full citations sit behind a summary underneath.
+    function renderStudies(field, data) {
+        if (!field || !field.studies || !field.studies.length) return '';
+        var order = [], groups = {};
+        field.studies.forEach(function (s) {
+            if (!groups[s.other_drug]) { groups[s.other_drug] = []; order.push(s.other_drug); }
+            groups[s.other_drug].push(s);
+        });
+        var html = '<div class="y-site"><p class="by-product-lead">One line per result in Stabilis 4.0, ' +
+            'each at its own concentrations and diluent. The reference gives the first author and year, ' +
+            'with the Stabilis record number in brackets.</p>';
+        order.forEach(function (name) {
+            var rows = groups[name];
+            var comp = rows.filter(function (r) { return r.y_site_result.indexOf('Compatible') === 0; }).length;
+            html += '<div class="ys-group"><p class="ys-title">' + esc(name) +
+                ' <span class="muted">' + rows.length + (rows.length === 1 ? ' result' : ' results') +
+                ', ' + comp + ' compatible, ' + (rows.length - comp) + ' incompatible</span></p><ul class="ys-list">';
+            rows.forEach(function (r) {
+                var cond = [];
+                if (r.this_concentration || r.other_concentration) {
+                    cond.push((r.this_concentration || 'concentration not stated') + ' vs ' +
+                        (r.other_concentration || 'concentration not stated'));
+                }
+                if (r.diluent) cond.push(r.diluent);
+                var ok = r.y_site_result.indexOf('Compatible') === 0;
+                html += '<li><span class="ys-verdict ' + (ok ? 'ys-ok' : 'ys-bad') + '">' + esc(r.y_site_result) + '</span>' +
+                    (cond.length ? '<span class="ys-cond">' + esc(cond.join(' \u00b7 ')) + '</span>' : '') +
+                    (r.reference_short ? '<span class="ys-ref">' + esc(r.reference_short) + '</span>' : '') +
+                    '</li>';
+            });
+            html += '</ul></div>';
+        });
+        var cites = (field.citations || []).map(function (c) {
+            return '<li>' + esc(c.citation) + ' <span class="muted">Stabilis record ' + esc(c.record) + '</span></li>';
+        }).join('');
+        if (cites) {
+            html += '<details class="citations"><summary>Citations behind these rows (' +
+                (field.citations || []).length + ')</summary><ul class="plain">' + cites + '</ul></details>';
+        }
+        return html + '</div>';
+    }
+
     function renderField(key, field, data) {
         if (field === null || field === undefined) return '';
         if (!isField(field)) {
@@ -247,6 +298,7 @@
             body +
             (field.note ? '<p class="field-note">' + esc(field.note) + '</p>' : '') +
             renderByProduct(field, data) +
+            renderStudies(field, data) +
             '</div>';
     }
 
