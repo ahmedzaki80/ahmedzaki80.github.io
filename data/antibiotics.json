@@ -8,7 +8,7 @@
   "primary_source": "The product's own approved information: the UK Summary of Product Characteristics (emc) for the exact presentation, or the FDA label where no current UK SmPC exists (imipenem/cilastatin). Each record names the label it used.",
   "field_provenance": "Every clinical field carries the source it came from and the date the source was read. A field with no readable source is left empty and marked unverified; it is never filled from memory, from another drug, or from a secondary summary.",
   "renal": "Renal advice comes from the label. An institutional protocol slot exists in every record and is empty until a protocol is supplied; the label's numbers are never copied into it.",
-  "vancomycin": "The product label is the basis. AUC-guided dosing from the 2020 ASH/IDSA/PIDS/SIDP guideline is not used as the recommendation.",
+  "vancomycin": "The product label is the basis and remains the recommendation. AUC-guided monitoring from the 2020 ASH/IDSA/PIDS/SIDP consensus guideline is carried as a separate, sourced field under clinical dosing, not as a replacement for label dosing.",
   "presentations": "Egyptian market presentations are listed as sold, with the manufacturer and the official public price where the listing gives one.",
   "not_cited": "Lexicomp, AHFS, Sanford, Micromedex and UpToDate are not cited anywhere in this file because their content was not read.",
   "use": "Clinical decision support only. Every value must be checked against the current product information and local policy before preparation or administration."
@@ -240,6 +240,21 @@
    "url": "https://drugs.doseshq.com/en/ingredient/0e56f178cac8/colistin-colistimethate-sodium",
    "read": "2026-12-29",
    "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
+  },
+  "atc-who": {
+   "type": "who_atc",
+   "title": "ATC/DDD Index, code J01DH51 (imipenem and cilastatin)",
+   "holder": "WHO Collaborating Centre for Drug Statistics Methodology",
+   "url": "https://atcddd.fhi.no/atc_ddd_index/?code=J01DH51&showdescription=no",
+   "read": "2026-12-29"
+  },
+  "idsa-2020-vancomycin": {
+   "type": "consensus_guideline",
+   "title": "Therapeutic monitoring of vancomycin for serious MRSA infections: a revised consensus guideline and review by ASHP, IDSA, PIDS and SIDP",
+   "holder": "ASHP / IDSA / PIDS / SIDP",
+   "url": "https://www.ashp.org/-/media/assets/policy-guidelines/docs/therapeutic-guidelines/therapeutic-guidelines-monitoring-vancomycin-ASHP-IDSA-PIDS.pdf",
+   "read": "2026-12-29",
+   "note": "Read from the published PDF. The AUC target is quoted from the sections on the exposure target; the sampling and assay recommendations have not been extracted yet."
   }
  },
  "drug_order": [
@@ -687,10 +702,10 @@
      "status": "verified"
     },
     "duration": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The SmPC does not give a treatment duration; duration follows the infection, severity and clinical response."
+     "value": "The dose and the duration of treatment take into account the type of infection, including its severity, and the clinical response. The SmPC states no fixed number of days.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified",
+     "note": "Section 4.2, read 2026-12-29."
     },
     "notes": {
      "value": "There is no experience in children with renal impairment.",
@@ -765,16 +780,15 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 36,
-    "fields_unverified": 6,
+    "fields_verified": 37,
+    "fields_unverified": 5,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
      "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
-     "compatibility.incompatibilities",
-     "dosing.duration"
+     "compatibility.incompatibilities"
     ]
    },
    "calc": {
@@ -1715,10 +1729,14 @@
      "status": "verified"
     },
     "monitoring_auc": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "AUC-guided maintenance adjustment is presented separately from the label dosing above, which remains the recommendation. The 2020 ASH/IDSA/PIDS/SIDP consensus guideline is the source for AUC-guided monitoring, but it has not been read from its own text for this record, so no AUC target, sampling scheme or assay requirement is stated here. The label's own sentence on model-based prediction of AUC is in the monitoring field above. Requires verification against the guideline before use."
+     "value": [
+      "AUC-guided monitoring targets an area under the curve over 24 hours of 400 to 600 mg·h/L, assuming a minimum inhibitory concentration of 1 mg/L.",
+      "The guideline identifies AUC/MIC of 400 or more as the primary pharmacokinetic/pharmacodynamic predictor of vancomycin activity in serious MRSA infection.",
+      "The sampling scheme and the assay requirement are not recorded here: those parts of the guideline have not been extracted yet."
+     ],
+     "source": "idsa-2020-vancomycin",
+     "status": "verified",
+     "note": "Presented as clinical context beside the label dosing above, which remains the recommendation. Quoted from the 2020 ASH/IDSA/PIDS/SIDP consensus guideline, read 2026-12-29."
     }
    },
    "renal": {
@@ -1826,16 +1844,15 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 37,
-    "fields_unverified": 6,
+    "fields_verified": 38,
+    "fields_unverified": 5,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
      "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
-     "compatibility.incompatibilities",
-     "dosing.monitoring_auc"
+     "compatibility.incompatibilities"
     ]
    },
    "calc": {
@@ -2943,7 +2960,8 @@
     "warnings": {
      "value": [
       "The maximum recommended adult dose, 2 g every 8 hours, should not be exceeded.",
-      "Experience with intramuscular use in children is limited."
+      "Experience with intramuscular use in children is limited.",
+      "Reversible encephalopathy (confusion, hallucinations, stupor, coma), myoclonus, seizures including non-convulsive status epilepticus, and/or renal failure have been reported, mostly in patients with renal impairment who received doses above the recommendations. Symptoms generally resolved after discontinuation and/or haemodialysis, but some cases were fatal."
      ],
      "source": "cefepime-1g",
      "status": "verified"
@@ -3800,10 +3818,10 @@
    "id": "imipenem-cilastatin",
    "generic_name": "Imipenem / Cilastatin",
    "atc": {
-    "value": null,
-    "source": null,
-    "status": "unverified",
-    "note": "The FDA label does not state an ATC code, so none is recorded here rather than supplied from memory."
+    "value": "J01DH51 (imipenem and cilastatin)",
+    "source": "atc-who",
+    "status": "verified",
+    "note": "The FDA label states no ATC code; the code is taken from the WHO ATC/DDD index, read 2026-12-29."
    },
    "drug_class": {
     "value": "Carbapenem antibacterial, combined with a renal dehydropeptidase inhibitor (cilastatin)",
@@ -4102,10 +4120,10 @@
      "note": "Section 2.4 of the label, read 2026-12-29."
     },
     "hepatic": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "No hepatic adjustment statement was captured from the label sections read."
+     "value": "The label gives no hepatic dose adjustment. It advises periodic assessment of renal, hepatic and haematopoietic function during prolonged therapy.",
+     "source": "imipenem-fda",
+     "status": "verified",
+     "note": "Read from the label's warnings and dosage sections, 2026-12-29."
     },
     "institutional": {
      "status": "not_supplied",
@@ -4125,19 +4143,17 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 22,
-    "fields_unverified": 9,
+    "fields_verified": 24,
+    "fields_unverified": 7,
     "fields_not_applicable": 0,
     "unverified_fields": [
-     "atc",
      "reconstitution.manufacturer_differences",
      "stability.diluted_infusion",
      "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities",
-     "dosing.duration",
-     "renal.hepatic"
+     "dosing.duration"
     ]
    },
    "calc": {
@@ -4877,10 +4893,10 @@
      "status": "verified"
     },
     "duration": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The SmPC does not give a fixed treatment duration."
+     "value": "The duration of therapy should be the shortest possible compatible with clinical recovery, because the risk of ototoxicity and nephrotoxicity is related to the level of total exposure.",
+     "source": "gentamicin",
+     "status": "verified",
+     "note": "Section 4.4, read 2026-12-29."
     }
    },
    "renal": {
@@ -4944,8 +4960,8 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 21,
-    "fields_unverified": 8,
+    "fields_verified": 22,
+    "fields_unverified": 7,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
@@ -4954,8 +4970,7 @@
      "stability.container_specific",
      "compatibility.infusion_fluids",
      "compatibility.mixing",
-     "compatibility.y_site",
-     "dosing.duration"
+     "compatibility.y_site"
     ]
    },
    "calc": {
@@ -5543,10 +5558,10 @@
      "note": "Nominal, approximate values printed by the SmPC for information."
     },
     "duration": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The SmPC does not give a fixed treatment duration; it follows severity and clinical response."
+     "value": "The dose and the treatment duration take into account the severity of the infection and the clinical response, and official guidance on treatment regimens should be followed. The SmPC gives no fixed duration; it notes that nephrotoxicity has been associated with cumulative dose and treatment duration.",
+     "source": "colistin-1",
+     "status": "verified",
+     "note": "Sections 4.2 and 4.4, read 2026-12-29."
     }
    },
    "renal": {
@@ -5616,15 +5631,14 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 29,
-    "fields_unverified": 6,
+    "fields_verified": 30,
+    "fields_unverified": 5,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
      "compatibility.mixing",
      "compatibility.y_site",
-     "dosing.duration",
      "renal.paediatric_renal"
     ]
    },
@@ -5650,8 +5664,8 @@
  "summary": {
   "drugs": 11,
   "egyptian_products": 198,
-  "fields_verified": 303,
-  "fields_unverified": 66
+  "fields_verified": 309,
+  "fields_unverified": 60
  },
  "calculator_support": {
   "note": "The numeric inputs the IV preparation calculator uses, per drug, with the source each one came from. A null means the label read does not state that value; the calculator then refuses to use it rather than assuming one.",
