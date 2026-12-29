@@ -7,54 +7,49 @@ GitHub Pages: <https://ahmedzaki80.github.io/>
 
 ```
 /index.html                  Homepage: the three workspaces
-/css/app.css                 Shared styles for the homepage and the workspace shells
+/css/app.css                 Shared styles for every page except the oncology app
 /favicon.svg                 Site icon
 
-/oncology/index.html         Oncology Pharmacy — the original MedInfo app, unchanged
+/oncology/index.html         Oncology Pharmacy - the original MedInfo app
 /oncology/drugs.json         61 oncology drug records, 191 presentations
 
-/antibiotics/index.html      Antibiotics & Antimicrobials — drug list and search
+/antibiotics/index.html      Antibiotics - drug list and search
 /antibiotics/drug.html       One antibiotic record, read by ?id=
-/data/antibiotics.json       Antibiotic records with per-field provenance (wave 1: 3 of 11 drugs)
-/js/antibiotics.js           List, search and record rendering for the antibiotics workspace
-/nutrition/index.html        Clinical Nutrition (PN) — planned, nothing built
+/antibiotics/calculators.html  IV preparation, renal dose adjustment, infusion rate
+/data/antibiotics.json       11 antibiotic records with per-field provenance
+/js/antibiotics.js           List, search and record rendering
+/js/calculators.js           Calculator interface
+/js/calc-core.js             Calculator logic (no DOM; used by the tests page)
+/js/tests.js                 Assertions over the data and the calculators
 
-/arabic-script/              Separate project (Arabic letter lessons) — not part of MedInfo
-/escape/, /escape2/          Separate projects — not part of MedInfo
+/nutrition/index.html        Clinical Nutrition (PN) - planned, nothing built
+/tests/index.html            Runs the assertions in the browser
+
+/arabic-script/              Separate project (Arabic letter lessons) - not MedInfo
+/escape/, /escape2/          Separate projects - not MedInfo
 ```
 
-The Oncology workspace keeps its own CSS and JavaScript inside `oncology/index.html`, which is
-served byte-for-byte as it was before the platform expansion. Do not refactor it as part of an
-unrelated change.
+The Oncology workspace keeps its own CSS and JavaScript inside `oncology/index.html`. Do not
+refactor it as part of an unrelated change.
 
 ## Deployment
 
-GitHub Pages serves the `main` branch of this repository directly. There is no build step:
-committing to `main` publishes the site within about a minute. `.nojekyll` is present so that
-files and folders are published exactly as they are in the repository.
+GitHub Pages serves the `main` branch directly. There is no build step: committing to `main`
+publishes within about a minute. `.nojekyll` is present so files are published as they are.
 
-Deploy checklist:
+Checklist before pushing:
 
-1. Open the changed pages locally or in a preview branch.
-2. Check the homepage and any touched workspace at 390 px wide.
-3. Confirm that `/oncology/` still loads, searches a drug and calculates.
-4. Commit and push to `main`, then reload the live URL with a cache-busting query.
+1. Open the changed pages locally (`python3 -m http.server` in the repository root).
+2. Load `/tests/` and confirm every check passes.
+3. Check the touched pages at 390 px wide.
+4. Confirm `/oncology/` still searches, calculates and prints.
+5. Push, then reload the live URL with a cache-busting query.
 
 ## Backup of the pre-expansion site
 
-The state of the site before the platform expansion is preserved three ways:
-
-- Git tag `pre-expansion-2026-12-29` (commit `db49f93`).
-- Branch `medinfo-v2`, which started from that commit.
-- `/oncology/index.html` and `/oncology/drugs.json` are that same file content, still served
-  live. Their SHA-256 hashes match the originals:
-
-  ```
-  13349943dfccb3ab676d7e578eaec5aad062885e89c8aa86d4aae1f1a045805e  oncology/index.html
-  a0702a958f18abdcfdd60aa692e8ceda9d4c64ccbb78d6aa48470387e1579d48  oncology/drugs.json
-  ```
-
-To restore the old site at the root: `git checkout pre-expansion-2026-12-29 -- index.html drugs.json`.
+- Git tag `pre-expansion-2026-12-29` (commit `db49f93`), and branch `medinfo-v2`.
+- `/oncology/index.html` and `/oncology/drugs.json` are that content, still served live.
+- Restore the old root site with `git checkout pre-expansion-2026-12-29 -- index.html drugs.json`.
 
 ## Clinical data rules
 
@@ -62,17 +57,16 @@ These apply to every workspace and every future record.
 
 1. Nothing is invented. A concentration, dilution volume, stability period, dose or renal
    adjustment comes from a document that was actually read, and the document is cited.
-2. Each clinical field carries its own source and the date it was checked. A record also carries
-   a `last_verified` date.
+2. Each clinical field carries its own source and the date it was read. A record also carries a
+   `last_verified` date.
 3. Where a field cannot be verified, it is left empty and marked as requiring verification. It is
    never filled from memory or from a similar drug.
 4. Manufacturer information and institutional protocol are kept separate. An institutional slot
    is empty until a protocol is supplied; the label's numbers are never copied into it.
 5. Paid databases (Lexicomp, AHFS, Sanford, Micromedex, UpToDate) are not cited unless their
-   content has actually been read under a subscription. A citation to a database nobody opened is
-   worse than no citation.
-6. Calculators present results as clinical decision support requiring pharmacist and physician
-   verification. No calculator output is presented as an approved preparation or dose.
+   content has actually been read under a subscription.
+6. Calculators present results as clinical decision support. No calculator output is presented as
+   an approved preparation or dose.
 
 ## Adding an oncology drug
 
@@ -82,28 +76,80 @@ These apply to every workspace and every future record.
 Each product needs `brand_name`, `active_ingredient`, `concentration`, `presentations`, `route`,
 `vial_use_policy` and `iv_preparation`, and every `iv_preparation` must carry a `source` string
 naming the document and the date it was checked. Search matches the key, generic name, brand names
-and `search_aliases`, so add aliases when a pharmacist is likely to type a different real name.
+and `search_aliases`.
 
-## Roadmap
+## Adding an antibiotic drug
 
-- Stage 2 (done): three-workspace homepage, Oncology preserved at `/oncology/`, shells for the new
-  workspaces.
-- Stage 3: antibiotics database, 11 drugs, per-field provenance, in three reviewed waves.
-  Done: all 11 drugs (meropenem, piperacillin/tazobactam, vancomycin, ceftriaxone, cefepime,
-  ceftazidime, imipenem/cilastatin, amikacin, gentamicin, levofloxacin, colistin).
-- Stage 4: IV preparation, renal dose adjustment and infusion rate calculators.
-- Stage 5: in-browser tests page and a mobile regression pass.
-- Stage 6: documentation for adding drugs and for the verification workflow.
+`data/antibiotics.json` has this shape:
+
+```
+{
+  "schema_version": 1,
+  "policy": { ... },                 // the rules above, in the file itself
+  "sources": { "<id>": { type, title, url, read, ... } },
+  "drug_order": ["meropenem", ...],  // display order
+  "drugs": { "<id>": { ...record } }
+}
+```
+
+Each record holds `generic_name`, `atc`, `drug_class`, `last_verified`, `indications`,
+`formulations`, `vials`, `route`, `egyptian_products`, then sections `reconstitution`,
+`administration`, `stability`, `compatibility`, `dosing`, `renal`, `references`.
+
+Every clinical field is a wrapper:
+
+```
+{ "value": ..., "source": "<source id>", "status": "verified" }
+{ "value": null, "source": null, "status": "unverified", "note": "why it is missing" }
+```
+
+`source` must exist in `sources`, and `status` must be one of `verified`, `unverified`,
+`not_applicable`. The tests page enforces all three rules.
+
+`renal.institutional` stays `{"status": "not_supplied"}` until a local protocol is supplied.
+
+To make a drug work in the IV preparation calculator, add its `calc` block:
+
+```
+"calc": { "unit": "mg", "vial_strengths": [500, 1000], "reconstituted_concentration": 50,
+          "infusion_min": 1, "infusion_max": 20, "diluents": ["0.9% sodium chloride"],
+          "source": "<source id>", "note": "where each number comes from" }
+```
+
+Set a value to `null` when the label does not state it. The calculator then refuses to compute
+that step rather than assuming a number.
+
+## Tests
+
+`/tests/` runs in the browser against the published data. It checks that every verified field
+resolves to a real source, that no verified field is empty, that every unverified field explains
+itself, that every record has a last-reviewed date and an empty institutional slot, that the
+calculator blocks are internally consistent, and that the calculators handle their edge cases.
+180 checks; all should pass before a push.
 
 ## Known limitations
 
-- The Oncology workspace is a single 5,799-line file with no automated tests. Its features are
-  verified by hand on each change.
+- The Oncology workspace is a single file with no automated tests; its features are verified by
+  hand on each change.
 - `oncology/drugs.json` is 778 KB and is fetched in full on the first search.
 - Y-site compatibility, drug-by-drug incompatibilities, light protection and container-specific
-  stability are marked as requiring verification in most antibiotic records: the product labels
+  stability are marked as requiring verification in most antibiotic records, because the labels
   read do not give them.
-- Imipenem/cilastatin has no current UK SmPC, so that record uses the FDA label, and its paediatric
+- Imipenem/cilastatin has no current UK SmPC, so that record uses the FDA label; its paediatric
   weight-based table and haemodialysis section are marked as requiring verification.
+- The IV preparation calculator covers nine of the eleven drugs. For imipenem/cilastatin and
+  colistin the labels give a reconstitution volume but no stated concentration, so the calculator
+  stops and says so.
 - The Egyptian Drug Authority register is behind an image captcha, so Egyptian presentations come
-  from a public Egyptian price and availability listing and are labelled as such.
+  from a public Egyptian price and availability listing and are labelled as such, not as
+  regulator-confirmed.
+- Clinical Nutrition is a planned page only; nothing is built.
+
+## Roadmap
+
+- Stage 2: three-workspace homepage, oncology preserved at `/oncology/`, shells. Done.
+- Stage 3: eleven antibiotic records with per-field provenance. Done.
+- Stage 4: three calculators plus the tests page. Done.
+- Stage 5: mobile pass at 390 px alongside each stage. Done per stage.
+- Stage 6: this document.
+- Not started: Clinical Nutrition (PN), which the brief marks as a future module.
