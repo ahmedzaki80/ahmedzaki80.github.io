@@ -1566,10 +1566,10 @@
      "status": "verified"
     },
     "light_protection": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The SmPC gives no light-protection requirement."
+     "value": "The SmPC states that unopened vials require no special storage conditions, and states no light-protection requirement.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "note": "Section 6.4, read 2026-12-29."
     },
     "container_specific": {
      "value": null,
@@ -1844,12 +1844,11 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 38,
-    "fields_unverified": 5,
+    "fields_verified": 39,
+    "fields_unverified": 4,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities"
@@ -2989,10 +2988,10 @@
      "status": "verified"
     },
     "light_protection": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "No light-protection requirement is stated for the reconstituted solution."
+     "value": "Keep the container in the outer carton. The SmPC requires no special temperature conditions for the unopened product and gives no further light instruction.",
+     "source": "cefepime-1g",
+     "status": "verified",
+     "note": "Section 6.4, read 2026-12-29."
     },
     "container_specific": {
      "value": null,
@@ -3156,12 +3155,11 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 28,
-    "fields_unverified": 5,
+    "fields_verified": 29,
+    "fields_unverified": 4,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities"
@@ -3979,10 +3977,10 @@
      "status": "verified"
     },
     "diluted_infusion": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The label states storage for the reconstituted vial; a separate in-use time for the diluted infusion solution was not captured and requires verification."
+     "value": "Reconstituted vials maintain satisfactory potency for 4 hours at room temperature or 24 hours under refrigeration. Do not freeze.",
+     "source": "imipenem-fda",
+     "status": "verified",
+     "note": "Section 2.6 of the label, read 2026-12-29."
     },
     "light_protection": {
      "value": null,
@@ -4020,10 +4018,10 @@
      "note": "The label gives no Y-site compatibility data; Y-site administration requires verification."
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "No drug-by-drug incompatibility list is given in the label sections read."
+     "value": "Do not mix the product with, or physically add it to, other antibacterial drugs. Concomitant administration with other antibacterials, such as aminoglycosides, is permitted.",
+     "source": "imipenem-fda",
+     "status": "verified",
+     "note": "Section 2.7 of the label, read 2026-12-29."
     }
    },
    "dosing": {
@@ -4143,16 +4141,14 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 24,
-    "fields_unverified": 7,
+    "fields_verified": 26,
+    "fields_unverified": 5,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.diluted_infusion",
      "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
-     "compatibility.incompatibilities",
      "dosing.duration"
     ]
    },
@@ -4453,10 +4449,10 @@
      "status": "verified"
     },
     "light_protection": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "No light-protection requirement is stated."
+     "value": "No special storage conditions are required for the product before use, and the SmPC states no light-protection requirement.",
+     "source": "amikacin",
+     "status": "verified",
+     "note": "Section 6.4, read 2026-12-29."
     },
     "container_specific": {
      "value": null,
@@ -4608,12 +4604,11 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 28,
-    "fields_unverified": 5,
+    "fields_verified": 29,
+    "fields_unverified": 4,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities"
@@ -5147,16 +5142,20 @@
    },
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The SmPC does not give a list of compatible infusion fluids in the sections read, because the product is supplied ready to infuse."
+     "value": [
+      "Sodium chloride 9 mg/mL (0.9%)",
+      "Glucose 50 mg/mL (5%)",
+      "Glucose 25 mg/mL (2.5%) in Ringer's solution"
+     ],
+     "source": "levofloxacin",
+     "status": "verified",
+     "note": "Section 6.6, read 2026-12-29."
     },
     "mixing": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "No mixing statement was captured from the SmPC sections read."
+     "value": "Do not mix with any other medicinal product except the infusion fluids listed above.",
+     "source": "levofloxacin",
+     "status": "verified",
+     "note": "Section 6.2, read 2026-12-29."
     },
     "y_site": {
      "value": null,
@@ -5165,10 +5164,10 @@
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "unverified",
-     "note": "The SmPC refers to section 6.2 for incompatibilities; that section was not captured in this record and requires verification."
+     "value": "Must not be mixed with other medicinal products except those listed under compatible infusion fluids. Heparins and alkaline solutions must not be administered simultaneously because of physical incompatibility.",
+     "source": "levofloxacin",
+     "status": "verified",
+     "note": "Section 6.2, read 2026-12-29."
     }
    },
    "dosing": {
@@ -5263,16 +5262,13 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 19,
-    "fields_unverified": 6,
+    "fields_verified": 22,
+    "fields_unverified": 3,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.note",
      "reconstitution.manufacturer_differences",
-     "compatibility.infusion_fluids",
-     "compatibility.mixing",
-     "compatibility.y_site",
-     "compatibility.incompatibilities"
+     "compatibility.y_site"
     ]
    },
    "calc": {
@@ -5664,8 +5660,8 @@
  "summary": {
   "drugs": 11,
   "egyptian_products": 198,
-  "fields_verified": 309,
-  "fields_unverified": 60
+  "fields_verified": 317,
+  "fields_unverified": 52
  },
  "calculator_support": {
   "note": "The numeric inputs the IV preparation calculator uses, per drug, with the source each one came from. A null means the label read does not state that value; the calculator then refuses to use it rather than assuming one.",
