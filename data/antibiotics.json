@@ -1713,6 +1713,12 @@
      ],
      "source": "smpc-vancomycin-1g",
      "status": "verified"
+    },
+    "monitoring_auc": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "AUC-guided maintenance adjustment is presented separately from the label dosing above, which remains the recommendation. The 2020 ASH/IDSA/PIDS/SIDP consensus guideline is the source for AUC-guided monitoring, but it has not been read from its own text for this record, so no AUC target, sampling scheme or assay requirement is stated here. The label's own sentence on model-based prediction of AUC is in the monitoring field above. Requires verification against the guideline before use."
     }
    },
    "renal": {
@@ -1796,7 +1802,7 @@
      "status": "verified"
     },
     "guideline_note": {
-     "value": "Dosing here follows the product label. AUC-guided dosing from the 2020 ASHP/IDSA/PIDS/SIDP consensus guideline is deliberately not used as the recommendation in this record, per the project owner's instruction.",
+     "value": "Dosing here follows the product label, which is the recommendation. AUC-guided maintenance adjustment from the 2020 ASH/IDSA/PIDS/SIDP consensus guideline is presented separately, as clinical context only, and its targets are not stated because the guideline has not been read from its own text; that field requires verification.",
      "source": "smpc-vancomycin-1g",
      "status": "verified",
      "note": "This is a scope note, not a clinical recommendation."
@@ -1821,14 +1827,15 @@
    },
    "verification": {
     "fields_verified": 37,
-    "fields_unverified": 5,
+    "fields_unverified": 6,
     "fields_not_applicable": 0,
     "unverified_fields": [
      "reconstitution.manufacturer_differences",
      "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
-     "compatibility.incompatibilities"
+     "compatibility.incompatibilities",
+     "dosing.monitoring_auc"
     ]
    },
    "calc": {
@@ -5644,7 +5651,7 @@
   "drugs": 11,
   "egyptian_products": 198,
   "fields_verified": 303,
-  "fields_unverified": 65
+  "fields_unverified": 66
  },
  "calculator_support": {
   "note": "The numeric inputs the IV preparation calculator uses, per drug, with the source each one came from. A null means the label read does not state that value; the calculator then refuses to use it rather than assuming one.",

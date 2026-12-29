@@ -43,6 +43,7 @@
         continuous_infusion: 'Continuous infusion',
         warnings: 'Warnings',
         method: 'Method',
+        monitoring_auc: 'Therapeutic monitoring: AUC-guided',
         unopened: 'Unopened vial',
         reconstituted_concentrate: 'After reconstitution',
         diluted_solution: 'After dilution',
