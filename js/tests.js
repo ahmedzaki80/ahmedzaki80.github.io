@@ -79,6 +79,32 @@
             }
         });
 
+        // The stored counts must equal the fields they claim to count.
+        (function () {
+            function tally(node, acc) {
+                if (!node || typeof node !== 'object') return acc;
+                if (Array.isArray(node)) { node.forEach(function (x) { tally(x, acc); }); return acc; }
+                if (typeof node.status === 'string') { acc[node.status] = (acc[node.status] || 0) + 1; return acc; }
+                Object.keys(node).forEach(function (k) { if (k !== 'verification') tally(node[k], acc); });
+                return acc;
+            }
+            Object.keys(data.drugs).forEach(function (id) {
+                var dr = data.drugs[id];
+                var c = tally(dr, {});
+                var v = dr.verification || {};
+                eq('counts: ' + id + ' verified fields match the stored count', v.fields_verified, c.verified || 0);
+                eq('counts: ' + id + ' unverified fields match the stored count', v.fields_unverified, c.unverified || 0);
+            });
+            var totalVerified = 0, totalUnverified = 0;
+            Object.keys(data.drugs).forEach(function (id) {
+                var c = tally(data.drugs[id], {});
+                totalVerified += (c.verified || 0);
+                totalUnverified += (c.unverified || 0);
+            });
+            eq('counts: the summary verified total matches the records', data.summary.fields_verified, totalVerified);
+            eq('counts: the summary unverified total matches the records', data.summary.fields_unverified, totalUnverified);
+        })();
+
         // ---- calculator logic ----
         var C = window.CalcCore;
         var r = C.ivPreparation({ dose: 1000, vialStrength: 500, reconstitutedConcentration: 50, finalVolume: 100, concentrationRange: { min: 1, max: 20 } });
