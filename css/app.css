@@ -1114,3 +1114,73 @@ table.rec-table tr:last-child td {
     font-size: 12.5px;
     white-space: nowrap;
 }
+
+/* Clinical Nutrition — parenteral nutrition */
+.tpn-section {
+    margin: 26px 0;
+}
+
+.tpn-section h2 {
+    font-size: 20px;
+    margin: 0 0 6px;
+}
+
+.section-intro {
+    color: var(--muted);
+    margin: 0 0 14px;
+}
+
+.field-section {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+.calc-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 14px;
+    align-items: center;
+    max-width: 520px;
+    margin: 0 0 16px;
+}
+
+.calc-form label {
+    font-size: 13.5px;
+    color: #3d4858;
+}
+
+.calc-form input {
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.calc-form button {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: 6px;
+}
+
+.calc-summary {
+    font-size: 14px;
+    color: #24303f;
+}
+
+.calc-error {
+    color: #a3352b;
+}
+
+.refs {
+    padding-left: 20px;
+}
+
+.refs li {
+    margin: 10px 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    word-break: break-word;
+}

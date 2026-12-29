@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clinical Nutrition (PN) — MedInfo</title>
-<meta name="description" content="MedInfo clinical nutrition workspace: parenteral nutrition architecture. Planned, not built; no PN content is published.">
+<title>Clinical Nutrition — MedInfo</title>
+<meta name="description" content="MedInfo clinical nutrition: parenteral nutrition for adults — calcium and phosphate precipitation limits, the stability of a compounded bag, and a limit check. Every figure carries its source.">
 <meta name="theme-color" content="#0b5cab">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/app.css">
@@ -17,7 +17,6 @@
 <header class="site-header">
     <div class="wrap">
         <a class="logo" href="/">Med<span>Info</span></a>
-
         <nav aria-label="Primary">
             <ul class="site-nav">
                 <li><a href="/">Home</a></li>
@@ -34,59 +33,41 @@
 
         <p class="crumb"><a href="/">Home</a> / Clinical Nutrition</p>
 
-        <h1>Clinical Nutrition — Parenteral Nutrition</h1>
+        <h1>Clinical Nutrition</h1>
         <p class="lead">
-            This workspace is planned, not built. It is listed here so the platform
-            architecture accounts for it now, without letting it interfere with the
-            Oncology or Antibiotics workspaces.
+            Parenteral nutrition for adults. The work starts with the part that carries the most risk
+            if it is wrong: calcium and phosphate precipitation, and how long a compounded bag holds.
         </p>
 
         <div class="banner banner-plan" role="status">
-            <strong>Planned. Nothing here is available for use.</strong>
-            No PN calculation, recipe, compatibility result or compounding step is
-            published. PN compatibility and stability are formulation-specific, and any
-            future module will require pharmacist verification rather than automatic
-            approval.
+            <strong>Adults only, and clinical decision support only.</strong>
+            Nothing here is a prescribing instruction. A published compatibility limit is not proof that a
+            mixture will stay clear, and every bag needs pharmacist verification against the product's own
+            information and local policy.
         </div>
 
         <div class="grid-two">
             <section class="panel">
-                <h2>Macronutrients</h2>
+                <h2>Built</h2>
                 <ul>
-                    <li>Amino acids</li>
-                    <li>Dextrose</li>
-                    <li>Lipid emulsions</li>
+                    <li><a href="/nutrition/tpn.html">Total parenteral nutrition — calcium, phosphate and stability</a>
+                        <span class="muted">— the precipitation limits from two documents held side by side, the
+                        documented hold time of a compounded bag, and a limit check</span></li>
+                    <li><a href="/nutrition/tests.html">Checks for that record</a></li>
                 </ul>
             </section>
 
             <section class="panel">
-                <h2>Micronutrients</h2>
+                <h2>Not built yet</h2>
                 <ul>
-                    <li>Sodium, potassium, chloride, acetate</li>
-                    <li>Calcium, magnesium, phosphate</li>
-                    <li>Trace elements and multivitamins</li>
+                    <li>Macronutrient targets: energy, protein, glucose and lipid</li>
+                    <li>Fluid, electrolyte and vitamin requirements</li>
+                    <li>Renal and hepatic adjustment</li>
+                    <li>Paediatrics</li>
+                    <li>The compounding worksheet</li>
                 </ul>
-            </section>
-
-            <section class="panel">
-                <h2>Planned calculators</h2>
-                <ul>
-                    <li>Total calories, amino acid and dextrose requirements</li>
-                    <li>Lipid calories and GIR</li>
-                    <li>Total fluid volume and osmolarity estimate</li>
-                    <li>Electrolyte calculations</li>
-                </ul>
-            </section>
-
-            <section class="panel">
-                <h2>Planned clinical tools</h2>
-                <ul>
-                    <li>Central versus peripheral PN assessment</li>
-                    <li>Compatibility and stability checks</li>
-                    <li>Calcium-phosphate compatibility</li>
-                    <li>Infusion rate and monitoring parameters</li>
-                    <li>Compounding workflow with verification steps</li>
-                </ul>
+                <p class="muted">Each of these stays empty until an open document is read for it. No figure is
+                carried across from another product, another guideline or another patient group.</p>
             </section>
         </div>
 
@@ -95,8 +76,7 @@
 
 <footer class="site-footer">
     <div class="wrap">
-        <p>© 2026 MedInfo — Evidence-Based Drug Information</p>
-        <p>Information should always be verified against current official references.</p>
+        <p>MedInfo · clinical decision support. Values are only as current as the documents named beside them.</p>
     </div>
 </footer>
 

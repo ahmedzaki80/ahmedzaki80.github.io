@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Total parenteral nutrition — calcium, phosphate and stability — MedInfo</title>
+<meta name="description" content="Adults: calcium and phosphate precipitation limits, the documented stability of a compounded bag, and a limit check. Every figure carries its source.">
+<meta name="theme-color" content="#0b5cab">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="logo" href="/">Med<span>Info</span></a>
+        <nav aria-label="Primary">
+            <ul class="site-nav">
+                <li><a href="/">Home</a></li>
+                <li><a href="/oncology/">Oncology</a></li>
+                <li><a href="/antibiotics/">Antibiotics</a></li>
+                <li><a href="/nutrition/" aria-current="page">Nutrition</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="page">
+    <div class="wrap">
+        <p class="crumb"><a href="/">Home</a> / <a href="/nutrition/">Clinical Nutrition</a> / Total parenteral nutrition</p>
+
+        <h1>Total parenteral nutrition</h1>
+        <p class="lead">
+            Adults. Calcium and phosphate precipitation, the stability of a compounded bag, and a
+            check of an entered mixture against the published limits. Every figure below names the
+            document it came from and the section it sits in.
+        </p>
+
+        <div class="banner banner-plan" role="status">
+            <strong>Clinical decision support only.</strong>
+            A compatibility limit says what stayed physically stable in the conditions studied. It is not
+            a dosing guideline, and staying under a published limit does not prove a mixture will stay clear.
+            No solubility algorithm is used here. Every bag still needs pharmacist verification against the
+            product's own information and local policy.
+        </div>
+
+        <section class="panel">
+            <h2>What this page covers</h2>
+            <ul id="tpnSections"><li>Loading…</li></ul>
+            <p class="muted">Not built yet: macronutrient targets, fluid and electrolyte requirements, renal and
+            hepatic adjustment, paediatrics, and the compounding worksheet.</p>
+        </section>
+
+        <div id="tpnPage"><p class="muted">Loading the record…</p></div>
+
+        <section class="tpn-section" id="check">
+            <h2>Calcium and phosphate limit check</h2>
+            <p class="section-intro">
+                Enter the amounts that are in the bag. The check converts them to mmol/L and compares them with
+                the two published limits held above: the general 2-in-1 consensus, and SmofKabiven's own
+                documented total-content limit. It does not calculate solubility and it does not approve the mixture.
+            </p>
+            <form id="tpnCheck" class="calc-form">
+                <label for="tpnVolume">Bag volume (mL)</label>
+                <input id="tpnVolume" name="volume" type="number" min="1" step="1" inputmode="decimal" value="1000">
+                <label for="tpnCalcium">Calcium in the bag (mmol)</label>
+                <input id="tpnCalcium" name="calcium" type="number" min="0" step="0.1" inputmode="decimal" value="5">
+                <label for="tpnPhosphate">Phosphate in the bag (mmol)</label>
+                <input id="tpnPhosphate" name="phosphate" type="number" min="0" step="0.1" inputmode="decimal" value="15">
+                <button type="submit" class="btn">Check against the published limits</button>
+            </form>
+            <div id="tpnCheckOut" aria-live="polite"></div>
+        </section>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>MedInfo · clinical decision support. Values are only as current as the documents named beside them.</p>
+    </div>
+</footer>
+
+<script src="/js/tpn.js"></script>
+</body>
+</html>

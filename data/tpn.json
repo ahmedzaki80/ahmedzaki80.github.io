@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "module": "tpn",
+ "status": "adults_first_calcium_phosphate_and_stability",
+ "generated": "2026-12-30",
+ "last_verified": "2026-12-30",
+ "scope": "Adults only. Calcium and phosphate compatibility, the stability of a compounded bag, and a limit check. Paediatrics, macronutrient targets and renal/hepatic adjustment are not built.",
+ "policy": {
+  "primary_source": "What an open document states, named on every field with its section. A figure with no open source is left empty and marked, never inferred.",
+  "states": "Verified: the value comes from the named source. Data pending verification: a source exists but has not been read. No available data: the sources read state nothing on this point. Not applicable: the question does not apply here.",
+  "per_product": "Where a product's own document and a general source differ, both are held, each attributed to its own document. A product's figures are never applied to another product.",
+  "not_dosing": "Compatibility limits indicate what stayed physically stable in the conditions studied. They are not dosing guidance, and staying under a published limit does not prove that a mixture will not precipitate.",
+  "no_software": "No solubility algorithm is used or implied. The check below compares the entered concentrations with published limits only."
+ },
+ "sources": {
+  "shp-consensus-2026": {
+   "type": "journal_review",
+   "title": "Spanish consensus on the preparation of parenteral nutrient mixtures - General aspects",
+   "publisher": "Farmacia Hospitalaria",
+   "url": "https://www.revistafarmaciahospitalaria.es/en-spanish-consensus-on-preparation-articulo-S1130634326000152",
+   "read": "2026-12-30",
+   "note": "Open access. Sections used: 'Calcium-phosphate precipitation in parenteral nutrition', the lipid-emulsion stability section, and the recommended order of addition."
+  },
+  "smofkabiven-smpc": {
+   "type": "smpc",
+   "title": "SmofKabiven emulsion for infusion - Summary of Product Characteristics",
+   "holder": "Fresenius Kabi (national marketing authorisation holder to be completed)",
+   "url": "https://docetp.mpa.se/LMF/SmofKabiven%20emulsion%20for%20infusion%20ENG%20SmPC_09001bee807a7c2e.pdf",
+   "read": "2026-12-30",
+   "note": "Swedish Medical Products Agency SmPC text. Sections used: 2 (composition), 3 (osmolarity, pH), 4.2 (infusion rate and period), 6.2 (incompatibilities), 6.3 (shelf life and in-use stability), 6.6 (documented additions and electrolyte limits)."
+  }
+ },
+ "sections": [
+  {
+   "id": "calcium_phosphate",
+   "title": "Calcium and phosphate: the precipitation limits",
+   "intro": "The highest-risk part of a compounded bag. Two sources are held side by side: a general consensus for 2-in-1 mixtures, and the documented limits for one named product. They are not interchangeable.",
+   "fields": {
+    "salt_form": {
+     "value": "Organic salts (calcium gluconate, sodium glycerophosphate) precipitate less readily than inorganic salts (calcium chloride, monobasic or dibasic phosphate). The species that precipitate are monobasic and dibasic calcium phosphate, the dibasic form being far less soluble.",
+     "source": "shp-consensus-2026",
+     "status": "verified",
+     "section": "Calcium-phosphate precipitation in parenteral nutrition"
+    },
+    "ph_dependence": {
+     "value": "Below pH 6.4 monobasic phosphate predominates and calcium solubility is higher; above it dibasic phosphate predominates and precipitation is favoured. Amino acid concentration and the amino acid product shift the same balance, because they set the pH and complex calcium.",
+     "source": "shp-consensus-2026",
+     "status": "verified",
+     "section": "Calcium-phosphate precipitation in parenteral nutrition"
+    },
+    "other_factors": {
+     "value": [
+      "Concentration and chemical form of both calcium and phosphate",
+      "pH of the mixture",
+      "Temperature, particularly during storage",
+      "Order of addition",
+      "Infusion rate",
+      "Storage time"
+     ],
+     "source": "shp-consensus-2026",
+     "status": "verified",
+     "section": "Calcium-phosphate precipitation in parenteral nutrition"
+    },
+    "general_limit_2in1": {
+     "value": "In 2-in-1 mixtures containing at least 2.5% amino acids, up to 56 mEq/L of calcium and 48 mmol/L of phosphorus may be tolerated when organic salts are used.",
+     "source": "shp-consensus-2026",
+     "status": "verified",
+     "section": "Calcium-phosphate precipitation in parenteral nutrition",
+     "note": "Stated for 2-in-1 mixtures with organic salts at that amino acid concentration. The consensus says in the same passage that these limits must not be extrapolated to ternary mixtures without pharmacist review, because the lipid emulsion adds its own stability limits and its own phosphate content."
+    },
+    "ternary_limit": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The consensus read gives no numeric limit for 3-in-1 mixtures: it says the binary limits must not be extrapolated to them and that nomograms or experimental validation are needed. No other open source with a numeric ternary limit has been read, so the field is left empty rather than filled with the binary figure."
+    },
+    "smofkabiven_limits": {
+     "value": [
+      {
+       "bag": "493 mL",
+       "calcium": "≤ 2.5 mmol",
+       "phosphate": "≤ 7.5 mmol"
+      },
+      {
+       "bag": "986 mL",
+       "calcium": "≤ 5 mmol",
+       "phosphate": "≤ 15 mmol"
+      },
+      {
+       "bag": "1477 mL",
+       "calcium": "≤ 7.5 mmol",
+       "phosphate": "≤ 22.5 mmol"
+      },
+      {
+       "bag": "1970 mL",
+       "calcium": "≤ 10 mmol",
+       "phosphate": "≤ 30 mmol"
+      },
+      {
+       "bag": "2463 mL",
+       "calcium": "≤ 12.5 mmol",
+       "phosphate": "≤ 37.5 mmol"
+      }
+     ],
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "6.6, compatibility table, electrolyte limits",
+     "note": "Maximal total contents per bag, including the amounts already in the bag. On a per-litre basis that is about 5.1 mmol/L of calcium and about 15.2 mmol/L of phosphate, roughly a tenth of the general 2-in-1 phosphate figure above. The SmPC says of its own table: 'This table is intended to indicate compatibility. It is not a dosing guideline.' These figures belong to SmofKabiven and are not applied to any other product."
+    },
+    "smofkabiven_baseline": {
+     "value": "Each SmofKabiven bag already contains calcium 1.3 to 6.2 mmol and phosphate 6 to 31 mmol depending on bag size (calcium as calcium chloride, phosphate as sodium glycerophosphate).",
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "2, composition",
+     "note": "The additions table above is a total-content limit, so what is already in the bag counts against it."
+    },
+    "order_of_addition": {
+     "value": [
+      "Phosphate first, then magnesium, then calcium, each diluted in the largest volume available",
+      "Never add calcium and phosphate together to the same mixture",
+      "Add into an amino-acid-rich mixture, because amino acids complex calcium and phosphate",
+      "Shake gently after each addition"
+     ],
+     "source": "shp-consensus-2026",
+     "status": "verified",
+     "section": "Calcium-phosphate precipitation in parenteral nutrition"
+    },
+    "filtration": {
+     "value": "0.2 micrometre filter for 2-in-1 mixtures and 1.2 micrometre for 3-in-1 mixtures during administration, with a separate syringe for each additive.",
+     "source": "shp-consensus-2026",
+     "status": "verified",
+     "section": "Calcium-phosphate precipitation in parenteral nutrition"
+    },
+    "particle_size": {
+     "value": "Particles larger than 5 to 6 micrometres can obstruct the pulmonary microvasculature; calcium phosphate precipitation has caused fatal outcomes.",
+     "source": "shp-consensus-2026",
+     "status": "verified",
+     "section": "Calcium-phosphate precipitation in parenteral nutrition"
+    }
+   }
+  },
+  {
+   "id": "stability",
+   "title": "How long a compounded bag holds",
+   "intro": "These durations belong to one named product and the additions its SmPC documents. They are not a general rule for any bag.",
+   "fields": {
+    "smofkabiven_unopened": {
+     "value": "Shelf life of the bag as supplied: 2 years.",
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "smofkabiven_mixed_no_additives": {
+     "value": "After the three chambers are mixed, without additives: chemical and physical in-use stability demonstrated for 48 hours at 20-25 C.",
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "smofkabiven_mixed_with_additives": {
+     "value": "After mixing with the additives its SmPC documents: up to 8 days, that is 6 days at 2-8 C followed by 48 hours at 20-25 C, including the duration of administration.",
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "6.3",
+     "note": "The SmPC adds that, from a microbiological point of view, the bag should be used immediately once additions have been made; if not, in-use storage is the user's responsibility and would normally not be longer than 24 hours at 2-8 C unless additions were made in controlled and validated aseptic conditions."
+    },
+    "smofkabiven_glycophos": {
+     "value": "Glycophos additions may be doubled, with a stability of 7 days: 6 days at 2-8 C followed by 24 hours at 20-25 C.",
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "6.6, footnote to the compatibility table"
+    },
+    "osmolarity_smofkabiven": {
+     "value": "Osmolarity approximately 1500 mosmol/L; pH after mixing approximately 5.6.",
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "3"
+    },
+    "infusion_rate_smofkabiven": {
+     "value": "Infusion rate should not exceed 2.0 mL/kg body weight per hour; the recommended infusion period is 14 to 24 hours.",
+     "source": "smofkabiven-smpc",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "peripheral_osmolarity_limit": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "No open source read states a maximum osmolarity for peripheral administration. The figure commonly quoted is not in any document read here, so the field stays empty. What is recorded instead is the measured osmolarity of one product above."
+    },
+    "general_hold_time": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "No open source read states a hold time for a bag compounded in this hospital. The durations recorded above are SmofKabiven's own, for its documented additions, and are not carried to any other bag or any other additive."
+    }
+   }
+  }
+ ],
+ "calculators": {
+  "calcium_phosphate_check": {
+   "title": "Calcium and phosphate limit check",
+   "purpose": "Compares the calcium and phosphate you have in a bag with the two published limits held in this record. It does not calculate solubility and it does not approve a mixture.",
+   "limits": [
+    {
+     "id": "general_2in1",
+     "name": "General 2-in-1 consensus",
+     "calcium_mmol_l": 28,
+     "calcium_meq_l": 56,
+     "phosphate_mmol_l": 48,
+     "basis": "2-in-1, at least 2.5% amino acids, organic salts",
+     "source": "shp-consensus-2026"
+    },
+    {
+     "id": "smofkabiven",
+     "name": "SmofKabiven, per litre",
+     "calcium_mmol_l": 5.075,
+     "calcium_meq_l": 10.15,
+     "phosphate_mmol_l": 15.22,
+     "basis": "documented total-content limit of that bag, converted to mmol/L",
+     "source": "smofkabiven-smpc"
+    }
+   ]
+  }
+ }
+}
