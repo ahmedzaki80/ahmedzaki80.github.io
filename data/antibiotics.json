@@ -304,6 +304,54 @@
    "url": "https://www.stabilis.org/RechercheIncompatibilites.php?codeLangue=EN-en",
    "read": "2026-12-30",
    "note": "Public search page, no account needed. Each result names both molecules with their concentrations, the verdict, the diluent and a bibliography record; the citation behind each record was read at https://www.stabilis.org/Bibliographie.php?IdBiblio=<n>."
+  },
+  "enf2023": {
+   "type": "national_formulary",
+   "title": "Egyptian National Antimicrobial Formulary 2023",
+   "publisher": "Egyptian Drug Authority, Central Administration of Pharmaceutical Care",
+   "url": "https://dev.edaegypt.gov.eg/media/xuqj5id2/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "read": "2026-12-30",
+   "note": "Inclusion source: the 'Dosage form/strengths available in Egypt from the EDA database' line and the route of administration of each drug."
+  },
+  "unasyn-fda": {
+   "type": "fda_label",
+   "title": "UNASYN (ampicillin and sulbactam) for injection, USP - prescribing information",
+   "holder": "Pfizer (US labelling)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/050608s058lbl.pdf",
+   "read": "2026-12-30",
+   "note": "Sections used: indications, dosage and administration, renal impairment, compatibility, reconstitution and stability (Tables 4 and 5)."
+  },
+  "eg-amp-sulb-unasyn-3g": {
+   "type": "market_listing",
+   "title": "Unasyn 3 gm i.v./i.m. vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/9397f2ed-09d9-4b1e-bb29-ffdd18693464/unasyn-3-gm-i-v-i-m-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-amp-sulb-unasyn-1500": {
+   "type": "market_listing",
+   "title": "Unasyn 1500mg i.m./i.v. vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/b9033bfc-26e0-4fd1-bf7d-f689aee025b3/unasyn-1500mg-i-m-i-v-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-amp-sulb-sulbin-750": {
+   "type": "market_listing",
+   "title": "Sulbin 750mg vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/d15de221-7e23-4f4c-a7c8-7b6f9ab855ba/sulbin-750mg-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-amp-sulb-sulbin-375": {
+   "type": "market_listing",
+   "title": "Sulbin 375mg vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/4afaaced-e54e-4abb-8b91-8cec73633297/sulbin-375mg-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
   }
  },
  "drug_order": [
@@ -317,7 +365,8 @@
   "amikacin",
   "gentamicin",
   "levofloxacin",
-  "colistin"
+  "colistin",
+  "ampicillin-sulbactam"
  ],
  "drugs": {
   "meropenem": {
@@ -924,6 +973,7 @@
       "incompatible": 2,
       "pairs_with_data": 8,
       "pairs_without_data": [
+       "Ampicillin / sulbactam",
        "Cefepime",
        "Levofloxacin"
       ]
@@ -1136,14 +1186,14 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.incompatibilities"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [
      "stability.light_protection"
     ],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -1775,9 +1825,10 @@
       "incompatible": 15,
       "pairs_with_data": 5,
       "pairs_without_data": [
-       "Ceftriaxone",
+       "Ampicillin / sulbactam",
        "Cefepime",
        "Ceftazidime",
+       "Ceftriaxone",
        "Imipenem / Cilastatin",
        "Levofloxacin"
       ]
@@ -1999,16 +2050,14 @@
     "fields_no_data": 2,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "administration.warnings",
-     "stability.container_specific",
-     "compatibility.incompatibilities"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [
-     "stability.light_protection",
-     "renal.peritoneal_dialysis"
+     "stability.light_protection"
     ],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg piperacillin",
@@ -3099,6 +3148,7 @@
       "incompatible": 27,
       "pairs_with_data": 9,
       "pairs_without_data": [
+       "Ampicillin / sulbactam",
        "Imipenem / Cilastatin"
       ]
      },
@@ -3466,12 +3516,12 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.incompatibilities"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -4277,12 +4327,13 @@
       "incompatible": 6,
       "pairs_with_data": 4,
       "pairs_without_data": [
-       "Piperacillin / Tazobactam",
+       "Ampicillin / sulbactam",
        "Cefepime",
        "Ceftazidime",
+       "Colistimethate sodium",
        "Imipenem / Cilastatin",
        "Levofloxacin",
-       "Colistimethate sodium"
+       "Piperacillin / Tazobactam"
       ]
      },
      "citations": [
@@ -4443,11 +4494,12 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -5099,13 +5151,14 @@
       "incompatible": 4,
       "pairs_with_data": 3,
       "pairs_without_data": [
-       "Meropenem",
-       "Piperacillin / Tazobactam",
-       "Ceftriaxone",
+       "Ampicillin / sulbactam",
        "Ceftazidime",
+       "Ceftriaxone",
+       "Colistimethate sodium",
        "Imipenem / Cilastatin",
        "Levofloxacin",
-       "Colistimethate sodium"
+       "Meropenem",
+       "Piperacillin / Tazobactam"
       ]
      },
      "citations": [
@@ -5284,12 +5337,12 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.incompatibilities"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -6176,11 +6229,12 @@
       "incompatible": 12,
       "pairs_with_data": 5,
       "pairs_without_data": [
-       "Piperacillin / Tazobactam",
-       "Ceftriaxone",
+       "Ampicillin / sulbactam",
        "Cefepime",
+       "Ceftriaxone",
        "Imipenem / Cilastatin",
-       "Levofloxacin"
+       "Levofloxacin",
+       "Piperacillin / Tazobactam"
       ]
      },
      "citations": [
@@ -6404,14 +6458,12 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.incompatibilities"
+     "reconstitution.manufacturer_differences"
     ],
-    "no_data_fields": [
-     "dosing.duration"
-    ],
-    "not_applicable_fields": []
+    "no_data_fields": [],
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -6698,13 +6750,14 @@
       "incompatible": 1,
       "pairs_with_data": 3,
       "pairs_without_data": [
-       "Piperacillin / Tazobactam",
-       "Vancomycin",
-       "Ceftriaxone",
+       "Ampicillin / sulbactam",
        "Cefepime",
        "Ceftazidime",
+       "Ceftriaxone",
        "Gentamicin",
-       "Levofloxacin"
+       "Levofloxacin",
+       "Piperacillin / Tazobactam",
+       "Vancomycin"
       ]
      },
      "citations": [
@@ -6851,14 +6904,14 @@
     "fields_no_data": 2,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [
-     "stability.light_protection",
-     "dosing.duration"
+     "stability.light_protection"
     ],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg imipenem",
@@ -7463,8 +7516,9 @@
       "incompatible": 8,
       "pairs_with_data": 8,
       "pairs_without_data": [
-       "Gentamicin",
-       "Colistimethate sodium"
+       "Ampicillin / sulbactam",
+       "Colistimethate sodium",
+       "Gentamicin"
       ]
      },
      "citations": [
@@ -7660,12 +7714,12 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific",
-     "compatibility.incompatibilities"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -8124,9 +8178,10 @@
       "incompatible": 5,
       "pairs_with_data": 7,
       "pairs_without_data": [
-       "Imipenem / Cilastatin",
        "Amikacin",
-       "Colistimethate sodium"
+       "Ampicillin / sulbactam",
+       "Colistimethate sodium",
+       "Imipenem / Cilastatin"
       ]
      },
      "citations": [
@@ -8310,8 +8365,7 @@
     "fields_no_data": 4,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [
      "stability.after_dilution",
@@ -8319,7 +8373,9 @@
      "compatibility.infusion_fluids",
      "compatibility.mixing"
     ],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -8605,13 +8661,14 @@
       "incompatible": 0,
       "pairs_with_data": 3,
       "pairs_without_data": [
-       "Meropenem",
-       "Piperacillin / Tazobactam",
-       "Ceftriaxone",
+       "Ampicillin / sulbactam",
        "Cefepime",
        "Ceftazidime",
+       "Ceftriaxone",
+       "Colistimethate sodium",
        "Imipenem / Cilastatin",
-       "Colistimethate sodium"
+       "Meropenem",
+       "Piperacillin / Tazobactam"
       ]
      },
      "citations": [
@@ -8725,11 +8782,12 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.note",
      "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "mg",
@@ -9032,9 +9090,10 @@
       "incompatible": 0,
       "pairs_with_data": 5,
       "pairs_without_data": [
-       "Ceftriaxone",
-       "Cefepime",
        "Amikacin",
+       "Ampicillin / sulbactam",
+       "Cefepime",
+       "Ceftriaxone",
        "Gentamicin",
        "Levofloxacin"
       ]
@@ -9203,14 +9262,14 @@
     "fields_no_data": 2,
     "fields_not_applicable": 0,
     "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "stability.container_specific"
+     "reconstitution.manufacturer_differences"
     ],
     "no_data_fields": [
-     "compatibility.mixing",
-     "renal.paediatric_renal"
+     "compatibility.mixing"
     ],
-    "not_applicable_fields": []
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
    },
    "calc": {
     "unit": "IU",
@@ -9233,14 +9292,426 @@
     ]
    },
    "also_known_as": "Colistin (the older name for the same substance; doses are prescribed in international units of colistimethate sodium)"
+  },
+  "ampicillin-sulbactam": {
+   "id": "ampicillin-sulbactam",
+   "generic_name": "Ampicillin / sulbactam",
+   "atc": {
+    "value": "J01CR01",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, penicillin with a beta-lactamase inhibitor",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Skin and skin structure infections",
+     "Intra-abdominal infections",
+     "Gynaecological infections"
+    ],
+    "source": [
+     "unasyn-fda",
+     "enf2023"
+    ],
+    "status": "verified",
+    "note": "The formulary lists the same three groups; the FDA label names the organisms for each."
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "250 mg / 125 mg"
+     },
+     {
+      "strength": "500 mg / 250 mg"
+     },
+     {
+      "strength": "1000 mg / 500 mg"
+     },
+     {
+      "strength": "2000 mg / 1000 mg"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "note": "Ampicillin / sulbactam. The formulary lists these four strengths as available in Egypt."
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Unasyn 3 gm i.v./i.m. vial",
+     "name_ar": "يوناسين 3جرام فيال",
+     "manufacturer": "Mup / Pfizer",
+     "price_egp": "43.25",
+     "availability": "Availability unknown",
+     "source": "eg-amp-sulb-unasyn-3g",
+     "pack": null,
+     "price_note": "The listing carries no confirmed availability information for this product."
+    },
+    {
+     "name": "Unasyn 1500mg i.m./i.v.vial",
+     "name_ar": "يوناسين 1500مجم فيال",
+     "manufacturer": "Mup / Pfizer",
+     "price_egp": "40",
+     "availability": "Availability unknown",
+     "source": "eg-amp-sulb-unasyn-1500",
+     "pack": null,
+     "price_note": null
+    },
+    {
+     "name": "Sulbin 750mg vial",
+     "name_ar": "سالبين 750مجم فيال",
+     "manufacturer": "Pharco",
+     "price_egp": "35",
+     "availability": "Availability unknown",
+     "source": "eg-amp-sulb-sulbin-750",
+     "pack": null,
+     "price_note": null
+    },
+    {
+     "name": "Sulbin 375mg vial",
+     "name_ar": "سالبين 375 مجم فيال",
+     "manufacturer": "Pharco",
+     "price_egp": "27",
+     "availability": "Availability unknown",
+     "source": "eg-amp-sulb-sulbin-375",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "reconstitution": {
+    "vial": {
+     "value": "1.5 g vial with 3.2 mL of sterile water for injection; 3 g vial with 6.4 mL, giving 375 mg/mL total (ampicillin 250 mg/mL and sulbactam 125 mg/mL).",
+     "source": "unasyn-fda",
+     "status": "verified",
+     "note": "Volumes and concentrations as printed in Table 4 of the label for the 1.5 g and 3 g vials. The label does not give a reconstitution volume for the 250/125 mg or 500/250 mg vials."
+    },
+    "dilution": {
+     "value": "For infusion, dilute the reconstituted solution to a total of 3 to 45 mg/mL (ampicillin 2 to 30 mg/mL, sulbactam 1 to 15 mg/mL).",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "container": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The label read does not state the vial or container material."
+    },
+    "aseptic": {
+     "value": "Allow the solution to stand after dissolution so foam disperses, then inspect for complete dissolution before use.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "manufacturer_differences": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "Only the US Unasyn label and the Egyptian market listings were read. The Egyptian products' own SmPCs have not been read, so per-product differences are not recorded yet."
+    }
+   },
+   "administration": {
+    "iv_push": {
+     "value": "Over 10 to 15 minutes.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "infusion": {
+     "value": "In 50 to 100 mL of a compatible diluent over 15 to 30 minutes.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "im": {
+     "value": "Reconstitute with sterile water for injection or lidocaine hydrochloride injection for intramuscular use.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Store the dry powder at or below 30 C.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "after_dilution": {
+     "value": [
+      {
+       "diluent": "Sterile water for injection",
+       "concentration": "45 mg/mL total",
+       "use_period": "8 hours at 25 C; 48 hours at 4 C"
+      },
+      {
+       "diluent": "Sodium chloride 0.9%",
+       "concentration": "45 mg/mL total",
+       "use_period": "8 hours at 25 C; 48 hours at 4 C"
+      },
+      {
+       "diluent": "Sodium chloride 0.9% or sterile water",
+       "concentration": "30 mg/mL total",
+       "use_period": "72 hours at 4 C"
+      },
+      {
+       "diluent": "Glucose 5%",
+       "concentration": "30 mg/mL total",
+       "use_period": "2 hours at 25 C; 4 hours at 4 C"
+      },
+      {
+       "diluent": "Lactated Ringer's",
+       "concentration": "45 mg/mL total",
+       "use_period": "8 hours at 25 C; 24 hours at 4 C"
+      },
+      {
+       "diluent": "Sodium lactate M/6",
+       "concentration": "45 mg/mL total",
+       "use_period": "8 hours at 25 C; 8 hours at 4 C"
+      }
+     ],
+     "source": "unasyn-fda",
+     "status": "verified",
+     "section": "Table 5, storage of diluted solutions",
+     "note": "The label's own table, for the concentrations listed. Periods for other concentrations and diluents are in the table in the label and are not reproduced here."
+    },
+    "light_protection": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The label read does not state a light-protection requirement."
+    },
+    "container_specific": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "No container-specific stability is stated in the label read."
+    }
+   },
+   "compatibility": {
+    "infusion_fluids": {
+     "value": "Sterile water for injection, sodium chloride 0.9%, glucose 5%, lactated Ringer's, sodium lactate M/6, glucose 5% in sodium chloride 0.45%, 10% invert sugar - each with its own concentration limit and use period.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "incompatibilities": {
+     "value": "Aminoglycosides must be reconstituted and administered separately, because aminopenicillins inactivate them in vitro.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "y_site": {
+     "value": "Stabilis 4.0 holds Y-site results for 3 of the 11 other antibiotics in this module (2 compatible, 4 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium.",
+     "source": "stabilis",
+     "status": "verified",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine B Braun SmPC (3549) (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC (3520) (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin sulphate (Cidomyc SmPC (3643) (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1/0.5 to 50/25 mg/mL",
+       "other_concentration": "20 mg/mL",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674) (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1/0.5 to 250/125 mg/mL",
+       "other_concentration": "2 mg/mL",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674) (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "250/125 mg/mL",
+       "other_concentration": "20 mg/mL",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674) (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522.",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 6,
+      "compatible": 2,
+      "incompatible": 4,
+      "pairs_with_data": 3,
+      "pairs_without_data": [
+       "Meropenem",
+       "Piperacillin / Tazobactam",
+       "Ceftriaxone",
+       "Cefepime",
+       "Ceftazidime",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Colistimethate sodium"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1674",
+       "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522."
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin) - Summary of Product Characteristics"
+      }
+     ]
+    }
+   },
+   "dosing": {
+    "adult": {
+     "value": "1.5 g (ampicillin 1 g with sulbactam 0.5 g) to 3 g (ampicillin 2 g with sulbactam 1 g) every 6 hours; total sulbactam not above 4 g/day.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "max_sulbactam": {
+     "value": "4 g/day",
+     "source": "unasyn-fda",
+     "status": "verified"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "CrCl 30 mL/min or more: 1.5 to 3 g every 6 to 8 hours. CrCl 15 to 29: every 12 hours. CrCl 5 to 14: every 24 hours.",
+     "source": "unasyn-fda",
+     "status": "verified"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "references": {
+    "value": [
+     "Egyptian National Antimicrobial Formulary 2023",
+     "UNASYN (ampicillin and sulbactam) for injection, USP - prescribing information, Pfizer, 2025",
+     "Dose Drugs public price listing, product pages for Unasyn and Sulbin"
+    ],
+    "status": "verified",
+    "source": [
+     "enf2023",
+     "unasyn-fda",
+     "eg-amp-sulb-unasyn-3g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 21,
+    "fields_pending": 1,
+    "fields_no_data": 3,
+    "fields_not_applicable": 0,
+    "pending_fields": [
+     "reconstitution.manufacturer_differences",
+     "renal.institutional"
+    ],
+    "no_data_fields": [
+     "stability.light_protection",
+     "stability.container_specific",
+     "reconstitution.container"
+    ],
+    "not_applicable_fields": [
+     "renal.institutional"
+    ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     250,
+     500,
+     1000,
+     2000
+    ],
+    "reconstituted_concentration": 375,
+    "infusion_min": 3,
+    "infusion_max": 45,
+    "diluents": [
+     "sterile water for injection",
+     "0.9% sodium chloride",
+     "5% dextrose",
+     "lactated Ringer's",
+     "sodium lactate M/6"
+    ],
+    "source": "unasyn-fda",
+    "note": "Strengths and concentrations are of ampicillin plus sulbactam together, which is how the product is labelled: 1.5 g means 1 g ampicillin with 0.5 g sulbactam. The 375 mg/mL is the reconstituted concentration and 3 to 45 mg/mL the infusion range, both printed in the label. The label gives no reconstitution volume for the 250/125 mg or 500/250 mg vials.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   }
   }
  },
  "summary": {
-  "drugs": 11,
-  "egyptian_products": 198,
-  "fields_verified": 328,
-  "fields_pending": 29,
-  "fields_no_data": 12,
+  "drugs": 12,
+  "egyptian_products": 202,
+  "fields_verified": 349,
+  "fields_pending": 30,
+  "fields_no_data": 15,
   "fields_not_applicable": 0
  },
  "calculator_support": {

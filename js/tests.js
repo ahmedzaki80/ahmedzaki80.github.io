@@ -26,7 +26,10 @@
         ok('data loads', !!data && !!data.drugs, 'no data');
         if (!data || !data.drugs) return finish();
 
-        eq('eleven records', (data.drug_order || []).length, 11);
+        ok('the published list has records behind every entry', (data.drug_order || []).every(function (id) { return !!data.drugs[id]; }));
+        ok('every record is in the published list', Object.keys(data.drugs).every(function (id) { return (data.drug_order || []).indexOf(id) >= 0; }),
+            Object.keys(data.drugs).filter(function (id) { return (data.drug_order || []).indexOf(id) < 0; }).join(', '));
+        eq('the summary counts the same number of drugs', data.summary && data.summary.drugs, (data.drug_order || []).length);
         (data.drug_order || []).forEach(function (id) {
             var d = data.drugs[id];
             ok('record exists: ' + id, !!d);
