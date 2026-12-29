@@ -931,3 +931,75 @@ table.rec-table tr:last-child td {
     font-size: 14px;
     color: #33405a;
 }
+
+/* Four field states. Amber means we have not looked; grey means the source
+   says nothing; muted means the question does not apply. */
+
+.field.state-pending,
+.field.unverified {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin: 10px 0;
+}
+
+.field.state-no-data {
+    background: #f4f6f9;
+    border: 1px solid #dde3ea;
+    border-left: 3px solid #9aa7b8;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin: 10px 0;
+    color: #46536a;
+}
+
+.field.state-na {
+    background: transparent;
+    border: 1px dashed #d8dee7;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin: 10px 0;
+    color: var(--muted);
+}
+
+.tag-neutral {
+    background: #eef1f5;
+    color: #46536a;
+    border: 1px solid #dde3ea;
+}
+
+.tag-muted {
+    background: transparent;
+    color: var(--muted);
+    border: 1px dashed #d8dee7;
+}
+
+.rec-states {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4a5670;
+}
+
+/* The printed label states what its expiry rests on. */
+.label-row--warn .label-value,
+.lbl-basis--pending,
+.lbl-basis--no_data,
+.lbl-basis--none {
+    color: #8a5a00;
+    font-weight: 600;
+}
+
+.label-disclaimer {
+    font-size: 7pt;
+    line-height: 1.25;
+    color: #444;
+    border-top: 0.5pt dashed #999;
+    margin-top: 2mm;
+    padding-top: 1mm;
+}
+
+.rec-disclaimer {
+    border-left: 3px solid var(--amber-line);
+    padding-left: 10px;
+}

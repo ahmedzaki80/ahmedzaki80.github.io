@@ -153,6 +153,28 @@
         }).join(',') + '</sup>';
     }
 
+    // Four states, and the page must never let one look like another.
+    var STATE_META = {
+        pending: {
+            cls: 'state-pending',
+            tag: 'tag-warn',
+            label: 'Data pending verification',
+            fallback: 'A source for this field has not been read yet.',
+        },
+        no_data: {
+            cls: 'state-no-data',
+            tag: 'tag-neutral',
+            label: 'No available data',
+            fallback: 'The source read for this record states nothing on this point.',
+        },
+        not_applicable: {
+            cls: 'state-na',
+            tag: 'tag-muted',
+            label: 'Not applicable',
+            fallback: 'This field does not apply to this product.',
+        },
+    };
+
     function renderTable(rows, data) {
         if (!rows.length) return '';
         var keys = [];
@@ -199,10 +221,11 @@
             if (!plain) return '';
             return '<div class="field"><div class="field-title">' + esc(label(key)) + '</div>' + plain + '</div>';
         }
-        if (field.status === 'unverified') {
-            return '<div class="field unverified">' +
-                '<div class="field-title">' + esc(label(key)) + '<span class="tag tag-warn">Requires verification</span></div>' +
-                '<p>' + esc(field.note || 'No source was available for this field.') + '</p></div>';
+        if (field.status !== 'verified') {
+            var st = STATE_META[field.status] || STATE_META.pending;
+            return '<div class="field ' + st.cls + '">' +
+                '<div class="field-title">' + esc(label(key)) + '<span class="tag ' + st.tag + '">' + st.label + '</span></div>' +
+                '<p>' + esc(field.note || st.fallback) + '</p></div>';
         }
         var body = renderValue(field.value, data);
         if (!body) return '';
@@ -229,7 +252,7 @@
             return table ? '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + table + '</section>' : '';
         }
         if (isField(node)) {
-            if (node.status === 'unverified') {
+            if (node.status !== 'verified') {
                 return '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + renderField(key, node, data) + '</section>';
             }
             var single = renderValue(node.value, data);
@@ -285,9 +308,16 @@
             '<p class="rec-sub">' + esc(drug.drug_class && drug.drug_class.value) + ' · ' + esc(drug.atc && drug.atc.value) + '</p>' +
             '<p class="rec-meta">Last verified <strong>' + esc(drug.last_verified) + '</strong> · ' +
             '<span class="tag tag-live">' + (v.fields_verified || 0) + ' fields verified</span> ' +
-            (v.fields_unverified ? '<span class="tag tag-warn">' + v.fields_unverified + ' require verification</span>' : '') +
+            (v.fields_pending ? '<span class="tag tag-warn">' + v.fields_pending + ' pending verification</span> ' : '') +
+            (v.fields_no_data ? '<span class="tag tag-neutral">' + v.fields_no_data + ' with no available data</span> ' : '') +
+            (v.fields_not_applicable ? '<span class="tag tag-muted">' + v.fields_not_applicable + ' not applicable</span>' : '') +
             '</p>' +
+            '<p class="rec-note rec-states">Each field is in one of four states. <strong>Verified</strong>: the value comes from the source beside it. ' +
+            '<strong>Data pending verification</strong>: a source exists but has not been read, so the field is empty. ' +
+            '<strong>No available data</strong>: the source was read and states nothing on this point. ' +
+            '<strong>Not applicable</strong>: the question does not apply to this product.</p>' +
             '<p class="rec-note">Every value below comes from the product label cited beside it. Nothing here is a prescribing instruction: check the current product information and local policy before use.</p>' +
+            '<p class="rec-note rec-disclaimer"><strong>Locally prepared reference material pending pharmacist verification. Not a validated dispensing system.</strong></p>' +
             '<p><a class="calc-btn" style="display:inline-block;text-decoration:none;" href="/antibiotics/labels.html?drug=' +
             encodeURIComponent(drug.id) + '">Print a label for this drug \u2192</a></p>' +
             '</header>';
@@ -341,7 +371,9 @@
                         '<span class="drug-row-sub">' + esc(d.drug_class.value) + '</span></span>' +
                         '<span class="drug-row-side">' + (d.egyptian_products || []).length + ' Egyptian products · ' +
                         (v.fields_verified || 0) + ' fields verified' +
-                        (v.fields_unverified ? ' · ' + v.fields_unverified + ' to verify' : '') + '</span>' +
+                        (v.fields_pending ? ' · ' + v.fields_pending + ' pending' : '') +
+                        (v.fields_no_data ? ' · ' + v.fields_no_data + ' no data' : '') +
+                        (v.fields_not_applicable ? ' · ' + v.fields_not_applicable + ' not applicable' : '') + '</span>' +
                         '</a></li>';
                 }).join('');
                 if (empty) empty.style.display = shown.length ? 'none' : 'block';

@@ -142,6 +142,14 @@
             warnings.push('No expiry will be printed. The product label states an in-use stability; set the discard time deliberately.');
         }
 
+        // The expiry is only as good as the stability it came from. The label
+        // prints the basis on its face, so a reader cannot mistake an unverified
+        // stability for a confirmed one.
+        var basis = src.expiryBasis || { state: 'none', text: 'No in-use stability is recorded for this product; the expiry is set by local policy.' };
+        if (text(src.expiry) && basis.state !== 'verified') {
+            warnings.push('The expiry is printed with its basis shown as not verified. Confirm the discard time against the product information before use.');
+        }
+
         var d = dims(src.size, src.orientation);
 
         var built = {
@@ -159,6 +167,8 @@
             finalVolume: finalVolume ? trimNumber(volumeNumber) + ' mL' : '',
             rate: rate > 0 ? trimNumber(rate) + ' mL/hour' : '',
             expiry: text(src.expiry),
+            expiryBasis: basis.text,
+            expiryBasisState: basis.state,
             preparedBy: text(src.preparedBy),
             prepared: src.prepared instanceof Date ? src.prepared : new Date(),
             size: d.size,
@@ -177,6 +187,7 @@
         if (m.concentration) rows.push(['Concentration', m.concentration]);
         if (m.rate) rows.push(['Rate', m.rate]);
         if (m.expiry) rows.push(['Expiry', m.expiry]);
+        if (m.expiry && m.expiryBasis) rows.push(['Expiry basis', m.expiryBasis]);
         if (m.preparedBy) rows.push(['Prepared by', m.preparedBy]);
         return rows;
     }
@@ -184,7 +195,8 @@
     function html(m) {
         if (!m) return '';
         var rows = rowsFor(m).map(function (row) {
-            return '<div class="label-row">' +
+            var warn = row[0] === 'Expiry basis' && m.expiryBasisState !== 'verified';
+            return '<div class="label-row' + (warn ? ' label-row--warn' : '') + '">' +
                 '<span class="label-key">' + esc(row[0]) + '</span>' +
                 '<span class="label-value">' + esc(row[1]) + '</span>' +
                 '</div>';
@@ -206,7 +218,8 @@
             '</div>' +
             '<div class="label-rows">' + rows + '</div>' +
             '</div>' +
-            '<div class="label-stamp">' + esc(stamp(m.prepared)) + '</div>' +
+            '<div class="label-footer">' + esc(stamp(m.prepared)) +
+            ' · locally prepared reference material, pending pharmacist verification, not a validated dispensing system</div>' +
             '</div>';
     }
 

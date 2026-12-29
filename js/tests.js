@@ -53,9 +53,14 @@
             ok(id + ': every verified field has a resolvable source', missing.length === 0,
                 missing.slice(0, 3).map(function (f) { return f.path; }).join(', '));
 
-            // unverified fields must carry a note explaining what is missing
-            var noNote = fields.filter(function (f) { return f.node.status === 'unverified' && !f.node.note; });
-            ok(id + ': every unverified field explains itself', noNote.length === 0,
+            // every field is in one of the four states, and every field that is
+            // not verified must say why it is empty
+            var STATES = ['verified', 'pending', 'no_data', 'not_applicable', 'not_supplied'];
+            var badState = fields.filter(function (f) { return STATES.indexOf(f.node.status) < 0; });
+            ok(id + ': every field is in one of the four states', badState.length === 0,
+                JSON.stringify(badState.slice(0, 3).map(function (f) { return f.path + '=' + f.node.status; })));
+            var noNote = fields.filter(function (f) { return f.node.status !== 'verified' && !f.node.note; });
+            ok(id + ': every field that is not verified explains itself', noNote.length === 0,
                 noNote.slice(0, 3).map(function (f) { return f.path; }).join(', '));
 
             // no field may be verified with a null value
@@ -116,16 +121,19 @@
                 var c = tally(dr, {});
                 var v = dr.verification || {};
                 eq('counts: ' + id + ' verified fields match the stored count', v.fields_verified, c.verified || 0);
-                eq('counts: ' + id + ' unverified fields match the stored count', v.fields_unverified, c.unverified || 0);
+                eq('counts: ' + id + ' pending fields match the stored count', v.fields_pending, c.pending || 0);
+                eq('counts: ' + id + ' no-data fields match the stored count', v.fields_no_data, c.no_data || 0);
+                eq('counts: ' + id + ' not-applicable fields match the stored count', v.fields_not_applicable, c.not_applicable || 0);
             });
-            var totalVerified = 0, totalUnverified = 0;
+            var totals = { verified: 0, pending: 0, no_data: 0, not_applicable: 0 };
             Object.keys(data.drugs).forEach(function (id) {
                 var c = tally(data.drugs[id], {});
-                totalVerified += (c.verified || 0);
-                totalUnverified += (c.unverified || 0);
+                Object.keys(totals).forEach(function (st) { totals[st] += (c[st] || 0); });
             });
-            eq('counts: the summary verified total matches the records', data.summary.fields_verified, totalVerified);
-            eq('counts: the summary unverified total matches the records', data.summary.fields_unverified, totalUnverified);
+            eq('counts: the summary verified total matches the records', data.summary.fields_verified, totals.verified);
+            eq('counts: the summary pending total matches the records', data.summary.fields_pending, totals.pending);
+            eq('counts: the summary no-data total matches the records', data.summary.fields_no_data, totals.no_data);
+            eq('counts: the summary not-applicable total matches the records', data.summary.fields_not_applicable, totals.not_applicable);
         })();
 
         // ---- calculator logic ----
@@ -239,6 +247,19 @@
                 ok(id + ': a label builds from the record', m.ok, JSON.stringify(m.errors));
                 ok(id + ': the label carries the record unit', L.html(m.model).indexOf(du) >= 0);
             });
+
+            // The expiry must carry its basis on the face of the label, so an
+            // unverified stability cannot print as a confirmed discard time.
+            var withPending = L.model(Object.assign({}, base, { expiryBasis: { state: 'pending', text: 'The in-use stability source is UNVERIFIED; confirm the discard time before use.' } }));
+            var pendingMarkup = L.html(withPending.model);
+            ok('labels: an unverified expiry basis is printed on the label', pendingMarkup.indexOf('UNVERIFIED') >= 0);
+            ok('labels: the expiry basis row is present', pendingMarkup.indexOf('Expiry basis') >= 0);
+            ok('labels: an unverified expiry basis is marked in the markup', pendingMarkup.indexOf('label-row--warn') >= 0);
+            ok('labels: an unverified expiry raises a warning', withPending.warnings.some(function (w) { return /not verified/i.test(w); }), JSON.stringify(withPending.warnings));
+            var withVerified = L.model(Object.assign({}, base, { expiryBasis: { state: 'verified', text: 'From the label in-use stability, verified.' } }));
+            ok('labels: a verified expiry basis is not marked as a warning', L.html(withVerified.model).indexOf('label-row--warn') < 0);
+            ok('labels: the label says it is not a validated dispensing system', /not a validated dispensing system/i.test(pendingMarkup) >= 0);
+            ok('labels: a label with no basis still states one', L.html(L.model(base).model).indexOf('Expiry basis') >= 0);
 
             close('labels: concentration is dose over volume', L.concentration(1000, 200), 5, 0.001);
             ok('labels: no concentration without a volume', L.concentration(1000, '') === null);

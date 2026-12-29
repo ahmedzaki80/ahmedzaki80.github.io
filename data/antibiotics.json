@@ -11,7 +11,8 @@
   "vancomycin": "The product label is the basis and remains the recommendation. AUC-guided monitoring from the 2020 ASH/IDSA/PIDS/SIDP consensus guideline is carried as a separate, sourced field under clinical dosing, not as a replacement for label dosing.",
   "presentations": "Egyptian market presentations are listed as sold, with the manufacturer and the official public price where the listing gives one.",
   "not_cited": "Lexicomp, AHFS, Sanford, Micromedex and UpToDate are not cited anywhere in this file because their content was not read.",
-  "use": "Clinical decision support only. Every value must be checked against the current product information and local policy before preparation or administration."
+  "use": "Clinical decision support only. Every value must be checked against the current product information and local policy before preparation or administration.",
+  "states": "Every field carries one of four states. Verified: the value comes from the named source. Data pending verification: a source exists but has not been read or could not be read, so the field is empty. No available data: the source was read and states nothing on this point, so the field is empty because the answer is not in the document. Not applicable: the question does not apply to this product. A field is never left looking merely blank."
  },
  "sources": {
   "smpc-meropenem-500": {
@@ -538,7 +539,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the Pfizer Meronem SmPC was read. Other manufacturers' meropenem products were not compared; a formulation-specific difference cannot be excluded and requires verification."
     }
    },
@@ -604,13 +605,13 @@
     "light_protection": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The SmPC gives no light-protection requirement for the reconstituted or diluted solution."
     },
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data are given beyond the glass vial; stability in other container types requires verification."
     }
    },
@@ -631,13 +632,13 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data. Any Y-site administration requires verification against a compatibility reference."
     },
     "incompatibilities": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No drug-by-drug incompatibility list is given in the SmPC beyond the general mixing restriction."
     }
    },
@@ -811,15 +812,19 @@
    },
    "verification": {
     "fields_verified": 37,
-    "fields_unverified": 5,
+    "fields_pending": 4,
+    "fields_no_data": 1,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities"
-    ]
+    ],
+    "no_data_fields": [
+     "stability.light_protection"
+    ],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -1022,7 +1027,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the Milpharm SmPC was read. Other manufacturers' vials were not compared; reconstitution volume differences cannot be excluded and require verification."
     }
    },
@@ -1040,7 +1045,7 @@
     "warnings": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC section read gives no additional administration warnings beyond the 30-minute infusion; section 4.4 warnings on hypersensitivity and C. difficile were not transcribed into this record."
     }
    },
@@ -1072,13 +1077,13 @@
     "light_protection": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The SmPC gives no light-protection requirement."
     },
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the glass vial; stability in bags or other containers requires verification."
     }
    },
@@ -1099,13 +1104,13 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data. Y-site administration requires verification against a compatibility reference."
     },
     "incompatibilities": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
     }
    },
@@ -1210,7 +1215,7 @@
     "peritoneal_dialysis": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The SmPC does not give a peritoneal dialysis dose."
     },
     "hepatic": {
@@ -1248,17 +1253,21 @@
    },
    "verification": {
     "fields_verified": 28,
-    "fields_unverified": 7,
+    "fields_pending": 5,
+    "fields_no_data": 2,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
      "administration.warnings",
-     "stability.light_protection",
      "stability.container_specific",
      "compatibility.y_site",
-     "compatibility.incompatibilities",
+     "compatibility.incompatibilities"
+    ],
+    "no_data_fields": [
+     "stability.light_protection",
      "renal.peritoneal_dialysis"
-    ]
+    ],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg piperacillin",
@@ -1576,7 +1585,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the hameln SmPC was read. Other manufacturers' vials were not compared; a formulation-specific difference cannot be excluded and requires verification."
     }
    },
@@ -1652,7 +1661,7 @@
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the glass vial; stability in bags requires verification."
     }
    },
@@ -1675,13 +1684,13 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data. Y-site administration requires verification against a compatibility reference."
     },
     "incompatibilities": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
     }
    },
@@ -1923,14 +1932,17 @@
    },
    "verification": {
     "fields_verified": 39,
-    "fields_unverified": 4,
+    "fields_pending": 4,
+    "fields_no_data": 0,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities"
-    ]
+    ],
+    "no_data_fields": [],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -2545,7 +2557,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the Wockhardt SmPC was read; other manufacturers' vials were not compared."
     }
    },
@@ -2594,7 +2606,7 @@
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the glass vial."
     }
    },
@@ -2624,7 +2636,7 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     }
    },
@@ -2750,13 +2762,16 @@
    },
    "verification": {
     "fields_verified": 28,
-    "fields_unverified": 3,
+    "fields_pending": 3,
+    "fields_no_data": 0,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
      "compatibility.y_site"
-    ]
+    ],
+    "no_data_fields": [],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -3178,7 +3193,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the Renapime SmPC was read; other manufacturers' vials were not compared."
     }
    },
@@ -3228,7 +3243,7 @@
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the glass vial."
     }
    },
@@ -3248,13 +3263,13 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     },
     "incompatibilities": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
     }
    },
@@ -3388,14 +3403,17 @@
    },
    "verification": {
     "fields_verified": 29,
-    "fields_unverified": 4,
+    "fields_pending": 4,
+    "fields_no_data": 0,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities"
-    ]
+    ],
+    "no_data_fields": [],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -3870,7 +3888,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only one manufacturer's ceftazidime SmPC was read; others were not compared."
     }
    },
@@ -3913,7 +3931,7 @@
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the glass vial."
     }
    },
@@ -3934,13 +3952,13 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     },
     "incompatibilities": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
     }
    },
@@ -4011,7 +4029,7 @@
     "duration": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The SmPC does not give a fixed treatment duration for ceftazidime."
     }
    },
@@ -4083,15 +4101,19 @@
    },
    "verification": {
     "fields_verified": 27,
-    "fields_unverified": 5,
+    "fields_pending": 4,
+    "fields_no_data": 1,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
      "compatibility.y_site",
-     "compatibility.incompatibilities",
+     "compatibility.incompatibilities"
+    ],
+    "no_data_fields": [
      "dosing.duration"
-    ]
+    ],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -4260,7 +4282,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the Merck Primaxin label was read; other manufacturers' vials were not compared."
     }
    },
@@ -4299,13 +4321,13 @@
     "light_protection": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "No light-protection requirement was found in the label sections read."
     },
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the vial."
     }
    },
@@ -4328,7 +4350,7 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The label gives no Y-site compatibility data; Y-site administration requires verification."
     },
     "incompatibilities": {
@@ -4387,7 +4409,7 @@
     "duration": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The label does not state a fixed treatment duration."
     }
    },
@@ -4456,15 +4478,19 @@
    },
    "verification": {
     "fields_verified": 26,
-    "fields_unverified": 5,
+    "fields_pending": 3,
+    "fields_no_data": 2,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
-     "stability.light_protection",
      "stability.container_specific",
-     "compatibility.y_site",
+     "compatibility.y_site"
+    ],
+    "no_data_fields": [
+     "stability.light_protection",
      "dosing.duration"
-    ]
+    ],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg imipenem",
@@ -4769,7 +4795,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the hameln SmPC was read; other manufacturers' ampoules were not compared."
     }
    },
@@ -4813,7 +4839,7 @@
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the vial."
     }
    },
@@ -4834,13 +4860,13 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     },
     "incompatibilities": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
     }
    },
@@ -4961,14 +4987,17 @@
    },
    "verification": {
     "fields_verified": 29,
-    "fields_unverified": 4,
+    "fields_pending": 4,
+    "fields_no_data": 0,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
      "compatibility.y_site",
      "compatibility.incompatibilities"
-    ]
+    ],
+    "no_data_fields": [],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -5144,7 +5173,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the Cidomycin SmPC was read; other manufacturers' ampoules were not compared."
     }
    },
@@ -5177,19 +5206,19 @@
     "after_dilution": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The SmPC gives no in-use stability period for a diluted infusion solution."
     },
     "light_protection": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "No light-protection requirement is stated."
     },
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data."
     }
    },
@@ -5197,19 +5226,19 @@
     "infusion_fluids": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The SmPC does not list compatible infusion fluids in the sections read; the infusion volume is limited to 100 mL."
     },
     "mixing": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "No mixing statement was captured from the SmPC sections read."
     },
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     }
    },
@@ -5330,17 +5359,21 @@
    },
    "verification": {
     "fields_verified": 22,
-    "fields_unverified": 7,
+    "fields_pending": 3,
+    "fields_no_data": 4,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
+     "stability.container_specific",
+     "compatibility.y_site"
+    ],
+    "no_data_fields": [
      "stability.after_dilution",
      "stability.light_protection",
-     "stability.container_specific",
      "compatibility.infusion_fluids",
-     "compatibility.mixing",
-     "compatibility.y_site"
-    ]
+     "compatibility.mixing"
+    ],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -5479,13 +5512,13 @@
     "note": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The Egyptian listing includes a 750 mg/30 mL concentrate for infusion; the SmPC read covers only the 5 mg/mL ready-to-use solution, so preparation of the concentrate requires verification."
     },
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only one manufacturer's 5 mg/mL infusion SmPC was read; other presentations were not compared."
     }
    },
@@ -5546,7 +5579,7 @@
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     },
     "incompatibilities": {
@@ -5649,13 +5682,16 @@
    },
    "verification": {
     "fields_verified": 22,
-    "fields_unverified": 3,
+    "fields_pending": 3,
+    "fields_no_data": 0,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.note",
      "reconstitution.manufacturer_differences",
      "compatibility.y_site"
-    ]
+    ],
+    "no_data_fields": [],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "mg",
@@ -5798,7 +5834,7 @@
     "manufacturer_differences": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "Only the Colomycin SmPC was read; other manufacturers' vials were not compared."
     }
    },
@@ -5851,7 +5887,7 @@
     "container_specific": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "No container-specific stability data beyond the vial."
     }
    },
@@ -5866,13 +5902,13 @@
     "mixing": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "The SmPC does not state a general mixing rule for colistimethate in the sections read."
     },
     "y_site": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "pending",
      "note": "The SmPC gives no Y-site compatibility data; Y-site administration requires verification."
     }
    },
@@ -5996,7 +6032,7 @@
     "paediatric_renal": {
      "value": null,
      "source": null,
-     "status": "unverified",
+     "status": "no_data",
      "note": "No dose recommendations have been established in children with impaired renal function."
     },
     "hepatic": {
@@ -6024,15 +6060,19 @@
    },
    "verification": {
     "fields_verified": 30,
-    "fields_unverified": 5,
+    "fields_pending": 3,
+    "fields_no_data": 2,
     "fields_not_applicable": 0,
-    "unverified_fields": [
+    "pending_fields": [
      "reconstitution.manufacturer_differences",
      "stability.container_specific",
+     "compatibility.y_site"
+    ],
+    "no_data_fields": [
      "compatibility.mixing",
-     "compatibility.y_site",
      "renal.paediatric_renal"
-    ]
+    ],
+    "not_applicable_fields": []
    },
    "calc": {
     "unit": "IU",
@@ -6057,7 +6097,9 @@
   "drugs": 11,
   "egyptian_products": 198,
   "fields_verified": 317,
-  "fields_unverified": 52
+  "fields_pending": 40,
+  "fields_no_data": 12,
+  "fields_not_applicable": 0
  },
  "calculator_support": {
   "note": "The numeric inputs the IV preparation calculator uses, per drug, with the source each one came from. A null means the label read does not state that value; the calculator then refuses to use it rather than assuming one.",

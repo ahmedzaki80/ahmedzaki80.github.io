@@ -28,7 +28,7 @@
     line-height: 1.15;
     display: flex;
     flex-direction: column;
-    gap: 1.2mm;
+    gap: 1mm;
     overflow: hidden;
 }
 
@@ -104,15 +104,27 @@
     text-align: right;
 }
 
-/* ---- sizes, portrait ---- */
-.label--50x70 {
-    padding: 2.5mm;
-    font-size: 8.5pt;
+/* The footer carries the printed time and the standing caveat in one line, so
+   it fits inside a 50 x 70 mm label without clipping. */
+.label-footer {
+    margin-top: auto;
+    border-top: 0.2mm dashed #999;
+    padding-top: 0.6mm;
+    font-size: 6pt;
+    line-height: 1.15;
+    color: #222;
+    text-align: left;
 }
 
-.label--50x70 .label-band { font-size: 8pt; }
-.label--50x70 .label-row { padding: 0.6mm 0; }
-.label--50x70 .label-drug { font-size: 11pt; }
+/* ---- sizes, portrait ---- */
+.label--50x70 {
+    padding: 2mm;
+    font-size: 7.5pt;
+}
+
+.label--50x70 .label-band { font-size: 7pt; padding: 0.8mm 0 0.7mm; }
+.label--50x70 .label-row { padding: 0.3mm 0; }
+.label--50x70 .label-drug { font-size: 10pt; }
 .label--50x70 .label-brand { font-size: 7.5pt; }
 
 .label--50x100 {
@@ -159,13 +171,23 @@
 .label--landscape.label--50x70 .label-drug { font-size: 9pt; }
 .label--landscape.label--50x70 .label-brand { font-size: 7pt; }
 
+/* The two-column landscape layout is shorter than the portrait one, so it
+   needs its own smaller type to keep the footer inside the label. */
+.label--landscape .label-row { padding: 0.25mm 0; }
+.label--landscape .label-footer { font-size: 5pt; }
+.label--landscape.label--50x70 { font-size: 6.8pt; }
+.label--landscape.label--50x70 .label-band { font-size: 6.5pt; padding: 0.6mm 0; }
+.label--landscape.label--50x70 .label-drug { font-size: 8.5pt; }
+.label--100x100 { font-size: 10.5pt; }
+.label--100x100 .label-row { padding: 1.1mm 0; }
+
 .label--landscape.label--50x100 {
-    padding: 2.5mm;
-    font-size: 9pt;
+    padding: 1.5mm;
+    font-size: 6.8pt;
 }
 
-.label--landscape.label--50x100 .label-band { font-size: 8.5pt; }
-.label--landscape.label--50x100 .label-drug { font-size: 10pt; }
+.label--landscape.label--50x100 .label-band { font-size: 6.5pt; padding: 0.6mm 0; }
+.label--landscape.label--50x100 .label-drug { font-size: 9pt; }
 
 /* ---- printing ---- */
 @media print {

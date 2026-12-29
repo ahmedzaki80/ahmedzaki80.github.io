@@ -56,7 +56,34 @@
             if (['unopened', 'microbiological', 'light_protection', 'container_specific', 'freezing'].indexOf(k) >= 0) continue;
             if (st[k] && st[k].value) return st[k];
         }
+        // Nothing with a value. If the record does carry a stability field that
+        // is pending or has no data, that is the field the expiry rests on, and
+        // the label must say which of the two it is.
+        for (var m = 0; m < STABILITY_PREFERENCE.length; m++) {
+            var g = st[STABILITY_PREFERENCE[m]];
+            if (g && (g.status === 'pending' || g.status === 'no_data')) return g;
+        }
+        for (var n = 0; n < keys.length; n++) {
+            var h = st[keys[n]];
+            if (h && (h.status === 'pending' || h.status === 'no_data')) return h;
+        }
         return null;
+    }
+
+    // What the printed expiry rests on. Printed on the label itself, because an
+    // expiry from an unverified stability must not look like a verified one.
+    function expiryBasis() {
+        var st = stabilityField();
+        if (!st) {
+            return { state: 'none', text: 'No in-use stability is recorded; the expiry is set by local policy.' };
+        }
+        if (st.status === 'verified') {
+            return { state: 'verified', text: 'From the label in-use stability, verified.' };
+        }
+        if (st.status === 'no_data') {
+            return { state: 'no_data', text: 'The source read states no in-use stability; the expiry is set by local policy, not by a source.' };
+        }
+        return { state: 'pending', text: 'The in-use stability source is UNVERIFIED; confirm the discard time before use.' };
     }
 
     function fillDrugs() {
@@ -96,12 +123,18 @@
             return;
         }
 
+        var basis = expiryBasis();
         if (st && st.value) {
             stability.innerHTML = '<strong>In-use stability in the record:</strong> ' + esc(st.value) +
                 (st.source ? ' ' + chip(st.source) : '') +
-                '. Set the expiry from this and from local policy; nothing is filled in for you.';
+                (st.status !== 'verified' ? ' <span class="tag tag-warn">' + (st.status === 'no_data' ? 'No available data' : 'Data pending verification') + '</span>' : '') +
+                '. Set the expiry from this and from local policy; nothing is filled in for you.' +
+                '<br><span class="lbl-basis lbl-basis--' + esc(basis.state) + '"><strong>What the printed expiry will say:</strong> ' + esc(basis.text) + '</span>';
         } else {
-            stability.innerHTML = 'No in-use stability is recorded for this product. Set the expiry from the product information.';
+            stability.innerHTML = (st && st.status === 'no_data'
+                ? 'No in-use stability is stated in the source read for this product. Set the expiry from local policy and say so on the label.'
+                : 'No in-use stability is recorded for this product. Set the expiry from the product information.') +
+                '<br><span class="lbl-basis lbl-basis--none"><strong>What the printed expiry will say:</strong> ' + esc(basis.text) + '</span>';
         }
 
         var c = d.calc || {};
@@ -141,6 +174,7 @@
             diluent: $('lblDiluent').value,
             rate: $('lblRate').value,
             expiry: $('lblExpiry').value,
+            expiryBasis: expiryBasis(),
             preparedBy: $('lblPreparedBy').value,
             size: $('lblSize').value,
             orientation: $('lblOrientation').value,
