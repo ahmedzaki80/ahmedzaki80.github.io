@@ -159,6 +159,24 @@
         var r5 = C.ivPreparation({ dose: 500, vialStrength: 500, reconstitutedConcentration: 0, finalVolume: 100 });
         ok('iv: refuses a zero concentration', !r5.ok);
 
+        // Every drug must be preparable from the values its own record carries.
+        // This is the guard for the two drugs that could not calculate at all
+        // before the audit.
+        (data.drug_order || Object.keys(data.drugs)).forEach(function (id) {
+            var c = data.drugs[id].calc || {};
+            var vial = (c.vial_strengths || [])[0];
+            var res = C.ivPreparation({
+                dose: vial, vialStrength: vial,
+                reconstitutedConcentration: c.reconstituted_concentration,
+                finalVolume: 100,
+                concentrationRange: { min: c.infusion_min, max: c.infusion_max },
+                rangeBasis: c.range_basis || null,
+                unit: c.unit,
+            });
+            ok('calc: ' + id + ' can be prepared from its record', res.ok, JSON.stringify(res.errors));
+            ok('calc: ' + id + ' gives a positive drug volume', res.ok && res.drugVolume > 0);
+        });
+
         // C9: a single stated infusion concentration is a ceiling, not a band.
         var s1 = C.ivPreparation({ dose: 1000, vialStrength: 1000, reconstitutedConcentration: 100, finalVolume: 100, concentrationRange: { min: 50, max: 50 }, unit: 'mg' });
         ok('iv: 1 g in 100 mL under a single stated 50 mg/mL is not flagged', s1.ok && s1.warnings.length === 0, JSON.stringify(s1.warnings));
