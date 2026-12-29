@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedInfo tests</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+<style>
+    .t-pass { color: #14653a; font-weight: bold; }
+    .t-fail { color: #9b3030; font-weight: bold; }
+    .t-list { font-family: monospace; font-size: 13px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<main class="page">
+    <div class="wrap">
+        <h1>MedInfo tests</h1>
+        <p class="lead">Runs in the browser against the published data and the calculator logic. No framework.</p>
+        <div class="banner banner-plan" role="status">
+            <strong id="tSummary">Running…</strong>
+            <span id="tCounts"></span>
+        </div>
+        <ul class="t-list" id="tResults"></ul>
+    </div>
+</main>
+<script src="/js/calc-core.js"></script>
+<script src="/js/tests.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antibiotic calculators — MedInfo</title>
+<meta name="description" content="IV preparation, renal dose adjustment and infusion rate calculators for antibiotics, each result traced to the label field it uses.">
+<meta name="theme-color" content="#0b5cab">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="logo" href="/">Med<span>Info</span></a>
+        <nav aria-label="Primary">
+            <ul class="site-nav">
+                <li><a href="/">Home</a></li>
+                <li><a href="/oncology/">Oncology</a></li>
+                <li><a href="/antibiotics/" aria-current="page">Antibiotics</a></li>
+                <li><a href="/nutrition/">Nutrition</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="page">
+    <div class="wrap">
+
+        <p class="crumb"><a href="/">Home</a> / <a href="/antibiotics/">Antibiotics</a> / Calculators</p>
+
+        <h1>Antibiotic calculators</h1>
+        <p class="lead">
+            Three calculators. Each one uses only values recorded in the drug record and shows the
+            source of every number it used. Where the label does not state a value, the calculator
+            says so instead of assuming one.
+        </p>
+
+        <div class="banner banner-dev" role="status">
+            <strong>Clinical decision support, not an approved instruction.</strong>
+            Every result must be checked against the current product information and your
+            institutional protocol before preparation, dosing or administration.
+        </div>
+
+        <section class="panel calc" id="iv-prep">
+            <h2>IV preparation</h2>
+            <p class="calc-lead">Drug volume, number of vials, diluent volume and final concentration from a prescribed dose.</p>
+
+            <label class="field-label" for="ivDrug">Drug</label>
+            <select id="ivDrug" class="calc-input"><option value="">Select a drug</option></select>
+
+            <label class="field-label" for="ivVial">Vial strength</label>
+            <select id="ivVial" class="calc-input"><option value="">Select a vial</option></select>
+
+            <label class="field-label" for="ivDose">Prescribed dose <span id="ivUnit" class="muted">mg</span></label>
+            <input id="ivDose" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 1000">
+
+            <label class="field-label" for="ivVolume">Final infusion volume (mL)</label>
+            <input id="ivVolume" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 100">
+
+            <button class="calc-btn" id="ivRun" type="button">Calculate</button>
+            <div class="calc-result" id="ivResult" hidden></div>
+            <p class="calc-src" id="ivSource"></p>
+        </section>
+
+        <section class="panel calc" id="renal">
+            <h2>Renal dose adjustment</h2>
+            <p class="calc-lead">Cockcroft-Gault creatinine clearance, then the renal table printed in the drug's label.</p>
+
+            <div class="calc-grid">
+                <div>
+                    <label class="field-label" for="rnAge">Age (years)</label>
+                    <input id="rnAge" class="calc-input" type="number" min="0" step="1">
+                </div>
+                <div>
+                    <label class="field-label" for="rnSex">Sex</label>
+                    <select id="rnSex" class="calc-input">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="field-label" for="rnWeight">Weight (kg)</label>
+                    <input id="rnWeight" class="calc-input" type="number" min="0" step="any">
+                </div>
+                <div>
+                    <label class="field-label" for="rnScr">Serum creatinine (mg/dL)</label>
+                    <input id="rnScr" class="calc-input" type="number" min="0" step="any">
+                </div>
+            </div>
+
+            <label class="field-label" for="rnDrug">Drug</label>
+            <select id="rnDrug" class="calc-input"><option value="">Select a drug</option></select>
+
+            <button class="calc-btn" id="rnRun" type="button">Calculate clearance</button>
+            <div class="calc-result" id="rnResult" hidden></div>
+        </section>
+
+        <section class="panel calc" id="rate">
+            <h2>Infusion rate</h2>
+            <p class="calc-lead">mL/hour from a volume and a duration, with an optional dose rate.</p>
+
+            <div class="calc-grid">
+                <div>
+                    <label class="field-label" for="rtVolume">Volume (mL)</label>
+                    <input id="rtVolume" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 100">
+                </div>
+                <div>
+                    <label class="field-label" for="rtMinutes">Duration (minutes)</label>
+                    <input id="rtMinutes" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 30">
+                </div>
+                <div>
+                    <label class="field-label" for="rtDose">Dose in the bag (optional)</label>
+                    <input id="rtDose" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 1000">
+                </div>
+            </div>
+
+            <button class="calc-btn" id="rtRun" type="button">Calculate</button>
+            <div class="calc-result" id="rtResult" hidden></div>
+        </section>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>© 2026 MedInfo — Evidence-Based Drug Information</p>
+        <p>Information should always be verified against current official references.</p>
+    </div>
+</footer>
+
+<script src="/js/calc-core.js"></script>
+<script src="/js/calculators.js"></script>
+</body>
+</html>

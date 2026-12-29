@@ -1,0 +1,111 @@
+/* Pure calculation logic for the antibiotic calculators.
+   No DOM here, so the tests page can call the same functions. */
+(function (global) {
+    'use strict';
+
+    function num(x) {
+        var n = typeof x === 'number' ? x : parseFloat(String(x).replace(/,/g, ''));
+        return isFinite(n) ? n : NaN;
+    }
+
+    function ivPreparation(input) {
+        var dose = num(input.dose);
+        var vial = num(input.vialStrength);
+        var conc = num(input.reconstitutedConcentration);
+        var finalVolume = num(input.finalVolume);
+
+        var errors = [];
+        if (!(dose > 0)) errors.push('Enter a prescribed dose greater than zero.');
+        if (!(vial > 0)) errors.push('Select a vial strength.');
+        if (!(conc > 0)) errors.push('No reconstituted concentration is recorded for this product, so the drug volume cannot be calculated.');
+        if (!(finalVolume > 0)) errors.push('Enter a final infusion volume greater than zero.');
+        if (errors.length) return { ok: false, errors: errors };
+
+        var drugVolume = dose / conc;
+        var vials = Math.ceil(dose / vial);
+        var diluentVolume = finalVolume - drugVolume;
+        var finalConcentration = dose / finalVolume;
+
+        if (diluentVolume <= 0) {
+            return {
+                ok: false,
+                errors: ['The final volume (' + finalVolume + ' mL) is smaller than the drug volume (' +
+                    round(drugVolume, 2) + ' mL). Increase the final volume or use a more concentrated preparation.'],
+            };
+        }
+
+        var warnings = [];
+        var range = input.concentrationRange || {};
+        if (range.min == null || range.max == null) {
+            warnings.push('The label read does not state a concentration range for this product, so the final concentration cannot be checked against it. Verify against the product information.');
+        } else if (finalConcentration < range.min || finalConcentration > range.max) {
+            warnings.push('The final concentration is outside the label range of ' + range.min + ' to ' + range.max + ' ' + (input.unit || 'mg') + '/mL.');
+        }
+
+        return {
+            ok: true,
+            drugVolume: drugVolume,
+            vials: vials,
+            diluentVolume: diluentVolume,
+            finalConcentration: finalConcentration,
+            warnings: warnings,
+        };
+    }
+
+    function creatinineClearance(input) {
+        var age = num(input.age);
+        var weight = num(input.weight);
+        var scr = num(input.serumCreatinine);
+        var female = input.sex === 'female';
+
+        var errors = [];
+        if (!(age > 0) || age > 120) errors.push('Enter an age between 1 and 120 years.');
+        if (!(weight > 0) || weight > 400) errors.push('Enter a body weight between 1 and 400 kg.');
+        if (!(scr > 0) || scr > 20) errors.push('Enter a serum creatinine between 0 and 20 mg/dL.');
+        if (errors.length) return { ok: false, errors: errors };
+
+        var crcl = ((140 - age) * weight) / (72 * scr);
+        if (female) crcl *= 0.85;
+
+        var warnings = [];
+        if (age < 18) warnings.push('The Cockcroft-Gault equation is not validated in children. Use the paediatric method named in the product label.');
+        if (crcl > 130) warnings.push('The result is above 130 mL/min; Cockcroft-Gault tends to overestimate in this range and the value should be interpreted with care.');
+        if (input.weightAssumption !== 'actual') {
+            warnings.push('This result uses actual body weight. The label does not tell you which weight to use; ideal or adjusted body weight may be more appropriate in obesity and must be chosen deliberately.');
+        }
+
+        return { ok: true, crcl: crcl, warnings: warnings };
+    }
+
+    function infusionRate(input) {
+        var volume = num(input.volume);
+        var minutes = num(input.durationMinutes);
+        var dose = input.dose === '' || input.dose == null ? null : num(input.dose);
+
+        var errors = [];
+        if (!(volume > 0)) errors.push('Enter an infusion volume greater than zero.');
+        if (!(minutes > 0)) errors.push('Enter an infusion duration greater than zero.');
+        if (dose !== null && !(dose > 0)) errors.push('The dose must be greater than zero when given.');
+        if (errors.length) return { ok: false, errors: errors };
+
+        var mlPerHour = volume / (minutes / 60);
+        var out = { ok: true, mlPerHour: mlPerHour, mlPerMinute: volume / minutes };
+        if (dose !== null) {
+            out.dosePerHour = dose / (minutes / 60);
+            out.dosePerMinute = dose / minutes;
+        }
+        return out;
+    }
+
+    function round(n, dp) {
+        var f = Math.pow(10, dp == null ? 2 : dp);
+        return Math.round(n * f) / f;
+    }
+
+    global.CalcCore = {
+        ivPreparation: ivPreparation,
+        creatinineClearance: creatinineClearance,
+        infusionRate: infusionRate,
+        round: round,
+    };
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -146,28 +146,24 @@
    "note": "No current UK SmPC for imipenem/cilastatin was found on emc, so this record uses the FDA label."
   },
   "amikacin": {
-   "type": "egyptian_market_listing",
-   "title": "Amikacin - Egyptian products and official public prices",
-   "publisher": "Dose Drugs (drugs.doseshq.com)",
-   "url": "https://drugs.doseshq.com/en/ingredient/b4b474a6d82a/amikacin",
-   "read": "2026-12-29",
-   "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
+   "type": "uk_smpc",
+   "title": "Amikacin 250 mg/ml solution for injection/infusion - Summary of Product Characteristics",
+   "holder": "hameln pharma ltd",
+   "url": "https://www.medicines.org.uk/emc/product/14512/smpc",
+   "read": "2026-12-29"
   },
   "gentamicin": {
-   "type": "egyptian_market_listing",
-   "title": "Gentamicin - Egyptian products and official public prices",
-   "publisher": "Dose Drugs (drugs.doseshq.com)",
-   "url": "https://drugs.doseshq.com/en/ingredient/ee78ab0551f8/gentamicin",
-   "read": "2026-12-29",
-   "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
+   "type": "uk_smpc",
+   "title": "Cidomycin 80 mg/2 ml solution for injection - Summary of Product Characteristics",
+   "holder": "ADVANZ Pharma",
+   "url": "https://www.medicines.org.uk/emc/product/14742/smpc",
+   "read": "2026-12-29"
   },
   "levofloxacin": {
-   "type": "egyptian_market_listing",
-   "title": "Levofloxacin 500 mg/100 ml vial - Egyptian price listing and identical equivalents",
-   "publisher": "Dose Drugs (drugs.doseshq.com)",
-   "url": "https://drugs.doseshq.com/en/drugs/ded45d5e-88ac-4698-880d-787847947744/levoxin-500mg-vial-100-ml",
-   "read": "2026-12-29",
-   "note": "The levofloxacin ingredient listing on this source carries oral forms only; the intravenous presentations below come from this vial's listing and its identical-equivalent list."
+   "type": "uk_smpc",
+   "title": "Levofloxacin 500 mg/100 ml solution for infusion - Summary of Product Characteristics",
+   "url": "https://www.medicines.org.uk/emc/product/14270/smpc",
+   "read": "2026-12-29"
   },
   "colistin-1": {
    "type": "uk_smpc",
@@ -181,7 +177,7 @@
    "url": "https://www.medicines.org.uk/emc/product/9664/smpc",
    "read": "2026-12-29"
   },
-  "ceftriaxone": {
+  "eg-ceftriaxone": {
    "type": "egyptian_market_listing",
    "title": "Ceftriaxone - Egyptian products and official public prices",
    "publisher": "Dose Drugs (drugs.doseshq.com)",
@@ -189,7 +185,7 @@
    "read": "2026-12-29",
    "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
   },
-  "cefepime": {
+  "eg-cefepime": {
    "type": "egyptian_market_listing",
    "title": "Cefepime - Egyptian products and official public prices",
    "publisher": "Dose Drugs (drugs.doseshq.com)",
@@ -197,7 +193,7 @@
    "read": "2026-12-29",
    "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
   },
-  "ceftazidime": {
+  "eg-ceftazidime": {
    "type": "egyptian_market_listing",
    "title": "Ceftazidime - Egyptian products and official public prices",
    "publisher": "Dose Drugs (drugs.doseshq.com)",
@@ -205,7 +201,7 @@
    "read": "2026-12-29",
    "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
   },
-  "imipenem": {
+  "eg-imipenem": {
    "type": "egyptian_market_listing",
    "title": "Cilastatin + imipenem - Egyptian products and official public prices",
    "publisher": "Dose Drugs (drugs.doseshq.com)",
@@ -213,7 +209,31 @@
    "read": "2026-12-29",
    "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
   },
-  "colistin": {
+  "eg-amikacin": {
+   "type": "egyptian_market_listing",
+   "title": "Amikacin - Egyptian products and official public prices",
+   "publisher": "Dose Drugs (drugs.doseshq.com)",
+   "url": "https://drugs.doseshq.com/en/ingredient/b4b474a6d82a/amikacin",
+   "read": "2026-12-29",
+   "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
+  },
+  "eg-gentamicin": {
+   "type": "egyptian_market_listing",
+   "title": "Gentamicin - Egyptian products and official public prices",
+   "publisher": "Dose Drugs (drugs.doseshq.com)",
+   "url": "https://drugs.doseshq.com/en/ingredient/ee78ab0551f8/gentamicin",
+   "read": "2026-12-29",
+   "note": "Price and availability listing of products sold in Egypt. Not the Egyptian Drug Authority register."
+  },
+  "eg-levofloxacin": {
+   "type": "egyptian_market_listing",
+   "title": "Levofloxacin 500 mg/100 ml vial - Egyptian price listing and identical equivalents",
+   "publisher": "Dose Drugs (drugs.doseshq.com)",
+   "url": "https://drugs.doseshq.com/en/drugs/ded45d5e-88ac-4698-880d-787847947744/levoxin-500mg-vial-100-ml",
+   "read": "2026-12-29",
+   "note": "The levofloxacin ingredient listing on this source carries oral forms only; the intravenous presentations below come from this vial's listing and its identical-equivalent list."
+  },
+  "eg-colistin": {
    "type": "egyptian_market_listing",
    "title": "Colistin (colistimethate sodium) - Egyptian products and official public prices",
    "publisher": "Dose Drugs (drugs.doseshq.com)",
@@ -756,6 +776,22 @@
      "compatibility.incompatibilities",
      "dosing.duration"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     500,
+     1000
+    ],
+    "reconstituted_concentration": 50,
+    "infusion_min": 1,
+    "infusion_max": 20,
+    "diluents": [
+     "0.9% sodium chloride",
+     "5% dextrose"
+    ],
+    "source": "smpc-meropenem-1g",
+    "note": "The 50 mg/mL is the bolus concentration printed in section 6.3; for infusion the SmPC states a final concentration of 1 to 20 mg/mL."
    }
   },
   "piperacillin-tazobactam": {
@@ -1165,6 +1201,24 @@
      "compatibility.incompatibilities",
      "renal.peritoneal_dialysis"
     ]
+   },
+   "calc": {
+    "unit": "mg piperacillin",
+    "vial_strengths": [
+     2000,
+     4000
+    ],
+    "reconstituted_concentration": 200,
+    "infusion_min": 13.33,
+    "infusion_max": 80,
+    "diluents": [
+     "Sterile water for injection",
+     "0.9% sodium chloride",
+     "5% dextrose",
+     "5% dextrose in 0.9% sodium chloride"
+    ],
+    "source": "smpc-piptazo-4-05",
+    "note": "4 g in 20 mL gives 200 mg/mL piperacillin (2 g in 10 mL is the same concentration). The SmPC gives the dilution range as 13.33 to 80 mg/mL piperacillin."
    }
   },
   "vancomycin": {
@@ -1776,6 +1830,24 @@
      "compatibility.y_site",
      "compatibility.incompatibilities"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     500,
+     1000
+    ],
+    "reconstituted_concentration": 50,
+    "infusion_min": 5,
+    "infusion_max": 10,
+    "diluents": [
+     "0.9% sodium chloride",
+     "5% dextrose",
+     "Ringer's lactate",
+     "0.9% sodium chloride with 5% dextrose"
+    ],
+    "source": "smpc-vancomycin-1g",
+    "note": "Reconstituted at 50 mg/mL, then diluted to at least 100 mL per 500 mg or 200 mL per 1000 mg; the stability data cover 5 to 10 mg/mL."
    }
   },
   "ceftriaxone": {
@@ -2487,6 +2559,23 @@
      "stability.container_specific",
      "compatibility.y_site"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     1000,
+     2000
+    ],
+    "reconstituted_concentration": 100,
+    "infusion_min": 50,
+    "infusion_max": 50,
+    "diluents": [
+     "Water for injections",
+     "0.9% sodium chloride",
+     "5% or 10% glucose"
+    ],
+    "source": "ceftriaxone-1g",
+    "note": "1 g in 10 mL water for injections gives 100 mg/mL for slow injection; the infusion concentration stated is 50 mg/mL. Calcium-containing diluents are excluded."
    }
   },
   "cefepime": {
@@ -3051,6 +3140,24 @@
      "compatibility.y_site",
      "compatibility.incompatibilities"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     1000,
+     2000
+    ],
+    "reconstituted_concentration": 90,
+    "infusion_min": 19,
+    "infusion_max": 38,
+    "diluents": [
+     "Water for injections",
+     "0.9% sodium chloride",
+     "5% glucose",
+     "Ringer's lactate"
+    ],
+    "source": "cefepime-1g",
+    "note": "1 g in 10 mL gives about 90 mg/mL and 2 g in 10 mL about 160 mg/mL for injection; in 50 mL for infusion the concentrations are about 19 and 38 mg/mL."
    }
   },
   "ceftazidime": {
@@ -3661,6 +3768,24 @@
      "compatibility.incompatibilities",
      "dosing.duration"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     1000,
+     2000
+    ],
+    "reconstituted_concentration": 92,
+    "infusion_min": 1,
+    "infusion_max": 40,
+    "diluents": [
+     "Water for injections",
+     "0.9% sodium chloride",
+     "5% glucose",
+     "Ringer's lactate"
+    ],
+    "source": "ceftazidime-1g",
+    "note": "1 g in 10 mL gives about 92 mg/mL; 1 g in a total of 50 mL gives about 20 mg/mL. The SmPC states compatibility between 1 and 40 mg/mL."
    }
   },
   "imipenem-cilastatin": {
@@ -4001,6 +4126,22 @@
      "renal.haemodialysis",
      "renal.hepatic"
     ]
+   },
+   "calc": {
+    "unit": "mg imipenem",
+    "vial_strengths": [
+     500
+    ],
+    "reconstituted_concentration": null,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [
+     "0.9% sodium chloride",
+     "5% dextrose",
+     "5% dextrose with 0.9% sodium chloride"
+    ],
+    "source": "imipenem-fda",
+    "note": "The label reconstitutes the 500 mg vial with about 10 mL and then transfers it into 100 mL of infusion solution; it does not state a single reconstituted concentration or a concentration range, so those fields are left empty."
    }
   },
   "amikacin": {
@@ -4448,6 +4589,21 @@
      "compatibility.incompatibilities",
      "renal.maintenance_formula"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     500
+    ],
+    "reconstituted_concentration": 250,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [
+     "0.9% sodium chloride",
+     "5% glucose"
+    ],
+    "source": "amikacin",
+    "note": "The vial is a ready 250 mg/mL solution; the dose is added to 100 mL or 200 mL for infusion. The SmPC gives no concentration range."
    }
   },
   "gentamicin": {
@@ -4788,6 +4944,18 @@
      "compatibility.y_site",
      "dosing.duration"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     80
+    ],
+    "reconstituted_concentration": 40,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [],
+    "source": "gentamicin",
+    "note": "80 mg in 2 mL is 40 mg/mL. The SmPC limits an infusion to no more than 100 mL but gives no concentration range and no list of compatible fluids."
    }
   },
   "levofloxacin": {
@@ -5078,6 +5246,20 @@
      "compatibility.y_site",
      "compatibility.incompatibilities"
     ]
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     250,
+     500
+    ],
+    "reconstituted_concentration": 5,
+    "infusion_min": 5,
+    "infusion_max": 5,
+    "diluents": [],
+    "source": "levofloxacin",
+    "note": "Supplied ready to infuse at 5 mg/mL: 250 mg in 50 mL and 500 mg in 100 mL. There is nothing to reconstitute.",
+    "ready_to_use": true
    }
   },
   "colistin": {
@@ -5432,6 +5614,22 @@
      "dosing.duration",
      "renal.paediatric_renal"
     ]
+   },
+   "calc": {
+    "unit": "IU",
+    "vial_strengths": [
+     1000000,
+     2000000
+    ],
+    "reconstituted_concentration": null,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [
+     "0.9% sodium chloride",
+     "Water for injections"
+    ],
+    "source": "colistin-1",
+    "note": "Dose is in IU of colistimethate sodium. The vial is reconstituted in not more than 10 mL and usually diluted in 50 mL; the SmPC does not state a reconstituted concentration, and solutions below about 80,000 IU/mL must be used immediately."
    }
   }
  },
@@ -5440,5 +5638,9 @@
   "egyptian_products": 198,
   "fields_verified": 300,
   "fields_unverified": 68
+ },
+ "calculator_support": {
+  "note": "The numeric inputs the IV preparation calculator uses, per drug, with the source each one came from. A null means the label read does not state that value; the calculator then refuses to use it rather than assuming one.",
+  "verified_on": "2026-12-29"
  }
 }

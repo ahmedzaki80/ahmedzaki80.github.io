@@ -1,0 +1,172 @@
+/* UI for the antibiotic calculators. Logic lives in calc-core.js. */
+(function () {
+    'use strict';
+
+    var data = null;
+
+    function $(id) { return document.getElementById(id); }
+    function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+    function chip(sourceId) {
+        var s = data && data.sources ? data.sources[sourceId] : null;
+        if (!s) return '';
+        var short = s.type === 'uk_smpc' ? 'SmPC' : (s.type === 'fda_label' ? 'FDA label' : 'Market listing');
+        return '<a class="chip" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(short) + (s.pl ? ' ' + esc(s.pl) : '') + '</a>';
+    }
+
+    function load() {
+        return fetch('../data/antibiotics.json').then(function (r) {
+            if (!r.ok) throw new Error('The antibiotic data could not be loaded.');
+            return r.json();
+        }).then(function (j) {
+            data = j;
+            var opts = (j.drug_order || []).map(function (id) {
+                return '<option value="' + esc(id) + '">' + esc(j.drugs[id].generic_name) + '</option>';
+            }).join('');
+            ['ivDrug', 'rnDrug'].forEach(function (id) {
+                var el = $(id);
+                if (el) el.innerHTML = '<option value="">Select a drug</option>' + opts;
+            });
+            return j;
+        });
+    }
+
+    function fillVials() {
+        var drug = data.drugs[$('ivDrug').value];
+        var sel = $('ivVial');
+        var unitEl = $('ivUnit');
+        if (!drug) {
+            sel.innerHTML = '<option value="">Select a vial</option>';
+            return;
+        }
+        var c = drug.calc;
+        unitEl.textContent = c.unit;
+        sel.innerHTML = '<option value="">Select a vial</option>' + c.vial_strengths.map(function (v) {
+            return '<option value="' + v + '">' + (c.unit === 'IU' ? (v / 1000000) + ' million IU' : v + ' mg') + '</option>';
+        }).join('');
+        var note = $('ivSource');
+        note.innerHTML = 'Values used: ' + esc(c.note) + ' ' + chip(c.source);
+    }
+
+    function runIv() {
+        var drug = data.drugs[$('ivDrug').value];
+        var box = $('ivResult');
+        box.hidden = false;
+        if (!drug) { box.innerHTML = '<p class="error">Select a drug first.</p>'; return; }
+        var c = drug.calc;
+
+        if (c.reconstituted_concentration == null) {
+            box.innerHTML = '<p class="error"><strong>Cannot calculate.</strong> The label read for ' + esc(drug.generic_name) +
+                ' does not state a reconstituted concentration, so the drug volume cannot be derived from it. ' + esc(c.note) + '</p>' +
+                '<p class="calc-src">Source: ' + chip(c.source) + '</p>';
+            return;
+        }
+
+        var res = window.CalcCore.ivPreparation({
+            dose: $('ivDose').value,
+            vialStrength: $('ivVial').value,
+            reconstitutedConcentration: c.reconstituted_concentration,
+            finalVolume: $('ivVolume').value,
+            concentrationRange: { min: c.infusion_min, max: c.infusion_max },
+            unit: c.unit,
+        });
+
+        if (!res.ok) {
+            box.innerHTML = '<p class="error">' + res.errors.map(esc).join('<br>') + '</p>';
+            return;
+        }
+
+        var u = c.unit === 'IU' ? 'IU' : 'mg';
+        box.innerHTML =
+            '<p class="calc-ok">Preparation summary</p>' +
+            '<ul class="plain">' +
+            '<li>Drug volume: <strong>' + window.CalcCore.round(res.drugVolume, 2) + ' mL</strong></li>' +
+            '<li>Vials needed: <strong>' + res.vials + '</strong></li>' +
+            '<li>Diluent volume: <strong>' + window.CalcCore.round(res.diluentVolume, 2) + ' mL</strong></li>' +
+            '<li>Final concentration: <strong>' + window.CalcCore.round(res.finalConcentration, 2) + ' ' + u + '/mL</strong></li>' +
+            '</ul>' +
+            (res.warnings.length ? '<p class="calc-warn">' + res.warnings.map(esc).join('<br>') + '</p>' : '') +
+            '<p class="calc-src">Reconstituted concentration ' + c.reconstituted_concentration + ' ' + u + '/mL, from ' + chip(c.source) +
+            '. Vial strengths from the same source. This is arithmetic on the values shown; check the product information before preparation.</p>';
+    }
+
+    function runRenal() {
+        var box = $('rnResult');
+        box.hidden = false;
+        var res = window.CalcCore.creatinineClearance({
+            age: $('rnAge').value,
+            weight: $('rnWeight').value,
+            serumCreatinine: $('rnScr').value,
+            sex: $('rnSex').value,
+            weightAssumption: 'actual',
+        });
+        if (!res.ok) {
+            box.innerHTML = '<p class="error">' + res.errors.map(esc).join('<br>') + '</p>';
+            return;
+        }
+        var drug = data.drugs[$('rnDrug').value];
+        var html = '<p class="calc-ok">Creatinine clearance: <strong>' + window.CalcCore.round(res.crcl, 1) + ' mL/min</strong></p>' +
+            '<p class="calc-src">Cockcroft-Gault with actual body weight. The label does not state which weight to use; ideal or adjusted weight must be chosen deliberately.</p>' +
+            (res.warnings.length ? '<p class="calc-warn">' + res.warnings.map(esc).join('<br>') + '</p>' : '');
+
+        if (drug) {
+            var r = drug.renal || {};
+            var rows = (r.adults && r.adults.value) || [];
+            html += '<p class="calc-ok">' + esc(drug.generic_name) + ': the label\'s renal table</p>';
+            if (rows.length) {
+                html += '<div class="table-wrap"><table class="rec-table"><thead><tr>' +
+                    Object.keys(rows[0]).map(function (k) { return '<th>' + esc(k.replace(/_/g, ' ')) + '</th>'; }).join('') +
+                    '</tr></thead><tbody>' + rows.map(function (row) {
+                        return '<tr>' + Object.keys(row).map(function (k) {
+                            return '<td data-label="' + esc(k.replace(/_/g, ' ')) + '">' + esc(row[k]) + '</td>';
+                        }).join('') + '</tr>';
+                    }).join('') + '</tbody></table></div>';
+                html += '<p class="calc-src">Match the calculated clearance to the band yourself; this tool does not choose a dose. ' +
+                    (r.basis ? esc(r.basis.value) + ' ' + chip(r.basis.source) : '') + '</p>';
+            } else {
+                html += '<p class="calc-warn">No adult renal table is recorded for this drug.</p>';
+            }
+            if (r.institutional) {
+                html += '<p class="calc-src"><strong>Institutional protocol:</strong> ' + esc(r.institutional.note || 'Not supplied') + '</p>';
+            }
+            html += '<p class="calc-warn">This is clinical decision support. The dose is chosen by the prescriber or pharmacist against the label table and local policy.</p>';
+        }
+        box.innerHTML = html;
+    }
+
+    function runRate() {
+        var box = $('rtResult');
+        box.hidden = false;
+        var res = window.CalcCore.infusionRate({
+            volume: $('rtVolume').value,
+            durationMinutes: $('rtMinutes').value,
+            dose: $('rtDose').value,
+        });
+        if (!res.ok) {
+            box.innerHTML = '<p class="error">' + res.errors.map(esc).join('<br>') + '</p>';
+            return;
+        }
+        var html = '<p class="calc-ok">Rate: <strong>' + window.CalcCore.round(res.mlPerHour, 1) + ' mL/hour</strong> (' +
+            window.CalcCore.round(res.mlPerMinute, 2) + ' mL/min)</p>';
+        if (res.dosePerHour != null) {
+            html += '<p>Dose rate: <strong>' + window.CalcCore.round(res.dosePerHour, 1) + ' per hour</strong> (' +
+                window.CalcCore.round(res.dosePerMinute, 2) + ' per minute)</p>';
+        }
+        html += '<p class="calc-src">Arithmetic only. The duration must come from the product label for the drug and dilution being given.</p>';
+        box.innerHTML = html;
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        if (!$('ivDrug')) return;
+        load().then(function () {
+            $('ivDrug').addEventListener('change', fillVials);
+            $('ivRun').addEventListener('click', runIv);
+            $('rnRun').addEventListener('click', runRenal);
+            $('rtRun').addEventListener('click', runRate);
+        }).catch(function (e) {
+            var box = $('ivResult');
+            box.hidden = false;
+            box.innerHTML = '<p class="error">' + esc(e.message) + '</p>';
+        });
+    });
+})();
