@@ -93,6 +93,41 @@
             <div id="tpnCheckOut" aria-live="polite"></div>
         </section>
 
+        <section class="tpn-section" id="worksheet">
+            <h2>Compounding worksheet</h2>
+            <p class="section-intro">
+                Adds up what is going into one bag, works out each component's concentration per litre, and runs the
+                checks on this page. It is a sheet to check and sign, not an approval. Osmolarity and the energy total
+                are deliberately not calculated: no open document read here gives the per-component figures, and the
+                reasons are printed on the sheet.
+            </p>
+            <form id="tpnWorksheet" class="calc-form calc-form--wide">
+                <label for="wsVolume">Bag volume (mL)</label>
+                <input id="wsVolume" type="number" min="1" step="1" inputmode="decimal" value="1000">
+                <label for="wsWeight">Body weight for the checks (kg, optional)</label>
+                <input id="wsWeight" type="number" min="1" step="0.1" inputmode="decimal" placeholder="e.g. 70">
+                <label for="ws_amino_acids">Amino acids (g)</label>
+                <input id="ws_amino_acids" type="number" min="0" step="0.1" inputmode="decimal">
+                <label for="ws_dextrose">Dextrose (g)</label>
+                <input id="ws_dextrose" type="number" min="0" step="0.1" inputmode="decimal">
+                <label for="ws_lipid">Lipid (g)</label>
+                <input id="ws_lipid" type="number" min="0" step="0.1" inputmode="decimal">
+                <label for="ws_sodium">Sodium (mmol)</label>
+                <input id="ws_sodium" type="number" min="0" step="0.1" inputmode="decimal">
+                <label for="ws_potassium">Potassium (mmol)</label>
+                <input id="ws_potassium" type="number" min="0" step="0.1" inputmode="decimal">
+                <label for="ws_magnesium">Magnesium (mmol)</label>
+                <input id="ws_magnesium" type="number" min="0" step="0.1" inputmode="decimal">
+                <label for="ws_calcium">Calcium (mmol)</label>
+                <input id="ws_calcium" type="number" min="0" step="0.1" inputmode="decimal">
+                <label for="ws_phosphate">Phosphate (mmol)</label>
+                <input id="ws_phosphate" type="number" min="0" step="0.1" inputmode="decimal">
+                <button type="submit" class="btn">Build the sheet</button>
+                <button type="button" class="btn btn-quiet" onclick="window.print()">Print</button>
+            </form>
+            <div id="tpnWorksheetOut" aria-live="polite"></div>
+        </section>
+
     </div>
 </main>
 

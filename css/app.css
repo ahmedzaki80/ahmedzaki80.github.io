@@ -1184,3 +1184,24 @@ table.rec-table tr:last-child td {
     line-height: 1.5;
     word-break: break-word;
 }
+
+.calc-form--wide {
+    max-width: 620px;
+}
+
+.btn-quiet {
+    background: #eef2f7;
+    color: #24303f;
+}
+
+.worksheet {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+    background: #fbfdff;
+}
+
+@media print {
+    .site-header, .site-footer, .site-nav, .calc-form, .banner, #tpnSections { display: none !important; }
+    .worksheet { border: 1px solid #000; }
+}

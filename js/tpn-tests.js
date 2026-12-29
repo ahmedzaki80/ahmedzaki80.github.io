@@ -118,6 +118,23 @@
         ok('checks: an empty dextrose box is skipped', window.TPN.computeChecks({ weightKg: 70, dextroseG: '', lipidG: '' }, checks).checks.length === 0);
         ok('checks: a weight of zero is refused', window.TPN.computeChecks({ weightKg: 0, dextroseG: 100, lipidG: 50 }, checks).ok === false);
 
+        // Worksheet: amounts and concentrations, worked out by hand.
+        var spec = data.calculators.worksheet;
+        var W = window.TPN.computeWorksheet({ volumeMl: 1000, amino_acids: 50, dextrose: 200, lipid: 70, sodium: 80, potassium: 60, magnesium: 10, calcium: 5, phosphate: 15 }, spec);
+        ok('worksheet: a 1000 mL bag is accepted', W.ok === true);
+        function comp(id) { return W.rows.filter(function (r) { return r.id === id; })[0]; }
+        ok('worksheet: 50 g amino acids in 1000 mL is 50 g/L', near(comp('amino_acids').per_l, 50, 0.001));
+        ok('worksheet: 200 g dextrose in 1000 mL is 200 g/L', near(comp('dextrose').per_l, 200, 0.001));
+        ok('worksheet: 15 mmol phosphate in 1000 mL is 15 mmol/L', near(comp('phosphate').per_l, 15, 0.001));
+        var W2 = window.TPN.computeWorksheet({ volumeMl: 2000, amino_acids: 100, dextrose: 400, lipid: 140, sodium: 160, potassium: 120, magnesium: 20, calcium: 10, phosphate: 30 }, spec);
+        ok('worksheet: doubling the bag halves the concentration', near(comp2('amino_acids').per_l, 50, 0.001));
+        function comp2(id) { return W2.rows.filter(function (r) { return r.id === id; })[0]; }
+        var W3 = window.TPN.computeWorksheet({ volumeMl: 1000, amino_acids: '', dextrose: '', lipid: '', sodium: '', potassium: '', magnesium: '', calcium: '', phosphate: '' }, spec);
+        ok('worksheet: an empty component is left blank, not zero', W3.ok === true && W3.rows.every(function (r) { return r.amount === null; }));
+        ok('worksheet: a zero volume is refused', window.TPN.computeWorksheet({ volumeMl: 0 }, spec).ok === false);
+        ok('worksheet: a negative amount is refused', window.TPN.computeWorksheet({ volumeMl: 1000, amino_acids: -5 }, spec).ok === false);
+        ok('worksheet: it says what it does not calculate', (spec.not_calculated || []).length >= 2, (spec.not_calculated || []).length);
+
         finish();
     }
 

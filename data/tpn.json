@@ -879,6 +879,62 @@
      ]
     }
    ]
+  },
+  "worksheet": {
+   "title": "Compounding worksheet",
+   "purpose": "Adds up what is going into one bag, works out each component's concentration, and runs the checks this record holds. It is a sheet to check and sign, not an approval.",
+   "components": [
+    {
+     "id": "amino_acids",
+     "name": "Amino acids",
+     "unit": "g"
+    },
+    {
+     "id": "dextrose",
+     "name": "Dextrose",
+     "unit": "g"
+    },
+    {
+     "id": "lipid",
+     "name": "Lipid",
+     "unit": "g"
+    },
+    {
+     "id": "sodium",
+     "name": "Sodium",
+     "unit": "mmol"
+    },
+    {
+     "id": "potassium",
+     "name": "Potassium",
+     "unit": "mmol"
+    },
+    {
+     "id": "magnesium",
+     "name": "Magnesium",
+     "unit": "mmol"
+    },
+    {
+     "id": "calcium",
+     "name": "Calcium",
+     "unit": "mmol"
+    },
+    {
+     "id": "phosphate",
+     "name": "Phosphate",
+     "unit": "mmol"
+    }
+   ],
+   "not_calculated": [
+    {
+     "id": "osmolarity",
+     "reason": "No open document read gives the osmolarity contribution of each component, so the bag's osmolarity is not calculated here. The measured osmolarity of one product is recorded in the stability section; anything else must come from the product information or a measurement."
+    },
+    {
+     "id": "energy",
+     "reason": "No open document read gives the kilocalories per gram for the products in use, so no energy total is calculated. The SmPC of the bag in use states its own energy content."
+    }
+   ]
   }
  }
 }

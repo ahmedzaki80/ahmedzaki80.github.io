@@ -174,6 +174,43 @@
         return out;
     }
 
+    // One bag, added up. Arithmetic only: concentrations, and the checks the
+    // record already holds. Nothing is approved here.
+    function computeWorksheet(input, spec) {
+        var vol = parseFloat(input.volumeMl);
+        if (!(vol > 0)) return { ok: false, error: 'Enter a bag volume greater than zero.' };
+        var rows = [], bad = null;
+        spec.components.forEach(function (c) {
+            var raw = input[c.id];
+            var v = raw === '' || raw === undefined || raw === null ? null : parseFloat(raw);
+            if (v === null || isNaN(v)) { rows.push({ id: c.id, name: c.name, unit: c.unit, amount: null, per_l: null }); return; }
+            if (v < 0) { bad = bad || ('Enter ' + c.name.toLowerCase() + ' as an amount of zero or more.'); return; }
+            rows.push({ id: c.id, name: c.name, unit: c.unit, amount: v, per_l: v / (vol / 1000) });
+        });
+        if (bad) return { ok: false, error: bad };
+        return { ok: true, volumeMl: vol, rows: rows };
+    }
+
+    function renderWorksheet(w, data) {
+        if (!w.ok) return '<p class="calc-error">' + esc(w.error) + '</p>';
+        var html = '<div class="worksheet"><p class="calc-summary">Bag of ' + w.volumeMl + ' mL.</p>' +
+            '<div class="table-wrap"><table class="rec-table"><thead><tr><th>Component</th><th>Amount</th><th>Per litre</th></tr></thead><tbody>';
+        w.rows.forEach(function (r) {
+            html += '<tr><td data-label="Component">' + esc(r.name) + '</td>' +
+                '<td data-label="Amount">' + (r.amount === null ? '<span class="muted">not entered</span>' : r.amount + ' ' + esc(r.unit)) + '</td>' +
+                '<td data-label="Per litre">' + (r.per_l === null ? '' : (Math.round(r.per_l * 100) / 100) + ' ' + esc(r.unit) + '/L') + '</td></tr>';
+        });
+        html += '</tbody></table></div>';
+        html += '<p class="field-note">Not calculated on this sheet, and why:</p><ul class="plain">';
+        (data.calculators.worksheet.not_calculated || []).forEach(function (x) {
+            html += '<li><strong>' + esc(x.id === 'osmolarity' ? 'Osmolarity' : 'Energy') + ':</strong> ' + esc(x.reason) + '</li>';
+        });
+        html += '</ul>';
+        html += '<p class="field-note">Checked against the product information and local policy by ______________________  Date ____________</p>';
+        html += '<p class="field-note">This sheet adds up what was entered and runs the checks on this page. It does not approve the bag.</p></div>';
+        return html;
+    }
+
     function renderTargets(t, data) {
         if (!t.ok) return '<p class="calc-error">' + esc(t.error) + '</p>';
         var html = '<p class="calc-summary">For ' + t.weightKg + ' kg. Each row is that document\u2019s own range multiplied by the weight.</p>';
@@ -282,6 +319,28 @@
                 });
             }
 
+            var wform = document.getElementById('tpnWorksheet');
+            if (wform) {
+                wform.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    var get = function (id) { var el = document.getElementById(id); return el ? el.value : ''; };
+                    var input = { volumeMl: get('wsVolume') };
+                    (d.calculators.worksheet.components || []).forEach(function (c) {
+                        input[c.id] = get('ws_' + c.id);
+                    });
+                    var w = computeWorksheet(input, d.calculators.worksheet);
+                    var extra = '';
+                    var wt = get('wsWeight');
+                    if (w.ok && wt) {
+                        var checks = computeChecks({ weightKg: wt, dextroseG: input.dextrose, lipidG: input.lipid }, d.calculators.daily_targets.checks);
+                        extra = renderChecks(checks, data);
+                        var cp = checkLimits({ volumeMl: input.volumeMl, calciumMmol: input.calcium, phosphateMmol: input.phosphate }, d.calculators.calcium_phosphate_check.limits);
+                        if (cp.ok) extra += renderCheck(cp, data);
+                    }
+                    document.getElementById('tpnWorksheetOut').innerHTML = renderWorksheet(w, d) + extra;
+                });
+            }
+
             var limits = d.calculators.calcium_phosphate_check.limits;
             var form = document.getElementById('tpnCheck');
             form.addEventListener('submit', function (e) {
@@ -296,7 +355,7 @@
         });
     }
 
-    window.TPN = { checkLimits: checkLimits, computeTargets: computeTargets, computeChecks: computeChecks, label: label };
+    window.TPN = { checkLimits: checkLimits, computeTargets: computeTargets, computeChecks: computeChecks, computeWorksheet: computeWorksheet, label: label };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
     else boot();
 })();
