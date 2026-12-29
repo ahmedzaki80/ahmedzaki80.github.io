@@ -1,0 +1,326 @@
+/* Antibiotics workspace: search, drug list and record rendering.
+   Renders whatever the record carries and marks anything unverified as such. */
+(function () {
+    'use strict';
+
+    var DATA_URL = '../data/antibiotics.json';
+    var cache = null;
+
+    var LABELS = {
+        atc: 'ATC code',
+        drug_class: 'Drug class',
+        generic_name: 'Generic name',
+        indications: 'Indications',
+        indication_limits: 'Indication limits',
+        formulations: 'Formulations',
+        vials: 'Vials supplied',
+        excipient: 'Excipient',
+        sodium_content: 'Sodium content',
+        route: 'Route',
+        egyptian_products: 'Egyptian products',
+        reconstitution: 'Reconstitution',
+        administration: 'Administration',
+        stability: 'Stability and storage',
+        compatibility: 'Compatibility',
+        dosing: 'Clinical dosing',
+        renal: 'Renal dose adjustment',
+        references: 'References',
+        bolus: 'Bolus preparation',
+        infusion: 'Infusion preparation',
+        volume_per_vial: 'Volume per vial',
+        further_dilution: 'Further dilution',
+        final_concentration: 'Final concentration',
+        final_concentration_infusion: 'Final concentration for infusion',
+        diluents: 'Diluents',
+        container: 'Container',
+        aseptic: 'Aseptic handling',
+        single_use: 'Single use',
+        oral_solution: 'Oral solution',
+        manufacturer_differences: 'Manufacturer differences',
+        infusion_duration: 'Infusion duration',
+        paediatric_bolus: 'Paediatric bolus',
+        concentration_note: 'Concentration note',
+        continuous_infusion: 'Continuous infusion',
+        warnings: 'Warnings',
+        method: 'Method',
+        unopened: 'Unopened vial',
+        reconstituted_concentrate: 'After reconstitution',
+        diluted_solution: 'After dilution',
+        bolus_solution_50mg_ml: 'Bolus solution (50 mg/mL)',
+        infusion_in_sodium_chloride: 'Infusion in sodium chloride',
+        infusion_in_dextrose: 'Infusion in dextrose',
+        reconstituted_or_diluted: 'After reconstitution or dilution',
+        freezing: 'Freezing',
+        microbiological: 'Microbiological limits',
+        light_protection: 'Light protection',
+        container_specific: 'Container-specific stability',
+        infusion_fluids: 'Compatible infusion fluids',
+        mixing: 'Mixing rule',
+        y_site: 'Y-site compatibility',
+        incompatibilities: 'Drug incompatibilities',
+        adult: 'Adults',
+        paediatric: 'Children',
+        maximum: 'Maximum dose',
+        duration: 'Treatment duration',
+        notes: 'Notes',
+        oral_for_cdi: 'Oral dosing for C. difficile infection',
+        monitoring: 'Monitoring',
+        basis: 'Basis of adjustment',
+        principle: 'Principle',
+        haemodialysis: 'Haemodialysis',
+        peritoneal_dialysis: 'Peritoneal dialysis',
+        hepatic: 'Hepatic impairment',
+        elderly: 'Elderly',
+        obesity: 'Obesity',
+        pregnancy: 'Pregnancy',
+        paediatric_renal: 'Children with renal impairment',
+        guideline_note: 'Guideline note',
+        institutional: 'Institutional protocol',
+        name: 'Name',
+        name_ar: 'Arabic name',
+        manufacturer: 'Manufacturer',
+        price_egp: 'Official price (EGP)',
+        availability: 'Availability',
+        strength: 'Strength',
+        note: 'Note',
+        vial_contents: 'Vial contents',
+        pack: 'Pack',
+        sodium: 'Sodium',
+        sodium_mg: 'Sodium (mg)',
+        sodium_mmol: 'Sodium (mmol)',
+        volume_ml: 'Volume (mL)',
+        diluent: 'Diluent',
+        resulting_concentration: 'Resulting concentration',
+        minimum_volume_ml: 'Minimum volume (mL)',
+        indication: 'Indication',
+        group: 'Group',
+        dose: 'Dose',
+        interval: 'Interval',
+        creatinine_clearance_ml_min: 'Creatinine clearance (mL/min)',
+        gfr_ml_min_1_73m2: 'GFR (mL/min/1.73 m²)',
+        source: 'Source'
+    };
+
+    var SECTION_ORDER = [
+        'indications', 'indication_limits', 'formulations', 'vials', 'excipient',
+        'sodium_content', 'route', 'egyptian_products', 'reconstitution',
+        'administration', 'stability', 'compatibility', 'dosing', 'renal',
+        'references'
+    ];
+
+    function label(key) {
+        return LABELS[key] || key.replace(/_/g, ' ').replace(/^./, function (c) { return c.toUpperCase(); });
+    }
+
+    function esc(s) {
+        return String(s == null ? '' : s)
+            .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function isField(node) {
+        return node && typeof node === 'object' && !Array.isArray(node) &&
+            Object.prototype.hasOwnProperty.call(node, 'status') &&
+            Object.prototype.hasOwnProperty.call(node, 'value');
+    }
+
+    function sourceChip(sourceId, data) {
+        if (!sourceId) return '';
+        var ids = Array.isArray(sourceId) ? sourceId : [sourceId];
+        return ids.map(function (id) {
+            var s = (data.sources || {})[id];
+            if (!s) return '';
+            var short = s.type === 'uk_smpc' ? 'SmPC' : 'Market listing';
+            var title = s.title + (s.revision ? ' (rev ' + s.revision + ')' : '');
+            return '<a class="chip" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(title) + '">' +
+                esc(short) + (s.pl ? ' ' + esc(s.pl) : '') + '</a>';
+        }).join('');
+    }
+
+    function renderTable(rows, data) {
+        if (!rows.length) return '';
+        var keys = [];
+        rows.forEach(function (r) {
+            Object.keys(r).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); });
+        });
+        var head = keys.map(function (k) { return '<th>' + esc(label(k)) + '</th>'; }).join('');
+        var body = rows.map(function (r) {
+            return '<tr>' + keys.map(function (k) {
+                var v = r[k];
+                var lab = esc(label(k));
+                if (k === 'source') return '<td data-label="' + lab + '">' + sourceChip(v, data) + '</td>';
+                if (v === null || v === undefined) return '<td class="muted" data-label="' + lab + '">—</td>';
+                return '<td data-label="' + lab + '">' + esc(v) + '</td>';
+            }).join('') + '</tr>';
+        }).join('');
+        return '<div class="table-wrap"><table class="rec-table"><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>';
+    }
+
+    function renderValue(v, data) {
+        if (Array.isArray(v)) {
+            if (v.length && typeof v[0] === 'object' && v[0] !== null) return renderTable(v, data);
+            if (!v.length) return '';
+            return '<ul class="plain">' + v.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+        }
+        if (v && typeof v === 'object') {
+            return Object.keys(v).map(function (k) {
+                var val = v[k];
+                if (val === null || val === undefined) return '';
+                return '<p class="kv"><span class="k">' + esc(label(k)) + ':</span> ' + esc(val) + '</p>';
+            }).join('');
+        }
+        return '<p>' + esc(v) + '</p>';
+    }
+
+    function renderField(key, field, data) {
+        if (field === null || field === undefined) return '';
+        if (!isField(field)) {
+            var plain = renderValue(field, data);
+            if (!plain) return '';
+            return '<div class="field"><div class="field-title">' + esc(label(key)) + '</div>' + plain + '</div>';
+        }
+        if (field.status === 'unverified') {
+            return '<div class="field unverified">' +
+                '<div class="field-title">' + esc(label(key)) + '<span class="tag tag-warn">Requires verification</span></div>' +
+                '<p>' + esc(field.note || 'No source was available for this field.') + '</p></div>';
+        }
+        var body = renderValue(field.value, data);
+        if (!body) return '';
+        return '<div class="field">' +
+            '<div class="field-title">' + esc(label(key)) + sourceChip(field.source, data) + '</div>' +
+            body +
+            (field.note ? '<p class="field-note">' + esc(field.note) + '</p>' : '') +
+            '</div>';
+    }
+
+    function renderInstitutional(field) {
+        if (!field) return '';
+        var empty = field.status !== 'supplied';
+        return '<div class="field institutional">' +
+            '<div class="field-title">Institutional protocol' +
+            '<span class="tag tag-plan">' + (empty ? 'Not supplied' : 'Supplied') + '</span></div>' +
+            '<p>' + esc(field.note || '') + '</p></div>';
+    }
+
+    function renderSection(key, node, data) {
+        if (!node) return '';
+        if (Array.isArray(node)) {
+            var table = renderValue(node, data);
+            return table ? '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + table + '</section>' : '';
+        }
+        if (isField(node)) {
+            if (node.status === 'unverified') {
+                return '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + renderField(key, node, data) + '</section>';
+            }
+            var single = renderValue(node.value, data);
+            if (!single) return '';
+            return '<section class="rec-section"><h2>' + esc(label(key)) + sourceChip(node.source, data) + '</h2>' +
+                single + (node.note ? '<p class="field-note">' + esc(node.note) + '</p>' : '') + '</section>';
+        }
+        var inner = '';
+        Object.keys(node).forEach(function (k) {
+            if (k === 'institutional') {
+                inner += renderInstitutional(node[k]);
+            } else {
+                inner += renderField(k, node[k], data);
+            }
+        });
+        if (!inner) return '';
+        return '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + inner + '</section>';
+    }
+
+    function renderDrug(drug, data) {
+        var v = drug.verification || {};
+        var header =
+            '<header class="rec-head">' +
+            '<p class="crumb"><a href="/">Home</a> / <a href="/antibiotics/">Antibiotics</a> / ' + esc(drug.generic_name) + '</p>' +
+            '<h1>' + esc(drug.generic_name) + '</h1>' +
+            '<p class="rec-sub">' + esc(drug.drug_class && drug.drug_class.value) + ' · ' + esc(drug.atc && drug.atc.value) + '</p>' +
+            '<p class="rec-meta">Last verified <strong>' + esc(drug.last_verified) + '</strong> · ' +
+            '<span class="tag tag-live">' + (v.fields_verified || 0) + ' fields verified</span> ' +
+            (v.fields_unverified ? '<span class="tag tag-warn">' + v.fields_unverified + ' require verification</span>' : '') +
+            '</p>' +
+            '<p class="rec-note">Every value below comes from the product label cited beside it. Nothing here is a prescribing instruction: check the current product information and local policy before use.</p>' +
+            '</header>';
+
+        var body = '';
+        SECTION_ORDER.forEach(function (key) {
+            if (drug[key] !== undefined) body += renderSection(key, drug[key], data);
+        });
+        return header + body;
+    }
+
+    function loadData() {
+        if (cache) return Promise.resolve(cache);
+        return fetch(DATA_URL).then(function (r) {
+            if (!r.ok) throw new Error('The antibiotic data could not be loaded.');
+            return r.json();
+        }).then(function (json) { cache = json; return json; });
+    }
+
+    function initIndex() {
+        var list = document.getElementById('drugList');
+        var input = document.getElementById('abSearch');
+        var count = document.getElementById('drugCount');
+        var empty = document.getElementById('emptyState');
+        if (!list) return;
+
+        loadData().then(function (data) {
+            var order = data.drug_order || Object.keys(data.drugs);
+            var items = order.map(function (id) { return data.drugs[id]; });
+
+            if (count) {
+                count.textContent = items.length + ' of 11 records published · ' + data.summary.egyptian_products +
+                    ' Egyptian products listed';
+            }
+
+            function paint(q) {
+                var term = (q || '').trim().toLowerCase();
+                var shown = items.filter(function (d) {
+                    if (!term) return true;
+                    var hay = [d.generic_name].concat((d.egyptian_products || []).map(function (p) { return p.name + ' ' + (p.name_ar || ''); })).join(' ').toLowerCase();
+                    return hay.indexOf(term) >= 0;
+                });
+                list.innerHTML = shown.map(function (d) {
+                    var v = d.verification || {};
+                    return '<li><a class="drug-row" href="/antibiotics/drug.html?id=' + encodeURIComponent(d.id) + '">' +
+                        '<span class="drug-row-main"><strong>' + esc(d.generic_name) + '</strong>' +
+                        '<span class="drug-row-sub">' + esc(d.drug_class.value) + '</span></span>' +
+                        '<span class="drug-row-side">' + (d.egyptian_products || []).length + ' Egyptian products · ' +
+                        (v.fields_verified || 0) + ' fields verified' +
+                        (v.fields_unverified ? ' · ' + v.fields_unverified + ' to verify' : '') + '</span>' +
+                        '</a></li>';
+                }).join('');
+                if (empty) empty.style.display = shown.length ? 'none' : 'block';
+            }
+
+            paint('');
+            if (input) {
+                input.addEventListener('input', function () { paint(input.value); });
+            }
+        }).catch(function (err) {
+            list.innerHTML = '<li class="error">' + esc(err.message) + '</li>';
+        });
+    }
+
+    function initDrug() {
+        var host = document.getElementById('drugRecord');
+        if (!host) return;
+        var id = new URLSearchParams(location.search).get('id');
+        loadData().then(function (data) {
+            var drug = data.drugs[id];
+            if (!drug) {
+                host.innerHTML = '<p class="error">No record found for "' + esc(id || '') + '". <a href="/antibiotics/">Back to the antibiotics list</a>.</p>';
+                return;
+            }
+            document.title = drug.generic_name + ' — MedInfo';
+            host.innerHTML = renderDrug(drug, data);
+        }).catch(function (err) {
+            host.innerHTML = '<p class="error">' + esc(err.message) + '</p>';
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        initIndex();
+        initDrug();
+    });
+})();

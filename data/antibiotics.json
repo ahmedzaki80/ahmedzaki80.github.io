@@ -1,0 +1,1657 @@
+{
+ "schema_version": 1,
+ "module": "antibiotics",
+ "status": "wave_1_of_3",
+ "generated": "2026-12-29",
+ "last_verified": "2026-12-29",
+ "policy": {
+  "primary_source": "The product's own approved information: UK Summary of Product Characteristics (emc) for the exact presentation. The FDA label was not used for these three records, so no field claims US labelling.",
+  "field_provenance": "Every clinical field carries the source it came from and the date the source was read. A field with no readable source is left empty and marked unverified; it is never filled from memory, from another drug, or from a secondary summary.",
+  "renal": "Renal advice comes from the label. An institutional protocol slot exists in every record and is empty until a protocol is supplied; the label's numbers are never copied into it.",
+  "vancomycin": "The product label is the basis. AUC-guided dosing from the 2020 ASH/IDSA/PIDS/SIDP guideline is not used as the recommendation.",
+  "presentations": "Egyptian market presentations are listed as sold, with the manufacturer and the official public price where the listing gives one.",
+  "not_cited": "Lexicomp, AHFS, Sanford, Micromedex and UpToDate are not cited anywhere in this file because their content was not read.",
+  "use": "Clinical decision support only. Every value must be checked against the current product information and local policy before preparation or administration."
+ },
+ "sources": {
+  "smpc-meropenem-500": {
+   "type": "uk_smpc",
+   "title": "Meronem IV 500 mg powder for solution for injection or infusion - Summary of Product Characteristics",
+   "holder": "Pfizer Limited",
+   "pl": "PL 00057/1535",
+   "url": "https://www.medicines.org.uk/emc/product/6731/smpc",
+   "revision": "03/2026",
+   "emc_last_updated": "09 Mar 2026",
+   "read": "2026-12-29"
+  },
+  "smpc-meropenem-1g": {
+   "type": "uk_smpc",
+   "title": "Meronem IV 1 g powder for solution for injection or infusion - Summary of Product Characteristics",
+   "holder": "Pfizer Limited",
+   "pl": "PL 00057/1536",
+   "url": "https://www.medicines.org.uk/emc/product/9834/smpc",
+   "revision": "03/2026",
+   "emc_last_updated": "09 Mar 2026",
+   "read": "2026-12-29"
+  },
+  "smpc-piptazo-4-05": {
+   "type": "uk_smpc",
+   "title": "Piperacillin/Tazobactam 4 g / 0.5 g powder for solution for infusion - Summary of Product Characteristics",
+   "holder": "Milpharm Limited",
+   "pl": "PL 16363/0221",
+   "url": "https://www.medicines.org.uk/emc/product/4726/smpc",
+   "revision": "29/04/2026",
+   "emc_last_updated": "08 May 2026",
+   "read": "2026-12-29"
+  },
+  "smpc-piptazo-2-025": {
+   "type": "uk_smpc",
+   "title": "Piperacillin/Tazobactam 2 g / 0.25 g powder for solution for infusion - Summary of Product Characteristics",
+   "holder": "Milpharm Limited",
+   "pl": "PL 16363/0220",
+   "url": "https://www.medicines.org.uk/emc/product/4748/smpc",
+   "revision": "29/04/2026",
+   "emc_last_updated": "08 May 2026",
+   "read": "2026-12-29"
+  },
+  "smpc-vancomycin-500": {
+   "type": "uk_smpc",
+   "title": "Vancomycin 500 mg powder for concentrate for solution for infusion - Summary of Product Characteristics",
+   "holder": "hameln pharma ltd",
+   "pl": "PL 01502/0130",
+   "url": "https://www.medicines.org.uk/emc/product/15736/smpc",
+   "revision": "19/01/2026",
+   "emc_last_updated": "27 Mar 2026",
+   "read": "2026-12-29"
+  },
+  "smpc-vancomycin-1g": {
+   "type": "uk_smpc",
+   "title": "Vancomycin 1000 mg powder for concentrate for solution for infusion - Summary of Product Characteristics",
+   "holder": "hameln pharma ltd",
+   "pl": "PL 01502/0131",
+   "url": "https://www.medicines.org.uk/emc/product/15737/smpc",
+   "revision": "19/01/2026",
+   "emc_last_updated": "26 Mar 2026",
+   "read": "2026-12-29"
+  },
+  "eg-market-meropenem": {
+   "type": "egyptian_market_listing",
+   "title": "Meropenem - Egyptian products and official public prices",
+   "publisher": "Dose Drugs (drugs.doseshq.com)",
+   "url": "https://drugs.doseshq.com/en/ingredient/d1190d0d8e92/meropenem",
+   "read": "2026-12-29",
+   "note": "Price and availability listing of products sold in Egypt with their manufacturers. It is not the Egyptian Drug Authority register; brand names and strengths are as listed for the Egyptian market."
+  },
+  "eg-market-piptazo": {
+   "type": "egyptian_market_listing",
+   "title": "Piperacillin + tazobactam - Egyptian products and official public prices",
+   "publisher": "Dose Drugs (drugs.doseshq.com)",
+   "url": "https://drugs.doseshq.com/en/ingredient/f53cf88e34d9/piperacillin-tazobactam",
+   "read": "2026-12-29",
+   "note": "Price and availability listing of products sold in Egypt with their manufacturers. It is not the Egyptian Drug Authority register."
+  },
+  "eg-market-vancomycin": {
+   "type": "egyptian_market_listing",
+   "title": "Vancomycin - Egyptian products and official public prices",
+   "publisher": "Dose Drugs (drugs.doseshq.com)",
+   "url": "https://drugs.doseshq.com/en/ingredient/945c27f2537a/vancomycin",
+   "read": "2026-12-29",
+   "note": "Price and availability listing of products sold in Egypt with their manufacturers. It is not the Egyptian Drug Authority register."
+  }
+ },
+ "drug_order": [
+  "meropenem",
+  "piperacillin-tazobactam",
+  "vancomycin"
+ ],
+ "drugs": {
+  "meropenem": {
+   "id": "meropenem",
+   "generic_name": "Meropenem",
+   "atc": {
+    "value": "J01DH02",
+    "source": "smpc-meropenem-1g",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Carbapenem antibacterial (antibacterials for systemic use, carbapenems)",
+    "source": "smpc-meropenem-1g",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-29",
+   "indications": {
+    "value": [
+     "Severe pneumonia, including hospital-acquired and ventilator-associated pneumonia",
+     "Broncho-pulmonary infections in cystic fibrosis",
+     "Complicated urinary tract infections",
+     "Complicated intra-abdominal infections",
+     "Intra- and post-partum infections",
+     "Complicated skin and soft tissue infections",
+     "Acute bacterial meningitis",
+     "Febrile neutropenia suspected to be due to a bacterial infection",
+     "Bacteraemia associated with, or suspected to be associated with, any of the infections above"
+    ],
+    "source": "smpc-meropenem-1g",
+    "status": "verified",
+    "note": "Adults and children aged 3 months and older."
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion (white to light yellow powder)"
+    ],
+    "source": "smpc-meropenem-1g",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "500 mg",
+      "vial_contents": "674 mg powder in a 20 mL type I glass vial",
+      "pack": "1 or 10 vials"
+     },
+     {
+      "strength": "1 g",
+      "vial_contents": "1348 mg powder in a 30 mL type I glass vial",
+      "pack": "1 or 10 vials"
+     }
+    ],
+    "source": [
+     "smpc-meropenem-500",
+     "smpc-meropenem-1g"
+    ],
+    "status": "verified"
+   },
+   "excipient": {
+    "value": "Anhydrous sodium carbonate",
+    "source": "smpc-meropenem-1g",
+    "status": "verified"
+   },
+   "sodium_content": {
+    "value": [
+     {
+      "strength": "500 mg",
+      "sodium_mg": 45,
+      "sodium_mmol": 2
+     },
+     {
+      "strength": "1 g",
+      "sodium_mg": 90,
+      "sodium_mmol": 4
+     }
+    ],
+    "source": [
+     "smpc-meropenem-500",
+     "smpc-meropenem-1g"
+    ],
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous (intermittent infusion, or bolus injection for doses up to 1 g)",
+    "source": "smpc-meropenem-1g",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Winpenem 500 mg i.v. vial",
+     "name_ar": "وينبينيم 500مجم فيال وريد",
+     "manufacturer": "Eipico",
+     "price_egp": "157",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Merostarkyl 500mg i.v. vial",
+     "name_ar": "ميروستاركيل 500مجم فيال للحقن الوريدي",
+     "manufacturer": "Misr / Rotabiogen For Pharmaceutical Invest.",
+     "price_egp": "225",
+     "availability": "Unavailable",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Mirage 500 mg i.v. vial",
+     "name_ar": "ميراج 500مجم فيال وريدي",
+     "manufacturer": "Misr / Adwia",
+     "price_egp": "225",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Meropenem-eva pharma 500 mg i.v. vial",
+     "name_ar": "ميروبينيم - ايفا فارما 500 مجم فيال وريد",
+     "manufacturer": "Eva Pharma",
+     "price_egp": "242",
+     "availability": "Unavailable",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Ameropem 500 mg i.v. vial",
+     "name_ar": "اميروبيم 500مجم فيال وريد",
+     "manufacturer": "Pharco B",
+     "price_egp": "252",
+     "availability": "Availability unknown",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Ropenem 1 gm i.v. vial",
+     "name_ar": "روبينيم 1 جم فيال",
+     "manufacturer": "Sedico",
+     "price_egp": "261",
+     "availability": "Unavailable",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Nilopenem 1 gm i.v. vial",
+     "name_ar": "نيلوبينيم 1000مجم وريد فيال",
+     "manufacturer": "El Nile.",
+     "price_egp": "295",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Sunnymerop 1 gm i.v. vial",
+     "name_ar": "صاني ميروب 1 جم فيال",
+     "manufacturer": "Pharco B / Sunny Pharmaceuticals",
+     "price_egp": "296",
+     "availability": "Availability unknown",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Meropenem-eva pharma 1 gm i.v. vial",
+     "name_ar": "ميروبينيم ايفا فارم 1 جم وريد فيال",
+     "manufacturer": "Horus For Pharmaceutical Industries (2) / Eva Pharma",
+     "price_egp": "331",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Meronem 500mg i.v. vial",
+     "name_ar": "ميرونيم 500مجم فيال للحقن الوريدي",
+     "manufacturer": "Astra Zeneca / Pfizer",
+     "price_egp": "345",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Winpenem 1 gm i.v. vial",
+     "name_ar": "وينبينيم 1 جم فيال وريد",
+     "manufacturer": "Eipico",
+     "price_egp": "352",
+     "availability": "Unavailable",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Merostarkyl 1 gm i.v. vial",
+     "name_ar": "ميروستاركيل 1000مجم فيال للحقن الوريدي",
+     "manufacturer": "Misr / Rotabiogen For Pharmaceutical Invest.",
+     "price_egp": "360",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Mirage 1 gm i.v. vial",
+     "name_ar": "ميراج 1جم فيال للحقن الوريدي",
+     "manufacturer": "Misr / Adwia",
+     "price_egp": "360",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Ameropem 1 gm i.v. vial",
+     "name_ar": "اميروبيم 1جم فيال وريد",
+     "manufacturer": "Pharco B",
+     "price_egp": "422",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    },
+    {
+     "name": "Meronem 1 gm i.v. vial",
+     "name_ar": "ميرونيم 1جم  فيال للحقن الوريدي",
+     "manufacturer": "Astra Zeneca / Pfizer",
+     "price_egp": "553",
+     "availability": "Available",
+     "source": "eg-market-meropenem"
+    }
+   ],
+   "reconstitution": {
+    "bolus": {
+     "value": "Constitute with sterile water for injection to a final concentration of 50 mg/mL.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified",
+     "note": "The SmPC states the final concentration, not a volume per vial; 10 mL for the 500 mg vial and 20 mL for the 1 g vial follow arithmetically and are not printed in the SmPC."
+    },
+    "infusion": {
+     "value": "Vials may be constituted directly with 0.9% sodium chloride or 5% dextrose solution for infusion.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "final_concentration_infusion": {
+     "value": "1 to 20 mg/mL",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "container": {
+     "value": "Type I glass vial, single use",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "aseptic": {
+     "value": "Standard aseptic technique for preparation and administration; shake the solution before use.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "manufacturer_differences": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "Only the Pfizer Meronem SmPC was read. Other manufacturers' meropenem products were not compared; a formulation-specific difference cannot be excluded and requires verification."
+    }
+   },
+   "administration": {
+    "infusion_duration": {
+     "value": "Approximately 15 to 30 minutes",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "bolus": {
+     "value": "Doses up to 1 g may be given as an intravenous bolus over approximately 5 minutes.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "paediatric_bolus": {
+     "value": "Doses up to 20 mg/kg may be given as an intravenous bolus over approximately 5 minutes.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "warnings": {
+     "value": [
+      "Limited safety data support a 2 g adult dose as a bolus.",
+      "Limited safety data support a 40 mg/kg paediatric dose as a bolus."
+     ],
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 4 years. Do not store above 30°C.",
+     "source": [
+      "smpc-meropenem-500",
+      "smpc-meropenem-1g"
+     ],
+     "status": "verified"
+    },
+    "bolus_solution_50mg_ml": {
+     "value": "Chemical and physical in-use stability demonstrated for 3 hours at up to 25°C or 12 hours at 2-8°C.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "infusion_in_sodium_chloride": {
+     "value": "Chemical and physical in-use stability demonstrated for 3 hours at up to 25°C or 24 hours at 2-8°C.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "infusion_in_dextrose": {
+     "value": "A reconstituted solution in 5% dextrose should be used immediately.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "freezing": {
+     "value": "Do not freeze the reconstituted solution.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "microbiological": {
+     "value": "Unless reconstitution and dilution preclude microbiological contamination, use immediately; otherwise in-use storage is the responsibility of the user.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "light_protection": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC gives no light-protection requirement for the reconstituted or diluted solution."
+    },
+    "container_specific": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "No container-specific stability data are given beyond the glass vial; stability in other container types requires verification."
+    }
+   },
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "0.9% sodium chloride",
+      "5% dextrose"
+     ],
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "mixing": {
+     "value": "Must not be mixed with other medicinal products except 0.9% sodium chloride and 5% dextrose.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "y_site": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC gives no Y-site compatibility data. Any Y-site administration requires verification against a compatibility reference."
+    },
+    "incompatibilities": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "No drug-by-drug incompatibility list is given in the SmPC beyond the general mixing restriction."
+    }
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Severe pneumonia, including hospital-acquired and ventilator-associated pneumonia",
+       "dose": "500 mg or 1 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Broncho-pulmonary infections in cystic fibrosis",
+       "dose": "2 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Complicated urinary tract infections",
+       "dose": "500 mg or 1 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Complicated intra-abdominal infections",
+       "dose": "500 mg or 1 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Intra- and post-partum infections",
+       "dose": "500 mg or 1 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Complicated skin and soft tissue infections",
+       "dose": "500 mg or 1 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Acute bacterial meningitis",
+       "dose": "2 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Febrile neutropenia",
+       "dose": "1 g",
+       "interval": "every 8 hours"
+      }
+     ],
+     "source": "smpc-meropenem-1g",
+     "status": "verified",
+     "note": "Adults and adolescents. Applies to patients with normal renal function."
+    },
+    "maximum": {
+     "value": "Up to 2 g three times daily in adults and adolescents, for less susceptible organisms or very severe infections.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Under 3 months",
+       "dose": "20 mg/kg",
+       "interval": "every 8 hours",
+       "note": "Safety and efficacy not established; limited pharmacokinetic data only."
+      },
+      {
+       "group": "3 months to 11 years, up to 50 kg - severe pneumonia, complicated UTI, complicated intra-abdominal infection, complicated skin and soft tissue infection",
+       "dose": "10 or 20 mg/kg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "3 months to 11 years - cystic fibrosis",
+       "dose": "40 mg/kg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "3 months to 11 years - acute bacterial meningitis",
+       "dose": "40 mg/kg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "3 months to 11 years - febrile neutropenia",
+       "dose": "20 mg/kg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "Over 50 kg",
+       "dose": "Adult dose",
+       "interval": "every 8 hours"
+      }
+     ],
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "duration": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC does not give a treatment duration; duration follows the infection, severity and clinical response."
+    },
+    "notes": {
+     "value": "There is no experience in children with renal impairment.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    }
+   },
+   "renal": {
+    "basis": {
+     "value": "Creatinine clearance (mL/min). The SmPC adjusts on creatinine clearance, not on eGFR.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "adults": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "26-50",
+       "dose": "one unit dose",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "10-25",
+       "dose": "half of one unit dose",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 10",
+       "dose": "half of one unit dose",
+       "interval": "every 24 hours"
+      }
+     ],
+     "source": "smpc-meropenem-1g",
+     "status": "verified",
+     "note": "The unit dose is the 500 mg, 1 g or 2 g dose for that indication. Limited data support these adjustments for a 2 g unit dose. Adjustment is required below a creatinine clearance of 51 mL/min."
+    },
+    "haemodialysis": {
+     "value": "Meropenem is cleared by haemodialysis and haemofiltration; give the required dose after completion of the dialysis cycle.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "peritoneal_dialysis": {
+     "value": "No established dose recommendations.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "hepatic": {
+     "value": "No dose adjustment necessary.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "elderly": {
+     "value": "No dose adjustment with normal renal function or creatinine clearance above 50 mL/min.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified"
+    },
+    "institutional": {
+     "status": "not_supplied",
+     "protocol": null,
+     "note": "No institutional protocol has been supplied. This slot is deliberately empty; the label numbers above are not copied into it."
+    }
+   },
+   "references": {
+    "value": [
+     "Pfizer Limited. Meronem IV 500 mg and 1 g powder for solution for injection or infusion. UK Summary of Product Characteristics, revision 03/2026 (emc last updated 09 Mar 2026). Sections 4.1, 4.2, 4.3, 6.2, 6.3, 6.4, 6.6.",
+     "Dose Drugs. Meropenem - Egyptian products and official public prices. Accessed 29 Dec 2026. Used for the Egyptian brand names, strengths and manufacturers only."
+    ],
+    "source": [
+     "smpc-meropenem-500",
+     "smpc-meropenem-1g",
+     "eg-market-meropenem"
+    ],
+    "status": "verified"
+   },
+   "verification": {
+    "fields_verified": 36,
+    "fields_unverified": 6,
+    "fields_not_applicable": 0,
+    "unverified_fields": [
+     "reconstitution.manufacturer_differences",
+     "stability.light_protection",
+     "stability.container_specific",
+     "compatibility.y_site",
+     "compatibility.incompatibilities",
+     "dosing.duration"
+    ]
+   }
+  },
+  "piperacillin-tazobactam": {
+   "id": "piperacillin-tazobactam",
+   "generic_name": "Piperacillin / Tazobactam",
+   "atc": {
+    "value": "J01CR05",
+    "source": "smpc-piptazo-4-05",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibacterials for systemic use, combinations of penicillins, including beta-lactamase inhibitors",
+    "source": "smpc-piptazo-4-05",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-29",
+   "indications": {
+    "value": [
+     "Severe pneumonia, including hospital-acquired and ventilator-associated pneumonia",
+     "Complicated urinary tract infections, including pyelonephritis",
+     "Complicated intra-abdominal infections",
+     "Complicated skin and soft tissue infections, including diabetic foot infections",
+     "Bacteraemia associated with, or suspected to be associated with, any of the infections above",
+     "Febrile neutropenia suspected to be due to a bacterial infection"
+    ],
+    "source": "smpc-piptazo-4-05",
+    "status": "verified",
+    "note": "Adults and adolescents. In children 2 to 12 years the SmPC lists complicated intra-abdominal infections and febrile neutropenia."
+   },
+   "indication_limits": {
+    "value": "Use for bacteraemia due to extended-spectrum beta-lactamase (ESBL) producing E. coli and K. pneumoniae (ceftriaxone non-susceptible) is not recommended in adults.",
+    "source": "smpc-piptazo-4-05",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for infusion"
+    ],
+    "source": "smpc-piptazo-4-05",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "4 g piperacillin / 0.5 g tazobactam",
+      "sodium": "9.4 mmol (216 mg) per vial"
+     },
+     {
+      "strength": "2 g piperacillin / 0.25 g tazobactam",
+      "sodium": "4.7 mmol (108 mg) per vial"
+     }
+    ],
+    "source": [
+     "smpc-piptazo-4-05",
+     "smpc-piptazo-2-025"
+    ],
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous infusion only",
+    "source": "smpc-piptazo-4-05",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Piperacillin-tazobactam sandoz 4.5 gm pd. for i.v. vial",
+     "name_ar": "بيبراسيللين-تازوباكتام ساندوز 4.5جم فيال وريد",
+     "manufacturer": "Sandoz / Novartis Pharma",
+     "price_egp": "110.50",
+     "availability": "Unavailable",
+     "source": "eg-market-piptazo"
+    },
+    {
+     "name": "Zocillin 4.5 gm pd. for i.v. vial",
+     "name_ar": "زوسيلين 4.5 جم  بي دي امبول",
+     "manufacturer": "Eva Pharma",
+     "price_egp": "179",
+     "availability": "Availability unknown",
+     "source": "eg-market-piptazo"
+    },
+    {
+     "name": "Tazocin 4.5 gm pd. for i.v. vial",
+     "name_ar": "تازوسين 4.5 جم فيال",
+     "manufacturer": "Pfizer",
+     "price_egp": "225",
+     "availability": "Unavailable",
+     "source": "eg-market-piptazo"
+    },
+    {
+     "name": "Piperacillin-tazobactam sandoz 2.25 gm 10 pd. for i.v. vial",
+     "name_ar": "بيبيرسيلين -تازوبكتام 2.25جم 10 فيال",
+     "manufacturer": "Sandoz",
+     "price_egp": "910",
+     "availability": "Availability unknown",
+     "source": "eg-market-piptazo"
+    },
+    {
+     "name": "Piperacillin/tazobactam kabi 4.5 gm 10 pd. for i.v. vial",
+     "name_ar": "بيبراسيللين/تازوباكتام كابي  4.5 جم 10 فيال وريد",
+     "manufacturer": "Fresenius Kabi",
+     "price_egp": "2570",
+     "availability": "Unavailable",
+     "source": "eg-market-piptazo"
+    },
+    {
+     "name": "Advoctam 4.5 gm pd. for iv inf",
+     "name_ar": "ادفوكتام 4.5جم بودره وريد",
+     "manufacturer": "Mup / Arab Caps",
+     "price_egp": "40",
+     "availability": "Availability unknown",
+     "source": "eg-market-piptazo"
+    },
+    {
+     "name": "Piprataz 4/0.5 gm pd. i.v. vial",
+     "name_ar": "بيبراتاز 4/0.5جم باودر فيال للحقن الوريدي",
+     "manufacturer": "Laboratorio Reig Jofre / Hikma Pharma",
+     "price_egp": "220",
+     "availability": "Availability unknown",
+     "source": "eg-market-piptazo"
+    }
+   ],
+   "reconstitution": {
+    "volume_per_vial": {
+     "value": [
+      {
+       "strength": "4 g / 0.5 g",
+       "volume_ml": 20
+      },
+      {
+       "strength": "2 g / 0.25 g",
+       "volume_ml": 10
+      }
+     ],
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified",
+     "note": "Reconstitute with one of the diluents listed below and swirl until dissolved."
+    },
+    "diluents": {
+     "value": [
+      "Sterile water for injection",
+      "0.9% sodium chloride",
+      "5% dextrose in water",
+      "5% dextrose in 0.9% sodium chloride"
+     ],
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified"
+    },
+    "final_concentration": {
+     "value": "May be further diluted to a piperacillin/tazobactam concentration of 13.33/1.67 mg/mL to 80/10 mg/mL.",
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified"
+    },
+    "single_use": {
+     "value": "For single use only; discard any unused solution. Inspect for particulate matter and discolouration before administration.",
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified"
+    },
+    "manufacturer_differences": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "Only the Milpharm SmPC was read. Other manufacturers' vials were not compared; reconstitution volume differences cannot be excluded and require verification."
+    }
+   },
+   "administration": {
+    "infusion_duration": {
+     "value": "Intravenous infusion over 30 minutes.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "method": {
+     "value": "Intravenous infusion only.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "warnings": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC section read gives no additional administration warnings beyond the 30-minute infusion; section 4.4 warnings on hypersensitivity and C. difficile were not transcribed into this record."
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 2 years. Store below 25°C.",
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified"
+    },
+    "reconstituted_or_diluted": {
+     "value": "Physically compatible and chemically stable for 24 hours at controlled room temperature (25°C) and 48 hours at 2-8°C, with the compatible solvents listed.",
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified"
+    },
+    "microbiological": {
+     "value": "Use immediately from a microbiological point of view; if not used immediately, storage is the responsibility of the user and normally not longer than 24 hours at 2-8°C unless prepared under controlled, validated aseptic conditions.",
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified"
+    },
+    "light_protection": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC gives no light-protection requirement."
+    },
+    "container_specific": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "No container-specific stability data beyond the glass vial; stability in bags or other containers requires verification."
+    }
+   },
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "Sterile water for injection",
+      "0.9% sodium chloride",
+      "5% dextrose",
+      "5% dextrose in 0.9% sodium chloride"
+     ],
+     "source": [
+      "smpc-piptazo-4-05",
+      "smpc-piptazo-2-025"
+     ],
+     "status": "verified"
+    },
+    "y_site": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC gives no Y-site compatibility data. Y-site administration requires verification against a compatibility reference."
+    },
+    "incompatibilities": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
+    }
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Severe pneumonia, including hospital-acquired and ventilator-associated pneumonia",
+       "dose": "4 g / 0.5 g",
+       "interval": "every 6 hours"
+      },
+      {
+       "indication": "Febrile neutropenia suspected to be due to a bacterial infection",
+       "dose": "4 g / 0.5 g",
+       "interval": "every 6 hours"
+      },
+      {
+       "indication": "Complicated urinary tract infections (including pyelonephritis)",
+       "dose": "4 g / 0.5 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Complicated intra-abdominal infections",
+       "dose": "4 g / 0.5 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Skin and soft tissue infections (including diabetic foot infections)",
+       "dose": "4 g / 0.5 g",
+       "interval": "every 8 hours"
+      }
+     ],
+     "source": "smpc-piptazo-4-05",
+     "status": "verified",
+     "note": "Adults and adolescents with normal renal function. Other severe infections may also justify the every-6-hour regimen."
+    },
+    "maximum": {
+     "value": "4 g piperacillin / 0.5 g tazobactam per dose.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "2-12 years - complicated intra-abdominal infections",
+       "dose": "100 mg piperacillin / 12.5 mg tazobactam per kg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "2-12 years - febrile neutropenia",
+       "dose": "80 mg piperacillin / 10 mg tazobactam per kg",
+       "interval": "every 6 hours"
+      },
+      {
+       "group": "Under 2 years",
+       "dose": null,
+       "note": "Safety and efficacy not established; no controlled study data."
+      }
+     ],
+     "source": "smpc-piptazo-4-05",
+     "status": "verified",
+     "note": "Not to exceed 4 g / 0.5 g per dose, given over 30 minutes."
+    },
+    "duration": {
+     "value": "Usually 5 to 14 days, guided by severity, pathogen and clinical and bacteriological progress.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    }
+   },
+   "renal": {
+    "basis": {
+     "value": "Creatinine clearance (mL/min).",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "adults": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "above 40",
+       "dose": "no dose adjustment necessary"
+      },
+      {
+       "creatinine_clearance_ml_min": "20-40",
+       "dose": "maximum 4 g / 0.5 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 20",
+       "dose": "maximum 4 g / 0.5 g",
+       "interval": "every 12 hours"
+      }
+     ],
+     "source": "smpc-piptazo-4-05",
+     "status": "verified",
+     "note": "Each patient must be monitored closely for signs of toxicity; dose and interval adjusted accordingly."
+    },
+    "haemodialysis": {
+     "value": "One additional dose of 2 g / 0.25 g after each dialysis period; haemodialysis removes 30-50% of piperacillin in 4 hours.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "peritoneal_dialysis": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC does not give a peritoneal dialysis dose."
+    },
+    "hepatic": {
+     "value": "No dose adjustment necessary.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "elderly": {
+     "value": "No dose adjustment with normal renal function or creatinine clearance above 40 mL/min.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "paediatric_renal": {
+     "value": "Creatinine clearance 50 mL/min or less: 70 mg piperacillin / 8.75 mg tazobactam per kg every 8 hours. On haemodialysis: one additional 40 mg / 5 mg per kg after each dialysis period.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified"
+    },
+    "institutional": {
+     "status": "not_supplied",
+     "protocol": null,
+     "note": "No institutional protocol has been supplied. This slot is deliberately empty; the label numbers above are not copied into it."
+    }
+   },
+   "references": {
+    "value": [
+     "Milpharm Limited. Piperacillin/Tazobactam 4 g / 0.5 g and 2 g / 0.25 g powder for solution for infusion. UK Summary of Product Characteristics, revision 29/04/2026 (emc last updated 08 May 2026). Sections 4.1, 4.2, 4.3, 6.2, 6.3, 6.4, 6.6.",
+     "Dose Drugs. Piperacillin + tazobactam - Egyptian products and official public prices. Accessed 29 Dec 2026. Used for the Egyptian brand names, strengths and manufacturers only."
+    ],
+    "source": [
+     "smpc-piptazo-4-05",
+     "smpc-piptazo-2-025",
+     "eg-market-piptazo"
+    ],
+    "status": "verified"
+   },
+   "verification": {
+    "fields_verified": 28,
+    "fields_unverified": 7,
+    "fields_not_applicable": 0,
+    "unverified_fields": [
+     "reconstitution.manufacturer_differences",
+     "administration.warnings",
+     "stability.light_protection",
+     "stability.container_specific",
+     "compatibility.y_site",
+     "compatibility.incompatibilities",
+     "renal.peritoneal_dialysis"
+    ]
+   }
+  },
+  "vancomycin": {
+   "id": "vancomycin",
+   "generic_name": "Vancomycin",
+   "atc": {
+    "value": "J01XA01 for intravenous use; A07AA09 for oral use",
+    "source": "smpc-vancomycin-1g",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Glycopeptide antibacterial (antibacterials for systemic use, glycopeptide antibacterials)",
+    "source": "smpc-vancomycin-1g",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-29",
+   "indications": {
+    "value": [
+     "Complicated skin and soft tissue infections (intravenous)",
+     "Bone and joint infections (intravenous)",
+     "Community-acquired pneumonia (intravenous)",
+     "Hospital-acquired pneumonia, including ventilator-associated pneumonia (intravenous)",
+     "Infective endocarditis (intravenous)",
+     "Perioperative antibacterial prophylaxis in patients at high risk of bacterial endocarditis undergoing major surgical procedures (intravenous)",
+     "Clostridioides difficile infection (oral route only)"
+    ],
+    "source": [
+     "smpc-vancomycin-500",
+     "smpc-vancomycin-1g"
+    ],
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for concentrate for solution for infusion (vial)"
+    ],
+    "source": "smpc-vancomycin-1g",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "500 mg",
+      "note": "vancomycin hydrochloride equivalent to 500,000 IU vancomycin"
+     },
+     {
+      "strength": "1000 mg",
+      "note": "vancomycin hydrochloride equivalent to 1,000,000 IU vancomycin"
+     }
+    ],
+    "source": [
+     "smpc-vancomycin-500",
+     "smpc-vancomycin-1g"
+    ],
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous infusion (intermittent preferred). The same vial contents may be given orally for C. difficile infection.",
+    "source": [
+     "smpc-vancomycin-500",
+     "smpc-vancomycin-1g"
+    ],
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Kempovancom 500 mg vial",
+     "name_ar": "كيمبوفانكوم 500 مجم فيال",
+     "manufacturer": "Kahira / Modern Office For Import",
+     "price_egp": "18",
+     "availability": "Availability unknown",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancozin 500 mg vial",
+     "name_ar": "فانكوزين 500مجم فيال",
+     "manufacturer": "Eimc / Korea United Pharma",
+     "price_egp": "38",
+     "availability": "Availability unknown",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancomix 500mg i.v. vial",
+     "name_ar": "فانكوميكس 500مجم فيال وريد",
+     "manufacturer": "Sigma Tec",
+     "price_egp": "79",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vetovancin 500 mg i.v. vial",
+     "name_ar": "فيتوفانسين 500مجم فيال وريد",
+     "manufacturer": "Sigma Tec / Vetopharm-Egypt",
+     "price_egp": "79",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancogut 500 mg pd. for i.v. inf. vial",
+     "name_ar": "فانكوجات 500مجم فيال وريد",
+     "manufacturer": "Arabcomed",
+     "price_egp": "95",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancomix 1g i.v. vial",
+     "name_ar": "فانكوميكس 1 جرام فيال وريد",
+     "manufacturer": "Sigma Tec",
+     "price_egp": "95",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancolon 500mg i.v. vial",
+     "name_ar": "فانكولون 0.5جم فيال",
+     "manufacturer": "Julphar",
+     "price_egp": "95.50",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Edicin 500 mg pd for i.v. inf. vial",
+     "name_ar": "اديسين 500 مجم فيال",
+     "manufacturer": "Global Pharmaceutical Industries",
+     "price_egp": "118",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancobact 500 mg vial for i.v. inf",
+     "name_ar": "فانكوباكت 500مجم فيال",
+     "manufacturer": "Arabcomed-Egypt / Egypharma-Egypt",
+     "price_egp": "118",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancomycine viatris 500 mg vial",
+     "name_ar": "فانكومايسين فيتاريس 500مجم فيال",
+     "manufacturer": "One Pharma Medics",
+     "price_egp": "142",
+     "availability": "Available",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancolon 1000mg i.v. vial",
+     "name_ar": "فانكولون 1000 مجم فيال",
+     "manufacturer": "Julphar",
+     "price_egp": "165.50",
+     "availability": "Availability unknown",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancogut 1000 mg pd. for i.v. inf. vial",
+     "name_ar": "فانكوجات 1000مجم فيال وريد",
+     "manufacturer": "Arabcomed",
+     "price_egp": "174",
+     "availability": "Available",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vetovancin 1 gm i.v. vial",
+     "name_ar": "فيتوفانسين 1جم فيال",
+     "manufacturer": "Sigma Tec / Vetopharm-Egypt",
+     "price_egp": "176",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Edicin 1 gm pd. for i.v. inf. vial",
+     "name_ar": "اديسين 1 جم فيال حقن وريدي",
+     "manufacturer": "Global Pharmaceutical Industries",
+     "price_egp": "204",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancobact 1 gm vial for i.v. inf",
+     "name_ar": "فانكوباكت 1 جم فيال",
+     "manufacturer": "Egypharma-Egypt",
+     "price_egp": "204",
+     "availability": "Availability unknown",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancomycine viatris 1 gm vial",
+     "name_ar": "فانكومايسين فيتاريس 1جم فيال",
+     "manufacturer": "One Pharma Medics",
+     "price_egp": "226",
+     "availability": "Unavailable",
+     "source": "eg-market-vancomycin"
+    },
+    {
+     "name": "Vancomycin-lyomark 1000mg vial for oral or inf. use",
+     "name_ar": "فانكومايسين ليومارك 1000مجم فيال",
+     "manufacturer": "Lyomark-Pharma / Pharmacon",
+     "price_egp": "226",
+     "availability": "Availability unknown",
+     "source": "eg-market-vancomycin"
+    }
+   ],
+   "reconstitution": {
+    "volume_per_vial": {
+     "value": [
+      {
+       "strength": "500 mg",
+       "volume_ml": 10,
+       "diluent": "Water for injections",
+       "resulting_concentration": "50 mg/mL"
+      },
+      {
+       "strength": "1000 mg",
+       "volume_ml": 20,
+       "diluent": "Water for injections",
+       "resulting_concentration": "50 mg/mL"
+      }
+     ],
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified",
+     "note": "Further dilution is required before infusion."
+    },
+    "further_dilution": {
+     "value": [
+      {
+       "strength": "500 mg",
+       "minimum_volume_ml": 100
+      },
+      {
+       "strength": "1000 mg",
+       "minimum_volume_ml": 200
+      }
+     ],
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified"
+    },
+    "diluents": {
+     "value": [
+      "0.9% sodium chloride",
+      "5% dextrose",
+      "Ringer's lactate",
+      "0.9% sodium chloride with 5% dextrose",
+      "0.3% sodium chloride with 3.3% dextrose",
+      "Ringer's lactate with 5% dextrose"
+     ],
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified"
+    },
+    "oral_solution": {
+     "value": "The contents of a 1000 mg vial may be reconstituted in 30 or 60 mL of water and given to drink or by nasogastric tube.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "manufacturer_differences": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "Only the hameln SmPC was read. Other manufacturers' vials were not compared; a formulation-specific difference cannot be excluded and requires verification."
+    }
+   },
+   "administration": {
+    "infusion_duration": {
+     "value": "At least one hour, or at a maximum rate of 10 mg/min, whichever is longer.",
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified"
+    },
+    "concentration_note": {
+     "value": "Higher concentrations (500 mg/50 mL or 1000 mg/100 mL) may be used when fluid intake must be limited, with a higher risk of infusion-related effects.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "continuous_infusion": {
+     "value": "Only when intermittent infusion is not feasible: 1000-2000 mg added to a sufficiently large volume and given over 24 hours.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "warnings": {
+     "value": [
+      "Rapid infusion can cause marked hypotension and thrombophlebitis.",
+      "Rapid administration may produce flushing and a transient rash over the neck and shoulders."
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 2 years. No special storage conditions required for the unopened vial.",
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified"
+    },
+    "reconstituted_concentrate": {
+     "value": "Chemical and physical stability of the concentrate demonstrated for up to 24 hours at 25°C or up to 14 days at 2-8°C.",
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified"
+    },
+    "diluted_solution": {
+     "value": "At 5 to 10 mg/mL, stability demonstrated for up to 24 hours at 25°C or 96 hours at 2-8°C.",
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified"
+    },
+    "oral_solution": {
+     "value": "Reconstituted solutions for oral administration may be stored at 2-8°C for 96 hours.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "microbiological": {
+     "value": "From a microbiological point of view the product should be used immediately.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "light_protection": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC gives no light-protection requirement."
+    },
+    "container_specific": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "No container-specific stability data beyond the glass vial; stability in bags requires verification."
+    }
+   },
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "0.9% sodium chloride",
+      "5% dextrose",
+      "Ringer's lactate",
+      "0.9% sodium chloride with 5% dextrose",
+      "0.3% sodium chloride with 3.3% dextrose",
+      "Ringer's lactate with 5% dextrose"
+     ],
+     "source": [
+      "smpc-vancomycin-500",
+      "smpc-vancomycin-1g"
+     ],
+     "status": "verified"
+    },
+    "y_site": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "The SmPC gives no Y-site compatibility data. Y-site administration requires verification against a compatibility reference."
+    },
+    "incompatibilities": {
+     "value": null,
+     "source": null,
+     "status": "unverified",
+     "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
+    }
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "group": "12 years and older",
+       "dose": "15 to 20 mg/kg",
+       "interval": "every 8 to 12 hours",
+       "note": "Not to exceed 2 g per dose. Initial dose based on total body weight; later doses adjusted to serum concentrations."
+      },
+      {
+       "group": "Seriously ill, 12 years and older",
+       "dose": "loading dose 25 to 30 mg/kg",
+       "interval": "once",
+       "note": "To reach target trough concentrations quickly."
+      },
+      {
+       "group": "Perioperative prophylaxis, all ages",
+       "dose": "15 mg/kg",
+       "interval": "before induction of anaesthesia",
+       "note": "A second dose may be required for long surgery."
+      }
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "maximum": {
+     "value": "2 g per dose.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "1 month to under 12 years",
+       "dose": "10 to 15 mg/kg",
+       "interval": "every 6 hours"
+      },
+      {
+       "group": "Term neonates, post-menstrual age under 29 weeks",
+       "dose": "15 mg/kg",
+       "interval": "every 24 hours"
+      },
+      {
+       "group": "Term neonates, post-menstrual age 29-35 weeks",
+       "dose": "15 mg/kg",
+       "interval": "every 12 hours"
+      },
+      {
+       "group": "Term neonates, post-menstrual age over 35 weeks",
+       "dose": "15 mg/kg",
+       "interval": "every 8 hours"
+      }
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "note": "Neonatal dosing should be set with a physician experienced in neonatal management; the table is one possible regimen."
+    },
+    "oral_for_cdi": {
+     "value": [
+      {
+       "group": "12 years and older, first episode non-severe",
+       "dose": "125 mg",
+       "interval": "every 6 hours for 10 days"
+      },
+      {
+       "group": "12 years and older, severe or complicated",
+       "dose": "500 mg",
+       "interval": "every 6 hours for 10 days"
+      },
+      {
+       "group": "Under 12 years",
+       "dose": "10 mg/kg",
+       "interval": "every 6 hours for 10 days"
+      }
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "note": "Maximum daily oral dose 2 g."
+    },
+    "duration": {
+     "value": [
+      {
+       "indication": "Complicated skin and soft tissue infection, non-necrotizing",
+       "duration": "7 to 14 days"
+      },
+      {
+       "indication": "Complicated skin and soft tissue infection, necrotizing",
+       "duration": "4 to 6 weeks"
+      },
+      {
+       "indication": "Bone and joint infections",
+       "duration": "4 to 6 weeks"
+      },
+      {
+       "indication": "Community-acquired pneumonia",
+       "duration": "7 to 14 days"
+      },
+      {
+       "indication": "Hospital-acquired pneumonia, including ventilator-associated",
+       "duration": "7 to 14 days"
+      },
+      {
+       "indication": "Infective endocarditis",
+       "duration": "4 to 6 weeks"
+      }
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "note": "Duration follows infection type, severity and clinical response."
+    },
+    "monitoring": {
+     "value": [
+      "Therapeutic trough concentrations are normally 10-20 mg/L, depending on the site of infection and pathogen susceptibility.",
+      "Trough values of 15-20 mg/L are usually recommended by laboratories for pathogens with MIC of 1 mg/L or more.",
+      "With normal renal function, monitor the serum concentration on the second day of treatment, immediately before the next dose.",
+      "In intermittent haemodialysis, levels are usually taken before the session starts.",
+      "Model-based methods may be used to predict individual dose requirements to reach an adequate AUC."
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    }
+   },
+   "renal": {
+    "basis": {
+     "value": "The SmPC bases adjustment on renal function and serum trough concentrations. It prints the Cockcroft-Gault equation but labels the result 'glomerular filtration rate estimated (eGFR)'. The equation is the creatinine-clearance equation, not an eGFR equation.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "principle": {
+     "value": "In mild or moderate renal failure the starting dose must not be reduced; in severe renal failure it is preferable to prolong the interval rather than give lower daily doses. In renal impairment an initial dose followed by trough-guided dosing is preferred over a fixed schedule, particularly in severe impairment or renal replacement therapy.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "adults": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "20-49",
+       "dose": "15 to 20 mg/kg",
+       "interval": "every 24 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 20 or renal replacement therapy",
+       "dose": "guided by serum trough concentrations and residual renal function",
+       "interval": "set by trough levels"
+      }
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "note": "In the critically ill with renal insufficiency the initial loading dose of 25 to 30 mg/kg should not be reduced."
+    },
+    "paediatric_renal": {
+     "value": [
+      {
+       "gfr_ml_min_1_73m2": "50-30",
+       "dose": "15 mg/kg",
+       "interval": "every 12 hours"
+      },
+      {
+       "gfr_ml_min_1_73m2": "29-10",
+       "dose": "15 mg/kg",
+       "interval": "every 24 hours"
+      },
+      {
+       "gfr_ml_min_1_73m2": "below 10",
+       "dose": "10 to 15 mg/kg",
+       "interval": "re-dose based on levels"
+      },
+      {
+       "gfr_ml_min_1_73m2": "intermittent haemodialysis, peritoneal dialysis, continuous renal replacement therapy",
+       "dose": "15 mg/kg",
+       "interval": "re-dose based on levels"
+      }
+     ],
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "note": "Paediatric GFR is estimated with the revised Schwartz formula; it is not applicable below 1 year of age."
+    },
+    "haemodialysis": {
+     "value": "Vancomycin is poorly dialyzable by intermittent haemodialysis. High-flux membranes and continuous renal replacement therapy increase clearance and generally require replacement dosing, usually after the haemodialysis session.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "peritoneal_dialysis": {
+     "value": "Covered by the trough-guided approach for patients on renal replacement therapy; the SmPC gives no separate peritoneal dialysis dose.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "hepatic": {
+     "value": "No dose adjustment needed in hepatic insufficiency.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "obesity": {
+     "value": "In obese patients the initial dose is adapted to total body weight as in non-obese patients.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "pregnancy": {
+     "value": "Significantly increased doses may be required to achieve therapeutic concentrations.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified"
+    },
+    "guideline_note": {
+     "value": "Dosing here follows the product label. AUC-guided dosing from the 2020 ASHP/IDSA/PIDS/SIDP consensus guideline is deliberately not used as the recommendation in this record, per the project owner's instruction.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "note": "This is a scope note, not a clinical recommendation."
+    },
+    "institutional": {
+     "status": "not_supplied",
+     "protocol": null,
+     "note": "No institutional protocol has been supplied. This slot is deliberately empty; the label numbers above are not copied into it."
+    }
+   },
+   "references": {
+    "value": [
+     "hameln pharma ltd. Vancomycin 500 mg and 1000 mg powder for concentrate for solution for infusion. UK Summary of Product Characteristics, revision 19/01/2026 (emc last updated 27 and 26 Mar 2026). Sections 4.1, 4.2, 5.1, 6.2, 6.3, 6.4, 6.6.",
+     "Dose Drugs. Vancomycin - Egyptian products and official public prices. Accessed 29 Dec 2026. Used for the Egyptian brand names, strengths and manufacturers only."
+    ],
+    "source": [
+     "smpc-vancomycin-500",
+     "smpc-vancomycin-1g",
+     "eg-market-vancomycin"
+    ],
+    "status": "verified"
+   },
+   "verification": {
+    "fields_verified": 37,
+    "fields_unverified": 5,
+    "fields_not_applicable": 0,
+    "unverified_fields": [
+     "reconstitution.manufacturer_differences",
+     "stability.light_protection",
+     "stability.container_specific",
+     "compatibility.y_site",
+     "compatibility.incompatibilities"
+    ]
+   }
+  }
+ },
+ "summary": {
+  "drugs": 3,
+  "egyptian_products": 39,
+  "fields_verified": 101,
+  "fields_unverified": 18
+ }
+}

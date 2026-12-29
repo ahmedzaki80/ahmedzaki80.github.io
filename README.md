@@ -13,7 +13,10 @@ GitHub Pages: <https://ahmedzaki80.github.io/>
 /oncology/index.html         Oncology Pharmacy — the original MedInfo app, unchanged
 /oncology/drugs.json         61 oncology drug records, 191 presentations
 
-/antibiotics/index.html      Antibiotics & Antimicrobials — module in development, no clinical content
+/antibiotics/index.html      Antibiotics & Antimicrobials — drug list and search
+/antibiotics/drug.html       One antibiotic record, read by ?id=
+/data/antibiotics.json       Antibiotic records with per-field provenance (wave 1: 3 of 11 drugs)
+/js/antibiotics.js           List, search and record rendering for the antibiotics workspace
 /nutrition/index.html        Clinical Nutrition (PN) — planned, nothing built
 
 /arabic-script/              Separate project (Arabic letter lessons) — not part of MedInfo
@@ -86,6 +89,7 @@ and `search_aliases`, so add aliases when a pharmacist is likely to type a diffe
 - Stage 2 (done): three-workspace homepage, Oncology preserved at `/oncology/`, shells for the new
   workspaces.
 - Stage 3: antibiotics database, 11 drugs, per-field provenance, in three reviewed waves.
+  Wave 1 done: meropenem, piperacillin/tazobactam, vancomycin.
 - Stage 4: IV preparation, renal dose adjustment and infusion rate calculators.
 - Stage 5: in-browser tests page and a mobile regression pass.
 - Stage 6: documentation for adding drugs and for the verification workflow.
@@ -95,4 +99,7 @@ and `search_aliases`, so add aliases when a pharmacist is likely to type a diffe
 - The Oncology workspace is a single 5,799-line file with no automated tests. Its features are
   verified by hand on each change.
 - `oncology/drugs.json` is 778 KB and is fetched in full on the first search.
-- The antibiotics and nutrition pages contain no clinical content yet, by design.
+- Eight of the eleven antibiotic records are not published yet.
+- Y-site compatibility, drug-by-drug incompatibilities, light protection and container-specific
+  stability are marked as requiring verification in the antibiotic records: the product labels
+  read do not give them.

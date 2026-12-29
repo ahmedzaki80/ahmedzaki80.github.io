@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Antibiotics &amp; Antimicrobials — MedInfo</title>
-<meta name="description" content="MedInfo antibiotics workspace: IV admixture, dilution, stability and renal dose adjustment for antimicrobials. Module in development; no clinical content is published yet.">
+<meta name="description" content="MedInfo antibiotics workspace: IV preparation, dilution, stability, dosing and renal adjustment for antimicrobials, with the source recorded for every clinical field.">
 <meta name="theme-color" content="#0b5cab">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/app.css">
@@ -36,76 +36,41 @@
 
         <h1>Antibiotics &amp; Antimicrobials</h1>
         <p class="lead">
-            The antimicrobial workspace will hold IV admixture, dilution, stability and
-            renal dose adjustment records, plus the preparation, renal adjustment and
-            infusion rate calculators.
+            IV preparation, dilution, administration, stability, dosing and renal adjustment,
+            with the product label cited next to every clinical field.
         </p>
 
         <div class="banner banner-dev" role="status">
-            <strong>In development. No clinical content is published yet.</strong>
-            Nothing on this page is a preparation or dosing instruction. The Oncology
-            workspace is the only part of MedInfo that carries clinical records today.
+            <strong>First wave: 3 of the 11 planned records are published.</strong>
+            Meropenem, piperacillin/tazobactam and vancomycin are complete and sourced. The other
+            eight are not published yet, and nothing here is a substitute for the current product
+            information or local policy.
         </div>
 
-        <div class="grid-two">
-            <section class="panel">
-                <h2>Planned drug records</h2>
-                <ul>
-                    <li>Meropenem</li>
-                    <li>Piperacillin / Tazobactam</li>
-                    <li>Vancomycin</li>
-                    <li>Ceftriaxone</li>
-                    <li>Cefepime</li>
-                    <li>Ceftazidime</li>
-                    <li>Imipenem / Cilastatin</li>
-                    <li>Amikacin</li>
-                    <li>Gentamicin</li>
-                    <li>Levofloxacin</li>
-                    <li>Colistin</li>
-                </ul>
-            </section>
-
-            <section class="panel">
-                <h2>Sections in each record</h2>
-                <ul>
-                    <li>Drug information and formulations</li>
-                    <li>Reconstitution</li>
-                    <li>IV dilution and preparation</li>
-                    <li>Administration and infusion rate</li>
-                    <li>Stability and storage</li>
-                    <li>Compatibility</li>
-                    <li>Clinical dosing</li>
-                    <li>Renal dose adjustment</li>
-                    <li>References and last reviewed date</li>
-                </ul>
-            </section>
+        <div class="search-row">
+            <label class="sr-only" for="abSearch">Search antibiotics</label>
+            <input id="abSearch" type="search" placeholder="Search a drug or an Egyptian brand" autocomplete="off">
+            <p class="search-meta" id="drugCount">Loading…</p>
         </div>
 
-        <div class="grid-two">
-            <section class="panel">
-                <h2>How the records are sourced</h2>
-                <p>
-                    Each clinical field carries its own source: the product's approved
-                    information (UK SmPC or EU product information) first, then the FDA
-                    label. Where a field cannot be verified from a document that has
-                    actually been read, it is left empty and marked as requiring
-                    verification instead of being filled from memory.
-                </p>
-            </section>
+        <ul class="drug-list" id="drugList"></ul>
+        <p class="empty" id="emptyState" style="display:none">No published record matches that search.</p>
 
-            <section class="panel">
-                <h2>Planned calculators</h2>
-                <ul>
-                    <li>IV preparation calculator</li>
-                    <li>Renal dose adjustment (Cockcroft-Gault)</li>
-                    <li>Infusion rate calculator</li>
-                </ul>
-                <p>
-                    Each result will show the inputs it used and its source, and will be
-                    presented as clinical decision support requiring pharmacist and
-                    physician verification.
-                </p>
-            </section>
+        <section class="panel">
+            <h2>How these records are built</h2>
+            <p>
+                Each field carries its own source: the product's approved information (the UK
+                Summary of Product Characteristics for the exact presentation) and the date it was
+                read. Where a field could not be sourced, it is shown as requiring verification
+                rather than filled in. Renal advice comes from the label, with a separate
+                institutional slot that stays empty until a local protocol is supplied.
+            </p>
+        </section>
+
+        <div class="disclaimer">
+            <strong>Clinical decision support only.</strong>
+            Verify every dose, dilution and stability figure against the current product
+            information and your institutional protocol before preparation or administration.
         </div>
 
     </div>
@@ -118,5 +83,6 @@
     </div>
 </footer>
 
+<script src="/js/antibiotics.js"></script>
 </body>
 </html>
