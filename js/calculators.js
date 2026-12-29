@@ -77,6 +77,27 @@
         }
 
         var u = c.unit === 'IU' ? 'IU' : 'mg';
+
+        // Infusion rate from the same inputs plus a duration, when one is given.
+        var rateHtml = '';
+        var minutes = $('ivMinutes') ? $('ivMinutes').value : '';
+        if (minutes !== '') {
+            var rate = window.CalcCore.infusionRate({
+                volume: $('ivVolume').value,
+                durationMinutes: minutes,
+                dose: $('ivDose').value,
+            });
+            if (!rate.ok) {
+                rateHtml = '<p class="calc-warn">' + rate.errors.map(esc).join('<br>') + '</p>';
+            } else {
+                rateHtml = '<p>Infusion rate: <strong>' + window.CalcCore.round(rate.mlPerHour, 1) + ' mL/hour</strong> (' +
+                    window.CalcCore.round(rate.mlPerMinute, 2) + ' mL/min)</p>' +
+                    '<p>Dose rate: <strong>' + window.CalcCore.round(rate.dosePerHour, 1) + ' ' + u + '/hour</strong> (' +
+                    window.CalcCore.round(rate.dosePerMinute, 2) + ' ' + u + '/min)</p>' +
+                    '<p class="calc-src">The duration is the one you entered; check the infusion time the label gives for this drug and dilution.</p>';
+            }
+        }
+
         box.innerHTML =
             '<p class="calc-ok">Preparation summary</p>' +
             '<ul class="plain">' +
@@ -85,6 +106,7 @@
             '<li>Diluent volume: <strong>' + window.CalcCore.round(res.diluentVolume, 2) + ' mL</strong></li>' +
             '<li>Final concentration: <strong>' + window.CalcCore.round(res.finalConcentration, 2) + ' ' + u + '/mL</strong></li>' +
             '</ul>' +
+            rateHtml +
             (res.warnings.length ? '<p class="calc-warn">' + res.warnings.map(esc).join('<br>') + '</p>' : '') +
             '<p class="calc-src">Reconstituted concentration ' + c.reconstituted_concentration + ' ' + u + '/mL, from ' + chip(c.source) +
             '. Vial strengths from the same source. This is arithmetic on the values shown; check the product information before preparation.</p>';
@@ -134,35 +156,12 @@
         box.innerHTML = html;
     }
 
-    function runRate() {
-        var box = $('rtResult');
-        box.hidden = false;
-        var res = window.CalcCore.infusionRate({
-            volume: $('rtVolume').value,
-            durationMinutes: $('rtMinutes').value,
-            dose: $('rtDose').value,
-        });
-        if (!res.ok) {
-            box.innerHTML = '<p class="error">' + res.errors.map(esc).join('<br>') + '</p>';
-            return;
-        }
-        var html = '<p class="calc-ok">Rate: <strong>' + window.CalcCore.round(res.mlPerHour, 1) + ' mL/hour</strong> (' +
-            window.CalcCore.round(res.mlPerMinute, 2) + ' mL/min)</p>';
-        if (res.dosePerHour != null) {
-            html += '<p>Dose rate: <strong>' + window.CalcCore.round(res.dosePerHour, 1) + ' per hour</strong> (' +
-                window.CalcCore.round(res.dosePerMinute, 2) + ' per minute)</p>';
-        }
-        html += '<p class="calc-src">Arithmetic only. The duration must come from the product label for the drug and dilution being given.</p>';
-        box.innerHTML = html;
-    }
-
     document.addEventListener('DOMContentLoaded', function () {
         if (!$('ivDrug')) return;
         load().then(function () {
             $('ivDrug').addEventListener('change', fillVials);
             $('ivRun').addEventListener('click', runIv);
             $('rnRun').addEventListener('click', runRenal);
-            $('rtRun').addEventListener('click', runRate);
         }).catch(function (e) {
             var box = $('ivResult');
             box.hidden = false;

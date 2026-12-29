@@ -113,6 +113,9 @@
         close('rate: 100 mL over 30 min is 200 mL/h', i1.mlPerHour, 200, 0.001);
         var i2 = C.infusionRate({ volume: 100, durationMinutes: 60, dose: 1000 });
         close('rate: 1000 mg over 60 min is 1000 per hour', i2.dosePerHour, 1000, 0.001);
+        var i3 = C.infusionRate({ volume: r.diluentVolume + r.drugVolume, durationMinutes: 30, dose: 1000 });
+        close('rate: preparation volume of 100 mL over 30 min is 200 mL/h', i3.mlPerHour, 200, 0.001);
+        close('rate: dose rate follows the same duration', i3.dosePerHour, 2000, 0.001);
         ok('rate: refuses a zero duration', !C.infusionRate({ volume: 100, durationMinutes: 0 }).ok);
         ok('rate: refuses a zero volume', !C.infusionRate({ volume: 0, durationMinutes: 30 }).ok);
 

@@ -35,9 +35,9 @@
 
         <h1>Antibiotic calculators</h1>
         <p class="lead">
-            Three calculators. Each one uses only values recorded in the drug record and shows the
-            source of every number it used. Where the label does not state a value, the calculator
-            says so instead of assuming one.
+            Two calculators, kept independent of each other. Each one uses only values recorded in
+            the drug record and shows the source of every number it used. Where the label does not
+            state a value, the calculator says so instead of assuming one.
         </p>
 
         <div class="banner banner-dev" role="status">
@@ -61,6 +61,10 @@
 
             <label class="field-label" for="ivVolume">Final infusion volume (mL)</label>
             <input id="ivVolume" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 100">
+
+            <label class="field-label" for="ivMinutes">Infusion duration (minutes)</label>
+            <input id="ivMinutes" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 30">
+            <p class="calc-hint">Optional. Give it and the preparation summary also reports the infusion rate.</p>
 
             <button class="calc-btn" id="ivRun" type="button">Calculate</button>
             <div class="calc-result" id="ivResult" hidden></div>
@@ -98,29 +102,6 @@
 
             <button class="calc-btn" id="rnRun" type="button">Calculate clearance</button>
             <div class="calc-result" id="rnResult" hidden></div>
-        </section>
-
-        <section class="panel calc" id="rate">
-            <h2>Infusion rate</h2>
-            <p class="calc-lead">mL/hour from a volume and a duration, with an optional dose rate.</p>
-
-            <div class="calc-grid">
-                <div>
-                    <label class="field-label" for="rtVolume">Volume (mL)</label>
-                    <input id="rtVolume" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 100">
-                </div>
-                <div>
-                    <label class="field-label" for="rtMinutes">Duration (minutes)</label>
-                    <input id="rtMinutes" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 30">
-                </div>
-                <div>
-                    <label class="field-label" for="rtDose">Dose in the bag (optional)</label>
-                    <input id="rtDose" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 1000">
-                </div>
-            </div>
-
-            <button class="calc-btn" id="rtRun" type="button">Calculate</button>
-            <div class="calc-result" id="rtResult" hidden></div>
         </section>
 
     </div>

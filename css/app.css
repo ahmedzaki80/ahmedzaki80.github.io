@@ -847,3 +847,9 @@ table.rec-table tr:last-child td {
     font-size: 13px;
     color: var(--muted);
 }
+
+.calc-hint {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+}
