@@ -1,0 +1,5799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MedInfo | Drug Information</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f7fb;
+            color: #172033;
+        }
+
+        /* Header */
+        header {
+            background: #0b5cab;
+            color: white;
+            padding: 22px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #9ee7ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #0b5cab, #1687c9);
+            color: white;
+            padding: 75px 20px 85px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            opacity: 0.92;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        /* Search */
+        .search-box {
+            max-width: 700px;
+            margin: 35px auto 0;
+            display: flex;
+            background: white;
+            border-radius: 12px;
+            padding: 7px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .search-box input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 16px;
+            font-size: 16px;
+            border-radius: 8px;
+        }
+
+        .search-box button {
+            border: none;
+            background: #0b5cab;
+            color: white;
+            padding: 0 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* Main */
+        .container {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #687386;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+            transition: 0.25s;
+            border: 1px solid #e7edf5;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+        .icon {
+            font-size: 35px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #687386;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* Disclaimer */
+        .disclaimer {
+            margin-top: 45px;
+            background: #fff8e6;
+            border-left: 5px solid #e6a700;
+            padding: 20px;
+            border-radius: 8px;
+            color: #665000;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 70px;
+            background: #172033;
+            color: #bfc8d6;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 14px;
+        }
+
+        /* Mobile */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .search-box {
+                flex-direction: column;
+                gap: 7px;
+            }
+
+            .search-box button {
+                height: 50px;
+            }
+        }
+
+        /* Preparation label */
+        #labelPrint {
+            display: none;
+        }
+
+        .label {
+            box-sizing: border-box;
+            background: #fff;
+            color: #000;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.2;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 1.5mm;
+            overflow: hidden;
+        }
+
+        .label-patient {
+            border-bottom: 0.4mm solid #000;
+            padding-bottom: 1mm;
+        }
+
+        .label-drug {
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .label-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 2mm;
+            border-bottom: 0.2mm solid #bbb;
+            padding: 0.4mm 0;
+        }
+
+        .label-value {
+            font-weight: 700;
+            text-align: right;
+        }
+
+        .label-row-stack {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.5mm;
+        }
+
+        .label-row-stack .label-value {
+            text-align: left;
+        }
+
+        .label-stamp {
+            text-align: right;
+        }
+
+        .label-5x7 {
+            width: 50mm;
+            height: 70mm;
+            padding: 2.5mm;
+            font-size: 8.5pt;
+        }
+
+        .label-5x7 .label-drug {
+            font-size: 11pt;
+        }
+
+        .label-5x10 {
+            width: 50mm;
+            height: 100mm;
+            padding: 3mm;
+            font-size: 9.5pt;
+        }
+
+        .label-5x10 .label-drug {
+            font-size: 12pt;
+        }
+
+        .label-10x10 {
+            width: 100mm;
+            height: 100mm;
+            padding: 4mm;
+            font-size: 12pt;
+        }
+
+        .label-10x10 .label-drug {
+            font-size: 16pt;
+        }
+
+        @media print {
+            html,
+            body {
+                margin: 0 !important;
+                padding: 0 !important;
+                background: #fff !important;
+            }
+
+            body > * {
+                display: none !important;
+            }
+
+            #labelPrint {
+                display: flex !important;
+            }
+        }
+
+        /* ---------------- Premedication label ---------------- */
+        .pm-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .pm-section .pm-box {
+            background: #fff;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            border: 1px solid #e2eaf3;
+        }
+        .pm-section h2 {
+            color: #172033;
+            font-size: 26px;
+            margin-bottom: 6px;
+        }
+        .pm-section .pm-lead {
+            font-size: 14px;
+            color: #52606f;
+            margin: 0 0 18px;
+            line-height: 1.55;
+        }
+        .pm-section .pm-grid {
+            display: grid;
+            grid-template-columns: minmax(0,1fr) 260px;
+            gap: 20px;
+            align-items: start;
+        }
+        .pm-section .pm-card {
+            background: #f8fbff;
+            border: 1px solid #dce8f5;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-bottom: 14px;
+        }
+        .pm-section .pm-card h3 {
+            color: #0b5cab;
+            font-size: 16px;
+            margin: 0 0 12px;
+        }
+        .pm-section .pm-row {
+            display: grid;
+            grid-template-columns: 22px minmax(0,1.4fr) minmax(0,1fr);
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .pm-section .pm-num { font-size: 12.5px; font-weight: 700; color: #8a97a5; text-align: center; }
+        .pm-section label.pm-field {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 13px;
+            color: #3d4858;
+        }
+        .pm-section input[type="text"], .pm-section select {
+            width: 100%;
+            padding: 10px 11px;
+            border: 1px solid #ccd8e5;
+            border-radius: 8px;
+            font-size: 14px;
+            background: #fff;
+            color: #172033;
+        }
+        .pm-section .pm-fields {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+        .pm-section .pm-fields label.pm-field { flex: 1; min-width: 160px; }
+        .pm-section .pm-hint { font-size: 13px; color: #687386; margin: 0 0 12px; line-height: 1.5; }
+        .pm-section button.pm-print {
+            padding: 12px 22px;
+            background: #0b5cab;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .pm-section button.pm-clear {
+            padding: 12px 18px;
+            background: #fff;
+            color: #1d2b3a;
+            border: 1px solid #ccd8e5;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-left: 8px;
+        }
+        .pm-section .pm-preview {
+            background: #fff;
+            border: 1px solid #e2eaf3;
+            border-radius: 12px;
+            padding: 14px;
+        }
+        .pm-section .pm-preview-head {
+            font-size: 11.5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #8a97a5;
+            margin-bottom: 10px;
+        }
+        .pm-section .pm-empty { font-size: 12.5px; color: #8a97a5; margin: 0; line-height: 1.5; }
+        #pmPreview { box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
+        @media (max-width: 900px) {
+            .pm-section .pm-grid { grid-template-columns: 1fr; }
+        }
+/* Premedication label. A separate label type: no dose calculation, no vials,
+   no concentration. The black band is there so it can never be mistaken for a
+   chemotherapy preparation label at a glance.
+   The block runs from the top and the time sits directly under the drugs, so a
+   bag with two drugs reads as a finished label rather than one with a gap in
+   the middle. The space that is left stays at the bottom, deliberately. */
+.label-premed {
+    justify-content: flex-start;
+}
+
+.label-premed .label-stamp {
+    margin-top: 2mm;
+    padding-top: 1mm;
+    border-top: 0.2mm solid #bbb;
+}
+.label-premed .premed-band {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    padding: 1mm 0 0.9mm 0;
+}
+
+.label-premed .premed-bag {
+    font-weight: 700;
+    border-bottom: 0.4mm solid #000;
+    padding-bottom: 0.8mm;
+}
+
+.label-premed .premed-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4mm;
+}
+
+.label-premed .premed-item {
+    display: flex;
+    align-items: baseline;
+    gap: 1.2mm;
+    border-bottom: 0.2mm solid #bbb;
+    padding: 0.5mm 0;
+}
+
+.label-premed .premed-n {
+    font-weight: 700;
+    min-width: 3mm;
+}
+
+.label-premed .premed-drug {
+    flex: 1;
+}
+
+.label-premed .premed-dose {
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.label-premed .premed-empty {
+    font-style: italic;
+}
+
+.label-5x7.label-premed .premed-band { font-size: 9.5pt; }
+.label-5x10.label-premed .premed-band { font-size: 10.5pt; }
+.label-10x10.label-premed .premed-band { font-size: 14pt; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        Med<span>Info</span>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#premed">Premed label</a>
+        <a href="#categories">Categories</a>
+        <a href="#references">References</a>
+    </nav>
+</header>
+
+
+<section class="hero">
+
+    <h1>Reliable Drug Information</h1>
+
+    <p>
+        A medical information platform providing
+        evidence-based drug information for healthcare professionals.
+    </p>
+
+    <div class="search-box">
+        <div style="position:relative; flex:1; min-width:0;">
+            <input
+                type="text"
+                id="drugSearch"
+                placeholder="Search for a drug... e.g. Rituximab"
+                autocomplete="off"
+                aria-autocomplete="list"
+                aria-controls="searchSuggestions"
+            >
+
+            <div id="searchSuggestions" role="listbox" style="
+                display:none;
+                position:absolute;
+                top:100%;
+                left:0;
+                right:0;
+                background:#ffffff;
+                border:1px solid #ccd8e5;
+                border-top:none;
+                border-radius:0 0 10px 10px;
+                box-shadow:0 10px 24px rgba(0,0,0,0.10);
+                z-index:60;
+                max-height:340px;
+                overflow:auto;
+                text-align:left;
+            "></div>
+        </div>
+
+        <button onclick="searchDrug()">
+            Search
+        </button>
+    </div>
+
+</section>
+
+
+<!-- Premedication label. A separate label type: a list of what is in the bag,
+     with no dose calculation, so it cannot be read as a chemotherapy preparation. -->
+<section class="pm-section" id="premed">
+    <div class="pm-box">
+        <h2>Premedication label</h2>
+        <p class="pm-lead">
+            For the premedication bag given before chemotherapy. This is a list of what is in the bag:
+            it does not calculate anything, and it is not a chemotherapy preparation label.
+        </p>
+
+        <div class="pm-grid">
+            <div>
+                <div class="pm-card">
+                    <h3>Patient</h3>
+                    <div class="pm-fields">
+                        <label class="pm-field">Patient name
+                            <input id="pmPatientName" type="text" autocomplete="off" placeholder="Full name">
+                        </label>
+                        <label class="pm-field">Patient ID
+                            <input id="pmPatientId" type="text" autocomplete="off" placeholder="Hospital or file number">
+                        </label>
+                    </div>
+                    <div class="pm-fields">
+                        <label class="pm-field">Bag
+                            <select id="pmBag">
+                                <option value="100">100 mL</option>
+                                <option value="250" selected>250 mL</option>
+                            </select>
+                        </label>
+                        <label class="pm-field">Label size
+                            <select id="pmSize">
+                                <option value="5x7" selected>5 x 7 cm</option>
+                                <option value="5x10">5 x 10 cm</option>
+                                <option value="10x10">10 x 10 cm</option>
+                            </select>
+                        </label>
+                    </div>
+                    <p class="pm-hint">The bag is 0.9% Sodium Chloride.</p>
+                </div>
+
+                <div class="pm-card">
+                    <h3>What is in the bag</h3>
+                    <p class="pm-hint">Up to four drugs. Type each drug and the dose exactly as it should read on the label.</p>
+                    <div class="pm-row"><span class="pm-num">1</span>
+                        <input class="pm-drug" data-row="1" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="1" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                    <div class="pm-row"><span class="pm-num">2</span>
+                        <input class="pm-drug" data-row="2" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="2" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                    <div class="pm-row"><span class="pm-num">3</span>
+                        <input class="pm-drug" data-row="3" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="3" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                    <div class="pm-row"><span class="pm-num">4</span>
+                        <input class="pm-drug" data-row="4" type="text" autocomplete="off" placeholder="Drug">
+                        <input class="pm-dose" data-row="4" type="text" autocomplete="off" placeholder="Dose, e.g. 8 mg">
+                    </div>
+                </div>
+
+                <div>
+                    <button class="pm-print" id="pmPrint" type="button">Print label</button>
+                    <button class="pm-clear" id="pmClear" type="button">Clear the form</button>
+                </div>
+            </div>
+
+            <div class="pm-preview">
+                <div class="pm-preview-head">Preview at actual size</div>
+                <div id="pmPreviewWrap"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="drugResult" style="display:none; max-width:1000px; margin:40px auto; padding:0 20px;">
+
+    <div style="
+        background:white;
+        border-radius:16px;
+        padding:32px;
+        box-shadow:0 8px 30px rgba(0,0,0,0.08);
+        border:1px solid #e2eaf3;
+    ">
+
+        <!-- Drug Header -->
+        <div style="
+            border-bottom:1px solid #e7edf5;
+            padding-bottom:20px;
+            margin-bottom:25px;
+        ">
+
+            <div style="
+                color:#0b5cab;
+                font-size:14px;
+                font-weight:bold;
+                margin-bottom:8px;
+            ">
+                DRUG INFORMATION
+            </div>
+
+            <h2 id="resultName" style="
+                color:#172033;
+                font-size:32px;
+                margin-bottom:8px;
+            "></h2>
+
+            <p id="resultClass" style="
+                color:#687386;
+                font-size:16px;
+            "></p>
+
+        </div>
+        <!-- Products -->
+<div id="resultProducts" style="margin-bottom:28px;">
+
+    <h3 style="color:#0b5cab; margin-bottom:15px;">
+        Available Products
+    </h3>
+
+    <div id="productsContainer"></div>
+
+</div>
+
+
+        <!-- Indications -->
+        <div style="margin-bottom:28px;">
+
+            <h3 style="color:#0b5cab; margin-bottom:10px;">
+                Indications
+            </h3>
+
+            <p id="resultIndications" style="
+                line-height:1.8;
+                color:#3d4858;
+            "></p>
+
+        </div>
+
+
+        <!-- Route -->
+        <div style="margin-bottom:28px;">
+
+            <h3 style="color:#0b5cab; margin-bottom:10px;">
+                Route of Administration
+            </h3>
+
+            <p id="resultRoute" style="
+                line-height:1.8;
+                color:#3d4858;
+            "></p>
+
+        </div>
+        <!-- IV Preparation -->
+<div id="resultIVPreparation" style="margin-bottom:28px;">
+
+    <h3 style="color:#0b5cab; margin-bottom:15px;">
+        IV Preparation
+    </h3>
+
+    <div id="ivPreparationContainer"></div>
+
+</div>
+<!-- Vial & Bag Calculator -->
+<!--
+    Scope rule, agreed with Ahmed on 16 Dec 2026: this calculator covers
+    intravenous preparation only. Subcutaneous fixed-dose products
+    (MabThera SC, Herceptin SC, Phesgo and any other fixed-dose SC
+    presentation) are deliberately excluded, now and for future drugs.
+    Do not add them as products.
+-->
+<div id="calculatorSection" style="
+    background:#eef6ff;
+    border:1px solid #cfe2f5;
+    border-radius:14px;
+    padding:25px;
+    margin-bottom:28px;
+">
+
+    <h3 style="color:#0b5cab; margin-bottom:18px;">
+        Vial & Bag Calculator
+    </h3>
+
+    <p style="
+        color:#687386;
+        font-size:14px;
+        margin-bottom:20px;
+    ">
+        Calculate drug volume and vial requirements based on the selected
+        product concentration and prescribed dose.
+    </p>
+
+    <div style="margin-bottom:15px;">
+
+        <label style="
+            display:block;
+            font-weight:bold;
+            margin-bottom:7px;
+        ">
+            Select Product
+        </label>
+
+        <select id="calculatorProduct" style="
+            width:100%;
+            padding:12px;
+            border:1px solid #ccd8e5;
+            border-radius:8px;
+            font-size:15px;
+        ">
+
+            <option value="">
+                Select a product
+            </option>
+
+        </select>
+
+    </div>
+
+    <div style="margin-bottom:15px;">
+
+        <label style="
+            display:block;
+            font-weight:bold;
+            margin-bottom:7px;
+        ">
+            Prescribed Dose (<span id="doseUnitLabel">mg</span>)
+        </label>
+
+        <input
+            type="number"
+            id="calculatorDose"
+            placeholder="e.g. 750"
+            min="0"
+            step="0.01"
+            style="
+                width:100%;
+                padding:12px;
+                border:1px solid #ccd8e5;
+                border-radius:8px;
+                font-size:15px;
+            "
+        >
+
+    </div>
+<div id="vialStrengthField" style="display:none; margin-bottom:15px;">
+    <label style="
+        display:block;
+        font-weight:bold;
+        margin-bottom:7px;
+    ">
+        Vial strengths you have
+    </label>
+    <div id="vialStrengthOptions" style="display:flex; flex-wrap:wrap; gap:8px 18px; font-size:15px; color:#28313d;"></div>
+    <p style="margin-top:7px; font-size:13px; color:#687386;">
+        Every sold strength is ticked. Untick any strength the pharmacy does not have, and the calculator will use only the ticked ones.
+    </p>
+</div>
+
+<div id="bagField" style="margin-bottom:15px;">
+
+    <label style="
+        display:block;
+        font-weight:bold;
+        margin-bottom:7px;
+    ">
+        IV Bag Size (before drug addition)
+    </label>
+
+    <select
+        id="finalBagVolume"
+        style="
+            width:100%;
+            padding:12px;
+            border:1px solid #ccd8e5;
+            border-radius:8px;
+            font-size:15px;
+            background:white;
+        "
+    >
+        <option value="">Select bag size</option>
+    </select>
+
+</div>
+
+<div id="pushNote" style="display:none; margin-bottom:15px; padding:12px; background:#eef6ff; border:1px solid #bcd8f2; border-radius:8px; color:#0b4a86; font-size:14px;">
+    This product is given undiluted by direct intravenous injection. No infusion bag and no diluent are used, so there is no bag size to choose.
+</div>
+</div>
+    <button
+        onclick="calculateDrugVolume()"
+        style="
+            width:100%;
+            padding:13px;
+            border:none;
+            border-radius:8px;
+            background:#0b5cab;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+        "
+    >
+        Calculate
+    </button>
+
+    <div
+        id="calculatorResult"
+        style="
+            margin-top:20px;
+            display:none;
+            background:white;
+            border-radius:10px;
+            padding:18px;
+            border:1px solid #dce8f5;
+        "
+    ></div>
+
+    <p style="
+        margin-top:15px;
+        font-size:12px;
+        color:#687386;
+        line-height:1.5;
+    ">
+        Clinical safety note: This calculator provides mathematical calculations
+        only. Always verify the current product information, prescribed dose,
+        preparation instructions and institutional protocol before preparation.
+    </p>
+
+</div>
+        <!-- Preparation -->
+        <div style="
+            background:#f4f8fc;
+            padding:22px;
+            border-radius:12px;
+            margin-bottom:28px;
+        ">
+
+            <h3 style="color:#0b5cab; margin-bottom:18px;">
+                Preparation & Administration
+            </h3>
+
+            <p id="resultNote" style="
+                line-height:1.8;
+                color:#3d4858;
+            "></p>
+
+        </div>
+
+
+        <!-- Warnings -->
+        <div style="margin-bottom:28px;">
+
+            <h3 style="color:#b06b00; margin-bottom:10px;">
+                Warnings & Precautions
+            </h3>
+
+            <p id="resultWarnings" style="
+                line-height:1.8;
+                color:#3d4858;
+            "></p>
+
+        </div>
+
+
+        <!-- Adverse Effects -->
+        <div style="margin-bottom:28px;">
+
+            <h3 style="color:#9b3030; margin-bottom:10px;">
+                Adverse Effects
+            </h3>
+
+            <p id="resultAdverse" style="
+                line-height:1.8;
+                color:#3d4858;
+            "></p>
+
+        </div>
+
+
+        <!-- References -->
+        <div style="
+            border-top:1px solid #e7edf5;
+            padding-top:22px;
+        ">
+
+            <h3 style="color:#0b5cab; margin-bottom:10px;">
+                References
+            </h3>
+
+            <p id="resultReferences" style="
+                line-height:1.8;
+                color:#3d4858;
+            "></p>
+
+        </div>
+
+    </div>
+
+</section>
+<main class="container">
+
+    <div class="section-title">
+        <h2>Explore Drug Information</h2>
+
+        <p>
+            Find essential information about medications,
+            administration and preparation.
+        </p>
+    </div>
+
+
+    <section class="cards" id="categories">
+
+        <div class="card">
+            <div class="icon">💊</div>
+
+            <h3>Drug Information</h3>
+
+            <p>
+                Indications, dosage, contraindications,
+                warnings and adverse reactions.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <div class="icon">🧪</div>
+
+            <h3>IV Preparation</h3>
+
+            <p>
+                Dilution, administration,
+                infusion time and preparation information.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <div class="icon">🧬</div>
+
+            <h3>Oncology</h3>
+
+            <p>
+                Information about chemotherapy,
+                targeted therapy and biological medicines.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <div class="icon">📚</div>
+
+            <h3>References</h3>
+
+            <p>
+                Drug information supported by
+                reliable medical and regulatory sources.
+            </p>
+        </div>
+
+    </section>
+
+
+    <div class="disclaimer">
+
+        <strong>Medical Disclaimer:</strong>
+
+        This website is intended for educational and
+        professional information purposes only.
+        It does not replace official prescribing information,
+        clinical judgment or institutional protocols.
+
+        <p style="margin-top:10px;">
+            Scope: this calculator covers intravenous preparation only.
+            Subcutaneous fixed-dose products (for example MabThera SC,
+            Herceptin SC and Phesgo) are out of scope and are deliberately
+            not listed.
+        </p>
+
+    </div>
+
+</main>
+
+
+<footer id="references">
+
+    <p>
+        © 2026 MedInfo — Evidence-Based Drug Information
+    </p>
+
+    <p style="margin-top:8px;">
+        Information should always be verified against
+        current official references.
+    </p>
+
+</footer>
+
+
+<script>
+function clearDrugResult() {
+
+    // A search that finds nothing must not leave the
+    // previous drug on screen. The card and the whole
+    // calculator live inside #drugResult, so hide it and
+    // empty the fields a search fills. Never replace the
+    // markup of #drugResult: the calculator is in there.
+
+    const drugResult =
+        document.getElementById("drugResult");
+
+    drugResult.style.display = "none";
+
+    [
+        "resultName",
+        "resultClass",
+        "productsContainer",
+        "resultIndications",
+        "resultRoute",
+        "ivPreparationContainer",
+        "resultWarnings",
+        "resultAdverse",
+        "resultReferences",
+        "resultNote"
+    ].forEach(
+        id => {
+
+            const element =
+                document.getElementById(id);
+
+            if (element) {
+
+                element.innerHTML = "";
+            }
+        }
+    );
+
+    const calculatorProduct =
+        document.getElementById("calculatorProduct");
+
+    calculatorProduct.innerHTML =
+        `<option value="">
+            Select a product
+        </option>`;
+
+    document.getElementById("calculatorDose").value = "";
+
+    const bagSelect =
+        document.getElementById("finalBagVolume");
+
+    bagSelect.innerHTML =
+        `<option value="">
+            Select bag size
+        </option>`;
+
+    const calculatorResult =
+        document.getElementById("calculatorResult");
+
+    calculatorResult.innerHTML = "";
+
+    calculatorResult.style.display = "none";
+
+    window.currentDrug = null;
+}
+
+// =================================================
+// SEARCH SUGGESTIONS
+//
+// Type-ahead over the drugs that actually exist in
+// drugs.json: generic name, brand names and the
+// search aliases recorded on each entry. Mouse and
+// keyboard selection both load the drug.
+// =================================================
+
+let searchIndex = null;
+
+let suggestionItems = [];
+
+let suggestionActive = -1;
+
+async function buildSearchIndex() {
+
+    if (searchIndex) { return searchIndex; }
+
+    const response = await fetch("./drugs.json");
+
+    if (!response.ok) { return []; }
+
+    const drugs = await response.json();
+
+    searchIndex = Object.keys(drugs).map(key => {
+
+        const entry = drugs[key];
+
+        const terms = [];
+
+        if (entry.generic_name) { terms.push(entry.generic_name); }
+
+        (entry.brand_names || []).forEach(b => terms.push(b));
+
+        (entry.search_aliases || []).forEach(a => terms.push(a));
+
+        return {
+            key: key,
+            name: entry.generic_name || key,
+            terms: terms.filter(Boolean)
+        };
+    });
+
+    return searchIndex;
+}
+
+function hideSuggestions() {
+
+    const box = document.getElementById("searchSuggestions");
+
+    if (box) {
+
+        box.style.display = "none";
+
+        box.innerHTML = "";
+    }
+
+    suggestionItems = [];
+
+    suggestionActive = -1;
+}
+
+function paintSuggestions() {
+
+    const box = document.getElementById("searchSuggestions");
+
+    if (!box) { return; }
+
+    box.querySelectorAll("[data-index]").forEach(row => {
+
+        const active =
+            parseInt(row.dataset.index, 10) === suggestionActive;
+
+        row.style.background = active ? "#eef6ff" : "#ffffff";
+    });
+}
+
+async function updateSuggestions() {
+
+    const input = document.getElementById("drugSearch");
+
+    const box = document.getElementById("searchSuggestions");
+
+    if (!input || !box) { return; }
+
+    const query = input.value.trim().toLowerCase();
+
+    if (query === "") {
+
+        hideSuggestions();
+
+        return;
+    }
+
+    const index = await buildSearchIndex();
+
+    const starts = [];
+
+    const contains = [];
+
+    index.forEach(item => {
+
+        let matched = null;
+
+        item.terms.forEach(term => {
+
+            const lower = term.toLowerCase();
+
+            if (lower.startsWith(query)) {
+
+                matched = "start";
+            }
+            else if (matched !== "start" && lower.includes(query)) {
+
+                matched = "contain";
+            }
+        });
+
+        if (matched === "start") { starts.push(item); }
+        else if (matched === "contain") { contains.push(item); }
+    });
+
+    const results = starts.concat(contains).slice(0, 8);
+
+    suggestionItems = results;
+
+    suggestionActive = -1;
+
+    if (results.length === 0) {
+
+        box.style.display = "block";
+
+        box.innerHTML = `
+            <div style="padding:12px 14px; color:#687386; font-size:14px;">
+                No drug in the list matches that.
+            </div>
+        `;
+
+        return;
+    }
+
+    box.style.display = "block";
+
+    box.innerHTML = results.map((item, i) => {
+
+        const brand =
+            item.terms.find(t => t !== item.name) || "";
+
+        return `
+            <div
+                data-index="${i}"
+                data-name="${item.name.replace(/"/g, "&quot;")}"
+                role="option"
+                style="
+                    padding:11px 14px;
+                    cursor:pointer;
+                    border-bottom:1px solid #eef2f7;
+                    font-size:15px;
+                    color:#243040;
+                "
+            >
+                <strong>${item.name}</strong>
+                ${brand ? `<span style="color:#687386; font-size:13px;"> — ${brand}</span>` : ""}
+            </div>
+        `;
+    }).join("");
+
+    box.querySelectorAll("[data-index]").forEach(row => {
+
+        row.addEventListener("mousedown", event => {
+
+            event.preventDefault();
+
+            chooseSuggestion(parseInt(row.dataset.index, 10));
+        });
+    });
+}
+
+function chooseSuggestion(position) {
+
+    const item = suggestionItems[position];
+
+    if (!item) { return; }
+
+    const input = document.getElementById("drugSearch");
+
+    input.value = item.name;
+
+    hideSuggestions();
+
+    searchDrug();
+}
+
+// =================================================
+// CONCENTRATION RULE WORDING
+//
+// A rule can have a minimum, a maximum, or both.
+// The same wording is used everywhere it appears:
+// the preparation panel, the result line and the
+// bag marks.
+// =================================================
+
+// Concentrations below 0.1 are printed with enough digits to be
+// readable: 0.0028 mg/mL must never appear as 0.00 mg/mL.
+
+function formatConcentration(value) {
+
+    const n = parseFloat(value);
+
+    if (!isFinite(n)) { return String(value); }
+
+    if (n !== 0 && Math.abs(n) < 0.1) {
+
+        return String(Number(n.toPrecision(3)));
+    }
+
+    return n.toFixed(2);
+}
+
+function concentrationRuleText(rule) {
+
+    if (!rule) { return ""; }
+
+    const unit = rule.unit || "mg/mL";
+
+    const low = parseFloat(rule.minimum);
+
+    const high = parseFloat(rule.maximum);
+
+    const hasLow = !isNaN(low);
+
+    const hasHigh = !isNaN(high);
+
+    if (hasLow && hasHigh) {
+
+        return low + "\u2013" + high + " " + unit;
+    }
+
+    if (hasLow) {
+
+        return "at least " + low + " " + unit;
+    }
+
+    if (hasHigh) {
+
+        return "no more than " + high + " " + unit;
+    }
+
+    return "";
+}
+
+async function searchDrug() {
+
+    const drugInput =
+        document.getElementById("drugSearch").value.trim();
+
+    if (drugInput === "") {
+        alert("Please enter a drug name.");
+        return;
+    }
+
+    try {
+
+        const response =
+            await fetch("./drugs.json");
+
+        if (!response.ok) {
+            throw new Error("Database could not be loaded.");
+        }
+
+        const drugs =
+            await response.json();
+
+        const searchTerm =
+            drugInput.toLowerCase();
+
+        let drug = null;
+
+        // =========================
+        // SEARCH DRUG
+        // =========================
+
+        for (const key in drugs) {
+
+            const currentDrug =
+                drugs[key];
+
+            const keyMatch =
+                key.toLowerCase() === searchTerm;
+
+            const genericMatch =
+                currentDrug.generic_name?.trim().toLowerCase() === searchTerm;
+
+            const brandMatch =
+                currentDrug.brand_names?.some(
+                    brand =>
+                        brand.trim().toLowerCase() === searchTerm
+                );
+
+            // Alternative real names, such as the
+            // generic wording a pharmacist may type
+            // for a drug that is keyed on its brand.
+
+            const aliasMatch =
+                currentDrug.search_aliases?.some(
+                    alias =>
+                        alias.trim().toLowerCase() === searchTerm
+                );
+
+            if (
+                keyMatch ||
+                genericMatch ||
+                brandMatch ||
+                aliasMatch
+            ) {
+                drug = currentDrug;
+                break;
+            }
+        }
+
+        if (!drug) {
+
+            clearDrugResult();
+
+            alert(
+                "Drug not found.\n\n" +
+                "Try: Rituximab, Trastuzumab or Paclitaxel"
+            );
+
+            return;
+        }
+
+        // Store current drug
+        window.currentDrug = drug;
+
+
+        // =========================
+        // CALCULATOR PRODUCTS
+        // =========================
+
+        const calculatorProduct =
+            document.getElementById(
+                "calculatorProduct"
+            );
+
+        calculatorProduct.innerHTML =
+            `<option value="">
+                Select a product
+            </option>`;
+
+        if (
+            drug.products &&
+            drug.products.length > 0
+        ) {
+
+            drug.products.forEach(
+                (product, index) => {
+
+                    const option =
+                        document.createElement("option");
+
+                    option.value = index;
+
+                    option.textContent =
+                        `${product.brand_name} — ${product.concentration}`;
+
+                    calculatorProduct.appendChild(
+                        option
+                    );
+                }
+            );
+
+        } else {
+
+            calculatorProduct.innerHTML =
+                `<option value="">
+                    No products available
+                </option>`;
+        }
+
+
+        // =========================
+        // IV BAG SIZE OPTIONS
+        // =========================
+
+        const bagSelect =
+            document.getElementById(
+                "finalBagVolume"
+            );
+
+        function parsePresentationStrength(text) {
+
+            const value = String(text);
+
+            let match =
+                value.match(/([\d,.]+)\s*(?:million\s+)?IU/i);
+
+            if (match) { return parseFloat(match[1].replace(/,/g, "")); }
+
+            match = value.match(/([\d,.]+)\s*(?:mcg|µg|ug)\b/i);
+
+            if (match) { return parseFloat(match[1].replace(/,/g, "")); }
+
+            match =
+                value.match(/(\d+(?:\.\d+)?)\s*mg\s*\/\s*(\d+(?:\.\d+)?)\s*mL/i);
+
+            if (match) { return parseFloat(match[1]); }
+
+            match = value.match(/(\d+(?:\.\d+)?)\s*g\b/i);
+
+            if (match) { return parseFloat(match[1]) * 1000; }
+
+            match = value.match(/(\d+(?:\.\d+)?)\s*mg\b/i);
+
+            if (match) { return parseFloat(match[1]); }
+
+            return null;
+        }
+
+        function updateVialStrengths(selectedProduct) {
+
+            const strengthUnit =
+                selectedProduct?.dose_unit || "mg";
+
+            const unitLabel =
+                document.getElementById("doseUnitLabel");
+
+            if (unitLabel) { unitLabel.textContent = strengthUnit; }
+
+
+            const field =
+                document.getElementById("vialStrengthField");
+
+            const box =
+                document.getElementById("vialStrengthOptions");
+
+            if (!field || !box) { return; }
+
+            box.innerHTML = "";
+
+            const strengths = [];
+
+            (selectedProduct?.presentations || []).forEach(item => {
+
+                const mg = parsePresentationStrength(item);
+
+                if (mg && !strengths.includes(mg)) { strengths.push(mg); }
+            });
+
+            if (strengths.length <= 1) {
+
+                field.style.display = "none";
+
+                return;
+            }
+
+            strengths.sort((a, b) => a - b).forEach(mg => {
+
+                box.insertAdjacentHTML(
+                    "beforeend",
+                    `<label style="display:flex; align-items:center; gap:6px;">
+                        <input type="checkbox" class="vialStrengthBox" value="${mg}" checked>
+                        ${mg} ${strengthUnit}
+                    </label>`
+                );
+            });
+
+            field.style.display = "block";
+        }
+
+        function preselectBag(selectedProduct, dose) {
+
+            const bagSelect =
+                document.getElementById("finalBagVolume");
+
+            if (!bagSelect || !selectedProduct) { return; }
+
+            if (bagSelect.dataset.userChosen === "1") { return; }
+
+            const iv =
+                selectedProduct.iv_preparation || {};
+
+            const sizes =
+                (iv.available_bag_sizes || [])
+                    .map(Number)
+                    .filter(n => !isNaN(n) && n > 0);
+
+            if (sizes.length === 0) { return; }
+
+            const concentration =
+                parseFloat(selectedProduct.concentration);
+
+            const numericDose =
+                parseFloat(dose);
+
+            if (!concentration || concentration <= 0 ||
+                isNaN(numericDose) || numericDose <= 0) {
+
+                return;
+            }
+
+            const drugVolume =
+                numericDose / concentration;
+
+            const basis =
+                iv.bag_volume_rule?.basis === "final_total"
+                    ? "final_total"
+                    : "bag";
+
+            const rule =
+                iv.target_concentration ||
+                iv.concentration_requirement;
+
+            const min =
+                rule && !isNaN(parseFloat(rule.minimum))
+                    ? parseFloat(rule.minimum)
+                    : null;
+
+            const max =
+                rule && !isNaN(parseFloat(rule.maximum))
+                    ? parseFloat(rule.maximum)
+                    : null;
+
+            // Every bag that can physically hold the drug volume,
+            // with the concentration it would give. The preselected
+            // bag must sit inside the label's concentration range,
+            // so a bag that trips the warning is never chosen while
+            // another size would satisfy the label.
+
+            // A unit's own habit for a drug whose label fixes
+            // no volume is recorded on the entry, so the bag
+            // the pharmacy actually uses is the one that comes
+            // up (ifosfamide: 250 mL).
+
+            const preferredBag =
+                parseFloat(
+                    iv.bag_volume_rule?.default_bag_volume
+                );
+
+            if (!isNaN(preferredBag) &&
+                preferredBag > 0 &&
+                sizes.includes(preferredBag) &&
+                preferredBag >= drugVolume - 1e-9) {
+
+                bagSelect.value = String(preferredBag);
+
+                return;
+            }
+
+
+            // Some labels fix the bag volume by dose
+            // (Gazyvaro: 100 mL for the 100 mg first dose,
+            // 250 mL from 900 mg; Caelyx: 250/500 mL at 90 mg).
+            // Honour that rule first so the preselected bag
+            // is the one the label asks for.
+
+            const doseBagRule =
+                iv.dose_bag_rule;
+
+            if (doseBagRule &&
+                !isNaN(parseFloat(doseBagRule.threshold_mg))) {
+
+                const thresholdMg =
+                    parseFloat(doseBagRule.threshold_mg);
+
+                const requiredVolume =
+                    numericDose >= thresholdMg
+                        ? parseFloat(doseBagRule.at_or_above_threshold_volume)
+                        : parseFloat(doseBagRule.below_threshold_volume);
+
+                if (!isNaN(requiredVolume) &&
+                    sizes.includes(requiredVolume) &&
+                    requiredVolume >= drugVolume - 1e-9) {
+
+                    bagSelect.value = String(requiredVolume);
+
+                    return;
+                }
+            }
+
+            const candidates = [];
+
+            for (const rawSize of sizes) {
+
+                const size = Number(rawSize);
+
+                if (!(size >= drugVolume - 1e-9)) { continue; }
+
+                const finalVolume =
+                    basis === "final_total"
+                        ? size
+                        : size + drugVolume;
+
+                const finalConcentration =
+                    numericDose / finalVolume;
+
+                const belowMinimum =
+                    min !== null &&
+                    finalConcentration < min - 1e-9;
+
+                const aboveMaximum =
+                    max !== null &&
+                    finalConcentration > max + 1e-9;
+
+                candidates.push({
+                    size: size,
+                    finalConcentration: finalConcentration,
+                    withinRange: !belowMinimum && !aboveMaximum
+                });
+            }
+
+            let pick = null;
+
+            const withinRange =
+                candidates.find(c => c.withinRange);
+
+            if (withinRange) {
+
+                pick = withinRange.size;
+
+            } else if (candidates.length > 0) {
+
+                // No sold size meets the label range. Take the one
+                // closest to it and let the warning stand rather
+                // than hide the problem.
+
+                const distance = (c) => {
+
+                    if (max !== null &&
+                        c.finalConcentration > max) {
+
+                        return c.finalConcentration - max;
+                    }
+
+                    if (min !== null &&
+                        c.finalConcentration < min) {
+
+                        return min - c.finalConcentration;
+                    }
+
+                    return 0;
+                };
+
+                candidates.sort((a, b) => distance(a) - distance(b));
+
+                pick = candidates[0].size;
+            }
+
+            if (pick === null) {
+
+                pick =
+                    sizes.find(size => size >= drugVolume - 1e-9) ??
+                    sizes[0];
+            }
+
+            bagSelect.value = String(pick);
+        }
+
+        function updateBagSizes() {
+
+            // Direct intravenous injection products use no bag,
+            // so the bag field is hidden rather than left empty.
+
+            const selectedProductForMode =
+                drug.products?.[
+                    parseInt(calculatorProduct.value, 10)
+                ];
+
+            const isDirectInjection =
+                selectedProductForMode
+                    ?.iv_preparation
+                    ?.administration_mode ===
+                "direct_injection";
+
+            document.getElementById("bagField").style.display =
+                isDirectInjection ? "none" : "block";
+
+            document.getElementById("pushNote").style.display =
+                isDirectInjection ? "block" : "none";
+
+            // Bag sizes are limited to the four sold here (50, 100,
+            // 250, 500 mL) and each drug's list is the intersection
+            // of that set with what its own product information
+            // allows. That list is a hard limit: a size the label
+            // does not permit is never offered, even when it would
+            // bring a small dose inside the concentration range. In
+            // that case the calculator warns and gives the diluent
+            // volume that does reach the range instead.
+
+            bagSelect.innerHTML =
+                `<option value="">
+                    Select bag size
+                </option>`;
+
+            const selectedIndex =
+                calculatorProduct.value;
+
+            if (selectedIndex === "") {
+                return;
+            }
+
+            const selectedProduct =
+                drug.products[
+                    parseInt(selectedIndex)
+                ];
+
+            updateVialStrengths(selectedProduct);
+
+            const bagSizes =
+                selectedProduct
+                    .iv_preparation
+                    ?.available_bag_sizes || [];
+
+            bagSizes.forEach(size => {
+
+                const option =
+                    document.createElement("option");
+
+                option.value = size;
+
+                option.textContent =
+                    `${size} mL`;
+
+                bagSelect.appendChild(
+                    option
+                );
+            });
+
+            bagSelect.dataset.userChosen = "";
+
+            preselectBag(
+                selectedProduct,
+                document.getElementById("calculatorDose").value
+            );
+
+            bagSelect.onchange = function () {
+                bagSelect.dataset.userChosen = "1";
+            };
+
+            const doseInput =
+                document.getElementById("calculatorDose");
+
+            doseInput.oninput = function () {
+                preselectBag(selectedProduct, doseInput.value);
+            };
+        }
+
+        // Prevent duplicate event listeners
+        calculatorProduct.onchange =
+            updateBagSizes;
+
+        bagSelect.innerHTML =
+            `<option value="">
+                Select bag size
+            </option>`;
+
+
+        // =========================
+        // PRODUCTS DISPLAY
+        // =========================
+
+        const productsContainer =
+            document.getElementById(
+                "productsContainer"
+            );
+
+        productsContainer.innerHTML = "";
+
+        if (
+            drug.products &&
+            drug.products.length > 0
+        ) {
+
+            drug.products.forEach(
+                product => {
+
+                    const productCard =
+                        document.createElement("div");
+
+                    productCard.style.cssText = `
+                        background:#f8fbff;
+                        border:1px solid #dce8f5;
+                        border-radius:12px;
+                        padding:18px;
+                        margin-bottom:12px;
+                    `;
+
+                    productCard.innerHTML = `
+
+                        <div style="
+                            font-size:18px;
+                            font-weight:bold;
+                            color:#172033;
+                            margin-bottom:8px;
+                        ">
+                            ${product.brand_name}
+                        </div>
+
+                        <div style="
+                            color:#687386;
+                            font-size:14px;
+                            margin-bottom:8px;
+                        ">
+                            Active ingredient:
+                            ${product.active_ingredient}
+                        </div>
+
+                        <div style="
+                            color:#3d4858;
+                            font-size:14px;
+                            margin-bottom:8px;
+                        ">
+                            Concentration:
+                            ${product.concentration}
+                        </div>
+
+                        <div style="
+                            color:#3d4858;
+                            font-size:14px;
+                            margin-bottom:8px;
+                        ">
+                            Route:
+                            ${product.route}
+                        </div>
+
+                        <div style="
+                            color:#3d4858;
+                            font-size:14px;
+                        ">
+                            Presentations:<br>
+
+                            ${product.presentations
+                                .map(
+                                    item =>
+                                        "• " + item
+                                )
+                                .join("<br>")}
+                        </div>
+                    `;
+
+                    productsContainer.appendChild(
+                        productCard
+                    );
+                }
+            );
+
+        } else {
+
+            productsContainer.innerHTML = `
+                <p style="color:#687386;">
+                    Product-specific information
+                    is not available yet.
+                </p>
+            `;
+        }
+
+
+        // =========================
+        // IV PREPARATION
+        // =========================
+
+        const ivContainer =
+            document.getElementById(
+                "ivPreparationContainer"
+            );
+
+        const selectedIVProduct =
+            drug.products?.find(
+                product =>
+                    product.iv_preparation
+            );
+
+        const iv =
+            selectedIVProduct
+                ?.iv_preparation;
+
+        if (iv) {
+
+            // A product given undiluted, or given with no bag of
+            // its own, says so plainly instead of showing a blank.
+
+            const diluentOptions =
+                (iv.diluent_options && iv.diluent_options.length)
+                    ? iv.diluent_options.join(", ")
+                    : (iv.diluent_not_applicable
+                        ? iv.diluent_not_applicable
+                        : "Not stated in the product information");
+
+            const bagSizes =
+                (iv.available_bag_sizes && iv.available_bag_sizes.length)
+                    ? iv.available_bag_sizes.join(", ") + " mL"
+                    : (iv.bag_not_applicable
+                        ? iv.bag_not_applicable
+                        : "Not stated in the product information");
+
+            const concentrationRange =
+                concentrationRuleText(
+                    iv.target_concentration ||
+                    iv.concentration_requirement
+                ) || "Not specified";
+
+            const stabilityLabels = {
+                normal_saline:
+                    "0.9% Sodium Chloride",
+                d5w: "5% Dextrose in Water",
+                refrigerated: "Refrigerated",
+                room_temperature:
+                    "Room temperature",
+                undiluted_solution:
+                    "Undiluted solution",
+                diluted_solution:
+                    "Diluted solution"
+            };
+
+            const stabilityBullets =
+                iv.product_stability
+                    ? Object.entries(
+                          iv.product_stability
+                      )
+                          .filter(
+                              ([, value]) =>
+                                  value
+                          )
+                          .map(([key, value]) => {
+                              const label =
+                                  stabilityLabels[key] ||
+                                  key
+                                      .charAt(0)
+                                      .toUpperCase() +
+                                      key
+                                          .slice(1)
+                                          .replace(
+                                              /_/g,
+                                              " "
+                                          );
+
+                              return `<li><strong>${label}:</strong> ${value}</li>`;
+                          })
+                          .join("")
+                    : "";
+
+            const doNotUseText =
+                iv.do_not_use
+                    ? Array.isArray(
+                          iv.do_not_use
+                      )
+                        ? iv.do_not_use.join(", ")
+                        : iv.do_not_use
+                    : "";
+
+            const specialNotes =
+                iv.special_notes
+                    ? Array.isArray(
+                          iv.special_notes
+                      )
+                        ? iv.special_notes
+                        : [iv.special_notes]
+                    : [];
+
+            ivContainer.innerHTML = `
+
+                <div style="
+                    background:#f8fbff;
+                    border:1px solid #dce8f5;
+                    border-radius:12px;
+                    padding:20px;
+                ">
+
+                    <p>
+                        <strong>
+                            Diluent:
+                        </strong>
+                        ${diluentOptions}
+                    </p>
+
+                    <p style="margin-top:8px;">
+                        <strong>
+                            Final concentration range:
+                        </strong>
+                        ${concentrationRange}
+                    </p>
+
+                    <p style="margin-top:8px;">
+                        <strong>
+                            Available bag sizes:
+                        </strong>
+                        ${bagSizes}
+                    </p>
+
+                    <p style="margin-top:8px;">
+                        <strong>
+                            Administration:
+                        </strong>
+                        ${iv.administration || "Not specified"}
+                    </p>
+
+                    <p style="margin-top:8px;">
+                        <strong>
+                            IV push / bolus:
+                        </strong>
+                        ${iv.iv_push_or_bolus || "Not specified"}
+                    </p>
+
+                    <p style="margin-top:8px;">
+                        <strong>
+                            Mixing:
+                        </strong>
+                        ${iv.mixing || "Not specified"}
+                    </p>
+
+                    ${
+                        doNotUseText
+                            ? `
+                            <p style="margin-top:8px;">
+                                <strong>
+                                    Do not use:
+                                </strong>
+                                ${doNotUseText}
+                            </p>
+                            `
+                            : ""
+                    }
+
+                    ${
+                        iv.tubing_and_filter
+                            ? `
+                            <p style="margin-top:8px;">
+                                <strong>
+                                    Tubing &amp; filter:
+                                </strong>
+                                ${iv.tubing_and_filter}
+                            </p>
+                            `
+                            : ""
+                    }
+
+                    ${
+                        iv.line
+                            ? `
+                            <p style="margin-top:8px;">
+                                <strong>
+                                    Line:
+                                </strong>
+                                ${iv.line}
+                            </p>
+                            `
+                            : ""
+                    }
+
+                    ${
+                        iv.compatibility
+                            ? `
+                            <p style="margin-top:8px;">
+                                <strong>
+                                    Compatibility:
+                                </strong>
+                                ${iv.compatibility}
+                            </p>
+                            `
+                            : ""
+                    }
+
+                    ${
+                        stabilityBullets ||
+                        iv.vial_stability
+                            ? `
+                            <p style="margin-top:15px;">
+                                <strong>
+                                    Stability:
+                                </strong>
+                            </p>
+
+                            ${
+                                iv.vial_stability
+                                    ? `
+                                    <p style="margin-top:4px;">
+                                        <strong>
+                                            Vial / in-use:
+                                        </strong>
+                                        ${iv.vial_stability}
+                                    </p>
+                                    `
+                                    : ""
+                            }
+
+                            ${
+                                stabilityBullets
+                                    ? `<ul>${stabilityBullets}</ul>`
+                                    : ""
+                            }
+                            `
+                            : `
+                            <p style="
+                                margin-top:15px;
+                                color:#687386;
+                            ">
+                                Stability information
+                                is not available.
+                            </p>
+                            `
+                    }
+
+                    ${
+                        specialNotes.length
+                            ? `
+                            <p style="margin-top:15px;">
+                                <strong>
+                                    Preparation notes:
+                                </strong>
+                            </p>
+
+                            <ul>
+                                ${specialNotes
+                                    .map(
+                                        note =>
+                                            `<li>${note}</li>`
+                                    )
+                                    .join("")}
+                            </ul>
+                            `
+                            : ""
+                    }
+
+                    ${
+                        iv.source
+                            ? `
+                            <p style="
+                                margin-top:15px;
+                                font-size:13px;
+                                color:#687386;
+                            ">
+                                Source:
+                                ${iv.source}
+                            </p>
+                            `
+                            : ""
+                    }
+
+                </div>
+            `;
+
+        } else {
+
+            ivContainer.innerHTML = `
+                <p style="color:#687386;">
+                    IV preparation information
+                    is not available.
+                </p>
+            `;
+        }
+
+
+        // =========================
+        // DRUG NAME
+        // =========================
+
+        document.getElementById(
+            "resultName"
+        ).textContent =
+            drug.generic_name;
+
+
+        // =========================
+        // CLASS + CATEGORY
+        // =========================
+
+        document.getElementById(
+            "resultClass"
+        ).textContent =
+            drug.drug_class +
+            " • " +
+            drug.category;
+
+
+      // =========================
+// INDICATIONS
+// =========================
+
+document.getElementById(
+    "resultIndications"
+).innerHTML =
+    Array.isArray(drug.indications)
+        ? drug.indications
+            .map(
+                item =>
+                    "• " + item
+            )
+            .join("<br>")
+        : "Not specified";
+
+
+        // =========================
+        // ROUTES
+        // =========================
+
+        document.getElementById(
+            "resultRoute"
+        ).innerHTML =
+            drug.routes
+                .map(
+                    item =>
+                        "• " + item
+                )
+                .join("<br>");
+
+
+        // =========================
+        // PREPARATION
+        // =========================
+
+        document.getElementById(
+            "resultNote"
+        ).innerHTML =
+
+            "<strong>Status:</strong> " +
+            drug.preparation.status +
+
+            "<br><br>" +
+
+            "<strong>Dilution:</strong> " +
+            drug.preparation.dilution +
+
+            "<br><br>" +
+
+            "<strong>Infusion Time:</strong> " +
+            drug.preparation.infusion_time +
+
+            (
+                drug.sourcing_note
+                    ? "<br><br><strong>Sources:</strong> " +
+                      drug.sourcing_note
+                    : ""
+            );
+
+
+        // =========================
+        // WARNINGS
+        // =========================
+
+        document.getElementById(
+            "resultWarnings"
+        ).innerHTML =
+            drug.warnings
+                .map(
+                    item =>
+                        "• " + item
+                )
+                .join("<br>");
+
+
+        // =========================
+        // ADVERSE EFFECTS
+        // =========================
+
+        document.getElementById(
+            "resultAdverse"
+        ).innerHTML =
+            drug.adverse_effects
+                .map(
+                    item =>
+                        "• " + item
+                )
+                .join("<br>");
+
+
+        // =========================
+        // REFERENCES
+        // =========================
+
+        document.getElementById(
+            "resultReferences"
+        ).innerHTML =
+
+            drug.references
+                .map(ref => {
+
+                    if (ref.url) {
+
+                        return `
+                            • <a
+                                href="${ref.url}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                ${ref.name}
+                            </a>
+                            (${ref.type})
+                        `;
+                    }
+
+                    return `
+                        • ${ref.name}
+                        (${ref.type})
+                    `;
+                })
+                .join("<br>");
+
+
+        // =========================
+        // SHOW RESULT
+        // =========================
+
+        document.getElementById(
+            "drugResult"
+        ).style.display = "block";
+
+
+        document.getElementById(
+            "drugResult"
+        ).scrollIntoView({
+            behavior: "smooth"
+        });
+
+    }
+
+    catch (error) {
+
+        console.error(
+            "Search error:",
+            error
+        );
+
+        alert(
+            "Unable to connect to the drug database."
+        );
+    }
+}
+
+
+// =====================================================
+// CALCULATE DRUG VOLUME
+// =====================================================
+
+function calculateDrugVolume() {
+
+    const productIndex =
+        document.getElementById(
+            "calculatorProduct"
+        ).value;
+
+    const dose =
+        parseFloat(
+            document.getElementById(
+                "calculatorDose"
+            ).value
+        );
+
+    const result =
+        document.getElementById(
+            "calculatorResult"
+        );
+
+
+    // =================================================
+    // BASIC VALIDATION
+    // =================================================
+
+    if (productIndex === "") {
+
+        alert(
+            "Please select a product."
+        );
+
+        return;
+    }
+
+
+    if (!dose || dose <= 0) {
+
+        alert(
+            "Please enter a valid dose."
+        );
+
+        return;
+    }
+
+
+    if (
+        !window.currentDrug ||
+        !window.currentDrug.products
+    ) {
+
+        alert(
+            "Please search for a drug first."
+        );
+
+        return;
+    }
+
+
+    const product =
+        window.currentDrug.products[
+            parseInt(productIndex)
+        ];
+
+
+    if (!product) {
+
+        alert(
+            "Selected product could not be found."
+        );
+
+        return;
+    }
+
+
+    // =================================================
+    // SUBCUTANEOUS PRODUCT
+    // =================================================
+
+    if (
+        product.route ===
+        "Subcutaneous"
+    ) {
+
+        result.style.display =
+            "block";
+
+        result.innerHTML = `
+
+            <p>
+                <strong>
+                    Product:
+                </strong>
+                ${product.brand_name}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>
+                    Route:
+                </strong>
+                Subcutaneous
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>
+                    Preparation:
+                </strong>
+                ${
+                    product.sc_preparation
+                        ?.preparation ||
+                    "Product-specific preparation required."
+                }
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>
+                    Administration:
+                </strong>
+                ${
+                    product.sc_preparation
+                        ?.administration ||
+                    "Subcutaneous administration"
+                }
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>
+                    Frequency:
+                </strong>
+                ${
+                    product.sc_preparation
+                        ?.frequency ||
+                    "Product-specific"
+                }
+            </p>
+
+            <p style="
+                margin-top:15px;
+                padding:12px;
+                background:#fff8e6;
+                border-radius:8px;
+                color:#8a5a00;
+                font-weight:bold;
+            ">
+                ⚠ This product is administered
+                subcutaneously and does not require
+                IV bag preparation.
+            </p>
+
+        `;
+
+        return;
+    }
+
+
+    // =================================================
+    // PRODUCT CONCENTRATION
+    // =================================================
+
+    const concentration =
+        parseFloat(
+            product.concentration
+        );
+
+
+    if (
+        !concentration ||
+        concentration <= 0
+    ) {
+
+        alert(
+            "Product concentration is not available."
+        );
+
+        return;
+    }
+
+
+    // Required volume from the product
+    // concentration.
+    //
+    // Example:
+    // 750 mg ÷ 10 mg/mL = 75 mL
+
+    const drugVolume =
+        dose /
+        concentration;
+
+
+    // =================================================
+    // IV PREPARATION DATA
+    // =================================================
+
+    const ivPreparation =
+        product.iv_preparation || {};
+
+    // Dose unit for this product: mg for most, IU or
+    // micrograms for products dosed that way. The
+    // arithmetic never converts between units.
+
+    const doseUnit =
+        product.dose_unit || "mg";
+
+
+// =================================================
+// BAG VOLUME
+// =================================================
+
+let finalBagVolume = null;
+
+// -------------------------------------------------
+// Volume basis
+//
+// "bag"         = selected volume is BEFORE drug addition
+// "final_total" = selected volume is FINAL TOTAL volume
+// -------------------------------------------------
+
+let volumeBasis = "bag";
+
+const bagRule =
+    ivPreparation.bag_volume_rule;
+
+
+// -------------------------------------------------
+// FIXED VOLUME
+// -------------------------------------------------
+
+if (
+    bagRule?.type === "fixed"
+) {
+
+    const fixedVolume =
+        parseFloat(
+            bagRule.volume ??
+            bagRule.fixed_volume ??
+            bagRule.bag_volume
+        );
+
+    if (
+        !isNaN(fixedVolume) &&
+        fixedVolume > 0
+    ) {
+
+        finalBagVolume =
+            fixedVolume;
+
+        volumeBasis =
+            bagRule.basis ||
+            "bag";
+    }
+}
+
+
+// -------------------------------------------------
+// DOSE-DEPENDENT VOLUME
+// -------------------------------------------------
+
+else if (
+    bagRule?.type === "dose-dependent"
+) {
+
+    const threshold =
+        parseFloat(
+            bagRule.high_dose_threshold
+        );
+
+    const standardVolume =
+        parseFloat(
+            bagRule.standard_volume
+        );
+
+    const highDoseVolume =
+        parseFloat(
+            bagRule.high_dose_volume
+        );
+
+    if (
+        !isNaN(threshold) &&
+        !isNaN(standardVolume) &&
+        !isNaN(highDoseVolume)
+    ) {
+
+        finalBagVolume =
+            dose > threshold
+                ? highDoseVolume
+                : standardVolume;
+
+        volumeBasis =
+            bagRule.basis ||
+            "bag";
+    }
+}
+
+
+// -------------------------------------------------
+// CONCENTRATION-DEPENDENT VOLUME
+// -------------------------------------------------
+
+else if (
+    bagRule?.type ===
+    "concentration-dependent"
+) {
+
+    const minimumConcentration =
+        parseFloat(
+            bagRule.minimum_concentration
+        );
+
+    const maximumConcentration =
+        parseFloat(
+            bagRule.maximum_concentration
+        );
+
+    const bagOptions =
+        Array.isArray(
+            ivPreparation.available_bag_sizes
+        )
+            ? ivPreparation.available_bag_sizes
+            : [];
+
+
+    const validBags =
+        bagOptions
+            .map(
+                bagSize => {
+
+                    const numericBagSize =
+                        parseFloat(
+                            bagSize
+                        );
+
+                    if (
+                        isNaN(numericBagSize) ||
+                        numericBagSize <= 0
+                    ) {
+                        return null;
+                    }
+
+
+                    // For concentration-dependent
+                    // rules, the bag size is treated
+                    // according to the documented basis.
+
+                    const calculatedFinalVolume =
+                        (
+                            bagRule.basis ===
+                            "final_total"
+                        )
+                            ? numericBagSize
+                            : numericBagSize +
+                              drugVolume;
+
+
+                    const calculatedConcentration =
+                        dose /
+                        calculatedFinalVolume;
+
+
+                    let valid = true;
+
+
+                    if (
+                        !isNaN(
+                            minimumConcentration
+                        )
+                    ) {
+
+                        valid =
+                            valid &&
+                            calculatedConcentration >=
+                            minimumConcentration;
+                    }
+
+
+                    if (
+                        !isNaN(
+                            maximumConcentration
+                        )
+                    ) {
+
+                        valid =
+                            valid &&
+                            calculatedConcentration <=
+                            maximumConcentration;
+                    }
+
+
+                    return {
+
+                        bagSize:
+                            numericBagSize,
+
+                        finalVolume:
+                            calculatedFinalVolume,
+
+                        concentration:
+                            calculatedConcentration,
+
+                        valid
+                    };
+                }
+            )
+            .filter(Boolean)
+            .filter(
+                bag =>
+                    bag.valid
+            );
+
+
+    if (
+        validBags.length > 0
+    ) {
+
+        // If both minimum and maximum
+        // concentrations are specified,
+        // choose the smallest valid option.
+
+        if (
+            !isNaN(minimumConcentration) &&
+            !isNaN(maximumConcentration)
+        ) {
+
+            validBags.sort(
+                (a, b) =>
+                    a.bagSize -
+                    b.bagSize
+            );
+        }
+
+
+        // Minimum concentration only:
+        // choose the largest valid volume.
+
+        else if (
+            !isNaN(minimumConcentration)
+        ) {
+
+            validBags.sort(
+                (a, b) =>
+                    b.bagSize -
+                    a.bagSize
+            );
+        }
+
+
+        // Maximum concentration only:
+        // choose the smallest valid volume.
+
+        else if (
+            !isNaN(maximumConcentration)
+        ) {
+
+            validBags.sort(
+                (a, b) =>
+                    a.bagSize -
+                    b.bagSize
+            );
+        }
+
+
+        finalBagVolume =
+            validBags[0].bagSize;
+
+        volumeBasis =
+            bagRule.basis ||
+            "final_total";
+    }
+}
+
+
+// -------------------------------------------------
+// DIRECT INTRAVENOUS INJECTION
+//
+// Some products are given undiluted by direct
+// intravenous injection. There is no bag and no
+// diluent for those, so the bag step is skipped.
+// -------------------------------------------------
+
+const directInjection =
+    ivPreparation.administration_mode ===
+    "direct_injection";
+
+if (
+    directInjection
+) {
+
+    finalBagVolume = 0;
+}
+
+
+// -------------------------------------------------
+// USER SELECTED VOLUME
+// -------------------------------------------------
+
+if (
+    finalBagVolume === null
+) {
+
+    finalBagVolume =
+        parseFloat(
+            document.getElementById(
+                "finalBagVolume"
+            ).value
+        );
+
+
+    if (
+        !finalBagVolume ||
+        finalBagVolume <= 0
+    ) {
+
+        alert(
+            "Please select a valid final bag volume."
+        );
+
+        return;
+    }
+
+
+    volumeBasis =
+        bagRule?.basis ||
+        "bag";
+}  
+// =================================================
+// TOTAL VOLUME
+// =================================================
+
+// If the documented bag volume is the final total
+// volume, do not add the drug volume again.
+//
+// If the documented bag volume is the volume
+// BEFORE drug addition, add the drug volume.
+
+const totalFinalVolume =
+    volumeBasis === "final_total"
+        ? finalBagVolume
+        : finalBagVolume + drugVolume;
+
+
+// Safety check:
+// Final volume must always be greater than zero.
+
+if (
+    !isFinite(totalFinalVolume) ||
+    totalFinalVolume <= 0
+) {
+
+    alert(
+        "Unable to calculate the final volume."
+    );
+
+    return;
+}
+
+
+// =================================================
+// FINAL CONCENTRATION
+// =================================================
+
+const finalConcentration =
+    dose /
+    totalFinalVolume;
+
+
+// Safety check:
+// Final concentration must be a valid number.
+
+if (
+    !isFinite(finalConcentration) ||
+    finalConcentration <= 0
+) {
+
+    alert(
+        "Unable to calculate the final concentration."
+    );
+
+    return;
+}
+
+
+    // =================================================
+    // CONCENTRATION REQUIREMENT
+    // =================================================
+
+    const targetConcentration =
+        ivPreparation.target_concentration;
+
+
+    const concentrationRequirement =
+        ivPreparation.concentration_requirement;
+
+
+    /*
+        Support both data structures:
+
+        1. target_concentration
+           {
+               minimum: 1,
+               maximum: 4,
+               unit: "mg/mL"
+           }
+
+        2. concentration_requirement
+           {
+               minimum: 2,
+               unit: "mg/mL"
+           }
+    */
+
+    const concentrationRule =
+        targetConcentration ||
+        concentrationRequirement;
+
+
+    let concentrationStatus =
+        "";
+
+
+    if (concentrationRule) {
+
+        const minimum =
+            parseFloat(
+                concentrationRule.minimum
+            );
+
+        const maximum =
+            parseFloat(
+                concentrationRule.maximum
+            );
+
+        const unit =
+            concentrationRule.unit ||
+            "mg/mL";
+
+
+             // ---------------------------------------------
+        // MINIMUM + MAXIMUM
+        // ---------------------------------------------
+
+        if (
+            !isNaN(minimum) &&
+            !isNaN(maximum)
+        ) {
+
+            const withinRange =
+                finalConcentration >= minimum &&
+                finalConcentration <= maximum;
+
+
+            concentrationStatus = `
+
+                <p style="
+                    margin-top:12px;
+                    color:${withinRange ? "#176b3a" : "#9b3030"};
+                    font-weight:bold;
+                ">
+
+                    ${
+                        withinRange
+                            ? "✓ Within"
+                            : "⚠ Outside"
+                    }
+
+                    the product-specific
+                    concentration range
+
+                    (${concentrationRuleText(concentrationRule)})
+
+                </p>
+            `;
+        }
+
+
+        // ---------------------------------------------
+        // MAXIMUM ONLY
+        // ---------------------------------------------
+
+        else if (
+            !isNaN(maximum)
+        ) {
+
+            const meetsMaximum =
+                finalConcentration <= maximum;
+
+
+            concentrationStatus = `
+
+                <p style="
+                    margin-top:12px;
+                    color:${meetsMaximum ? "#176b3a" : "#9b3030"};
+                    font-weight:bold;
+                ">
+
+                    ${
+                        meetsMaximum
+                            ? "✓ Meets"
+                            : "⚠ Exceeds"
+                    }
+
+                    the maximum product-specific
+                    concentration
+
+                    (${concentrationRuleText(concentrationRule)})
+
+                </p>
+            `;
+        }
+
+
+        // ---------------------------------------------
+        // MINIMUM ONLY
+        // ---------------------------------------------
+
+        else if (
+            !isNaN(minimum)
+        ) {
+
+            const meetsMinimum =
+                finalConcentration >= minimum;
+
+
+            concentrationStatus = `
+
+                <p style="
+                    margin-top:12px;
+                    color:${meetsMinimum ? "#176b3a" : "#9b3030"};
+                    font-weight:bold;
+                ">
+
+                    ${
+                        meetsMinimum
+                            ? "✓ Meets"
+                            : "⚠ Falls below"
+                    }
+
+                    the minimum product-specific
+                    concentration
+
+                    (${concentrationRuleText(concentrationRule)})
+
+                </p>
+            `;
+        }
+
+
+        else {
+
+            concentrationStatus = `
+
+                <p style="
+                    margin-top:12px;
+                    color:#b06b00;
+                    font-weight:bold;
+                ">
+
+                    ℹ Product-specific
+                    concentration requirement
+                    is not fully specified.
+
+                </p>
+            `;
+        }
+
+    }
+
+    else if (
+        !ivPreparation.dose_bag_rule
+    ) {
+
+        concentrationStatus = `
+
+            <p style="
+                margin-top:12px;
+                color:#b06b00;
+                font-weight:bold;
+            ">
+
+                ℹ No product-specific final
+                concentration requirement
+                is specified.
+
+            </p>
+        `;
+    }
+
+
+    // ---------------------------------------------
+    // BAG VOLUME FIXED BY DOSE
+    //
+    // Some products fix the bag volume by dose
+    // (Caelyx: 250 mL below 90 mg, 500 mL from
+    // 90 mg). The bag the user chose is never
+    // changed; it is checked against that rule.
+    // ---------------------------------------------
+
+    let doseBagStatus = "";
+
+    let requiredBagVolume = null;
+
+    const doseBagRule =
+        ivPreparation.dose_bag_rule;
+
+    if (
+        doseBagRule &&
+        !isNaN(
+            parseFloat(
+                doseBagRule.threshold_mg
+            )
+        )
+    ) {
+
+        const thresholdMg =
+            parseFloat(
+                doseBagRule.threshold_mg
+            );
+
+        const belowVolume =
+            parseFloat(
+                doseBagRule.below_threshold_volume
+            );
+
+        const atOrAboveVolume =
+            parseFloat(
+                doseBagRule.at_or_above_threshold_volume
+            );
+
+        if (
+            !isNaN(belowVolume) &&
+            !isNaN(atOrAboveVolume) &&
+            belowVolume > 0 &&
+            atOrAboveVolume > 0
+        ) {
+
+            requiredBagVolume =
+                dose >= thresholdMg
+                    ? atOrAboveVolume
+                    : belowVolume;
+
+            const bagMatchesRule =
+                Math.abs(
+                    requiredBagVolume -
+                    finalBagVolume
+                ) < 0.01;
+
+            doseBagStatus = `
+
+                <p style="
+                    margin-top:12px;
+                    color:${bagMatchesRule ? "#176b3a" : "#9b3030"};
+                    font-weight:bold;
+                ">
+
+                    ${
+                        bagMatchesRule
+                            ? "✓ Matches"
+                            : "⚠ Does not match"
+                    }
+
+                    the bag volume the product information fixes by dose
+                    (${belowVolume} mL below ${thresholdMg} mg,
+                    ${atOrAboveVolume} mL from ${thresholdMg} mg):
+                    this dose needs ${requiredBagVolume} mL.
+
+                </p>
+            `;
+        }
+    }
+
+
+    // ---------------------------------------------
+    // BAG SMALLER THAN THE DRUG VOLUME
+    //
+    // The concentrate has to fit in the bag. A bag
+    // whose volume is below the drug volume is never
+    // usable, whatever the label says about bag size.
+    // ---------------------------------------------
+
+    const bagTooSmallStatus =
+        finalBagVolume <
+        drugVolume - 1e-9
+            ? `
+
+                <p style="
+                    margin-top:12px;
+                    color:#9b3030;
+                    font-weight:bold;
+                ">
+
+                    ⚠ The selected bag (${finalBagVolume.toFixed(2)} mL)
+                    is smaller than the drug volume
+                    (${drugVolume.toFixed(2)} mL), so the concentrate
+                    cannot fit in it. Choose a larger bag.
+
+                </p>
+            `
+            : "";
+
+
+ // =================================================
+// DILUENT VOLUME
+// =================================================
+
+// If the selected volume represents the FINAL TOTAL
+// volume, the diluent volume is the final volume
+// minus the volume of drug added.
+//
+// If the selected volume represents the BAG VOLUME
+// before drug addition, that volume is the diluent
+// volume.
+
+// Some labels have the dose injected into an empty bag
+// with no diluent added at all (Abraxane). The bag size
+// then only has to hold the drug volume.
+
+const noDiluent =
+    ivPreparation?.no_diluent === true;
+
+const diluentVolume =
+    directInjection || noDiluent
+        ? 0
+        : volumeBasis === "final_total"
+            ? finalBagVolume - drugVolume
+            : finalBagVolume;
+
+
+// Safety check:
+// Diluent volume must be greater than zero.
+
+if (
+    !directInjection &&
+    !noDiluent &&
+    (
+        !isFinite(diluentVolume) ||
+        diluentVolume <= 0
+    )
+) {
+
+    // The chosen volume is a final total volume that
+    // the concentrate alone already exceeds.
+
+    if (
+        finalBagVolume <
+        drugVolume - 1e-9
+    ) {
+
+        const tooSmallResult =
+            document.getElementById(
+                "calculatorResult"
+            );
+
+        tooSmallResult.style.display =
+            "block";
+
+        tooSmallResult.innerHTML = `
+            <div style="
+                padding:16px 18px;
+                background:#fdf3f3;
+                border:1px solid #e8b4b4;
+                border-radius:10px;
+                color:#9b3030;
+                font-weight:600;
+            ">
+                ⚠ The selected volume (${finalBagVolume.toFixed(2)} mL) is smaller than the drug volume (${drugVolume.toFixed(2)} mL), so the concentrate cannot fit in it. Choose a larger volume.
+            </div>
+        `;
+
+        return;
+    }
+
+    alert(
+        "Unable to calculate a valid diluent volume."
+    );
+
+    return;
+}
+
+// =================================================
+// RECOMMENDED BAG OPTIONS
+// =================================================
+
+let bagOptionsHTML = "";
+
+const bagOptions =
+    Array.isArray(
+        ivPreparation.available_bag_sizes
+    )
+        ? ivPreparation.available_bag_sizes
+        : [];
+
+
+if (bagOptions.length > 0) {
+
+    const minimum =
+        concentrationRule
+            ? parseFloat(
+                concentrationRule.minimum
+            )
+            : NaN;
+
+    const maximum =
+        concentrationRule
+            ? parseFloat(
+                concentrationRule.maximum
+            )
+            : NaN;
+
+    const unit =
+        concentrationRule?.unit ||
+        "mg/mL";
+
+
+    const hasMinimum =
+        !isNaN(minimum);
+
+    const hasMaximum =
+        !isNaN(maximum);
+
+    const hasConcentrationRequirement =
+        hasMinimum ||
+        hasMaximum;
+
+
+    // -------------------------------------------------
+    // A rule with only one bound does not fix the bag
+    // volume. With a minimum only, every larger bag meets
+    // it; with a maximum only, every larger bag meets it
+    // as well. So no size is the label's own choice, none
+    // is marked recommended, and the volume stays the one
+    // the protocol specifies.
+    // -------------------------------------------------
+
+    const singleBoundConcentration =
+        hasConcentrationRequirement &&
+        hasMinimum !== hasMaximum;
+
+
+    const unitDefaultBag =
+        (() => {
+            const v = parseFloat(
+                ivPreparation.bag_volume_rule
+                    ?.default_bag_volume
+            );
+            return !isNaN(v) && v > 0 ? v : null;
+        })();
+
+
+    const singleBoundRuleText =
+        singleBoundConcentration
+            ? (hasMinimum
+                ? "a minimum final concentration of " +
+                    minimum + " " + unit
+                : "a maximum final concentration of " +
+                    maximum + " " + unit)
+            : "";
+
+
+    // -------------------------------------------------
+    // Evaluate every available bag option
+    // -------------------------------------------------
+
+    const evaluatedBags =
+        bagOptions
+            .map(
+                bagSize => {
+
+                    const numericBagSize =
+                        parseFloat(
+                            bagSize
+                        );
+
+
+                    if (
+                        isNaN(
+                            numericBagSize
+                        ) ||
+                        numericBagSize <= 0
+                    ) {
+
+                        return null;
+                    }
+
+
+                    // -------------------------------------------------
+                    // Determine final total volume
+                    // -------------------------------------------------
+
+                    const totalVolume =
+                        volumeBasis ===
+                        "final_total"
+
+                            ? numericBagSize
+
+                            : numericBagSize +
+                              drugVolume;
+
+
+                    // -------------------------------------------------
+                    // Calculate final concentration
+                    // -------------------------------------------------
+
+                    const concentration =
+                        dose /
+                        totalVolume;
+
+
+                    // -------------------------------------------------
+                    // Check concentration requirement
+                    // -------------------------------------------------
+
+                    let withinRange =
+                        true;
+
+
+                    if (hasMinimum) {
+
+                        withinRange =
+                            concentration >=
+                            minimum;
+                    }
+
+
+                    if (hasMaximum) {
+
+                        withinRange =
+                            withinRange &&
+                            concentration <=
+                            maximum;
+                    }
+
+
+                    // -------------------------------------------------
+                    // Calculate actual diluent volume
+                    // -------------------------------------------------
+
+                    const optionDiluentVolume =
+                        volumeBasis ===
+                        "final_total"
+
+                            ? numericBagSize -
+                              drugVolume
+
+                            : numericBagSize;
+
+
+                    return {
+
+                        bagSize:
+                            numericBagSize,
+
+                        drugVolume:
+                            drugVolume,
+
+                        diluentVolume:
+                            optionDiluentVolume,
+
+                        totalVolume:
+                            totalVolume,
+
+                        concentration:
+                            concentration,
+
+                        withinRange:
+                            withinRange
+                    };
+                }
+            )
+            .filter(Boolean);
+
+
+    // -------------------------------------------------
+    // Find recommendation ONLY when there is a
+    // documented concentration requirement.
+    //
+    // A bag smaller than the drug volume can never
+    // be recommended: the concentrate would not fit.
+    // -------------------------------------------------
+
+    let recommendedBag =
+        null;
+
+
+    // Whether any sold size meets the requirement at all.
+    // A single-bound rule never produces a recommendation,
+    // but the warning that nothing reaches the range still
+    // has to fire when that is genuinely true.
+
+    const anyCompliantBag =
+        evaluatedBags.some(
+            bag =>
+                bag.withinRange === true &&
+                bag.bagSize >=
+                    drugVolume - 1e-9
+        );
+
+
+    if (
+        hasConcentrationRequirement &&
+        !singleBoundConcentration
+    ) {
+
+        recommendedBag =
+            evaluatedBags
+                .filter(
+                    bag =>
+                        bag.withinRange === true &&
+                        bag.bagSize >=
+                            drugVolume - 1e-9
+                )
+                .sort(
+                    (a, b) =>
+                        a.totalVolume -
+                        b.totalVolume
+                )[0];
+    }
+
+
+    // -------------------------------------------------
+    // Sort options by final total volume
+    // -------------------------------------------------
+
+    evaluatedBags.sort(
+        (a, b) =>
+            a.totalVolume -
+            b.totalVolume
+    );
+
+
+    // -------------------------------------------------
+    // Render
+    // -------------------------------------------------
+
+    // -------------------------------------------------
+    // Diluent volume that does reach the range
+    //
+    // Final concentration = dose / total volume, so the
+    // total volume has to sit between dose/Cmax and
+    // dose/Cmin. The concentrate supplies part of that
+    // volume, so the diluent is that range minus the
+    // drug volume.
+    // -------------------------------------------------
+
+    let noBagGuidanceHTML = "";
+
+    if (
+        hasConcentrationRequirement &&
+        !anyCompliantBag &&
+        !isNaN(dose) &&
+        dose > 0
+    ) {
+
+        const diluentList =
+            Array.isArray(
+                ivPreparation.diluent_options
+            ) &&
+            ivPreparation.diluent_options.length
+                ? ivPreparation.diluent_options.join(", ")
+                : "the diluent named in the product information";
+
+        const hasMinimumLimit =
+            !isNaN(minimum) &&
+            minimum > 0;
+
+        const hasMaximumLimit =
+            !isNaN(maximum) &&
+            maximum > 0;
+
+        const minimumTotalVolume =
+            hasMaximumLimit
+                ? dose / maximum
+                : null;
+
+        const maximumTotalVolume =
+            hasMinimumLimit
+                ? dose / minimum
+                : null;
+
+
+        // ---------------------------------------------
+        // The concentrate alone already breaks the range
+        // ---------------------------------------------
+
+        if (
+            maximumTotalVolume !== null &&
+            drugVolume >= maximumTotalVolume
+        ) {
+
+            noBagGuidanceHTML = `
+                <div style="margin-top:10px; font-weight:500;">
+                    No amount of dilution reaches the range for this dose. The ${drugVolume.toFixed(2)} mL of concentrate needed for ${dose} ${doseUnit} is already at or above the ${maximumTotalVolume.toFixed(2)} mL total volume the range allows (${dose} ${doseUnit} ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL), so adding ${diluentList} would only dilute it further.
+                </div>
+            `;
+        }
+
+
+        // ---------------------------------------------
+        // A range of diluent volumes reaches the range
+        // ---------------------------------------------
+
+        else if (
+            minimumTotalVolume !== null &&
+            maximumTotalVolume !== null
+        ) {
+
+            const minimumDiluent =
+                Math.max(
+                    minimumTotalVolume - drugVolume,
+                    0
+                );
+
+            const maximumDiluent =
+                maximumTotalVolume - drugVolume;
+
+            noBagGuidanceHTML = `
+                <div style="margin-top:10px; font-weight:500;">
+                    A non-standard volume does reach it. Total volume ${minimumTotalVolume.toFixed(2)} to ${maximumTotalVolume.toFixed(2)} mL (${dose} ${doseUnit} ÷ ${maximum} ${unit} = ${minimumTotalVolume.toFixed(2)} mL; ${dose} ${doseUnit} ÷ ${minimum} ${unit} = ${maximumTotalVolume.toFixed(2)} mL). The concentrate supplies ${drugVolume.toFixed(2)} mL of that, so add ${minimumDiluent.toFixed(2)} to ${maximumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
+                </div>
+            `;
+        }
+
+
+        // ---------------------------------------------
+        // Maximum concentration only
+        // ---------------------------------------------
+
+        else if (
+            minimumTotalVolume !== null
+        ) {
+
+            const minimumDiluent =
+                Math.max(
+                    minimumTotalVolume - drugVolume,
+                    0
+                );
+
+            noBagGuidanceHTML = `
+                <div style="margin-top:10px; font-weight:500;">
+                    A non-standard volume does reach it. Total volume of at least ${minimumTotalVolume.toFixed(2)} mL (${dose} ${doseUnit} ÷ ${maximum} ${unit}), so add at least ${minimumDiluent.toFixed(2)} mL of ${diluentList}. Verify the final concentration before use.
+                </div>
+            `;
+        }
+    }
+
+
+    bagOptionsHTML = `
+
+        <div style="
+            margin-top:20px;
+            padding:20px;
+            background:#f8fbff;
+            border:1px solid #dce8f5;
+            border-radius:12px;
+        ">
+
+            <h3 style="
+                color:#0b5cab;
+                margin-bottom:15px;
+            ">
+                ${
+                    singleBoundConcentration
+                        ? "Bag Options"
+                        : "Recommended Bag Options"
+                }
+            </h3>
+
+
+            ${
+                singleBoundConcentration
+                    ? `
+                    <div style="
+                        margin-bottom:15px;
+                        padding:12px 14px;
+                        background:#f4f8fc;
+                        border:1px solid #cfe0ef;
+                        border-radius:8px;
+                        color:#0b3f6b;
+                        font-weight:500;
+                    ">
+                        The product information fixes no bag volume: it sets only ${singleBoundRuleText}. Every size shown meets it, so the volume is the one your protocol specifies. ${unitDefaultBag !== null ? unitDefaultBag + " mL is selected by default, matching this unit's practice." : "The smallest size is selected by default."}
+                    </div>
+                    `
+                    : ""
+            }
+
+
+            ${
+                hasConcentrationRequirement &&
+                !anyCompliantBag
+                    ? `
+                    <div style="
+                        margin-bottom:15px;
+                        padding:12px 14px;
+                        background:#fdf3f3;
+                        border:1px solid #e8b4b4;
+                        border-radius:8px;
+                        color:#9b3030;
+                        font-weight:600;
+                    ">
+                        ⚠ No available bag size reaches the required concentration range for this dose. Every option below is outside the range. Check the dose and the available bag sizes.
+                        ${noBagGuidanceHTML}
+                    </div>
+                    `
+                    : ""
+            }
+
+
+            ${evaluatedBags
+                .map(
+                    bag => {
+
+                        const isRecommended =
+                            recommendedBag &&
+                            bag.bagSize ===
+                            recommendedBag.bagSize;
+
+
+                        let statusText =
+                            "";
+
+                        let statusColor =
+                            "#b06b00";
+
+
+                        // ---------------------------------
+                        // Bag smaller than the drug volume
+                        // ---------------------------------
+
+                        const bagTooSmall =
+                            bag.bagSize <
+                            drugVolume - 1e-9;
+
+                        if (
+                            bagTooSmall
+                        ) {
+
+                            statusText =
+                                `⚠ Smaller than the drug volume (${drugVolume.toFixed(2)} mL), not usable`;
+
+                            statusColor =
+                                "#9b3030";
+                        }
+
+
+                        // ---------------------------------
+                        // Bag volume fixed by dose
+                        // ---------------------------------
+
+                        else if (
+                            requiredBagVolume !== null
+                        ) {
+
+                            const bagMatchesRule =
+                                Math.abs(
+                                    bag.bagSize -
+                                    requiredBagVolume
+                                ) < 0.01;
+
+                            statusText =
+                                bagMatchesRule
+                                    ? "✓ Bag volume specified for this dose"
+                                    : "⚠ Not the bag volume specified for this dose";
+
+                            statusColor =
+                                bagMatchesRule
+                                    ? "#176b3a"
+                                    : "#9b3030";
+                        }
+
+
+                        // ---------------------------------
+                        // No concentration requirement
+                        // ---------------------------------
+
+                        else if (
+                            !hasConcentrationRequirement
+                        ) {
+
+                            statusText =
+                                "ℹ No product-specific concentration requirement specified.";
+
+                            statusColor =
+                                "#b06b00";
+                        }
+
+
+                        // ---------------------------------
+                        // Concentration requirement exists
+                        // ---------------------------------
+
+                        else if (
+                            bag.withinRange
+                        ) {
+
+                            statusText =
+                                (isRecommended
+                                    ? "✓ Recommended, inside the requirement"
+                                    : "✓ Inside the requirement") +
+                                (concentrationRuleText(concentrationRule)
+                                    ? " (" + concentrationRuleText(concentrationRule) + ")"
+                                    : "");
+
+                            statusColor =
+                                "#176b3a";
+                        }
+
+
+                        // ---------------------------------
+                        // Outside concentration requirement
+                        // ---------------------------------
+
+                        else {
+
+                            statusText =
+                                "⚠ Outside the requirement" +
+                                (concentrationRuleText(concentrationRule)
+                                    ? " (" + concentrationRuleText(concentrationRule) + ")"
+                                    : "");
+
+                            statusColor =
+                                "#9b3030";
+                        }
+
+
+                        return `
+
+                            <div style="
+                                padding:15px;
+                                margin-bottom:10px;
+                                background:white;
+
+                                border:
+                                    ${
+                                        isRecommended
+                                            ? "2px solid #176b3a"
+                                            : "1px solid #e2eaf3"
+                                    };
+
+                                border-radius:8px;
+                            ">
+
+                                <strong>
+                                    ${
+                                        volumeBasis ===
+                                        "final_total"
+
+                                            ? "Final total volume:"
+
+                                            : "Bag / diluent volume:"
+                                    }
+
+                                    ${bag.bagSize.toFixed(2)}
+                                    mL
+                                </strong>
+
+
+                                <div style="
+                                    margin-top:7px;
+                                ">
+                                    Drug volume:
+                                    ${bag.drugVolume.toFixed(2)}
+                                    mL
+                                </div>
+
+
+                                <div style="
+                                    margin-top:7px;
+                                ">
+                                    Diluent volume:
+                                    ${bag.diluentVolume.toFixed(2)}
+                                    mL
+                                </div>
+
+
+                                <div style="
+                                    margin-top:7px;
+                                ">
+                                    Final total volume:
+                                    ${bag.totalVolume.toFixed(2)}
+                                    mL
+                                </div>
+
+
+                                <div style="
+                                    margin-top:7px;
+                                ">
+                                    Final concentration:
+                                    ${formatConcentration(bag.concentration)}
+                                    ${unit}
+                                </div>
+
+
+                                <div style="
+                                    margin-top:7px;
+                                    font-weight:bold;
+                                    color:${statusColor};
+                                ">
+                                    ${statusText}
+                                </div>
+
+                            </div>
+                        `;
+                    }
+                )
+                .join("")
+            }
+
+        </div>
+    `;
+}    // =================================================
+    // VIAL SELECTION
+    // =================================================
+
+    const vialSizes =
+    (product.presentations || [])
+        .map(
+            item => {
+
+                const text =
+                    String(item);
+
+
+                // ---------------------------------
+                // Solution presentation
+                //
+                // Example:
+                // 100 mg/10 mL
+                // 500 mg/50 mL
+                // ---------------------------------
+
+                // Units and international units, for products
+                // dosed that way rather than in milligrams.
+
+                const unitMatch =
+                    text.match(
+                        /([\d,.]+)\s*(?:million\s+)?IU/i
+                    ) ||
+                    text.match(
+                        /([\d,.]+)\s*(?:mcg|µg|ug)\b/i
+                    );
+
+                if (unitMatch) {
+
+                    const unitAmount =
+                        parseFloat(unitMatch[1].replace(/,/g, ""));
+
+                    // "300 mcg/1 mL" or "2000 IU/1 mL" is a
+                    // solution vial; a bare "15,000 IU" is a
+                    // powder that has to be reconstituted.
+
+                    const unitVolumeMatch =
+                        text.match(
+                            /[\d,.]+\s*(?:million\s+)?(?:IU|mcg|µg|ug)\s*\/\s*([\d.]+)\s*mL/i
+                        );
+
+                    if (unitVolumeMatch) {
+
+                        return {
+                            mg: unitAmount,
+                            ml: parseFloat(unitVolumeMatch[1]),
+                            isPowder: false
+                        };
+                    }
+
+                    return {
+                        mg: unitAmount,
+                        ml: null,
+                        isPowder: true
+                    };
+                }
+
+
+                const solutionMatch =
+                    text.match(
+                        /(\d+(?:\.\d+)?)\s*mg\s*\/\s*(\d+(?:\.\d+)?)\s*mL/i
+                    );
+
+
+                if (
+                    solutionMatch
+                ) {
+
+                    return {
+
+                        mg:
+                            parseFloat(
+                                solutionMatch[1]
+                            ),
+
+                        ml:
+                            parseFloat(
+                                solutionMatch[2]
+                            ),
+
+                        isPowder:
+                            false
+                    };
+                }
+
+
+                // ---------------------------------
+                // Powder in grams
+                //
+                // Example:
+                // 1 g powder for solution
+                // ---------------------------------
+
+                const gramMatch =
+                    text.match(
+                        /(\d+(?:\.\d+)?)\s*g\b/i
+                    );
+
+
+                if (
+                    gramMatch
+                ) {
+
+                    return {
+
+                        mg:
+                            parseFloat(
+                                gramMatch[1]
+                            ) * 1000,
+
+                        ml:
+                            null,
+
+                        isPowder:
+                            true
+                    };
+                }
+
+
+                // ---------------------------------
+                // Powder in mg
+                //
+                // Example:
+                // 200 mg powder for solution
+                // ---------------------------------
+
+                const mgMatch =
+                    text.match(
+                        /(\d+(?:\.\d+)?)\s*mg\b/i
+                    );
+
+
+                if (
+                    mgMatch
+                ) {
+
+                    const vialMg =
+                        parseFloat(
+                            mgMatch[1]
+                        );
+
+
+                    return {
+
+                        mg:
+                            vialMg,
+
+                        ml:
+                            null,
+
+                        isPowder:
+                            true
+                    };
+                }
+
+
+                return null;
+            }
+        )
+        .filter(Boolean);
+
+    // Remove duplicate vial strengths
+    let uniqueVialSizes =
+        [];
+
+
+    vialSizes.forEach(
+        vial => {
+
+            const exists =
+                uniqueVialSizes.some(
+                    existing =>
+                        existing.mg ===
+                        vial.mg
+                );
+
+
+            if (!exists) {
+
+                uniqueVialSizes.push(
+                    vial
+                );
+            }
+        }
+    );
+
+
+    // =================================================
+    // STRENGTHS THE USER ACTUALLY HAS
+    //
+    // The pharmacy may not stock every sold strength,
+    // so the combination is built only from the
+    // strengths ticked on the form.
+    // =================================================
+
+    const strengthBoxes =
+        Array.from(
+            document.querySelectorAll(
+                "#vialStrengthOptions input.vialStrengthBox"
+            )
+        );
+
+    if (strengthBoxes.length > 0) {
+
+        const tickedStrengths =
+            strengthBoxes
+                .filter(box => box.checked)
+                .map(box => parseFloat(box.value));
+
+        if (tickedStrengths.length === 0) {
+
+            alert(
+                "Tick at least one vial strength before calculating."
+            );
+
+            return;
+        }
+
+        uniqueVialSizes =
+            uniqueVialSizes.filter(
+                vial =>
+                    tickedStrengths.some(
+                        ticked =>
+                            Math.abs(ticked - vial.mg) < 1e-9
+                    )
+            );
+    }
+
+    const strengthsInUse =
+        uniqueVialSizes
+            .map(vial => vial.mg)
+            .sort((a, b) => a - b)
+            .map(mg => mg + " " + doseUnit)
+            .join(", ");
+
+
+    // =================================================
+    // VIAL COMBINATION
+    // =================================================
+
+    let bestCombination =
+        null;
+
+    let bestTotalMg =
+        Infinity;
+
+    let bestVialCount =
+        Infinity;
+
+
+    function findCombination(
+        index,
+        remainingDose,
+        combination
+    ) {
+
+        if (
+            remainingDose <= 0
+        ) {
+
+            const totalMg =
+                combination.reduce(
+                    (sum, vial) =>
+                        sum + vial.mg,
+                    0
+                );
+
+
+            const vialCount =
+                combination.length;
+
+
+            if (
+                totalMg < bestTotalMg ||
+                (
+                    totalMg === bestTotalMg &&
+                    vialCount <
+                    bestVialCount
+                )
+            ) {
+
+                bestTotalMg =
+                    totalMg;
+
+                bestVialCount =
+                    vialCount;
+
+                bestCombination =
+                    [...combination];
+            }
+
+
+            return;
+        }
+
+
+        if (
+            index >=
+            uniqueVialSizes.length
+        ) {
+
+            return;
+        }
+
+
+        const vial =
+            uniqueVialSizes[index];
+
+
+        const maxVials =
+            Math.ceil(
+                remainingDose /
+                vial.mg
+            ) + 1;
+
+
+        for (
+            let count = 0;
+            count <= maxVials;
+            count++
+        ) {
+
+            for (
+                let i = 0;
+                i < count;
+                i++
+            ) {
+
+                combination.push(
+                    vial
+                );
+            }
+
+
+            findCombination(
+                index + 1,
+                remainingDose -
+                    (
+                        count *
+                        vial.mg
+                    ),
+                combination
+            );
+
+
+            for (
+                let i = 0;
+                i < count;
+                i++
+            ) {
+
+                combination.pop();
+            }
+        }
+    }
+// =================================================
+// RECONSTITUTION HELPER
+// =================================================
+
+function getVialReconstitution(
+    vial
+) {
+
+    // Solution vial:
+    // No reconstitution required.
+
+    if (
+        !vial.isPowder
+    ) {
+
+        return {
+
+            required:
+                false,
+
+            concentration:
+                null,
+
+            volumeToAdd:
+                null,
+
+            diluent:
+                null
+        };
+    }
+
+
+    // -------------------------------------------------
+    // Powder vial requires documented reconstitution
+    // data from the selected product.
+    // -------------------------------------------------
+
+    const reconstitution =
+    product.reconstitution ||
+    product.iv_preparation?.reconstitution;
+
+
+    if (
+        !reconstitution ||
+        typeof reconstitution !==
+        "object"
+    ) {
+
+        return null;
+    }
+    // -------------------------------------------------
+// Single-vial reconstitution format
+//
+// Some products have one reconstitution instruction
+// that applies directly to the selected vial.
+// Example: Herceptin 150 mg.
+// -------------------------------------------------
+
+if (
+    reconstitution.volume &&
+    reconstitution.resulting_concentration
+) {
+
+    const volumeToAdd =
+        parseFloat(
+            reconstitution.volume
+        );
+
+    const resultingConcentration =
+        parseFloat(
+            reconstitution.resulting_concentration
+        );
+
+    if (
+        !isNaN(volumeToAdd) &&
+        volumeToAdd > 0 &&
+        !isNaN(resultingConcentration) &&
+        resultingConcentration > 0
+    ) {
+
+        return {
+
+            required:
+                true,
+
+            concentration:
+                resultingConcentration,
+
+            volumeToAdd:
+                volumeToAdd,
+            volumeAvailable:
+    parseFloat(
+        reconstitution.resulting_volume
+    ),
+
+            diluent:
+                reconstitution.diluent || []
+        };
+    }
+}
+
+
+    // -------------------------------------------------
+    // Find matching vial strength.
+    //
+    // Examples:
+    // "200 mg" → 200 mg
+    // "1 g"    → 1000 mg
+    // -------------------------------------------------
+
+    const exactKey =
+        Object.keys(
+            reconstitution
+        )
+        .find(
+            key => {
+
+                const normalizedKey =
+                    String(key)
+                        .trim()
+                        .toLowerCase();
+
+
+                let keyMg =
+                    parseFloat(
+                        normalizedKey
+                    );
+
+
+                if (
+                    isNaN(keyMg)
+                ) {
+
+                    return false;
+                }
+
+
+               if (
+                  /\bg\b/.test(
+                  normalizedKey
+                )
+                ) {
+
+               keyMg *= 1000;
+              }
+
+
+                return (
+                    keyMg ===
+                    Number(vial.mg)
+                );
+            }
+        );
+
+
+    if (
+        !exactKey
+    ) {
+
+        return null;
+    }
+
+
+    const data =
+        reconstitution[
+            exactKey
+        ];
+
+
+    if (
+        !data
+    ) {
+
+        return null;
+    }
+
+
+    const volumeToAdd =
+        parseFloat(
+            data.volume_to_add
+        );
+
+
+    const resultingConcentration =
+        parseFloat(
+            data.resulting_concentration
+        );
+
+
+    if (
+        isNaN(volumeToAdd) ||
+        volumeToAdd <= 0
+    ) {
+
+        return null;
+    }
+
+
+    if (
+        isNaN(
+            resultingConcentration
+        ) ||
+        resultingConcentration <= 0
+    ) {
+
+        return null;
+    }
+
+
+    return {
+
+        required:
+            true,
+
+        concentration:
+            resultingConcentration,
+
+        volumeToAdd:
+            volumeToAdd,
+
+        diluent:
+            data.diluent || []
+    };
+}
+
+    if (
+        uniqueVialSizes.length > 0
+    ) {
+
+        findCombination(
+            0,
+            dose,
+            []
+        );
+    }
+
+
+    if (!bestCombination) {
+
+        result.style.display =
+            "block";
+
+        result.innerHTML = `
+            <div style="
+                padding:16px;
+                background:#fdecec;
+                border:1px solid #c62828;
+                border-radius:10px;
+                color:#8e1b1b;
+            ">
+                <strong>
+                    The vial strengths you selected cannot make up this dose.
+                </strong>
+                <br><br>
+                ${dose} ${doseUnit} cannot be reached with ${strengthsInUse || "the strengths selected"}.
+                Tick another strength the pharmacy has, or check the dose.
+            </div>
+        `;
+
+        return;
+    }
+
+
+    // =================================================
+    // VIAL SUMMARY
+    // =================================================
+
+    let vialSummary =
+        "No vial combination available.";
+
+
+    if (
+        bestCombination &&
+        bestCombination.length > 0
+    ) {
+
+        const vialCounts =
+            {};
+
+
+        bestCombination.forEach(
+            vial => {
+
+                vialCounts[vial.mg] =
+                    (
+                        vialCounts[vial.mg] ||
+                        0
+                    ) + 1;
+            }
+        );
+
+
+        vialSummary =
+            Object.entries(
+                vialCounts
+            )
+            .map(
+                ([mg, count]) =>
+                    `${count} × ${mg} ${doseUnit} vial`
+            )
+            .join("<br>");
+
+
+        const totalVialMg =
+            bestCombination.reduce(
+                (sum, vial) =>
+                    sum + vial.mg,
+                0
+            );
+
+
+        const wastageMg =
+            Math.max(
+                0,
+                totalVialMg -
+                dose
+            );
+
+// -------------------------------------------------
+// WASTAGE VOLUME
+// -------------------------------------------------
+
+let wastageVolume = 0;
+
+let remainingDoseForVials =
+    dose;
+
+
+// -------------------------------------------------
+// Distribute the prescribed dose across the
+// selected vials one vial at a time.
+// -------------------------------------------------
+
+bestCombination.forEach(
+    vial => {
+
+        if (
+            remainingDoseForVials <= 0
+        ) {
+
+            return;
+        }
+
+
+        // Amount actually withdrawn
+        // from this specific vial.
+
+        const withdrawnMg =
+            Math.min(
+                remainingDoseForVials,
+                vial.mg
+            );
+       
+
+        remainingDoseForVials -=
+            withdrawnMg;
+
+
+        // ---------------------------------------------
+        // Powder vial
+        // ---------------------------------------------
+
+        if (
+            vial.isPowder
+        ) {
+
+            const vialReconstitution =
+                getVialReconstitution(
+                    vial
+                );
+
+
+            // Cannot calculate volume safely
+            // without documented reconstitution data.
+
+            if (
+                !vialReconstitution
+            ) {
+
+                return;
+            }
+           if (
+    vial.mg - withdrawnMg <= 0.000001
+) {
+    return;
+}
+
+
+            const vialConcentration =
+                vialReconstitution
+                    .concentration;
+
+
+          const documentedVolume =
+    parseFloat(
+        vialReconstitution.volumeAvailable
+    );
+
+const totalAvailableVolume =
+    !isNaN(documentedVolume) &&
+    documentedVolume > 0
+
+        ? documentedVolume
+
+        : (
+            vial.mg /
+            vialConcentration
+        );
+
+
+            const withdrawnVolume =
+                withdrawnMg /
+                vialConcentration;
+
+
+            wastageVolume +=
+                Math.max(
+                    0,
+                    totalAvailableVolume -
+                    withdrawnVolume
+                );
+        }
+
+
+        // ---------------------------------------------
+        // Solution vial
+        // ---------------------------------------------
+
+        else {
+
+            const vialConcentration =
+                vial.mg /
+                vial.ml;
+
+
+            const withdrawnVolume =
+                withdrawnMg /
+                vialConcentration;
+
+
+            wastageVolume +=
+                Math.max(
+                    0,
+                    vial.ml -
+                    withdrawnVolume
+                );
+        }
+    }
+);
+
+vialSummary += `
+
+    <br><br>
+
+   <strong>
+    Total vial amount:
+</strong>
+${totalVialMg} ${doseUnit}
+
+<br>
+
+<strong>
+    Wastage:
+</strong>
+${wastageMg.toFixed(2)} ${doseUnit}
+(${wastageVolume.toFixed(2)} mL)
+
+<br><br>
+
+<strong>
+    Opened vial policy:
+</strong>
+${
+    product?.vial_use_policy
+        ?.reuse_after_first_puncture === true
+        ? "The product leaflet indicates a possible in-use period. Verify storage conditions, opening date, and local requirements before any reuse."
+        : product?.vial_use_policy
+            ?.reuse_after_first_puncture === false
+            ? "Discard unused contents after use according to the product leaflet."
+            : "Check the product-specific leaflet for opened-vial instructions."
+}`;
+
+    // =================================================
+    // FINAL RESULT
+    // =================================================
+
+    result.style.display =
+        "block";
+
+
+    // -------------------------------------------------
+    // Print label data and controls
+    // -------------------------------------------------
+
+    window.lastCalc = {
+        drugName:
+            window.currentDrug &&
+            window.currentDrug.generic_name
+                ? window.currentDrug.generic_name
+                : "",
+        brand:
+            product &&
+            product.brand_name
+                ? product.brand_name
+                : "",
+        dose: dose, doseUnit: doseUnit,
+        vials: vialSummary
+            .replace(/<[^>]+>/g, " ")
+            .replace(/\s+/g, " ")
+            .trim()
+            .split("Total vial amount")[0]
+            .trim(),
+        drugVolume: drugVolume.toFixed(2),
+        diluentVolume: diluentVolume.toFixed(2),
+        finalVolume:
+            volumeBasis === "final_total"
+                ? totalFinalVolume.toFixed(2)
+                : (finalBagVolume + drugVolume).toFixed(2),
+        finalConcentration: formatConcentration(finalConcentration),
+        diluents:
+            Array.isArray(ivPreparation.diluent_options)
+                ? ivPreparation.diluent_options
+                : ["0.9% Sodium Chloride"]
+    };
+
+    const printLabelSection = `
+        <div style="margin-top:20px; padding:16px; background:#f8fbff; border:1px solid #dce8f5; border-radius:12px;">
+            <h3 style="color:#0b5cab; margin-bottom:10px;">
+                Print a preparation label
+            </h3>
+
+            <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end;">
+                <label style="font-size:14px; color:#3d4858;">
+                    Patient name<br>
+                    <input id="labelPatientName" type="text" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px; min-width:180px;">
+                </label>
+
+                <label style="font-size:14px; color:#3d4858;">
+                    Patient ID<br>
+                    <input id="labelPatientId" type="text" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px; min-width:140px;">
+                </label>
+
+                <label style="font-size:14px; color:#3d4858;">
+                    Label size<br>
+                    <select id="labelSize" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px;">
+                        <option value="5x7">5 x 7 cm</option>
+                        <option value="5x10">5 x 10 cm</option>
+                        <option value="10x10">10 x 10 cm</option>
+                    </select>
+                </label>
+
+                ${
+                    directInjection
+                        ? ""
+                        : `<label style="font-size:14px; color:#3d4858;">
+                    Diluent<br>
+                    <select id="labelDiluent" style="margin-top:4px; padding:8px; border:1px solid #cfdbe8; border-radius:8px;">
+                        ${window.lastCalc.diluents.map(name => `<option>${name}</option>`).join("")}
+                    </select>
+                </label>`
+                }
+
+                <button onclick="printPreparationLabel()" style="padding:10px 18px; background:#0b5cab; color:#fff; border:none; border-radius:8px; font-weight:600; cursor:pointer;">
+                    Print label
+                </button>
+            </div>
+
+            <p style="margin-top:10px; font-size:13px; color:#687386;">
+                The print dialog opens next. Pick the label printer and switch off headers and footers in the dialog.
+            </p>
+        </div>
+    `;
+
+    // =================================================
+    // DIRECT INTRAVENOUS INJECTION
+    //
+    // No bag, no diluent, no final volume. The result
+    // shows the dose, the vials, the volume to draw up
+    // and the route.
+    // =================================================
+
+    if (directInjection) {
+
+        window.lastCalc = {
+            mode: "push",
+            drugName:
+                window.currentDrug &&
+                window.currentDrug.generic_name
+                    ? window.currentDrug.generic_name
+                    : "",
+            brand:
+                product &&
+                product.brand_name
+                    ? product.brand_name
+                    : "",
+            dose: dose, doseUnit: doseUnit,
+            vials: vialSummary
+                .replace(/<[^>]+>/g, " ")
+                .replace(/\s+/g, " ")
+                .trim()
+                .split("Total vial amount")[0]
+                .trim(),
+            volumeToDraw: drugVolume.toFixed(2),
+            route: "Direct intravenous injection",
+            diluents: ["None (direct IV injection)"]
+        };
+
+        result.innerHTML = `
+
+            <p>
+                <strong>Product:</strong>
+                ${product.brand_name}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Prescribed dose:</strong>
+                ${dose} ${doseUnit}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Product concentration:</strong>
+                ${product.concentration}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Vial selection:</strong>
+                <br>
+                ${vialSummary}
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Strengths used:</strong>
+                ${strengthsInUse}
+            </p>
+
+            ${
+                bestCombination &&
+                bestCombination.some(vial => vial.isPowder)
+                    ? `
+                        <div style="
+                            margin-top:15px;
+                            padding:15px;
+                            background:#fff8e8;
+                            border:1px solid #f0d58a;
+                            border-radius:10px;
+                        ">
+                            <strong>Reconstitution</strong>
+                            <br><br>
+                            ${[
+                                ...new Set(
+                                    bestCombination
+                                        .filter(vial => vial.isPowder)
+                                        .map(vial => vial.mg)
+                                )
+                            ]
+                            .map(vialMg => {
+
+                                const vial =
+                                    bestCombination.find(
+                                        item => item.isPowder && item.mg === vialMg
+                                    );
+
+                                const reconstitution =
+                                    getVialReconstitution(vial);
+
+                                if (!reconstitution) {
+
+                                    return `<div style="margin-bottom:10px; color:#9b3030;">
+                                        ⚠ Reconstitution data unavailable for ${vialMg} ${doseUnit} vial.
+                                    </div>`;
+                                }
+
+                                return `
+                                    <div style="margin-bottom:10px;">
+                                        <strong>${vialMg} ${doseUnit} vial</strong><br>
+                                        Reconstitution volume: ${reconstitution.volumeToAdd} mL per vial<br>
+                                        Reconstitution diluent: ${Array.isArray(reconstitution.diluent) ? reconstitution.diluent.join(", ") : reconstitution.diluent}<br>
+                                        Resulting concentration: ${reconstitution.concentration} ${doseUnit}/mL
+                                    </div>
+                                `;
+                            })
+                            .join("")}
+                        </div>
+                    `
+                    : ""
+            }
+
+            <p style="margin-top:8px;">
+                <strong>Volume to draw up:</strong>
+                ${drugVolume.toFixed(2)} mL
+            </p>
+
+            <p style="margin-top:8px;">
+                <strong>Route:</strong>
+                Direct intravenous injection
+            </p>
+
+            <div style="
+                margin-top:15px;
+                padding:14px;
+                background:#eef6ff;
+                border:1px solid #bcd8f2;
+                border-radius:10px;
+                color:#0b4a86;
+            ">
+                <strong>
+                    ${
+                        ivPreparation.push_note
+                            ? ivPreparation.push_note
+                            : bestCombination &&
+                              bestCombination.some(vial => vial.isPowder)
+                                ? "This product is given by direct intravenous injection after reconstitution."
+                                : "This product is given undiluted by direct intravenous injection."
+                    }
+                </strong>
+                <br>
+                ${
+                    ivPreparation.push_note
+                        ? "Draw up the volume above and give it as described."
+                        : "Do not add it to an infusion bag and do not dilute it further. Draw up the volume above and give it directly into the vein."
+                }
+                ${ivPreparation.administration ? `<br><br>${ivPreparation.administration}` : ""}
+            </div>
+
+            ${
+                ivPreparation.intrathecal_warning
+                    ? `
+                        <div style="
+                            margin-top:15px;
+                            padding:14px;
+                            background:#fdecec;
+                            border:2px solid #c62828;
+                            border-radius:10px;
+                            color:#8e1b1b;
+                        ">
+                            <strong style="font-size:16px;">
+                                FOR INTRAVENOUS USE ONLY
+                            </strong>
+                            <br>
+                            Fatal if given by the intrathecal route. Check the route on the prescription and the label on the syringe before it leaves the preparation area.
+                        </div>
+                    `
+                    : ""
+            }
+
+            ${printLabelSection}
+        `;
+
+        return;
+    }
+
+    result.innerHTML = `
+
+        <p>
+            <strong>
+                Product:
+            </strong>
+            ${product.brand_name}
+        </p>
+
+
+        <p style="margin-top:8px;">
+            <strong>
+                Prescribed dose:
+            </strong>
+            ${dose} ${doseUnit}
+        </p>
+
+
+        <p style="margin-top:8px;">
+            <strong>
+                Product concentration:
+            </strong>
+            ${product.concentration}
+        </p>
+
+
+        <p style="margin-top:8px;">
+            <strong>
+                Vial selection:
+            </strong>
+            <br>
+            ${vialSummary}
+        </p>
+
+        <p style="margin-top:8px;">
+            <strong>
+                Strengths used:
+            </strong>
+            ${strengthsInUse}
+        </p>
+
+
+               <p style="margin-top:8px;">
+            <strong>
+                Required drug volume:
+            </strong>
+            ${drugVolume.toFixed(2)}
+            mL
+        </p>
+
+
+        ${
+            bestCombination &&
+            bestCombination.some(
+                vial => vial.isPowder
+            )
+                ? `
+                    <div style="
+                        margin-top:15px;
+                        padding:15px;
+                        background:#fff8e8;
+                        border:1px solid #f0d58a;
+                        border-radius:10px;
+                    ">
+
+                        <strong>
+                            Reconstitution Details
+                        </strong>
+
+                        <br><br>
+
+                        ${[
+                            ...new Set(
+                                bestCombination
+                                    .filter(
+                                        vial =>
+                                            vial.isPowder
+                                    )
+                                    .map(
+                                        vial =>
+                                            vial.mg
+                                    )
+                            )
+                        ]
+                        .map(
+                            vialMg => {
+
+                                const vial =
+                                    bestCombination.find(
+                                        item =>
+                                            item.isPowder &&
+                                            item.mg ===
+                                            vialMg
+                                    );
+
+                                const reconstitution =
+                                    getVialReconstitution(
+                                        vial
+                                    );
+
+                                if (
+                                    !reconstitution
+                                ) {
+
+                                    return `
+                                        <div style="
+                                            margin-bottom:10px;
+                                            color:#9b3030;
+                                        ">
+                                            ⚠ Reconstitution data unavailable for
+                                            ${vialMg} ${doseUnit} vial.
+                                        </div>
+                                    `;
+                                }
+
+                                const vialCount =
+                                    bestCombination.filter(
+                                        item =>
+                                            item.isPowder &&
+                                            item.mg ===
+                                            vialMg
+                                    ).length;
+
+                                return `
+                                    <div style="
+                                        margin-bottom:15px;
+                                    ">
+
+                                        <strong>
+                                            ${vialCount} ×
+                                            ${vialMg} ${doseUnit} vial
+                                        </strong>
+
+                                        <div style="
+                                            margin-top:7px;
+                                        ">
+                                            Reconstitution volume:
+                                            ${reconstitution.volumeToAdd.toFixed(2)}
+                                            mL per vial
+                                        </div>
+
+                                        <div style="
+                                            margin-top:7px;
+                                        ">
+                                            Reconstitution diluent:
+                                            ${
+                                                Array.isArray(
+                                                    reconstitution.diluent
+                                                )
+                                                    ? reconstitution.diluent.join(
+                                                        " / "
+                                                    )
+                                                    : reconstitution.diluent
+                                            }
+                                        </div>
+
+                                        <div style="
+                                            margin-top:7px;
+                                        ">
+                                            Resulting concentration:
+                                            ${reconstitution.concentration.toFixed(2)}
+                                            ${doseUnit}/mL
+                                        </div>
+
+                                    </div>
+                                `;
+                            }
+                        )
+                        .join("")}
+
+                    </div>
+                `
+                : ""
+        }
+
+
+        <p style="margin-top:8px;">
+            <strong>
+                ${
+                    volumeBasis === "final_total"
+                        ? "Final total volume:"
+                        : "IV bag volume before drug addition:"
+                }
+            </strong>
+            ${
+                volumeBasis === "final_total"
+                    ? totalFinalVolume.toFixed(2)
+                    : finalBagVolume.toFixed(2)
+            }
+            mL
+        </p>
+
+        <p style="margin-top:8px;">
+            <strong>
+                Drug volume:
+            </strong>
+            ${drugVolume.toFixed(2)}
+            mL
+        </p>
+
+
+        <p style="margin-top:8px;">
+            <strong>
+                Diluent volume:
+            </strong>
+            ${
+                noDiluent
+                    ? "none. The dose goes into an empty bag and no diluent is added."
+                    : diluentVolume.toFixed(2) + " mL"
+            }
+        </p>
+
+
+        <p style="margin-top:8px;">
+            <strong>
+                Calculated final concentration:
+            </strong>
+            ${formatConcentration(finalConcentration)}
+            ${doseUnit}/mL
+        </p>
+
+
+        ${concentrationStatus}
+
+        ${doseBagStatus}
+
+        ${bagTooSmallStatus}
+
+
+               ${bagOptionsHTML}
+
+        ${printLabelSection}
+
+    `;
+}
+}
+
+// -------------------------------------------------
+// PREPARATION LABEL
+// -------------------------------------------------
+
+function escapeLabel(value) {
+    return String(value === undefined || value === null ? "" : value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+}
+
+function buildPreparationLabel() {
+
+    const calc = window.lastCalc;
+
+    if (!calc) {
+        return false;
+    }
+
+    const name = (document.getElementById("labelPatientName")?.value || "").trim();
+    const patientId = (document.getElementById("labelPatientId")?.value || "").trim();
+
+    if (!name || !patientId) {
+        alert("Enter the patient name and the patient ID before printing.");
+        return false;
+    }
+
+    const size = document.getElementById("labelSize").value;
+
+    const diluentSelect =
+        document.getElementById("labelDiluent");
+
+    const diluent =
+        diluentSelect
+            ? diluentSelect.value
+            : "";
+
+    const pageSizes = {
+        "5x7": ["50mm", "70mm"],
+        "5x10": ["50mm", "100mm"],
+        "10x10": ["100mm", "100mm"]
+    };
+
+    const dims = pageSizes[size] || pageSizes["5x7"];
+
+    let pageStyle = document.getElementById("labelPageStyle");
+
+    if (!pageStyle) {
+        pageStyle = document.createElement("style");
+        pageStyle.id = "labelPageStyle";
+        document.head.appendChild(pageStyle);
+    }
+
+    pageStyle.textContent = "@page { size: " + dims[0] + " " + dims[1] + "; margin: 0; }";
+
+    const now = new Date();
+    const stamp = now.toLocaleDateString("en-GB") + " " +
+        now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+
+    const labelUnit = calc.doseUnit || "mg";
+
+    const rows = calc.mode === "push"
+        ? [
+            ["Dose", calc.dose + " " + labelUnit, false],
+            ["Vials", calc.vials, false],
+            ["Volume to draw up", calc.volumeToDraw + " mL", false],
+            ["Route", "Direct IV injection", true]
+        ]
+        : [
+            ["Dose", calc.dose + " " + labelUnit, false],
+            ["Vials", calc.vials, false],
+            ["Drug volume", calc.drugVolume + " mL", false],
+            ["Diluent", diluent, true],
+            ["Diluent volume", calc.diluentVolume + " mL", false],
+            ["Final volume", calc.finalVolume + " mL", false],
+            ["Final conc.", calc.finalConcentration + " " + (calc.doseUnit || "mg") + "/mL", false]
+        ];
+
+    const label = document.getElementById("labelPrint");
+    label.className = "label label-" + size;
+
+    label.innerHTML = `
+        <div class="label-patient">
+            <div><span class="label-key">Patient:</span> ${escapeLabel(name)}</div>
+            <div><span class="label-key">ID:</span> ${escapeLabel(patientId)}</div>
+        </div>
+
+        <div class="label-drug">${escapeLabel(calc.drugName)}${calc.brand && calc.brand.toLowerCase() !== calc.drugName.toLowerCase() ? " (" + escapeLabel(calc.brand) + ")" : ""}</div>
+
+        <div class="label-rows">
+            ${rows.map(([key, value, stack]) => `
+                <div class="label-row${stack ? " label-row-stack" : ""}">
+                    <span class="label-key">${escapeLabel(key)}</span>
+                    <span class="label-value">${escapeLabel(value)}</span>
+                </div>
+            `).join("")}
+        </div>
+
+        <div class="label-stamp">${escapeLabel(stamp)}</div>
+    `;
+
+    return true;
+}
+
+function printPreparationLabel() {
+
+    if (!buildPreparationLabel()) {
+        return;
+    }
+
+    window.print();
+}
+
+// =================================================
+// SEARCH SUGGESTION EVENTS
+// =================================================
+
+(function () {
+
+    const input = document.getElementById("drugSearch");
+
+    if (!input) { return; }
+
+    // Warm the index so the first keystroke already has
+    // the list ready; the fetch is local and cheap.
+
+    buildSearchIndex();
+
+    input.addEventListener("input", updateSuggestions);
+
+    input.addEventListener("focus", () => {
+
+        if (input.value.trim() !== "") { updateSuggestions(); }
+    });
+
+    input.addEventListener("keydown", event => {
+
+        const box = document.getElementById("searchSuggestions");
+
+        const open =
+            box && box.style.display === "block" && suggestionItems.length > 0;
+
+        if (event.key === "ArrowDown") {
+
+            if (!open) { updateSuggestions(); return; }
+
+            event.preventDefault();
+
+            suggestionActive = (suggestionActive + 1) % suggestionItems.length;
+
+            paintSuggestions();
+        }
+        else if (event.key === "ArrowUp") {
+
+            if (!open) { return; }
+
+            event.preventDefault();
+
+            suggestionActive =
+                suggestionActive <= 0
+                    ? suggestionItems.length - 1
+                    : suggestionActive - 1;
+
+            paintSuggestions();
+        }
+        else if (event.key === "Enter") {
+
+            if (open && suggestionActive >= 0) {
+
+                event.preventDefault();
+
+                chooseSuggestion(suggestionActive);
+            }
+            else {
+
+                hideSuggestions();
+            }
+        }
+        else if (event.key === "Escape") {
+
+            hideSuggestions();
+        }
+    });
+
+    document.addEventListener("click", event => {
+
+        const box = document.getElementById("searchSuggestions");
+
+        if (!box) { return; }
+
+        if (!box.contains(event.target) && event.target.id !== "drugSearch") {
+
+            hideSuggestions();
+        }
+    });
+})();
+
+</script>
+<script>
+    // plain page: messages go to a small note under the button
+    window.chemoToast = function (msg, kind) {
+        var box = document.getElementById("pmToast");
+        if (!box) {
+            box = document.createElement("div");
+            box.id = "pmToast";
+            box.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);" +
+                "background:#14324f;color:#fff;padding:12px 18px;border-radius:10px;font-size:14px;" +
+                "z-index:500;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:80vw;text-align:center;";
+            document.body.appendChild(box);
+        }
+        box.style.background = kind === "error" ? "#8f2320" : "#14324f";
+        box.textContent = msg;
+        box.style.display = "block";
+        clearTimeout(box._t);
+        box._t = setTimeout(function () { box.style.display = "none"; }, kind === "error" ? 6000 : 4000);
+    };
+</script>
+<script>
+/* Premedication label.
+   Deliberately separate from the chemotherapy calculator: this is a list of
+   what is in the bag, printed on its own label type. No dose calculation, no
+   vials, no concentration. */
+(function () {
+    'use strict';
+
+    var SIZES = {
+        '5x7': { widthMm: 50, heightMm: 70 },
+        '5x10': { widthMm: 50, heightMm: 100 },
+        '10x10': { widthMm: 100, heightMm: 100 }
+    };
+
+    function el(id) { return document.getElementById(id); }
+
+    function esc(s) {
+        return String(s == null ? '' : s)
+            .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function collect() {
+        var drugs = [];
+        for (var i = 1; i <= 4; i++) {
+            var nameEl = document.querySelector('.pm-drug[data-row="' + i + '"]');
+            var doseEl = document.querySelector('.pm-dose[data-row="' + i + '"]');
+            var name = nameEl ? nameEl.value.trim() : '';
+            var dose = doseEl ? doseEl.value.trim() : '';
+            if (name || dose) drugs.push({ name: name, dose: dose });
+        }
+        return {
+            name: el('pmPatientName') ? el('pmPatientName').value.trim() : '',
+            id: el('pmPatientId') ? el('pmPatientId').value.trim() : '',
+            bag: el('pmBag') ? el('pmBag').value : '250',
+            size: el('pmSize') ? el('pmSize').value : '5x7',
+            drugs: drugs
+        };
+    }
+
+    function stamp() {
+        var now = new Date();
+        return now.toLocaleDateString('en-GB') + ' ' +
+            now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+    }
+
+    // Builds the label. Returns null when there is nothing worth previewing.
+    function buildLabel(data, quiet) {
+        if (!data.name || !data.id) {
+            if (!quiet) window.chemoToast('Enter the patient name and the patient ID.', 'error');
+            return null;
+        }
+        if (!data.drugs.length) {
+            if (!quiet) window.chemoToast('Add at least one drug to the bag.', 'error');
+            return null;
+        }
+        var missing = data.drugs.filter(function (d) { return !d.name || !d.dose; });
+        if (missing.length) {
+            if (!quiet) window.chemoToast('Every drug needs a name and a dose.', 'error');
+            return null;
+        }
+
+        var dims = SIZES[data.size] || SIZES['5x7'];
+        var items = data.drugs.map(function (d, i) {
+            return '<div class="premed-item">' +
+                '<span class="premed-n">' + (i + 1) + '</span>' +
+                '<span class="premed-drug">' + esc(d.name) + '</span>' +
+                '<span class="premed-dose">' + esc(d.dose) + '</span>' +
+                '</div>';
+        }).join('');
+
+        var html =
+            '<div id="labelPrint" class="label label-premed label-' + data.size + '">' +
+            '<div class="premed-band">Premedication</div>' +
+            '<div class="label-patient">' +
+            '<div><span class="label-key">Patient:</span> ' + esc(data.name) + '</div>' +
+            '<div><span class="label-key">ID:</span> ' + esc(data.id) + '</div>' +
+            '</div>' +
+            '<div class="premed-bag">in ' + esc(data.bag) + ' mL 0.9% Sodium Chloride</div>' +
+            '<div class="premed-items">' + items + '</div>' +
+            '<div class="label-stamp">' + esc(stamp()) + '</div>' +
+            '</div>';
+
+        return { html: html, widthMm: dims.widthMm, heightMm: dims.heightMm, size: data.size };
+    }
+
+    function updatePreview() {
+        var wrap = el('pmPreviewWrap');
+        if (!wrap) return;
+        var data = collect();
+
+        if (!data.name || !data.id || !data.drugs.length) {
+            wrap.innerHTML = '<p class="pm-empty">Enter the patient name and ID, and at least one drug, to see the label.</p>';
+            return;
+        }
+
+        var built = buildLabel(data, true);
+        if (!built) {
+            wrap.innerHTML = '<p class="pm-empty">Every drug needs a name and a dose.</p>';
+            return;
+        }
+        wrap.innerHTML = built.html;
+        var label = wrap.querySelector('#labelPrint');
+        if (label) {
+            label.id = 'pmPreview';
+            label.style.display = 'flex';
+        }
+    }
+
+    async function printPremed() {
+        var data = collect();
+        var built = buildLabel(data, false);
+        if (!built) return;
+
+        var record = {
+            kind: 'premed',
+            patientName: data.name,
+            patientId: data.id,
+            bagVolume: data.bag,
+            drugs: data.drugs,
+            labelSize: built.size,
+            pageWidthMm: built.widthMm,
+            pageHeightMm: built.heightMm
+        };
+
+        if (window.chemoLabel && typeof window.chemoLabel.printLabel === 'function') {
+            try {
+                var res = await window.chemoLabel.printLabel({ record: record, labelHtml: built.html });
+                if (res && res.ok) {
+                    window.chemoToast('Premedication label sent to the printer and saved as record #' + res.id);
+                } else {
+                    window.chemoToast('Saved as record #' + (res && res.id ? res.id : '?') +
+                        ', but it did not reach the printer: ' + ((res && res.error) || 'unknown error'), 'error');
+                }
+                document.dispatchEvent(new CustomEvent('chemo:printed'));
+            } catch (err) {
+                window.chemoToast('Could not print: ' + (err && err.message ? err.message : err), 'error');
+            }
+            return;
+        }
+
+        // plain browser: the phone's own print dialog
+        var holder = el('labelPrint');
+        if (holder) holder.outerHTML = built.html;
+        window.print();
+    }
+
+    function clearForm() {
+        el('pmPatientName').value = '';
+        el('pmPatientId').value = '';
+        el('pmBag').value = '250';
+        el('pmSize').value = '5x7';
+        document.querySelectorAll('.pm-drug, .pm-dose').forEach(function (i) { i.value = ''; });
+        updatePreview();
+        el('pmPatientName').focus();
+    }
+
+    function init() {
+        if (!el('pmPrint')) return;
+        el('pmPrint').addEventListener('click', printPremed);
+        el('pmClear').addEventListener('click', clearForm);
+        ['pmPatientName', 'pmPatientId', 'pmBag', 'pmSize'].forEach(function (id) {
+            var node = el(id);
+            if (node) node.addEventListener(node.tagName === 'SELECT' ? 'change' : 'input', updatePreview);
+        });
+        document.querySelectorAll('.pm-drug, .pm-dose').forEach(function (node) {
+            node.addEventListener('input', updatePreview);
+        });
+        updatePreview();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+})();
+
+</script>
+<div id="labelPrint" class="label"></div>
+</body>
+</html>

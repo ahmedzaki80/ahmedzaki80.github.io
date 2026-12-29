@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MedInfo">
+  <rect width="64" height="64" rx="14" fill="#0b5cab"/>
+  <path d="M14 46V18h7.2l10.8 15.6L42.8 18H50v28h-7.4V30.6L32 46l-10.6-15.4V46z" fill="#ffffff"/>
+  <circle cx="52" cy="45" r="4" fill="#9ee7ff"/>
+</svg>

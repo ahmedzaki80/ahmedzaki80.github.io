@@ -1,0 +1,453 @@
+/* MedInfo shared styles for the new workspace pages.
+   The Oncology workspace keeps its own styles inside /oncology/index.html. */
+
+:root {
+    --brand: #0b5cab;
+    --brand-2: #1687c9;
+    --brand-soft: #9ee7ff;
+    --brand-tint: #eef6ff;
+    --ink: #172033;
+    --muted: #5b6779;
+    --line: #dbe5f0;
+    --bg: #f4f7fb;
+    --card: #ffffff;
+    --amber-bg: #fff4d6;
+    --amber-ink: #7a4d00;
+    --amber-line: #efd79a;
+    --slate-bg: #eef2f7;
+    --slate-ink: #41506a;
+    --slate-line: #d6dfeb;
+    --radius: 14px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.6 Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: var(--brand);
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: #ffffff;
+    color: var(--brand);
+    padding: 10px 16px;
+    border-radius: 0 0 8px 0;
+    font-weight: bold;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    left: 0;
+}
+
+:focus-visible {
+    outline: 3px solid #ffb400;
+    outline-offset: 2px;
+}
+
+/* Header */
+
+.site-header {
+    background: var(--brand);
+    color: #ffffff;
+}
+
+.site-header .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 16px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: .2px;
+}
+
+.logo span {
+    color: var(--brand-soft);
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 7px 10px;
+    border-radius: 8px;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    background: rgba(255, 255, 255, .16);
+}
+
+.site-nav a[aria-current="page"] {
+    background: rgba(255, 255, 255, .22);
+    font-weight: bold;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(135deg, #0b5cab, #1687c9);
+    color: #ffffff;
+    padding: 54px 0 60px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(27px, 6vw, 42px);
+    line-height: 1.2;
+    margin: 0 0 14px;
+}
+
+.hero p {
+    margin: 0 auto;
+    max-width: 640px;
+    font-size: 17px;
+    opacity: .94;
+}
+
+/* Workspace cards */
+
+.workspaces {
+    padding-top: 48px;
+    padding-bottom: 8px;
+}
+
+.workspace-head {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.workspace-head h2 {
+    font-size: clamp(22px, 4.4vw, 30px);
+    margin: 0 0 8px;
+}
+
+.workspace-head p {
+    margin: 0 auto;
+    max-width: 620px;
+    color: var(--muted);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 24px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: inherit;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(11, 92, 171, .06);
+    transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+
+.card:hover,
+.card:focus-visible {
+    border-color: #b7d3ef;
+    box-shadow: 0 12px 26px rgba(11, 92, 171, .13);
+    transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+        transform: none;
+    }
+}
+
+.card-icon {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--brand);
+}
+
+.card-icon svg {
+    width: 34px;
+    height: 34px;
+    display: block;
+}
+
+.card .badge {
+    align-self: flex-start;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    color: var(--brand);
+}
+
+.card p {
+    margin: 0 0 14px;
+    color: #3d4858;
+    font-size: 15px;
+}
+
+.card .facts {
+    margin: 0 0 18px;
+    padding: 0;
+    list-style: none;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.card .facts li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 4px;
+}
+
+.card .facts li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 9px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #9db4cc;
+}
+
+.card-cta {
+    margin-top: auto;
+    font-weight: bold;
+    font-size: 15px;
+    color: var(--brand);
+}
+
+/* Status badges */
+
+.badge {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: .2px;
+    border: 1px solid transparent;
+}
+
+.badge-live {
+    background: #e6f5ec;
+    color: #14653a;
+    border-color: #bfe3cd;
+}
+
+.badge-dev {
+    background: var(--amber-bg);
+    color: var(--amber-ink);
+    border-color: var(--amber-line);
+}
+
+.badge-plan {
+    background: var(--slate-bg);
+    color: var(--slate-ink);
+    border-color: var(--slate-line);
+}
+
+/* Page body for workspace shells */
+
+.page {
+    padding: 36px 0 56px;
+}
+
+.page h1 {
+    font-size: clamp(24px, 5vw, 34px);
+    line-height: 1.25;
+    margin: 0 0 12px;
+}
+
+.page .lead {
+    max-width: 720px;
+    color: #3d4858;
+    margin: 0 0 24px;
+}
+
+.crumb {
+    font-size: 14px;
+    margin: 0 0 18px;
+    color: var(--muted);
+}
+
+.crumb a {
+    color: var(--brand);
+    text-decoration: none;
+}
+
+.crumb a:hover {
+    text-decoration: underline;
+}
+
+.banner {
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 0 0 28px;
+    font-size: 15px;
+    border: 1px solid;
+}
+
+.banner-dev {
+    background: var(--amber-bg);
+    border-color: var(--amber-line);
+    color: #5d3a00;
+}
+
+.banner-plan {
+    background: var(--slate-bg);
+    border-color: var(--slate-line);
+    color: #33415a;
+}
+
+.banner strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.panel h2 {
+    font-size: 19px;
+    margin: 0 0 12px;
+    color: var(--brand);
+}
+
+.panel ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #3d4858;
+}
+
+.panel li {
+    margin-bottom: 6px;
+}
+
+.grid-two {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.disclaimer {
+    margin: 32px 0 0;
+    padding: 18px 20px;
+    background: #fff9ec;
+    border: 1px solid #f0e0bb;
+    border-radius: 12px;
+    color: #4a3a12;
+    font-size: 14px;
+}
+
+.disclaimer strong {
+    color: #6a4a00;
+}
+
+/* Footer */
+
+.site-footer {
+    background: #0a4d91;
+    color: #dbe9f7;
+    padding: 26px 0;
+    font-size: 14px;
+}
+
+.site-footer p {
+    margin: 0 0 6px;
+}
+
+.site-footer a {
+    color: #ffffff;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media print {
+    .site-header,
+    .site-footer,
+    .site-nav,
+    .skip-link {
+        display: none;
+    }
+
+    body {
+        background: #ffffff;
+    }
+}
