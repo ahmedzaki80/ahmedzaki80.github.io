@@ -10,7 +10,8 @@
   "states": "Verified: the value comes from the named source. Data pending verification: a source exists but has not been read. No available data: the sources read state nothing on this point. Not applicable: the question does not apply here.",
   "per_product": "Where a product's own document and a general source differ, both are held, each attributed to its own document. A product's figures are never applied to another product.",
   "not_dosing": "Compatibility limits indicate what stayed physically stable in the conditions studied. They are not dosing guidance, and staying under a published limit does not prove that a mixture will not precipitate.",
-  "no_software": "No solubility algorithm is used or implied. The check below compares the entered concentrations with published limits only."
+  "no_software": "No solubility algorithm is used or implied. The check below compares the entered concentrations with published limits only.",
+  "targets": "Targets are taken from documents that address parenteral nutrition: the ESPEN parenteral nutrition guideline set, the ESPEN intensive care guideline and its 2023 revision, the ESPEN gastroenterology PN guideline, the DGEM/ESPEN chapter on water and electrolytes, and one open expert consensus on lipid dose. NICE CG32 addresses nutrition support as a whole, including food and enteral feeding, and is labelled as such wherever it appears; Merck's table is a reference table, not a guideline. Food-diet energy percentages are not used here as parenteral doses."
  },
  "sources": {
   "shp-consensus-2026": {
@@ -28,6 +29,62 @@
    "url": "https://docetp.mpa.se/LMF/SmofKabiven%20emulsion%20for%20infusion%20ENG%20SmPC_09001bee807a7c2e.pdf",
    "read": "2026-12-30",
    "note": "Swedish Medical Products Agency SmPC text. Sections used: 2 (composition), 3 (osmolarity, pH), 4.2 (infusion rate and period), 6.2 (incompatibilities), 6.3 (shelf life and in-use stability), 6.6 (documented additions and electrolyte limits)."
+  },
+  "nice-cg32": {
+   "type": "guideline",
+   "title": "Nutrition support for adults: oral nutrition support, enteral tube feeding and parenteral nutrition (CG32)",
+   "publisher": "NICE, published 2006, updated 2017",
+   "url": "https://www.nice.org.uk/guidance/cg32/chapter/1-Recommendations",
+   "read": "2026-12-30",
+   "note": "Open. Recommendations used: 1.4.2 (energy, protein and fluid for adults not severely ill and not at risk of refeeding), 1.4.3, and the sections on cautious introduction, refeeding and monitoring."
+  },
+  "espen-pn-set": {
+   "type": "guideline",
+   "title": "ESPEN Guidelines on Parenteral Nutrition - summary of statements (adult and intensive care)",
+   "publisher": "ESPEN",
+   "url": "https://www.espen.org/documents/TPN211108.pdf",
+   "read": "2026-12-30",
+   "note": "Open PDF of the ESPEN parenteral nutrition guideline set. Statements used, with their numbers: carbohydrates rec 4, lipids rec 6, amino acids rec 7, route (peripheral osmolarity)."
+  },
+  "espen-icu-2023": {
+   "type": "guideline",
+   "title": "ESPEN practical and partially revised guideline: Clinical nutrition in the intensive care unit",
+   "publisher": "Clinical Nutrition / ESPEN",
+   "url": "https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_and_partially_revised_guideline_Clinical_nutrition_in_the_intensive_care_unit.pdf",
+   "read": "2026-12-30",
+   "note": "Open PDF. Recommendations used: R22 (protein 1.3 g/kg/day, delivered progressively), R23 (glucose not above 5 mg/kg/min), and the energy recommendation that predictive equations such as 20-25 kcal/kg/day may be preferred where calorimetry is unavailable."
+  },
+  "espen-gi-pn-2009": {
+   "type": "guideline",
+   "title": "ESPEN Guidelines on Parenteral Nutrition: gastroenterology",
+   "publisher": "Clinical Nutrition 2009",
+   "url": "https://www.clinicalnutritionjournal.com/article/S0261-5614(09)00096-X/fulltext",
+   "read": "2026-12-30",
+   "note": "Open full text. Statements used: energy 25-30 kcal/kg/day usually adequate; no more than 1 g/kg/day of standard lipid emulsions."
+  },
+  "dgem-ch7": {
+   "type": "guideline",
+   "title": "Water, electrolytes, vitamins and trace elements - Guidelines on Parenteral Nutrition, Chapter 7",
+   "publisher": "German Medical Science / DGEM, in PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2795367/",
+   "read": "2026-12-30",
+   "note": "Open. Statements used: fluid requirement in adults with normal hydration approximately 30-40 mL/kg/day; an extra 10 mL/kg/day per 1 C of fever above 37 C."
+  },
+  "merck-pn-table": {
+   "type": "reference_table",
+   "title": "Basic Adult Daily Requirements for Parenteral Nutrition",
+   "publisher": "Merck Manual Professional Edition",
+   "url": "https://www.merckmanuals.com/professional/multimedia/table/basic-adult-daily-requirements-for-parenteral-nutrition",
+   "read": "2026-12-30",
+   "note": "Open table. Used for the ranges it lists for water, energy, amino acids, sodium, potassium, magnesium, calcium and phosphorus. A reference table, not a guideline: it is shown beside the guidelines, never in place of them."
+  },
+  "cn-expert-lipid-2025": {
+   "type": "consensus",
+   "title": "Lipids in parenteral nutrition - expert consensus statements",
+   "publisher": "Clinical Nutrition Open Science 2025",
+   "url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(25)00004-X/fulltext",
+   "read": "2026-12-30",
+   "note": "Open access. Used only for its statement on the maximum lipid dose including non-nutritional sources, and the soybean-oil limit in long-term PN."
   }
  },
  "sections": [
@@ -182,16 +239,299 @@
      "section": "4.2"
     },
     "peripheral_osmolarity_limit": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "No open source read states a maximum osmolarity for peripheral administration. The figure commonly quoted is not in any document read here, so the field stays empty. What is recorded instead is the measured osmolarity of one product above."
+     "value": "A peripheral line may be considered for a low-osmolarity mixture, under 800 mOsmol/L, covering a fraction of the nutritional needs; a central line is needed for a mixture designed to cover the full needs.",
+     "source": "espen-pn-set",
+     "status": "verified",
+     "note": "Stated as a route condition, not as a measured osmolarity of any particular bag. The measured osmolarity of one product is recorded in the field above.",
+     "section": "Statement on route"
     },
     "general_hold_time": {
      "value": null,
      "source": null,
      "status": "no_data",
      "note": "No open source read states a hold time for a bag compounded in this hospital. The durations recorded above are SmofKabiven's own, for its documented additions, and are not carried to any other bag or any other additive."
+    }
+   }
+  },
+  {
+   "id": "targets",
+   "title": "Energy, protein, glucose and lipid",
+   "intro": "Where the documents differ, both are held and the population each applies to is named. The figures from NICE CG32 are for total intake in people who are not severely ill or injured and not at risk of refeeding, and NICE notes that with parenteral nutrition the manufacturer's energy values may need adjusting; they are not a parenteral per-kg dosing source. The critical care figures are not carried to a ward patient, and the ward figures are not carried to a patient in shock. Food and enteral energy percentages are deliberately not shown as parenteral doses.",
+   "fields": {
+    "energy": {
+     "value": [
+      {
+       "guideline": "NICE CG32",
+       "population": "Adults not severely ill and not at risk of refeeding",
+       "figure": "25 to 35 kcal/kg/day total energy, including energy from protein; lower if BMI over 25. Total intake, not a parenteral dose: NICE notes the manufacturer's energy values may need adjusting for PN",
+       "source": "nice-cg32",
+       "section": "1.4.2"
+      },
+      {
+       "guideline": "ESPEN gastroenterology PN",
+       "population": "Adults on parenteral nutrition",
+       "figure": "25 to 30 kcal/kg/day is usually adequate",
+       "source": "espen-gi-pn-2009",
+       "section": "Energy"
+      },
+      {
+       "guideline": "ESPEN intensive care",
+       "population": "Critically ill adults",
+       "figure": "20 to 25 kcal/kg/day from a predictive equation where calorimetry is unavailable; measured energy expenditure preferred",
+       "source": "espen-icu-2023",
+       "section": "Energy recommendation"
+      },
+      {
+       "guideline": "Merck table",
+       "population": "adults on parenteral nutrition (reference table, not a guideline) - BMI 30 to 50",
+       "figure": "11 to 14 kcal/kg actual body weight per day",
+       "source": "merck-pn-table",
+       "section": "Energy"
+      },
+      {
+       "guideline": "Merck table",
+       "population": "adults on parenteral nutrition (reference table, not a guideline) - BMI over 50",
+       "figure": "22 to 25 kcal/kg ideal body weight per day",
+       "source": "merck-pn-table",
+       "section": "Energy"
+      }
+     ],
+     "status": "verified",
+     "source": [
+      "nice-cg32",
+      "espen-gi-pn-2009",
+      "espen-icu-2023",
+      "merck-pn-table"
+     ],
+     "section": "see each row"
+    },
+    "protein": {
+     "value": [
+      {
+       "guideline": "NICE CG32",
+       "population": "Adults not severely ill",
+       "figure": "0.8 to 1.5 g protein (0.13 to 0.24 g nitrogen)/kg/day",
+       "source": "nice-cg32",
+       "section": "1.4.2"
+      },
+      {
+       "guideline": "ESPEN PN guideline set",
+       "population": "Adults receiving parenteral nutrition with adequate energy",
+       "figure": "1.3 to 1.5 g amino acids/kg ideal body weight/day",
+       "source": "espen-pn-set",
+       "section": "Statement 7"
+      },
+      {
+       "guideline": "ESPEN intensive care",
+       "population": "Critically ill adults",
+       "figure": "1.3 g/kg protein equivalents per day, delivered progressively",
+       "source": "espen-icu-2023",
+       "section": "R22"
+      },
+      {
+       "guideline": "Merck table",
+       "population": "Medical patient",
+       "figure": "1.0 to 2.0 g/kg/day",
+       "source": "merck-pn-table",
+       "section": "Amino acids"
+      }
+     ],
+     "status": "verified",
+     "source": [
+      "nice-cg32",
+      "espen-pn-set",
+      "espen-icu-2023",
+      "merck-pn-table"
+     ],
+     "section": "see each row",
+     "note": "NICE states protein and ESPEN states amino acids; the two are shown in their own words rather than converted, because the conversion depends on the product's nitrogen content. NICE's range is for total intake in people not severely ill, so it is the lower bound of the parenteral figures rather than a PN target."
+    },
+    "glucose": {
+     "value": [
+      {
+       "guideline": "ESPEN PN guideline set",
+       "population": "Adults on parenteral nutrition",
+       "figure": "The minimal carbohydrate requirement is about 2 g/kg/day",
+       "source": "espen-pn-set",
+       "section": "Statement 4"
+      },
+      {
+       "guideline": "ESPEN intensive care",
+       "population": "Critically ill adults",
+       "figure": "Glucose should not exceed 5 mg/kg/min",
+       "source": "espen-icu-2023",
+       "section": "R23"
+      }
+     ],
+     "status": "verified",
+     "source": [
+      "espen-pn-set",
+      "espen-icu-2023"
+     ],
+     "section": "see each row",
+     "note": "No guideline read here states a maximum grams-per-day figure for a ward patient; the rate limit above is the intensive care recommendation and is labelled as such."
+    },
+    "lipid": {
+     "value": [
+      {
+       "guideline": "ESPEN gastroenterology PN",
+       "population": "Adults on parenteral nutrition",
+       "figure": "No more than 1 g/kg/day of standard lipid emulsion",
+       "source": "espen-gi-pn-2009",
+       "section": "Lipids"
+      },
+      {
+       "guideline": "ESPEN PN guideline set",
+       "population": "Adults, including intensive care",
+       "figure": "Intravenous lipids can be given at 0.7 to 1.5 g/kg/day",
+       "source": "espen-pn-set",
+       "section": "Statement 6"
+      },
+      {
+       "guideline": "Expert consensus 2025",
+       "population": "Adults on parenteral nutrition",
+       "figure": "Up to 1.5 g/kg/day including non-nutritional lipid sources such as propofol; soybean-oil emulsion no more than 1 g/kg/day in long-term use",
+       "source": "cn-expert-lipid-2025",
+       "section": "Lipid dose statements"
+      }
+     ],
+     "status": "verified",
+     "source": [
+      "espen-gi-pn-2009",
+      "espen-pn-set",
+      "cn-expert-lipid-2025"
+     ],
+     "section": "see each row",
+     "note": "The 1 g/kg/day figure and the 1.5 g/kg/day figure come from different documents with different conditions. Both are shown; neither is presented as the single answer."
+    },
+    "cautious_start": {
+     "value": "In people who are seriously ill or injured, start nutrition support at no more than 50% of the estimated target energy and protein, and build to full needs over the first 24 to 48 hours; provide full fluid, electrolytes, vitamins and minerals from the outset.",
+     "status": "verified",
+     "source": "nice-cg32",
+     "section": "1.4.3 and the section on cautious introduction"
+    },
+    "refeeding": {
+     "value": "For people at risk of refeeding syndrome, start at a maximum of 10 kcal/kg/day and increase slowly to meet or exceed full needs over 4 to 7 days; use 5 kcal/kg/day in extreme cases, such as a BMI under 14 or negligible intake for more than 15 days, with continuous cardiac monitoring.",
+     "status": "verified",
+     "source": "nice-cg32",
+     "section": "refeeding syndrome recommendations"
+    }
+   }
+  },
+  {
+   "id": "fluid_electrolytes",
+   "title": "Fluid and the main electrolytes",
+   "intro": "Fluid and electrolyte figures come from documents that address parenteral nutrition, plus NICE CG32 for total intake, labelled as such. Both figures are shown where they differ. Nothing here replaces a daily check against the patient's own results.",
+   "fields": {
+    "fluid": {
+     "value": [
+      {
+       "guideline": "NICE CG32",
+       "population": "Adults not severely ill",
+       "figure": "30 to 35 mL fluid/kg/day, allowing for drains, fistulae and other inputs",
+       "source": "nice-cg32",
+       "section": "1.4.2"
+      },
+      {
+       "guideline": "DGEM/ESPEN chapter 7",
+       "population": "Adults with normal hydration",
+       "figure": "About 30 to 40 mL/kg body weight/day; add about 10 mL/kg/day for each 1 C of fever above 37 C",
+       "source": "dgem-ch7",
+       "section": "Water requirement"
+      },
+      {
+       "guideline": "Merck table",
+       "population": "Adults on parenteral nutrition",
+       "figure": "25 to 40 mL/kg body weight/day",
+       "source": "merck-pn-table",
+       "section": "Water"
+      }
+     ],
+     "status": "verified",
+     "source": [
+      "nice-cg32",
+      "dgem-ch7",
+      "merck-pn-table"
+     ],
+     "section": "see each row"
+    },
+    "sodium": {
+     "value": [
+      {
+       "guideline": "Merck table",
+       "population": "Adults on parenteral nutrition",
+       "figure": "1 to 2 mEq/kg/day",
+       "source": "merck-pn-table",
+       "section": "Sodium"
+      }
+     ],
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "Minerals"
+    },
+    "potassium": {
+     "value": [
+      {
+       "guideline": "Merck table",
+       "population": "Adults on parenteral nutrition",
+       "figure": "1 to 2 mEq/kg/day",
+       "source": "merck-pn-table",
+       "section": "Potassium"
+      }
+     ],
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "Minerals"
+    },
+    "magnesium": {
+     "value": [
+      {
+       "guideline": "Merck table",
+       "population": "Adults on parenteral nutrition",
+       "figure": "8 to 20 mEq/day",
+       "source": "merck-pn-table",
+       "section": "Magnesium"
+      }
+     ],
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "Minerals"
+    },
+    "calcium_intake": {
+     "value": [
+      {
+       "guideline": "Merck table",
+       "population": "Adults on parenteral nutrition",
+       "figure": "10 to 15 mEq/day",
+       "source": "merck-pn-table",
+       "section": "Calcium"
+      }
+     ],
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "Minerals",
+     "note": "This is a daily intake figure. The compatibility limits in the first section are a different question and are not interchangeable with it."
+    },
+    "phosphate_intake": {
+     "value": [
+      {
+       "guideline": "Merck table",
+       "population": "Adults on parenteral nutrition",
+       "figure": "20 to 40 mmol/day",
+       "source": "merck-pn-table",
+       "section": "Phosphorus"
+      }
+     ],
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "Minerals",
+     "note": "A daily intake figure. Whether that amount stays in solution is the compatibility question in the first section."
+    },
+    "trace_and_vitamins": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The guideline read states that any parenteral nutrition prescription includes one daily dose of vitamins and one of trace elements, but the individual amounts have not been read from an open document yet. Left empty."
     }
    }
   }
@@ -218,6 +558,124 @@
      "phosphate_mmol_l": 15.22,
      "basis": "documented total-content limit of that bag, converted to mmol/L",
      "source": "smofkabiven-smpc"
+    }
+   ]
+  },
+  "daily_targets": {
+   "title": "Daily targets",
+   "purpose": "Multiplies the published ranges by a body weight and shows each guideline's own figure side by side. It does not choose a target for the patient.",
+   "items": [
+    {
+     "id": "energy",
+     "name": "Energy",
+     "unit": "kcal/day",
+     "ranges": [
+      {
+       "guideline": "NICE CG32 1.4.2",
+       "population": "not severely ill, no refeeding risk",
+       "low_per_kg": 25,
+       "high_per_kg": 35,
+       "source": "nice-cg32"
+      },
+      {
+       "guideline": "ESPEN gastroenterology PN",
+       "population": "adults on PN",
+       "low_per_kg": 25,
+       "high_per_kg": 30,
+       "source": "espen-gi-pn-2009"
+      },
+      {
+       "guideline": "ESPEN intensive care",
+       "population": "critically ill",
+       "low_per_kg": 20,
+       "high_per_kg": 25,
+       "source": "espen-icu-2023"
+      }
+     ]
+    },
+    {
+     "id": "protein",
+     "name": "Protein / amino acids",
+     "unit": "g/day",
+     "ranges": [
+      {
+       "guideline": "NICE CG32 1.4.2",
+       "population": "not severely ill",
+       "low_per_kg": 0.8,
+       "high_per_kg": 1.5,
+       "source": "nice-cg32"
+      },
+      {
+       "guideline": "ESPEN PN statement 7",
+       "population": "adults on PN, per kg ideal body weight",
+       "low_per_kg": 1.3,
+       "high_per_kg": 1.5,
+       "source": "espen-pn-set"
+      },
+      {
+       "guideline": "ESPEN intensive care R22",
+       "population": "critically ill",
+       "low_per_kg": 1.3,
+       "high_per_kg": 1.3,
+       "source": "espen-icu-2023"
+      }
+     ]
+    },
+    {
+     "id": "fluid",
+     "name": "Fluid",
+     "unit": "mL/day",
+     "ranges": [
+      {
+       "guideline": "NICE CG32 1.4.2",
+       "population": "not severely ill",
+       "low_per_kg": 30,
+       "high_per_kg": 35,
+       "source": "nice-cg32"
+      },
+      {
+       "guideline": "DGEM/ESPEN chapter 7",
+       "population": "normal hydration",
+       "low_per_kg": 30,
+       "high_per_kg": 40,
+       "source": "dgem-ch7"
+      },
+      {
+       "guideline": "Merck table",
+       "population": "adults on PN",
+       "low_per_kg": 25,
+       "high_per_kg": 40,
+       "source": "merck-pn-table"
+      }
+     ]
+    }
+   ],
+   "checks": [
+    {
+     "id": "glucose",
+     "name": "Glucose infusion rate",
+     "unit": "mg/kg/min",
+     "max": 5,
+     "source": "espen-icu-2023",
+     "basis": "Critically ill adults: glucose should not exceed 5 mg/kg/min.",
+     "note": "A rate limit from the intensive care guideline. It is not a target."
+    },
+    {
+     "id": "lipid",
+     "name": "Lipid dose",
+     "unit": "g/kg/day",
+     "limits": [
+      {
+       "value": 1,
+       "source": "espen-gi-pn-2009",
+       "basis": "no more than 1 g/kg/day of standard lipid emulsion"
+      },
+      {
+       "value": 1.5,
+       "source": "espen-pn-set",
+       "basis": "intravenous lipids 0.7 to 1.5 g/kg/day"
+      }
+     ]
     }
    ]
   }

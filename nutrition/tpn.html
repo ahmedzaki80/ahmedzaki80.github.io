@@ -49,11 +49,30 @@
         <section class="panel">
             <h2>What this page covers</h2>
             <ul id="tpnSections"><li>Loading…</li></ul>
-            <p class="muted">Not built yet: macronutrient targets, fluid and electrolyte requirements, renal and
-            hepatic adjustment, paediatrics, and the compounding worksheet.</p>
+            <p class="muted">Not built yet: oral and enteral nutrition, renal and hepatic adjustment, paediatrics,
+            vitamins and trace elements, and the compounding worksheet.</p>
         </section>
 
         <div id="tpnPage"><p class="muted">Loading the record…</p></div>
+
+        <section class="tpn-section" id="targets">
+            <h2>Daily targets for a body weight</h2>
+            <p class="section-intro">
+                Multiplies each document's own per-kg range by a weight and shows them side by side, with the population
+                each applies to. It does not choose a target. The glucose and lipid boxes add the rate checks those
+                guidelines state.
+            </p>
+            <form id="tpnTargets" class="calc-form">
+                <label for="tpnWeight">Body weight (kg)</label>
+                <input id="tpnWeight" name="weight" type="number" min="1" step="0.1" inputmode="decimal" value="70">
+                <label for="tpnDextrose">Dextrose (g/day, optional)</label>
+                <input id="tpnDextrose" name="dextrose" type="number" min="0" step="1" inputmode="decimal" placeholder="e.g. 200">
+                <label for="tpnLipid">Lipid (g/day, optional)</label>
+                <input id="tpnLipid" name="lipid" type="number" min="0" step="1" inputmode="decimal" placeholder="e.g. 70">
+                <button type="submit" class="btn">Show the ranges and the checks</button>
+            </form>
+            <div id="tpnTargetsOut" aria-live="polite"></div>
+        </section>
 
         <section class="tpn-section" id="check">
             <h2>Calcium and phosphate limit check</h2>

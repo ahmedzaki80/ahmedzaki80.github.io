@@ -18,7 +18,8 @@
         all.forEach(function (x) {
             ok(x.path + ': is in one of the four states', states.indexOf(x.f.status) >= 0, x.f.status);
             if (x.f.status === 'verified') {
-                ok(x.path + ': names a source that exists', !!data.sources[x.f.source], x.f.source);
+                var srcs = Array.isArray(x.f.source) ? x.f.source : [x.f.source];
+                ok(x.path + ': names a source that exists', srcs.every(function (id) { return !!data.sources[id]; }), String(x.f.source));
                 ok(x.path + ': is not empty', x.f.value !== null && x.f.value !== undefined &&
                     (!Array.isArray(x.f.value) || x.f.value.length > 0));
                 ok(x.path + ': names the section it came from', typeof x.f.section === 'string' && x.f.section.length > 0, x.f.section);
@@ -75,6 +76,47 @@
         ok('check: a negative amount is refused', C({ volumeMl: 1000, calciumMmol: -1, phosphateMmol: 5 }, limits).ok === false);
         ok('check: zero calcium and zero phosphate are allowed', C({ volumeMl: 1000, calciumMmol: 0, phosphateMmol: 0 }, limits).ok === true);
         ok('check: a mixture over one figure and under the other is flagged', b.any_over === true);
+
+        // Targets: each document's own range multiplied by the weight, worked out by hand here.
+        var items = data.calculators.daily_targets.items;
+        var T = window.TPN.computeTargets(70, items);
+        ok('targets: 70 kg is accepted', T.ok === true);
+        function rowFor(itemId, sourceId) {
+            var item = T.items.filter(function (i) { return i.id === itemId; })[0];
+            return item && item.rows.filter(function (r) { return r.source === sourceId; })[0];
+        }
+        var niceEnergy = rowFor('energy', 'nice-cg32');
+        ok('targets: NICE energy at 70 kg is 1750 to 2450 kcal', near(niceEnergy.low, 1750, 0.5) && near(niceEnergy.high, 2450, 0.5), niceEnergy.low + '-' + niceEnergy.high);
+        var niceProtein = rowFor('protein', 'nice-cg32');
+        ok('targets: NICE protein at 70 kg is 56 to 105 g', near(niceProtein.low, 56, 0.5) && near(niceProtein.high, 105, 0.5), niceProtein.low + '-' + niceProtein.high);
+        var niceFluid = rowFor('fluid', 'nice-cg32');
+        ok('targets: NICE fluid at 70 kg is 2100 to 2450 mL', near(niceFluid.low, 2100, 0.5) && near(niceFluid.high, 2450, 0.5), niceFluid.low + '-' + niceFluid.high);
+        var icuEnergy = rowFor('energy', 'espen-icu-2023');
+        ok('targets: ESPEN ICU energy at 70 kg is 1400 to 1750 kcal', near(icuEnergy.low, 1400, 0.5) && near(icuEnergy.high, 1750, 0.5), icuEnergy.low + '-' + icuEnergy.high);
+        ok('targets: a weight of zero is refused', window.TPN.computeTargets(0, items).ok === false);
+        var scaled = window.TPN.computeTargets(140, items);
+        ok('targets: doubling the weight doubles the range', near(scaled.items[0].rows[0].low, 3500, 1));
+
+        // Rate checks, worked out from the definition rather than from the code.
+        var checks = data.calculators.daily_targets.checks;
+        var g1 = window.TPN.computeChecks({ weightKg: 70, dextroseG: 200, lipidG: 70 }, checks);
+        var glucose = g1.checks.filter(function (c) { return c.id === 'glucose'; })[0];
+        var lipid = g1.checks.filter(function (c) { return c.id === 'lipid'; })[0];
+        ok('checks: 200 g dextrose at 70 kg is 1.98 mg/kg/min', near(glucose.value, 200 * 1000 / 70 / 1440, 0.005), glucose.value);
+        ok('checks: 200 g dextrose is under the 5 mg/kg/min limit', glucose.over === false);
+        ok('checks: 70 g lipid at 70 kg is 1.0 g/kg/day', near(lipid.value, 1, 0.001), lipid.value);
+        ok('checks: 1.0 g/kg/day is not over the 1 g/kg/day figure', lipid.over === false);
+        var g2 = window.TPN.computeChecks({ weightKg: 70, dextroseG: 600, lipidG: 120 }, checks);
+        var glucose2 = g2.checks.filter(function (c) { return c.id === 'glucose'; })[0];
+        var lipid2 = g2.checks.filter(function (c) { return c.id === 'lipid'; })[0];
+        ok('checks: 600 g dextrose at 70 kg is 5.95 mg/kg/min, over the limit', near(glucose2.value, 600 * 1000 / 70 / 1440, 0.01) && glucose2.over === true, glucose2.value);
+        ok('checks: 120 g lipid at 70 kg is over both lipid figures', near(lipid2.value, 120 / 70, 0.001) && lipid2.over === true);
+        ok('checks: 80 g lipid at 70 kg is over the 1 g/kg/day figure only', (function () {
+            var x = window.TPN.computeChecks({ weightKg: 70, dextroseG: '', lipidG: 80 }, checks).checks.filter(function (c) { return c.id === 'lipid'; })[0];
+            return x.over === true && x.over_limits.length === 1;
+        })());
+        ok('checks: an empty dextrose box is skipped', window.TPN.computeChecks({ weightKg: 70, dextroseG: '', lipidG: '' }, checks).checks.length === 0);
+        ok('checks: a weight of zero is refused', window.TPN.computeChecks({ weightKg: 0, dextroseG: 100, lipidG: 50 }, checks).ok === false);
 
         finish();
     }

@@ -30,7 +30,13 @@
         infusion_rate_smofkabiven: 'Infusion rate and period',
         peripheral_osmolarity_limit: 'Maximum osmolarity for a peripheral line',
         general_hold_time: 'Hold time for a bag compounded here',
-        bag: 'Bag', calcium: 'Calcium', phosphate: 'Phosphate'
+        bag: 'Bag', calcium: 'Calcium', phosphate: 'Phosphate',
+        guideline: 'Document', population: 'Who it applies to', figure: 'What it states',
+        source: 'Source', section: 'Section', energy: 'Energy', protein: 'Protein / amino acids',
+        fluid: 'Fluid', sodium: 'Sodium', potassium: 'Potassium', magnesium: 'Magnesium',
+        calcium_intake: 'Calcium (daily intake)', phosphate_intake: 'Phosphate (daily intake)',
+        glucose: 'Glucose', lipid: 'Lipid', cautious_start: 'Starting cautiously', refeeding: 'Refeeding risk',
+        trace_and_vitamins: 'Vitamins and trace elements'
     };
 
     function label(k) { return LABELS[k] || k.replace(/_/g, ' '); }
@@ -62,10 +68,14 @@
             if (typeof v[0] === 'object' && v[0] !== null) {
                 var keys = [];
                 v.forEach(function (r) { Object.keys(r).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); }); });
+                var d = window.__tpnData || { order: [] };
                 return '<div class="table-wrap"><table class="rec-table"><thead><tr>' +
                     keys.map(function (k) { return '<th>' + esc(label(k)) + '</th>'; }).join('') +
                     '</tr></thead><tbody>' + v.map(function (r) {
-                        return '<tr>' + keys.map(function (k) { return '<td data-label="' + esc(label(k)) + '">' + esc(r[k]) + '</td>'; }).join('') + '</tr>';
+                        return '<tr>' + keys.map(function (k) {
+                            var cell = k === 'source' ? chip(r[k], d) : esc(r[k]);
+                            return '<td data-label="' + esc(label(k)) + '">' + cell + '</td>';
+                        }).join('') + '</tr>';
                     }).join('') + '</tbody></table></div>';
             }
             return '<ul class="plain">' + v.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
@@ -108,6 +118,102 @@
             rows: rows,
             any_over: rows.some(function (r) { return r.calcium_over || r.phosphate_over; })
         };
+    }
+
+    // Multiply a published per-kg range by a body weight. Nothing is chosen here:
+    // each document's own range is shown with the population it applies to.
+    function computeTargets(weightKg, items) {
+        var w = parseFloat(weightKg);
+        if (!(w > 0)) return { ok: false, error: 'Enter a body weight greater than zero.' };
+        return {
+            ok: true, weightKg: w,
+            items: items.map(function (item) {
+                return {
+                    id: item.id, name: item.name, unit: item.unit,
+                    rows: item.ranges.map(function (r) {
+                        return {
+                            guideline: r.guideline, population: r.population, source: r.source,
+                            low: r.low_per_kg * w, high: r.high_per_kg * w,
+                            low_per_kg: r.low_per_kg, high_per_kg: r.high_per_kg
+                        };
+                    })
+                };
+            })
+        };
+    }
+
+    // Rate checks. Grams per day are converted to the unit the document uses.
+    function computeChecks(input, checks) {
+        var w = parseFloat(input.weightKg);
+        if (!(w > 0)) return { ok: false, error: 'Enter a body weight greater than zero.' };
+        var out = { ok: true, checks: [] };
+        checks.forEach(function (c) {
+            if (c.id === 'glucose') {
+                var g = input.dextroseG === '' || input.dextroseG === undefined ? null : parseFloat(input.dextroseG);
+                if (g === null || isNaN(g)) return;
+                if (g < 0) { out.ok = false; out.error = 'Enter the dextrose as grams per day, zero or more.'; return; }
+                var mgPerKgPerMin = (g * 1000) / w / 1440;
+                out.checks.push({
+                    id: c.id, name: c.name, value: mgPerKgPerMin, unit: c.unit, max: c.max,
+                    over: mgPerKgPerMin > c.max, source: c.source, basis: c.basis, note: c.note
+                });
+            }
+            if (c.id === 'lipid') {
+                var l = input.lipidG === '' || input.lipidG === undefined ? null : parseFloat(input.lipidG);
+                if (l === null || isNaN(l)) return;
+                if (l < 0) { out.ok = false; out.error = 'Enter the lipid as grams per day, zero or more.'; return; }
+                var gPerKg = l / w;
+                out.checks.push({
+                    id: c.id, name: c.name, value: gPerKg, unit: c.unit,
+                    over: c.limits.some(function (x) { return gPerKg > x.value; }),
+                    over_limits: c.limits.filter(function (x) { return gPerKg > x.value; }),
+                    limits: c.limits
+                });
+            }
+        });
+        return out;
+    }
+
+    function renderTargets(t, data) {
+        if (!t.ok) return '<p class="calc-error">' + esc(t.error) + '</p>';
+        var html = '<p class="calc-summary">For ' + t.weightKg + ' kg. Each row is that document\u2019s own range multiplied by the weight.</p>';
+        html += '<div class="table-wrap"><table class="rec-table"><thead><tr><th>Target</th><th>Document</th><th>Who it applies to</th><th>Per kg</th><th>Per day</th></tr></thead><tbody>';
+        t.items.forEach(function (item) {
+            item.rows.forEach(function (r, i) {
+                html += '<tr><td data-label="Target">' + (i === 0 ? esc(item.name) : '') + '</td>' +
+                    '<td data-label="Document"><span>' + esc(r.guideline) + chip(r.source, data) + '</span></td>' +
+                    '<td data-label="Who it applies to">' + esc(r.population) + '</td>' +
+                    '<td data-label="Per kg">' + r.low_per_kg + (r.high_per_kg === r.low_per_kg ? '' : ' to ' + r.high_per_kg) + '</td>' +
+                    '<td data-label="Per day">' + Math.round(r.low) + (r.high === r.low ? '' : ' to ' + Math.round(r.high)) + ' ' + esc(item.unit) + '</td></tr>';
+            });
+        });
+        html += '</tbody></table></div>';
+        html += '<p class="field-note">These are the documents\u2019 own figures for the populations named. Choosing which applies is a clinical decision this page does not make.</p>';
+        return html;
+    }
+
+    function renderChecks(c, data) {
+        if (!c.ok) return '<p class="calc-error">' + esc(c.error) + '</p>';
+        if (!c.checks.length) return '<p class="muted">Enter dextrose or lipid to see the rate checks.</p>';
+        var html = '<div class="table-wrap"><table class="rec-table"><thead><tr><th>Check</th><th>Your figure</th><th>Published limit</th><th>Result</th></tr></thead><tbody>';
+        c.checks.forEach(function (x) {
+            var limitText, result;
+            if (x.id === 'glucose') {
+                limitText = 'not above ' + x.max + ' ' + x.unit + ' ' + chip(x.source, data) + '<br><span class="muted">' + esc(x.basis) + '</span>';
+                result = x.over ? 'Over the limit' : 'Under the limit';
+            } else {
+                limitText = x.limits.map(function (l) {
+                    return l.value + ' ' + x.unit + ' ' + chip(l.source, data) + '<br><span class="muted">' + esc(l.basis) + '</span>';
+                }).join('<hr>');
+                result = x.over ? 'Over ' + x.over_limits.map(function (l) { return l.value + ' ' + x.unit; }).join(' and ') : 'Under both figures';
+            }
+            html += '<tr><td data-label="Check">' + esc(x.name) + '</td>' +
+                '<td data-label="Your figure">' + (x.id === 'glucose' ? x.value.toFixed(2) : x.value.toFixed(2)) + ' ' + esc(x.unit) + '</td>' +
+                '<td data-label="Published limit">' + limitText + '</td>' +
+                '<td data-label="Result">' + esc(result) + '</td></tr>';
+        });
+        html += '</tbody></table></div>';
+        return html;
     }
 
     function renderCheck(out, data) {
@@ -160,6 +266,22 @@
                 return '<li><a href="#' + esc(s.id) + '">' + esc(s.title) + '</a></li>';
             }).join('');
 
+            window.__tpnData = data;
+            var tform = document.getElementById('tpnTargets');
+            if (tform) {
+                tform.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    var wt = document.getElementById('tpnWeight').value;
+                    var targets = computeTargets(wt, d.calculators.daily_targets.items);
+                    var checks = computeChecks({
+                        weightKg: wt,
+                        dextroseG: document.getElementById('tpnDextrose').value,
+                        lipidG: document.getElementById('tpnLipid').value
+                    }, d.calculators.daily_targets.checks);
+                    document.getElementById('tpnTargetsOut').innerHTML = renderTargets(targets, data) + renderChecks(checks, data);
+                });
+            }
+
             var limits = d.calculators.calcium_phosphate_check.limits;
             var form = document.getElementById('tpnCheck');
             form.addEventListener('submit', function (e) {
@@ -174,7 +296,7 @@
         });
     }
 
-    window.TPN = { checkLimits: checkLimits, label: label };
+    window.TPN = { checkLimits: checkLimits, computeTargets: computeTargets, computeChecks: computeChecks, label: label };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
     else boot();
 })();
