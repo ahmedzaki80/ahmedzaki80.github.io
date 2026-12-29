@@ -21,7 +21,7 @@
         Object.keys(node).forEach(function (k) { walk(node[k], path ? path + '.' + k : k, out); });
     }
 
-    function run(data) {
+    function run(data, labelPageOk) {
         // ---- data integrity ----
         ok('data loads', !!data && !!data.drugs, 'no data');
         if (!data || !data.drugs) return finish();
@@ -119,6 +119,59 @@
         ok('rate: refuses a zero duration', !C.infusionRate({ volume: 100, durationMinutes: 0 }).ok);
         ok('rate: refuses a zero volume', !C.infusionRate({ volume: 0, durationMinutes: 30 }).ok);
 
+        // ---- labels ----
+        var L = window.LabelCore;
+        ok('labels: label logic is loaded', !!L);
+        ok('labels: the label page is published', !!labelPageOk, 'GET /antibiotics/labels.html failed');
+        if (L) {
+            var base = {
+                patientName: 'Test Patient', patientId: 'A-1001', drugName: 'Meropenem',
+                dose: '1000', doseUnit: 'mg', finalVolume: '200', concentration: '5',
+                diluent: '0.9% sodium chloride', rate: '100', expiry: '29/12/2026 21:00'
+            };
+            var lm = L.model(base);
+            ok('labels: a complete label builds', lm.ok, JSON.stringify(lm.errors));
+            var markup = L.html(lm.model);
+            ok('labels: the patient name is on the label', markup.indexOf('Test Patient') >= 0);
+            ok('labels: the patient number is on the label', markup.indexOf('A-1001') >= 0);
+            ok('labels: the drug is on the label', markup.indexOf('Meropenem') >= 0);
+            ok('labels: the concentration is on the label', markup.indexOf('5 mg/mL') >= 0);
+            ok('labels: the diluent is on the label', markup.indexOf('0.9% sodium chloride') >= 0);
+            ok('labels: the rate is on the label', markup.indexOf('100 mL/hour') >= 0);
+            ok('labels: the expiry is on the label', markup.indexOf('29/12/2026 21:00') >= 0);
+
+            var port = L.dims('50x70', 'portrait');
+            var land = L.dims('50x70', 'landscape');
+            ok('labels: portrait 50x70 is 50 by 70 mm', port.widthMm === 50 && port.heightMm === 70);
+            ok('labels: landscape swaps width and height', land.widthMm === 70 && land.heightMm === 50);
+            ok('labels: the page size follows the label', L.pageCss(land).indexOf('70mm 50mm') >= 0, L.pageCss(land));
+            var landModel = L.model(Object.assign({}, base, { orientation: 'landscape' }));
+            ok('labels: landscape markup differs from portrait', L.html(landModel.model).indexOf('label--landscape') >= 0);
+
+            ok('labels: refuses a label without a patient name', !L.model(Object.assign({}, base, { patientName: '' })).ok);
+            ok('labels: refuses a label without a patient number', !L.model(Object.assign({}, base, { patientId: '' })).ok);
+            ok('labels: refuses a label without a rate', !L.model(Object.assign({}, base, { rate: '' })).ok);
+            ok('labels: refuses a label without a diluent', !L.model(Object.assign({}, base, { diluent: '' })).ok);
+            ok('labels: refuses a label without a concentration', !L.model(Object.assign({}, base, { concentration: '' })).ok);
+
+            (data.drug_order || []).forEach(function (id) {
+                var d = data.drugs[id];
+                var du = (d.calc && d.calc.unit) || 'mg';
+                var m = L.model({
+                    patientName: 'Test', patientId: '1', drugName: d.generic_name,
+                    dose: '1', doseUnit: du, finalVolume: '100', concentration: '1',
+                    diluent: '0.9% sodium chloride', rate: '100'
+                });
+                ok(id + ': a label builds from the record', m.ok, JSON.stringify(m.errors));
+                ok(id + ': the label carries the record unit', L.html(m.model).indexOf(du) >= 0);
+            });
+
+            close('labels: concentration is dose over volume', L.concentration(1000, 200), 5, 0.001);
+            ok('labels: no concentration without a volume', L.concentration(1000, '') === null);
+            var out = L.model(Object.assign({}, base, { concentration: '40', concentrationRange: { min: 1, max: 20 } }));
+            ok('labels: flags a concentration outside the record range', out.ok && out.warnings.length > 0);
+        }
+
         finish();
     }
 
@@ -143,11 +196,14 @@
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-        fetch('/data/antibiotics.json').then(function (r) { return r.json(); })
-            .then(run)
-            .catch(function (e) {
-                results.push({ name: 'data fetch', pass: false, detail: e.message });
-                finish();
-            });
+        var dataPromise = fetch('/data/antibiotics.json').then(function (r) { return r.json(); });
+        var pagePromise = fetch('/antibiotics/labels.html').then(function (r) { return r.ok; })
+            .catch(function () { return false; });
+        Promise.all([dataPromise, pagePromise]).then(function (out) {
+            run(out[0], out[1]);
+        }).catch(function (e) {
+            results.push({ name: 'data fetch', pass: false, detail: e.message });
+            finish();
+        });
     });
 })();

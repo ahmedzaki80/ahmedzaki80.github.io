@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antibiotic labels — MedInfo</title>
+<meta name="description" content="Printable IV antibiotic preparation labels: patient, drug, concentration, diluent and rate, in a portrait or landscape label of any of three sizes.">
+<meta name="theme-color" content="#0b5cab">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+<style>
+/* ------------------------------------------------------------------
+   The label itself.
+
+   The same markup is used three ways: the preview on screen, the print
+   root that the print dialog sees, and anything a screenshot renders.
+   Sizes are millimetres so the printed label is the size it says it is.
+   ------------------------------------------------------------------ */
+#printRoot {
+    display: none;
+}
+
+.label {
+    box-sizing: border-box;
+    background: #fff;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.15;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2mm;
+    overflow: hidden;
+}
+
+.label-band {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    padding: 1mm 0 0.9mm;
+}
+
+/* The block runs from the top and the time sits directly under the values, so
+   the label reads as finished rather than as one with a gap in the middle.
+   Whatever space is left stays at the bottom, deliberately. */
+.label-body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2mm;
+    flex: 0 0 auto;
+}
+
+.label-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9mm;
+}
+
+.label-patient {
+    border-bottom: 0.4mm solid #000;
+    padding-bottom: 0.8mm;
+}
+
+.label-key {
+    color: #333;
+}
+
+.label-drug {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.label-dose {
+    text-transform: none;
+}
+
+.label-brand {
+    font-style: italic;
+}
+
+.label-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3mm;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 2mm;
+    border-bottom: 0.2mm solid #bbb;
+    padding: 0.35mm 0;
+}
+
+.label-value {
+    font-weight: 700;
+    text-align: right;
+}
+
+.label-stamp {
+    text-align: right;
+}
+
+/* ---- sizes, portrait ---- */
+.label--50x70 {
+    padding: 2.5mm;
+    font-size: 8.5pt;
+}
+
+.label--50x70 .label-band { font-size: 8pt; }
+.label--50x70 .label-row { padding: 0.6mm 0; }
+.label--50x70 .label-drug { font-size: 11pt; }
+.label--50x70 .label-brand { font-size: 7.5pt; }
+
+.label--50x100 {
+    padding: 3mm;
+    font-size: 9.5pt;
+}
+
+.label--50x100 .label-band { font-size: 9pt; }
+.label--50x100 .label-row { padding: 1mm 0; }
+.label--50x100 .label-drug { font-size: 12pt; }
+.label--50x100 .label-brand { font-size: 8.5pt; }
+
+.label--100x100 {
+    padding: 4mm;
+    font-size: 12pt;
+}
+
+.label--100x100 .label-band { font-size: 12pt; }
+.label--100x100 .label-row { padding: 1.4mm 0; }
+.label--100x100 .label-body { gap: 2mm; }
+.label--100x100 .label-drug { font-size: 16pt; }
+.label--100x100 .label-brand { font-size: 10pt; }
+
+/* ---- landscape: the patient and drug sit on the left, the values on the
+   right, so a short wide label uses its width instead of running out of
+   height. ---- */
+.label--landscape .label-body {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 2.5mm;
+    align-items: start;
+}
+
+.label--landscape .label-row {
+    gap: 1.5mm;
+}
+
+.label--landscape.label--50x70 {
+    padding: 2mm;
+    font-size: 8pt;
+}
+
+.label--landscape.label--50x70 .label-band { font-size: 7.5pt; }
+.label--landscape.label--50x70 .label-drug { font-size: 9pt; }
+.label--landscape.label--50x70 .label-brand { font-size: 7pt; }
+
+.label--landscape.label--50x100 {
+    padding: 2.5mm;
+    font-size: 9pt;
+}
+
+.label--landscape.label--50x100 .label-band { font-size: 8.5pt; }
+.label--landscape.label--50x100 .label-drug { font-size: 10pt; }
+
+/* ---- printing ---- */
+@media print {
+    html,
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #fff !important;
+    }
+
+    body > * {
+        display: none !important;
+    }
+
+    #printRoot {
+        display: block !important;
+    }
+
+    #printRoot > .label {
+        display: flex !important;
+    }
+}
+
+/* ------------------------------------------------------------------
+   The form around it
+   ------------------------------------------------------------------ */
+.lbl-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 26px;
+    align-items: start;
+}
+
+@media (max-width: 860px) {
+    .lbl-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.lbl-card {
+    background: #fff;
+    border: 1px solid #e2eaf3;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 18px;
+}
+
+.lbl-card h2 {
+    font-size: 17px;
+    margin: 0 0 4px;
+}
+
+.lbl-card .lbl-hint {
+    font-size: 13px;
+    color: #52606f;
+    margin: 0 0 12px;
+    line-height: 1.5;
+}
+
+.lbl-fields {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 12px;
+}
+
+.lbl-fields.lbl-wide {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.lbl-field {
+    display: block;
+    font-size: 13px;
+    color: #3d4858;
+    min-width: 0;
+}
+
+.lbl-field input,
+.lbl-field select {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    border: 1px solid #cfdbe8;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fff;
+    color: #172033;
+    min-width: 0;
+}
+
+.lbl-field .unit {
+    color: #687386;
+    font-weight: 400;
+}
+
+.lbl-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.lbl-btn {
+    border: 0;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    background: #0b5cab;
+    color: #fff;
+}
+
+.lbl-btn.lbl-second {
+    background: #eef3f9;
+    color: #0b5cab;
+}
+
+.lbl-btn.lbl-ghost {
+    background: #fff;
+    color: #0b5cab;
+    border: 1px solid #cfdbe8;
+}
+
+.lbl-msg {
+    margin: 12px 0 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.lbl-msg.error {
+    color: #9b3030;
+    font-weight: 700;
+}
+
+.lbl-msg.warn {
+    color: #8a5a00;
+}
+
+.lbl-msg.handoff {
+    background: #eef7f0;
+    border: 1px solid #bfe0c8;
+    border-radius: 10px;
+    padding: 10px 12px;
+    color: #14653a;
+}
+
+.lbl-preview {
+    background: #eef2f7;
+    border: 1px dashed #c3d0de;
+    border-radius: 12px;
+    padding: 16px;
+    min-height: 120px;
+    overflow: auto;
+}
+
+.lbl-preview-head {
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #52606f;
+    margin-bottom: 10px;
+}
+
+.lbl-empty {
+    color: #687386;
+    font-size: 13.5px;
+    margin: 0;
+}
+
+.lbl-note {
+    font-size: 12.5px;
+    color: #52606f;
+    line-height: 1.5;
+    margin: 8px 0 0;
+}
+
+.lbl-note a {
+    color: #0b5cab;
+}
+</style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="logo" href="/">Med<span>Info</span></a>
+        <nav aria-label="Primary">
+            <ul class="site-nav">
+                <li><a href="/">Home</a></li>
+                <li><a href="/oncology/">Oncology</a></li>
+                <li><a href="/antibiotics/" aria-current="page">Antibiotics</a></li>
+                <li><a href="/nutrition/">Nutrition</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="page">
+    <div class="wrap">
+
+        <p class="crumb"><a href="/">Home</a> / <a href="/antibiotics/">Antibiotics</a> / Labels</p>
+
+        <h1>Antibiotic labels</h1>
+        <p class="lead">
+            A preparation label for an IV antibiotic: patient name and number, the drug, the
+            concentration, the diluent and the rate. Portrait or landscape, in three sizes.
+        </p>
+
+        <div class="banner banner-dev" role="status">
+            <strong>The label is what you type.</strong>
+            The only figure it derives is the concentration (dose ÷ final volume). The drug, the
+            dose, the volume and the rate are read from whatever the calculators last produced,
+            and every one of them can be typed over. Check each field against the product
+            information and your institutional protocol before it goes on a bag.
+        </div>
+
+        <p class="lbl-msg handoff" id="lblHandoff" hidden></p>
+        <p class="lbl-msg error" id="lblErrors" hidden></p>
+
+        <div class="lbl-grid">
+
+            <div>
+                <section class="lbl-card">
+                    <h2>Patient</h2>
+                    <p class="lbl-hint">Both fields are required: a label without a patient name and number cannot be matched to a patient.</p>
+                    <div class="lbl-fields">
+                        <label class="lbl-field">Patient name
+                            <input id="lblPatientName" type="text" autocomplete="off" placeholder="Full name">
+                        </label>
+                        <label class="lbl-field">Patient number
+                            <input id="lblPatientId" type="text" autocomplete="off" placeholder="Hospital or file number">
+                        </label>
+                    </div>
+                </section>
+
+                <section class="lbl-card">
+                    <h2>The bag</h2>
+                    <p class="lbl-hint">The drug comes from the published record. Its diluents and its concentration range are shown as hints; the label prints exactly what you enter.</p>
+                    <div class="lbl-fields lbl-wide">
+                        <label class="lbl-field">Drug
+                            <select id="lblDrug"><option value="">Select a drug</option></select>
+                        </label>
+                    </div>
+                    <div class="lbl-fields">
+                        <label class="lbl-field">Brand on the vial <span class="unit">(optional)</span>
+                            <select id="lblBrand"><option value="">Not stated</option></select>
+                        </label>
+                        <label class="lbl-field">Dose in the bag <span class="unit">(<span id="lblDoseUnit">mg</span>)</span>
+                            <input id="lblDose" type="number" min="0" step="any" placeholder="e.g. 1000">
+                        </label>
+                        <label class="lbl-field">Final volume <span class="unit">(mL)</span>
+                            <input id="lblVolume" type="number" min="0" step="any" placeholder="e.g. 200">
+                        </label>
+                        <label class="lbl-field">Concentration <span class="unit">(<span id="lblConcUnit">mg/mL</span>)</span>
+                            <input id="lblConc" type="number" min="0" step="any" placeholder="dose ÷ volume">
+                        </label>
+                    </div>
+                    <div class="lbl-fields">
+                        <label class="lbl-field">Diluent
+                            <input id="lblDiluent" type="text" list="lblDiluentList" autocomplete="off" placeholder="e.g. 0.9% sodium chloride">
+                            <datalist id="lblDiluentList"></datalist>
+                        </label>
+                        <label class="lbl-field">Rate <span class="unit">(mL/hour)</span>
+                            <input id="lblRate" type="number" min="0" step="any" placeholder="e.g. 200">
+                        </label>
+                    </div>
+                    <div class="lbl-fields">
+                        <label class="lbl-field">Expiry on the label <span class="unit">(optional)</span>
+                            <input id="lblExpiry" type="text" autocomplete="off" placeholder="e.g. 29/12/2026 21:00">
+                        </label>
+                        <label class="lbl-field">Prepared by <span class="unit">(optional)</span>
+                            <input id="lblPreparedBy" type="text" autocomplete="off" placeholder="Name or initials">
+                        </label>
+                    </div>
+                    <p class="lbl-note" id="lblStability"></p>
+                    <p class="lbl-note" id="lblRange"></p>
+                </section>
+
+                <section class="lbl-card">
+                    <h2>Label</h2>
+                    <div class="lbl-fields">
+                        <label class="lbl-field">Size
+                            <select id="lblSize">
+                                <option value="50x70" selected>50 x 70 mm</option>
+                                <option value="50x100">50 x 100 mm</option>
+                                <option value="100x100">100 x 100 mm</option>
+                            </select>
+                        </label>
+                        <label class="lbl-field">Orientation
+                            <select id="lblOrientation">
+                                <option value="portrait" selected>Portrait</option>
+                                <option value="landscape">Landscape</option>
+                            </select>
+                        </label>
+                    </div>
+                    <p class="lbl-note" id="lblDims"></p>
+
+                    <div class="lbl-actions">
+                        <button class="lbl-btn" id="lblPrint" type="button">Print label</button>
+                        <button class="lbl-btn lbl-second" id="lblClear" type="button">Clear the form</button>
+                        <a class="lbl-btn lbl-ghost" href="/antibiotics/calculators.html" style="text-decoration:none;">Calculators</a>
+                    </div>
+                    <p class="lbl-msg warn" id="lblWarnings" hidden></p>
+                </section>
+            </div>
+
+            <div>
+                <section class="lbl-card">
+                    <h2>Preview</h2>
+                    <p class="lbl-hint">Shown at actual size. The print dialog gets the same label, on a page set to its own size.</p>
+                    <div class="lbl-preview">
+                        <div class="lbl-preview-head">Actual size</div>
+                        <div id="lblPreviewWrap"><p class="lbl-empty">Fill in the patient, the drug and the rate to see the label.</p></div>
+                    </div>
+                    <p class="lbl-note">
+                        The rate is the mL/hour shown under the
+                        <a href="/antibiotics/calculators.html#iv-prep">IV preparation result</a>. Enter a duration
+                        there and the label takes that figure; type over it if the bag differs.
+                    </p>
+                </section>
+            </div>
+
+        </div>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>© 2026 MedInfo — Evidence-Based Drug Information</p>
+        <p>Information should always be verified against current official references.</p>
+    </div>
+</footer>
+
+<div id="printRoot"></div>
+
+<script src="/js/label-core.js"></script>
+<script src="/js/labels.js"></script>
+</body>
+</html>

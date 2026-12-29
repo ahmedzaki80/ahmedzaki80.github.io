@@ -14,6 +14,37 @@
         return '<a class="chip" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(short) + (s.pl ? ' ' + esc(s.pl) : '') + '</a>';
     }
 
+    // The label reads these results. Every successful calculation stores its own
+    // result here; the three calculators stay separate and the label takes
+    // whatever the last result of each kind holds. Nothing is chained.
+    var STORE_KEY = 'medinfo.calcResults';
+
+    function store() {
+        try {
+            var raw = window.localStorage.getItem(STORE_KEY);
+            return raw ? JSON.parse(raw) : {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    function saveResult(kind, payload) {
+        var all = store();
+        payload.at = new Date().toISOString();
+        all[kind] = payload;
+        try { window.localStorage.setItem(STORE_KEY, JSON.stringify(all)); } catch (e) { /* storage off: the label page still works on its own */ }
+    }
+
+    function toLabel() {
+        window.location.href = '/antibiotics/labels.html';
+    }
+
+    function wireToLabel(box) {
+        var btn = box.querySelector('[data-to-label]');
+        if (!btn) return;
+        btn.addEventListener('click', toLabel);
+    }
+
     function load() {
         return fetch('../data/antibiotics.json').then(function (r) {
             if (!r.ok) throw new Error('The antibiotic data could not be loaded.');
@@ -80,6 +111,7 @@
 
         // Infusion rate from the same inputs plus a duration, when one is given.
         var rateHtml = '';
+        var savedRate = null;
         var minutes = $('ivMinutes') ? $('ivMinutes').value : '';
         if (minutes !== '') {
             var rate = window.CalcCore.infusionRate({
@@ -90,6 +122,7 @@
             if (!rate.ok) {
                 rateHtml = '<p class="calc-warn">' + rate.errors.map(esc).join('<br>') + '</p>';
             } else {
+                savedRate = window.CalcCore.round(rate.mlPerHour, 1);
                 rateHtml = '<p>Infusion rate: <strong>' + window.CalcCore.round(rate.mlPerHour, 1) + ' mL/hour</strong> (' +
                     window.CalcCore.round(rate.mlPerMinute, 2) + ' mL/min)</p>' +
                     '<p>Dose rate: <strong>' + window.CalcCore.round(rate.dosePerHour, 1) + ' ' + u + '/hour</strong> (' +
@@ -109,7 +142,22 @@
             rateHtml +
             (res.warnings.length ? '<p class="calc-warn">' + res.warnings.map(esc).join('<br>') + '</p>' : '') +
             '<p class="calc-src">Reconstituted concentration ' + c.reconstituted_concentration + ' ' + u + '/mL, from ' + chip(c.source) +
-            '. Vial strengths from the same source. This is arithmetic on the values shown; check the product information before preparation.</p>';
+            '. Vial strengths from the same source. This is arithmetic on the values shown; check the product information before preparation.</p>' +
+            '<p><button class="calc-btn" type="button" data-to-label>Use these on a label \u2192</button></p>';
+
+        saveResult('iv', {
+            drugId: $('ivDrug').value,
+            drugName: drug.generic_name,
+            dose: $('ivDose').value,
+            finalVolume: $('ivVolume').value,
+            concentration: window.CalcCore.round(res.finalConcentration, 2),
+            unit: c.unit,
+            // The rate shown under the preparation result, when a duration was
+            // given. The label takes it from here.
+            mlPerHour: savedRate,
+            minutes: minutes,
+        });
+        wireToLabel(box);
     }
 
     function runRenal() {

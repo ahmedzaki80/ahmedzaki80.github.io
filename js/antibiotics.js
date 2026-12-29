@@ -240,6 +240,8 @@
             (v.fields_unverified ? '<span class="tag tag-warn">' + v.fields_unverified + ' require verification</span>' : '') +
             '</p>' +
             '<p class="rec-note">Every value below comes from the product label cited beside it. Nothing here is a prescribing instruction: check the current product information and local policy before use.</p>' +
+            '<p><a class="calc-btn" style="display:inline-block;text-decoration:none;" href="/antibiotics/labels.html?drug=' +
+            encodeURIComponent(drug.id) + '">Print a label for this drug \u2192</a></p>' +
             '</header>';
 
         var body = '';

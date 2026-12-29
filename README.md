@@ -16,10 +16,13 @@ GitHub Pages: <https://ahmedzaki80.github.io/>
 /antibiotics/index.html      Antibiotics - drug list and search
 /antibiotics/drug.html       One antibiotic record, read by ?id=
 /antibiotics/calculators.html  IV preparation, renal dose adjustment, infusion rate
+/antibiotics/labels.html     Printable IV preparation labels
 /data/antibiotics.json       11 antibiotic records with per-field provenance
 /js/antibiotics.js           List, search and record rendering
 /js/calculators.js           Calculator interface
 /js/calc-core.js             Calculator logic (no DOM; used by the tests page)
+/js/label-core.js            Label model and markup (no DOM; used by the tests page)
+/js/labels.js                Label form, preview, print and the calculator handoff
 /js/tests.js                 Assertions over the data and the calculators
 
 /nutrition/index.html        Clinical Nutrition (PN) - planned, nothing built
@@ -119,13 +122,37 @@ To make a drug work in the IV preparation calculator, add its `calc` block:
 Set a value to `null` when the label does not state it. The calculator then refuses to compute
 that step rather than assuming a number.
 
+## Labels
+
+`/antibiotics/labels.html` prints a preparation label for an IV antibiotic. A label carries the
+patient name, the patient number, the drug and its dose, the concentration, the diluent, the final
+volume and the rate. Expiry and prepared-by are optional and print only when filled.
+
+- Three sizes, 50 x 70 mm, 50 x 100 mm and 100 x 100 mm, each in portrait or landscape. Landscape
+  swaps width and height, so one size gives both shapes.
+- The page size is set to the label's own size as soon as the label is valid, so printing produces
+  the label and not a sheet with a label on it.
+- The only figure the page derives is the concentration (dose ÷ final volume), and it says so when
+  the typed concentration disagrees with that arithmetic. The expiry is never derived: the record's
+  in-use stability is quoted beside the field, and the preparer sets the discard time.
+- The drug, dose, final volume, concentration and rate are read from the IV preparation result,
+  held in `localStorage` under `medinfo.calcResults`. The rate is the mL/hour that result shows
+  when a duration is entered. The calculators stay separate and nothing is chained: the label
+  reads whatever is there, says where each value came from, and every field can be typed over.
+- A label is refused while the patient name, patient number, drug, diluent, concentration or rate
+  is missing.
+- Deep links: `/antibiotics/labels.html?drug=meropenem` prefills the drug, and the drug record has
+  a "Print a label for this drug" link. The form also accepts `patient`, `id`, `dose`, `volume`,
+  `concentration`, `diluent`, `rate`, `expiry`, `preparedby`, `size` and `orientation`.
+
 ## Tests
 
 `/tests/` runs in the browser against the published data. It checks that every verified field
 resolves to a real source, that no verified field is empty, that every unverified field explains
 itself, that every record has a last-reviewed date and an empty institutional slot, that the
-calculator blocks are internally consistent, and that the calculators handle their edge cases.
-180 checks; all should pass before a push.
+calculator blocks are internally consistent, that the calculators handle their edge cases, and
+that a label builds for all eleven records with the fields it must carry, in both orientations.
+226 checks; all should pass before a push.
 
 ## Known limitations
 
@@ -144,6 +171,8 @@ calculator blocks are internally consistent, and that the calculators handle the
   from a public Egyptian price and availability listing and are labelled as such, not as
   regulator-confirmed.
 - Clinical Nutrition is a planned page only; nothing is built.
+- The label prints the expiry only when the preparer enters one. It does not compute a beyond-use
+  time from the stability text, because that depends on diluent, concentration and container.
 
 ## Roadmap
 
@@ -152,4 +181,5 @@ calculator blocks are internally consistent, and that the calculators handle the
 - Stage 4: three calculators plus the tests page. Done.
 - Stage 5: mobile pass at 390 px alongside each stage. Done per stage.
 - Stage 6: this document.
+- Labels: printable IV antibiotic labels, portrait or landscape, fed by the calculators. Done.
 - Not started: Clinical Nutrition (PN), which the brief marks as a future module.
