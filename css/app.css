@@ -853,3 +853,72 @@ table.rec-table tr:last-child td {
     font-size: 13px;
     color: var(--muted);
 }
+
+/* Reference numerals and the per-record reference list */
+
+.cite {
+    font-size: 11px;
+    font-weight: bold;
+    vertical-align: super;
+    line-height: 0;
+    margin-left: 2px;
+}
+
+.cite a {
+    color: #0b5cab;
+    text-decoration: none;
+    padding: 0 1px;
+}
+
+.cite a:hover,
+.cite a:focus-visible {
+    text-decoration: underline;
+}
+
+.ref-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ref-list li {
+    display: flex;
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid #eef2f7;
+    font-size: 14px;
+    color: #3d4858;
+}
+
+.ref-list li:first-child {
+    border-top: none;
+}
+
+.ref-num {
+    flex: 0 0 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #eef6ff;
+    border: 1px solid #cfe2f5;
+    color: #0b4a86;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 20px;
+}
+
+.ref-note {
+    margin-top: 4px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.ref-notes h3 {
+    margin: 18px 0 8px;
+    font-size: 15px;
+    color: var(--brand);
+}
+
+.ref-list li:target {
+    background: #fffbe9;
+}

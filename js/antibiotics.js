@@ -123,17 +123,33 @@
             Object.prototype.hasOwnProperty.call(node, 'value');
     }
 
-    function sourceChip(sourceId, data) {
-        if (!sourceId) return '';
+    // Per-record citation registry: each source used gets one number, in the order
+    // it first appears. The field shows the number; the list at the foot carries
+    // the document, its revision and the date it was read.
+    var cites = { order: [], map: {} };
+
+    function resetCites() {
+        cites = { order: [], map: {} };
+    }
+
+    function citeNumbers(sourceId, data) {
+        if (!sourceId) return [];
         var ids = Array.isArray(sourceId) ? sourceId : [sourceId];
-        return ids.map(function (id) {
-            var s = (data.sources || {})[id];
-            if (!s) return '';
-            var short = s.type === 'uk_smpc' ? 'SmPC' : 'Market listing';
-            var title = s.title + (s.revision ? ' (rev ' + s.revision + ')' : '');
-            return '<a class="chip" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(title) + '">' +
-                esc(short) + (s.pl ? ' ' + esc(s.pl) : '') + '</a>';
-        }).join('');
+        return ids.filter(function (id) { return (data.sources || {})[id]; }).map(function (id) {
+            if (!(id in cites.map)) {
+                cites.order.push(id);
+                cites.map[id] = cites.order.length;
+            }
+            return cites.map[id];
+        });
+    }
+
+    function sourceChip(sourceId, data) {
+        var nums = citeNumbers(sourceId, data);
+        if (!nums.length) return '';
+        return '<sup class="cite">' + nums.map(function (n) {
+            return '<a href="#ref-' + n + '" aria-label="Reference ' + n + '">' + n + '</a>';
+        }).join(',') + '</sup>';
     }
 
     function renderTable(rows, data) {
@@ -228,6 +244,33 @@
         return '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + inner + '</section>';
     }
 
+    function referenceList(drug, data) {
+        if (!cites.order.length) return '';
+        var items = cites.order.map(function (id, i) {
+            var s = data.sources[id];
+            var bits = ['<strong>' + esc(s.title) + '</strong>'];
+            if (s.holder) bits.push(esc(s.holder));
+            if (s.pl) bits.push(esc(s.pl));
+            if (s.revision) bits.push('revision ' + esc(s.revision));
+            if (s.emc_last_updated) bits.push('emc updated ' + esc(s.emc_last_updated));
+            if (s.read) bits.push('read ' + esc(s.read));
+            var link = s.url ? ' <a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">open source</a>' : '';
+            var note = s.note ? '<div class="ref-note">' + esc(s.note) + '</div>' : '';
+            return '<li id="ref-' + (i + 1) + '"><span class="ref-num">' + (i + 1) + '</span><div>' + bits.join(' · ') + link + note + '</div></li>';
+        }).join('');
+
+        var prose = '';
+        if (drug.references && drug.references.value) {
+            var vals = Array.isArray(drug.references.value) ? drug.references.value : [drug.references.value];
+            prose = '<div class="ref-notes"><h3>Which sections were used</h3><ul class="plain">' +
+                vals.map(function (v) { return '<li>' + esc(v) + '</li>'; }).join('') + '</ul></div>';
+        }
+
+        return '<section class="rec-section" id="record-references"><h2>References</h2>' +
+            '<ol class="ref-list">' + items + '</ol>' + prose +
+            '<p class="calc-src">Each number beside a field points to the entry it came from. Every entry names the document, its revision and the date it was read.</p></section>';
+    }
+
     function renderDrug(drug, data) {
         var v = drug.verification || {};
         var header =
@@ -244,11 +287,15 @@
             encodeURIComponent(drug.id) + '">Print a label for this drug \u2192</a></p>' +
             '</header>';
 
+        resetCites();
+        var head = header;
         var body = '';
         SECTION_ORDER.forEach(function (key) {
+            if (key === 'references') return;
             if (drug[key] !== undefined) body += renderSection(key, drug[key], data);
         });
-        return header + body;
+        // The header carries no citations, so numbering starts at the first field.
+        return head + body + referenceList(drug, data);
     }
 
     function loadData() {
