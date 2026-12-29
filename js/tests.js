@@ -79,6 +79,29 @@
             }
         });
 
+        // Egyptian products: every row carries its provenance and no junk fields.
+        (function () {
+            var allowedAvail = ['Available', 'Unavailable', 'Availability unknown'];
+            Object.keys(data.drugs).forEach(function (id) {
+                var prods = data.drugs[id].egyptian_products || [];
+                var seen = {};
+                prods.forEach(function (p, i) {
+                    var tag = 'products: ' + id + ' row ' + i;
+                    ok(tag + ' has a name', !!p.name);
+                    ok(tag + ' has an arabic name', !!p.name_ar);
+                    ok(tag + ' names a source that exists', !!data.sources[p.source], p.source);
+                    ok(tag + ' availability is one of the three recorded states', allowedAvail.indexOf(p.availability) >= 0, p.availability);
+                    ok(tag + ' price is null or a positive number', p.price_egp === null || parseFloat(p.price_egp) > 0, String(p.price_egp));
+                    ok(tag + ' manufacturer is null or a name, never a pack size',
+                        p.manufacturer === null || (typeof p.manufacturer === 'string' && !/^\d+\s*(amps|ampoules)/i.test(p.manufacturer)),
+                        String(p.manufacturer));
+                    var key = (p.name + '|' + (p.manufacturer || '') + '|' + p.price_egp).toLowerCase();
+                    ok(tag + ' is not an exact duplicate', !seen[key], p.name);
+                    seen[key] = true;
+                });
+            });
+        })();
+
         // The stored counts must equal the fields they claim to count.
         (function () {
             function tally(node, acc) {

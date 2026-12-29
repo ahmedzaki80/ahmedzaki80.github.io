@@ -363,7 +363,9 @@
      "manufacturer": "Eipico",
      "price_egp": "157",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Merostarkyl 500mg i.v. vial",
@@ -371,7 +373,9 @@
      "manufacturer": "Misr / Rotabiogen For Pharmaceutical Invest.",
      "price_egp": "225",
      "availability": "Unavailable",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Mirage 500 mg i.v. vial",
@@ -379,7 +383,9 @@
      "manufacturer": "Misr / Adwia",
      "price_egp": "225",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Meropenem-eva pharma 500 mg i.v. vial",
@@ -387,7 +393,9 @@
      "manufacturer": "Eva Pharma",
      "price_egp": "242",
      "availability": "Unavailable",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ameropem 500 mg i.v. vial",
@@ -395,7 +403,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "252",
      "availability": "Availability unknown",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ropenem 1 gm i.v. vial",
@@ -403,7 +413,9 @@
      "manufacturer": "Sedico",
      "price_egp": "261",
      "availability": "Unavailable",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Nilopenem 1 gm i.v. vial",
@@ -411,7 +423,9 @@
      "manufacturer": "El Nile.",
      "price_egp": "295",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Sunnymerop 1 gm i.v. vial",
@@ -419,7 +433,9 @@
      "manufacturer": "Pharco B / Sunny Pharmaceuticals",
      "price_egp": "296",
      "availability": "Availability unknown",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Meropenem-eva pharma 1 gm i.v. vial",
@@ -427,7 +443,9 @@
      "manufacturer": "Horus For Pharmaceutical Industries (2) / Eva Pharma",
      "price_egp": "331",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Meronem 500mg i.v. vial",
@@ -435,7 +453,9 @@
      "manufacturer": "Astra Zeneca / Pfizer",
      "price_egp": "345",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Winpenem 1 gm i.v. vial",
@@ -443,7 +463,9 @@
      "manufacturer": "Eipico",
      "price_egp": "352",
      "availability": "Unavailable",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Merostarkyl 1 gm i.v. vial",
@@ -451,7 +473,9 @@
      "manufacturer": "Misr / Rotabiogen For Pharmaceutical Invest.",
      "price_egp": "360",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Mirage 1 gm i.v. vial",
@@ -459,7 +483,9 @@
      "manufacturer": "Misr / Adwia",
      "price_egp": "360",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ameropem 1 gm i.v. vial",
@@ -467,7 +493,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "422",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Meronem 1 gm i.v. vial",
@@ -475,7 +503,9 @@
      "manufacturer": "Astra Zeneca / Pfizer",
      "price_egp": "553",
      "availability": "Available",
-     "source": "eg-market-meropenem"
+     "source": "eg-market-meropenem",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -876,7 +906,9 @@
      "manufacturer": "Sandoz / Novartis Pharma",
      "price_egp": "110.50",
      "availability": "Unavailable",
-     "source": "eg-market-piptazo"
+     "source": "eg-market-piptazo",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Zocillin 4.5 gm pd. for i.v. vial",
@@ -884,7 +916,9 @@
      "manufacturer": "Eva Pharma",
      "price_egp": "179",
      "availability": "Availability unknown",
-     "source": "eg-market-piptazo"
+     "source": "eg-market-piptazo",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Tazocin 4.5 gm pd. for i.v. vial",
@@ -892,7 +926,9 @@
      "manufacturer": "Pfizer",
      "price_egp": "225",
      "availability": "Unavailable",
-     "source": "eg-market-piptazo"
+     "source": "eg-market-piptazo",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Piperacillin-tazobactam sandoz 2.25 gm 10 pd. for i.v. vial",
@@ -900,7 +936,9 @@
      "manufacturer": "Sandoz",
      "price_egp": "910",
      "availability": "Availability unknown",
-     "source": "eg-market-piptazo"
+     "source": "eg-market-piptazo",
+     "pack": "10 pd.",
+     "price_note": null
     },
     {
      "name": "Piperacillin/tazobactam kabi 4.5 gm 10 pd. for i.v. vial",
@@ -908,7 +946,9 @@
      "manufacturer": "Fresenius Kabi",
      "price_egp": "2570",
      "availability": "Unavailable",
-     "source": "eg-market-piptazo"
+     "source": "eg-market-piptazo",
+     "pack": "10 pd.",
+     "price_note": null
     },
     {
      "name": "Advoctam 4.5 gm pd. for iv inf",
@@ -916,7 +956,9 @@
      "manufacturer": "Mup / Arab Caps",
      "price_egp": "40",
      "availability": "Availability unknown",
-     "source": "eg-market-piptazo"
+     "source": "eg-market-piptazo",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Piprataz 4/0.5 gm pd. i.v. vial",
@@ -924,7 +966,9 @@
      "manufacturer": "Laboratorio Reig Jofre / Hikma Pharma",
      "price_egp": "220",
      "availability": "Availability unknown",
-     "source": "eg-market-piptazo"
+     "source": "eg-market-piptazo",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -1304,7 +1348,9 @@
      "manufacturer": "Kahira / Modern Office For Import",
      "price_egp": "18",
      "availability": "Availability unknown",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancozin 500 mg vial",
@@ -1312,7 +1358,9 @@
      "manufacturer": "Eimc / Korea United Pharma",
      "price_egp": "38",
      "availability": "Availability unknown",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancomix 500mg i.v. vial",
@@ -1320,7 +1368,9 @@
      "manufacturer": "Sigma Tec",
      "price_egp": "79",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vetovancin 500 mg i.v. vial",
@@ -1328,7 +1378,9 @@
      "manufacturer": "Sigma Tec / Vetopharm-Egypt",
      "price_egp": "79",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancogut 500 mg pd. for i.v. inf. vial",
@@ -1336,7 +1388,9 @@
      "manufacturer": "Arabcomed",
      "price_egp": "95",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancomix 1g i.v. vial",
@@ -1344,7 +1398,9 @@
      "manufacturer": "Sigma Tec",
      "price_egp": "95",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancolon 500mg i.v. vial",
@@ -1352,7 +1408,9 @@
      "manufacturer": "Julphar",
      "price_egp": "95.50",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Edicin 500 mg pd for i.v. inf. vial",
@@ -1360,7 +1418,9 @@
      "manufacturer": "Global Pharmaceutical Industries",
      "price_egp": "118",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancobact 500 mg vial for i.v. inf",
@@ -1368,7 +1428,9 @@
      "manufacturer": "Arabcomed-Egypt / Egypharma-Egypt",
      "price_egp": "118",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancomycine viatris 500 mg vial",
@@ -1376,7 +1438,9 @@
      "manufacturer": "One Pharma Medics",
      "price_egp": "142",
      "availability": "Available",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancolon 1000mg i.v. vial",
@@ -1384,7 +1448,9 @@
      "manufacturer": "Julphar",
      "price_egp": "165.50",
      "availability": "Availability unknown",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancogut 1000 mg pd. for i.v. inf. vial",
@@ -1392,7 +1458,9 @@
      "manufacturer": "Arabcomed",
      "price_egp": "174",
      "availability": "Available",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vetovancin 1 gm i.v. vial",
@@ -1400,7 +1468,9 @@
      "manufacturer": "Sigma Tec / Vetopharm-Egypt",
      "price_egp": "176",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Edicin 1 gm pd. for i.v. inf. vial",
@@ -1408,7 +1478,9 @@
      "manufacturer": "Global Pharmaceutical Industries",
      "price_egp": "204",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancobact 1 gm vial for i.v. inf",
@@ -1416,7 +1488,9 @@
      "manufacturer": "Egypharma-Egypt",
      "price_egp": "204",
      "availability": "Availability unknown",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancomycine viatris 1 gm vial",
@@ -1424,7 +1498,9 @@
      "manufacturer": "One Pharma Medics",
      "price_egp": "226",
      "availability": "Unavailable",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vancomycin-lyomark 1000mg vial for oral or inf. use",
@@ -1432,7 +1508,9 @@
      "manufacturer": "Lyomark-Pharma / Pharmacon",
      "price_egp": "226",
      "availability": "Availability unknown",
-     "source": "eg-market-vancomycin"
+     "source": "eg-market-vancomycin",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -1943,7 +2021,9 @@
      "manufacturer": "Cid / Ranbaxy",
      "price_egp": "10",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefaxone 250mg i.v. vial",
@@ -1951,7 +2031,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "15",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefotrix 250mg i.v.vial (u.s.p.23)",
@@ -1959,7 +2041,9 @@
      "manufacturer": "T3a Pharma",
      "price_egp": "15",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Enoxirt 0.5 gm i.m. vial",
@@ -1967,7 +2051,9 @@
      "manufacturer": "Julphar",
      "price_egp": "16.50",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Enoxirt 0.5 gm i.v. vial",
@@ -1975,7 +2061,9 @@
      "manufacturer": "Julphar",
      "price_egp": "16.50",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Oframax 500 mg i.m. vial",
@@ -1983,7 +2071,9 @@
      "manufacturer": "Rameda / Sun Pharma Egypt Limited",
      "price_egp": "16.50",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Zoxidel 500 mg pd. for i.v. inj",
@@ -1991,7 +2081,9 @@
      "manufacturer": "Rameda / Delta Pharma",
      "price_egp": "16.50",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Oframax 250 mg i.m. vial",
@@ -1999,7 +2091,9 @@
      "manufacturer": "Cid / Ranbaxy",
      "price_egp": "19",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftriaxone-sandoz 250 mg vial for i.m. inj",
@@ -2007,7 +2101,9 @@
      "manufacturer": "Novartis",
      "price_egp": "21",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Enoxirt 1 gm i.v. vial",
@@ -2015,7 +2111,9 @@
      "manufacturer": "Julphar",
      "price_egp": "22",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Epicephin 250mg i.m. vial",
@@ -2023,7 +2121,9 @@
      "manufacturer": "Eipico",
      "price_egp": "22",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Epicephin 250mg i.v. vial",
@@ -2031,7 +2131,9 @@
      "manufacturer": "Eipico",
      "price_egp": "22",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Zoxidel 1 gm pd. for i.m. inj",
@@ -2039,7 +2141,9 @@
      "manufacturer": "Rameda / Delta Pharma",
      "price_egp": "22",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefaxone 500mg i.v. vial",
@@ -2047,7 +2151,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "25.25",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftriaxone-eva 250 mg i.m. vial",
@@ -2055,7 +2161,9 @@
      "manufacturer": "Eva Pharma",
      "price_egp": "26",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftriaxone-eva 250 mg i.v. vial",
@@ -2063,7 +2171,9 @@
      "manufacturer": "Eva Pharma",
      "price_egp": "26",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefotrix 500 mg i.m.vial (u.s.p.23)",
@@ -2071,7 +2181,9 @@
      "manufacturer": "T3a Pharma",
      "price_egp": "28.25",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefotrix 500 mg i.v. vial (u.s.p.23)",
@@ -2079,7 +2191,9 @@
      "manufacturer": "T3a Pharma",
      "price_egp": "28.25",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftriaxone sodium 1 gm i.m.vial (kahira)",
@@ -2087,7 +2201,9 @@
      "manufacturer": "Kahira",
      "price_egp": "29",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefaxone 250mg i.m. vial",
@@ -2095,7 +2211,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "30",
      "availability": "Available",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Rocephin 500mg i.m.vial",
@@ -2103,7 +2221,9 @@
      "manufacturer": "Eipico / F.hoffman La Roche",
      "price_egp": "31.20",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Rocephin 500mg i.v.vial",
@@ -2111,7 +2231,9 @@
      "manufacturer": "Eipico / F.hoffman La Roche",
      "price_egp": "31.20",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Mesporin 500mg i.m. vial",
@@ -2119,7 +2241,9 @@
      "manufacturer": "Sigma Tec",
      "price_egp": "34",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Nercefaxon 500 mg i.m. vial",
@@ -2127,7 +2251,9 @@
      "manufacturer": "Badr Pharma",
      "price_egp": "34",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Xoraxon 500mg i.v. vial",
@@ -2135,7 +2261,9 @@
      "manufacturer": "Mup",
      "price_egp": "34",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftriaxone-sedico 500 mg i.v. vial",
@@ -2143,7 +2271,9 @@
      "manufacturer": "Sedico",
      "price_egp": "37",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Trixomash 500mg vial for i.m. inj",
@@ -2151,7 +2281,9 @@
      "manufacturer": "Rameda / Mash Premiere",
      "price_egp": "37",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Wintriaxone 500mg pd. for i.m inj",
@@ -2159,7 +2291,9 @@
      "manufacturer": "Sanofi",
      "price_egp": "37",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftriaxone-sedico 1 gm i.v. vial",
@@ -2167,7 +2301,9 @@
      "manufacturer": "Sedico",
      "price_egp": "39",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Enoxirt 1 gm i.m. vial",
@@ -2175,7 +2311,9 @@
      "manufacturer": "Julphar",
      "price_egp": "39",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Mesporin 1000mg i.m.vial",
@@ -2183,7 +2321,9 @@
      "manufacturer": "Sigma Tec",
      "price_egp": "43",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Mesporin 1000mg i.v. vial",
@@ -2191,7 +2331,9 @@
      "manufacturer": "Sigma Tec",
      "price_egp": "43",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefotrix 1 gm i.v. vial (u.s.p.23)",
@@ -2199,7 +2341,9 @@
      "manufacturer": "T3a Pharma",
      "price_egp": "45",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Rameceftrax 500 mg vial for i.m. inj",
@@ -2207,7 +2351,9 @@
      "manufacturer": "Rameda",
      "price_egp": "46",
      "availability": "Available",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Rameceftrax 500 mg vial for i.v. inj",
@@ -2215,7 +2361,9 @@
      "manufacturer": "Rameda",
      "price_egp": "46",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Rocephin 1gm i.m.vial",
@@ -2223,7 +2371,9 @@
      "manufacturer": "Eipico / F.hoffman La Roche",
      "price_egp": "46",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Rocephin 1gm i.v. vial",
@@ -2231,7 +2381,9 @@
      "manufacturer": "Eipico / F.hoffman La Roche",
      "price_egp": "46",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Trixamarc 500mg i.m. vial",
@@ -2239,7 +2391,9 @@
      "manufacturer": "Rameda / Marcyrl Co.",
      "price_egp": "46",
      "availability": "Available",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Votriaxone 500 mg i.m vial",
@@ -2247,7 +2401,9 @@
      "manufacturer": "Chemipharm",
      "price_egp": "46",
      "availability": "Available",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Xoraxon 500mg i.m. vial",
@@ -2255,7 +2411,9 @@
      "manufacturer": "Mup",
      "price_egp": "46",
      "availability": "Available",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Epicephin 500mg i.m. vial",
@@ -2263,7 +2421,9 @@
      "manufacturer": "Eipico",
      "price_egp": "47",
      "availability": "Available",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Epicephin 500mg i.v. vial",
@@ -2271,7 +2431,9 @@
      "manufacturer": "Eipico",
      "price_egp": "47",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Drevaxim 1 gm i.m vial",
@@ -2279,7 +2441,9 @@
      "manufacturer": "Adwia",
      "price_egp": "48",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Drevaxim 1 gm i.v vial",
@@ -2287,7 +2451,9 @@
      "manufacturer": "Adwia",
      "price_egp": "48",
      "availability": "Availability unknown",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Trixomash 1 gm vial for i.m. inj",
@@ -2295,7 +2461,9 @@
      "manufacturer": "Rameda / Mash Premiere",
      "price_egp": "48",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Trixomash 1 gm vial for i.v. inj",
@@ -2303,7 +2471,9 @@
      "manufacturer": "Rameda / Mash Premiere",
      "price_egp": "48",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Wintriaxone 1gm pd. for i.m inj",
@@ -2311,7 +2481,9 @@
      "manufacturer": "Sanofi",
      "price_egp": "48",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Wintriaxone 1gm pd. for i.v inj",
@@ -2319,7 +2491,9 @@
      "manufacturer": "Sanofi",
      "price_egp": "2",
      "availability": "Unavailable",
-     "source": "eg-ceftriaxone"
+     "source": "eg-ceftriaxone",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -2665,7 +2839,9 @@
      "manufacturer": "Sigma Tec / Pharma Net",
      "price_egp": "12",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Onsime 500mg i.m/i.v vial",
@@ -2673,7 +2849,9 @@
      "manufacturer": "Sigma Tec",
      "price_egp": "20",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefepime 500 mg i.m. i.v. vial (rowad)",
@@ -2681,7 +2859,9 @@
      "manufacturer": "Al Rowad Pharmaceutical Industrial Co.",
      "price_egp": "25.50",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Onsime 1 gm i.m/i.v vial",
@@ -2689,7 +2869,9 @@
      "manufacturer": "Sigma Tec",
      "price_egp": "30.75",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Forcetex 1 gm pd. for i.m./i.v. inj",
@@ -2697,7 +2879,9 @@
      "manufacturer": "Pharco B / Sandoz",
      "price_egp": "34.25",
      "availability": "Unavailable",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Spectracef 0.5 gm i.m/i.v vial",
@@ -2705,7 +2889,9 @@
      "manufacturer": "Mup",
      "price_egp": "36",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefepime-eva pharma 500mg i.m/i.v vial",
@@ -2713,7 +2899,9 @@
      "manufacturer": "Eva Pharma",
      "price_egp": "43",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Pimfast  0.5 gm vial",
@@ -2721,7 +2909,9 @@
      "manufacturer": "Rameda",
      "price_egp": "44",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Forcetex 2 gm pd. for i.m./i.v. inj",
@@ -2729,7 +2919,9 @@
      "manufacturer": "Pharco B / Sandoz",
      "price_egp": "48",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefepime 500 mg i.m./i.v. vial",
@@ -2737,7 +2929,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "50",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Wincef 500mg i.m./i.v. vial",
@@ -2745,7 +2939,9 @@
      "manufacturer": "T3a Pharma / Adwia",
      "price_egp": "63",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefepime 1 gm i.m/i.v vial",
@@ -2753,7 +2949,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "73",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefepime-eva pharma 1 gm i.m/i.v vial",
@@ -2761,7 +2959,9 @@
      "manufacturer": "Eva Pharma",
      "price_egp": "73",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Kempopim 1gm i.m/i.v vial",
@@ -2769,7 +2969,9 @@
      "manufacturer": "Kahira / Rameda",
      "price_egp": "73",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Pimfast 1 gm vial i.v/i.m inj",
@@ -2777,7 +2979,9 @@
      "manufacturer": "Rameda",
      "price_egp": "73",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maxipime 500mg vial",
@@ -2785,7 +2989,9 @@
      "manufacturer": "Smithkline Beecham",
      "price_egp": "76",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Curafep 1 gm pd. for iv/im inj",
@@ -2793,7 +2999,9 @@
      "manufacturer": "Rameda / Pioneer Pharmaceutical Industries",
      "price_egp": "91",
      "availability": "Unavailable",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Spectracef 2 gm i.m/i.v vial",
@@ -2801,7 +3009,9 @@
      "manufacturer": "Mup",
      "price_egp": "91",
      "availability": "Unavailable",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vanzapro 1 gm i.m / i.v vial",
@@ -2809,7 +3019,9 @@
      "manufacturer": "Tabuk Pharmaceutical Manufacturing Company",
      "price_egp": "91",
      "availability": "Unavailable",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Wincef 1 gm i.m. / i.v. vial",
@@ -2817,7 +3029,9 @@
      "manufacturer": "T3a Pharma / Adwia",
      "price_egp": "94",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maxipime 2gm vial",
@@ -2825,7 +3039,9 @@
      "manufacturer": "Smithkline Beecham",
      "price_egp": "101",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefepime 2 gm vial",
@@ -2833,7 +3049,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "102",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefepime-eva pharma 2 gm i.m/i.v vial",
@@ -2841,7 +3059,9 @@
      "manufacturer": "Eva Pharma",
      "price_egp": "102",
      "availability": "Unavailable",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Pimfast 2 gm vial i.v/i.m inj",
@@ -2849,7 +3069,9 @@
      "manufacturer": "Rameda",
      "price_egp": "102",
      "availability": "Unavailable",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maxipime 1gm vial",
@@ -2857,7 +3079,9 @@
      "manufacturer": "Smithkline Beecham",
      "price_egp": "108",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Wincef 2gm vial i.m & i.v inj",
@@ -2865,7 +3089,9 @@
      "manufacturer": "T3a Pharma / Adwia",
      "price_egp": "119",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vanzapro 2 gm i.v. vial",
@@ -2873,7 +3099,9 @@
      "manufacturer": "Tabuk Pharmaceutical Manufacturing Company",
      "price_egp": "141",
      "availability": "Unavailable",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Curafep 2 gm pd. for iv/im inj",
@@ -2881,7 +3109,9 @@
      "manufacturer": "Rameda / Pioneer Pharmaceutical Industries",
      "price_egp": "75",
      "availability": "Availability unknown",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Spectracef 1 gm i.m/i.v vial",
@@ -2889,7 +3119,9 @@
      "manufacturer": "Mup",
      "price_egp": "76",
      "availability": "Available",
-     "source": "eg-cefepime"
+     "source": "eg-cefepime",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -3251,7 +3483,9 @@
      "manufacturer": "Pharco B / Sigma Tec",
      "price_egp": "10",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefzim 250mg vial",
@@ -3259,7 +3493,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "13.50",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Fortazedim 250 mg vial",
@@ -3267,7 +3503,9 @@
      "manufacturer": "Mup",
      "price_egp": "13.50",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Negacef 1 gm i.m. vial",
@@ -3275,7 +3513,9 @@
      "manufacturer": "Julphar",
      "price_egp": "15",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefidime 250mg vial",
@@ -3283,7 +3523,9 @@
      "manufacturer": "Eipico",
      "price_egp": "17.50",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Xtrazidime 500 mg vial i.m./i.v",
@@ -3291,7 +3533,9 @@
      "manufacturer": "Sanofi Aventis / Delta Pharma",
      "price_egp": "18",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cetazime 500 mg iv/im vial usp23",
@@ -3299,7 +3543,9 @@
      "manufacturer": "T3a Pharma",
      "price_egp": "21.75",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Xtrazidime 1 gm vial i.m./i.v",
@@ -3307,7 +3553,9 @@
      "manufacturer": "Sanofi Aventis / Delta Pharma",
      "price_egp": "22.50",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefidime 500mg vial",
@@ -3315,7 +3563,9 @@
      "manufacturer": "Eipico",
      "price_egp": "23.50",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Fortum 250 mg vial",
@@ -3323,7 +3573,9 @@
      "manufacturer": "Glaxo Smithkline",
      "price_egp": "23.50",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftidin 500mg vial for im./iv. inj. or inf",
@@ -3331,7 +3583,9 @@
      "manufacturer": "Kahira / International Trading Office",
      "price_egp": "28",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Fortazedim 500 mg vial",
@@ -3339,7 +3593,9 @@
      "manufacturer": "Mup",
      "price_egp": "34",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Inzad 1 gm vial i.m./i.v",
@@ -3347,7 +3603,9 @@
      "manufacturer": "Rameda / Marcyrl Co.",
      "price_egp": "34",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maximodim 500 mg vial i.m./i.v",
@@ -3355,7 +3613,9 @@
      "manufacturer": "Otsuka / Badr Pharma",
      "price_egp": "34",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefzim 500mg vial",
@@ -3363,7 +3623,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "37",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Xtrazidime 2 gm vial i.m./i.v",
@@ -3371,7 +3633,9 @@
      "manufacturer": "Sanofi Aventis / Delta Pharma",
      "price_egp": "39.75",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Sigmazidim 1 gm vial for i.v./i.m. inj",
@@ -3379,7 +3643,9 @@
      "manufacturer": "Pharco B / Sigma Tec",
      "price_egp": "41",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cetazime 1 gm iv/im vial usp23",
@@ -3387,7 +3653,9 @@
      "manufacturer": "T3a Pharma",
      "price_egp": "45",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Kefadim 500mg vial",
@@ -3395,7 +3663,9 @@
      "manufacturer": "Epci",
      "price_egp": "46",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ceftidin 1 gm vial for im./iv. inj. or inf",
@@ -3403,7 +3673,9 @@
      "manufacturer": "Kahira / International Trading Office",
      "price_egp": "49",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vanzadime 2 gm vial for i.v./i.m. inj",
@@ -3411,7 +3683,9 @@
      "manufacturer": "Tabuk Pharmaceutical Manufacturing Company",
      "price_egp": "52.50",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefidime 1 gm vial i.m./i.v",
@@ -3419,7 +3693,9 @@
      "manufacturer": "Eipico",
      "price_egp": "53",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Kempozedim 1 gm vial",
@@ -3427,7 +3703,9 @@
      "manufacturer": "Kahira / Modern Office For Import",
      "price_egp": "58",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefzim 1 gm vial",
@@ -3435,7 +3713,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "59",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Fortazedim 1 gm vial",
@@ -3443,7 +3723,9 @@
      "manufacturer": "Mup",
      "price_egp": "59",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maximodim 1 gm vial i.m./i.v",
@@ -3451,7 +3733,9 @@
      "manufacturer": "Otsuka / Badr Pharma",
      "price_egp": "59",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vanzadime 1 gm vial for i.v./i.m. inj",
@@ -3459,7 +3743,9 @@
      "manufacturer": "Tabuk Pharmaceutical Manufacturing Company",
      "price_egp": "60",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Fortum 500mg vial",
@@ -3467,7 +3753,9 @@
      "manufacturer": "Glaxo Smithkline",
      "price_egp": "66",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Kefadim 1 gm vial",
@@ -3475,7 +3763,9 @@
      "manufacturer": "Epci",
      "price_egp": "69",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cetazime 2 gm iv/im vial usp23",
@@ -3483,7 +3773,9 @@
      "manufacturer": "T3a Pharma",
      "price_egp": "69.50",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefidime 2 gm vial",
@@ -3491,7 +3783,9 @@
      "manufacturer": "Eipico",
      "price_egp": "76",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Cefzim 2 gm vial",
@@ -3499,7 +3793,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "76",
      "availability": "Unavailable",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Fortum 1 gm vial",
@@ -3507,7 +3803,9 @@
      "manufacturer": "Glaxo Smithkline",
      "price_egp": "106",
      "availability": "Available",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Negacef 1 gm i.v. vial",
@@ -3515,7 +3813,9 @@
      "manufacturer": "Julphar",
      "price_egp": "15",
      "availability": "Availability unknown",
-     "source": "eg-ceftazidime"
+     "source": "eg-ceftazidime",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -3871,7 +4171,9 @@
      "manufacturer": "Misr / Rameda",
      "price_egp": "132.50",
      "availability": "Availability unknown",
-     "source": "eg-imipenem"
+     "source": "eg-imipenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Tienam 500/500 mg vial for i.v. inf",
@@ -3879,7 +4181,9 @@
      "manufacturer": "Merck Sharp & Dohme / Soficopharm",
      "price_egp": "175",
      "availability": "Unavailable",
-     "source": "eg-imipenem"
+     "source": "eg-imipenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Bacqure 500/500mg pwd. for i.v. inf. vial",
@@ -3887,7 +4191,9 @@
      "manufacturer": "Sun Pharmaceutical Industries Ltd.",
      "price_egp": "241",
      "availability": "Unavailable",
-     "source": "eg-imipenem"
+     "source": "eg-imipenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Implatinze 500/500 mg vial for i.v. inf",
@@ -3895,7 +4201,9 @@
      "manufacturer": "Pharco B",
      "price_egp": "286",
      "availability": "Unavailable",
-     "source": "eg-imipenem"
+     "source": "eg-imipenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Spectopenem 500/500mg pwd. for i.v. inf. vial",
@@ -3903,7 +4211,9 @@
      "manufacturer": "Eipico",
      "price_egp": "286",
      "availability": "Unavailable",
-     "source": "eg-imipenem"
+     "source": "eg-imipenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Ayapenam 500/500mg vial for i.v. inf",
@@ -3911,7 +4221,9 @@
      "manufacturer": "ARAX PHARM. IND.",
      "price_egp": "289",
      "availability": "Unavailable",
-     "source": "eg-imipenem"
+     "source": "eg-imipenem",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Imipenem/cilastatin-kabi 500/500mg 10 i.v. vial 20ml",
@@ -3919,7 +4231,9 @@
      "manufacturer": "Fresenius Kabi / Egyptian Group For Import & Export",
      "price_egp": "3010",
      "availability": "Unavailable",
-     "source": "eg-imipenem"
+     "source": "eg-imipenem",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -4227,7 +4541,9 @@
      "manufacturer": "Amoun",
      "price_egp": "5",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikacin amoun 250mg/2ml vial",
@@ -4235,7 +4551,9 @@
      "manufacturer": "Amoun",
      "price_egp": "6.50",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikin 100mg/2ml vial",
@@ -4243,7 +4561,9 @@
      "manufacturer": "Smithkline Beecham",
      "price_egp": "6.85",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikacin eipico 100mg/2ml i.m./i.v. vial",
@@ -4251,7 +4571,9 @@
      "manufacturer": "Eipico",
      "price_egp": "7.50",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maxamika 100mg/2ml i.m./i.v. vial",
@@ -4259,7 +4581,9 @@
      "manufacturer": "Chemipharm",
      "price_egp": "7.50",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vetomikacin 100mg/2ml i.m./i.v. vial",
@@ -4267,7 +4591,9 @@
      "manufacturer": "Sigma Tec / Vetopharm-Egypt",
      "price_egp": "7.50",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikaskiv 250mg/2ml vial",
@@ -4275,7 +4601,9 @@
      "manufacturer": "Sunny Medical / Sonesta Pharmaceuticals Co",
      "price_egp": "9.75",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikin 250mg/2ml vial",
@@ -4283,7 +4611,9 @@
      "manufacturer": "Smithkline Beecham",
      "price_egp": "10",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maxamika 250mg/ml i.m./i.v. vial",
@@ -4291,7 +4621,9 @@
      "manufacturer": "Chemipharm",
      "price_egp": "10.25",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Remikabiotec 500mg/2ml vial",
@@ -4299,7 +4631,9 @@
      "manufacturer": "Badr Pharma / Jewels Pharm Co.",
      "price_egp": "11.50",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Emijectacin 100mg/2ml i.m./i.v. vial",
@@ -4307,7 +4641,9 @@
      "manufacturer": "Hikma Specialized Pharmaceuticals",
      "price_egp": "13",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Advomikacin 500mg/2ml vial",
@@ -4315,7 +4651,9 @@
      "manufacturer": "Grand Pharma / Advocure",
      "price_egp": "16.50",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikaskiv 500mg/2ml vial",
@@ -4323,7 +4661,9 @@
      "manufacturer": "Sunny Medical / Sonesta Pharmaceuticals Co",
      "price_egp": "16.50",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Vetomikacin 500mg/2ml i.m./i.v. vial",
@@ -4331,7 +4671,9 @@
      "manufacturer": "Sigma Tec / Vetopharm-Egypt",
      "price_egp": "16.50",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikin 500mg/2ml vial",
@@ -4339,7 +4681,9 @@
      "manufacturer": "Smithkline Beecham",
      "price_egp": "18",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maxamika 1000mg/4ml i.m./i.v. vial",
@@ -4347,7 +4691,9 @@
      "manufacturer": "Chemipharm",
      "price_egp": "20.50",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Emijectacin 500mg/2ml i.m./i.v. vial",
@@ -4355,7 +4701,9 @@
      "manufacturer": "Hikma Specialized Pharmaceuticals",
      "price_egp": "26",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikacin 500mg vial (Amoun)",
@@ -4363,7 +4711,9 @@
      "manufacturer": "Amoun",
      "price_egp": "34",
      "availability": "Available",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikacin eipico 500mg/2ml i.m./i.v. vial",
@@ -4371,7 +4721,9 @@
      "manufacturer": "Eipico",
      "price_egp": "34",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Maxamika 500mg/2ml i.m./i.v. vial",
@@ -4379,7 +4731,9 @@
      "manufacturer": "Chemipharm",
      "price_egp": "13.50",
      "availability": "Unavailable",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Amikaskiv 1000mg/4ml i.m./i.v. soln. for inj",
@@ -4387,7 +4741,9 @@
      "manufacturer": "Sunny Medical / Sonesta Pharmaceuticals Co",
      "price_egp": "21.75",
      "availability": "Availability unknown",
-     "source": "eg-amikacin"
+     "source": "eg-amikacin",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -4681,74 +5037,92 @@
     {
      "name": "Gentamicin 20mg/2ml i.m./i.v. 6 amps",
      "name_ar": "جنتاميسين 20 مجم / 2 مل 6 امبولات",
-     "manufacturer": "6 ampoules",
+     "manufacturer": "Memphis",
      "price_egp": "5",
      "availability": "Availability unknown",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "6 amps",
+     "price_note": null
     },
     {
      "name": "Gentamicin 40mg/ml i.v./i.m. 6 amps",
      "name_ar": "جنتاميسين 40مجم/مل 6 امبولات",
-     "manufacturer": "6 ampoules",
+     "manufacturer": "Memphis",
      "price_egp": "7",
      "availability": "Availability unknown",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "6 amps",
+     "price_note": null
     },
     {
      "name": "Gentamicin-sigma 40mg/ml 3 amp. for i.m/i.v",
      "name_ar": "جنتاميسين سيجما 40 مجم / مل 3 امبولات",
-     "manufacturer": "3 ampoules",
+     "manufacturer": "Sigma Tec",
      "price_egp": "9.45",
      "availability": "Availability unknown",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "3 amp",
+     "price_note": null
     },
     {
      "name": "Gentamicin-sigma 20mg/2ml 6 amp. for im/iv",
      "name_ar": "جنتاميسين سيجما 20 مجم / 2 مل 6 امبولات",
-     "manufacturer": "6 ampoules",
+     "manufacturer": "Sigma Tec",
      "price_egp": "10.50",
      "availability": "Availability unknown",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "6 amp",
+     "price_note": null
     },
     {
      "name": "Epigent 20mg/2ml i.v./i.m. 3 amp",
      "name_ar": "ابيجينت 20مجم/2مل 3 امبولات",
-     "manufacturer": "3 ampoules",
+     "manufacturer": "Eipico",
      "price_egp": "24",
      "availability": "Available",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "3 amp",
+     "price_note": null
     },
     {
      "name": "Gentamicin-alex 80mg/2ml 3 amp. i.m/i.v inj",
      "name_ar": "جنتاميسين اليكس 80 مجم / 2 مل 3 امبولات",
-     "manufacturer": "3 ampoules",
+     "manufacturer": "Alexandria",
      "price_egp": "52.50",
      "availability": "Availability unknown",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "3 amp",
+     "price_note": null
     },
     {
      "name": "Epigent 80mg/2ml i.m./i.v. 3 amps",
      "name_ar": "ابيجينت 80مجم/2مل 3 امبولات",
-     "manufacturer": "3 ampoules",
+     "manufacturer": "Eipico",
      "price_egp": "54",
      "availability": "Available",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "3 amps",
+     "price_note": null
     },
     {
      "name": "Gentamicin 20mg/2ml i.m./i.v. 100 amps",
      "name_ar": "جنتاميسين 20 مجم / 2 مل 100 امبول",
-     "manufacturer": "100 ampoules",
+     "manufacturer": null,
      "price_egp": "83.35",
      "availability": "Availability unknown",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "100 amps",
+     "price_note": null
     },
     {
      "name": "Gentamicin 40mg/ml i.v./i.m. 100 amps",
      "name_ar": "جنتاميسين 40 مجم / مل عضل وريد 100 امبول",
-     "manufacturer": "100 ampoules",
+     "manufacturer": null,
      "price_egp": "117",
      "availability": "Availability unknown",
-     "source": "eg-gentamicin"
+     "source": "eg-gentamicin",
+     "pack": "100 amps",
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -5041,23 +5415,29 @@
      "manufacturer": "Amoun",
      "price_egp": "72",
      "availability": "Available",
-     "source": "eg-levofloxacin"
+     "source": "eg-levofloxacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Venaxan 500 mg / 100 mL i.v. vial",
      "name_ar": "فيناكسان 500مجم فيال 100 مل",
-     "manufacturer": null,
+     "manufacturer": "Sedico",
      "price_egp": "62",
      "availability": "Availability unknown",
-     "source": "eg-levofloxacin"
+     "source": "eg-levofloxacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Tavacin 500 mg / 100 mL i.v. vial",
      "name_ar": "تافاسين 500مجم فيال 100 مل",
-     "manufacturer": null,
+     "manufacturer": "Hikma Pharma",
      "price_egp": "90",
      "availability": "Unavailable",
-     "source": "eg-levofloxacin"
+     "source": "eg-levofloxacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Levoflox 500 mg vial for i.v. infusion",
@@ -5065,15 +5445,19 @@
      "manufacturer": null,
      "price_egp": "39.25",
      "availability": "Unavailable",
-     "source": "eg-levofloxacin"
+     "source": "eg-levofloxacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Tavanic 500 mg / 100 mL vial for i.v. infusion",
      "name_ar": "تافانيك 500مجم/100مل فيال",
-     "manufacturer": null,
+     "manufacturer": "Sanofi",
      "price_egp": "305",
      "availability": "Available",
-     "source": "eg-levofloxacin"
+     "source": "eg-levofloxacin",
+     "pack": null,
+     "price_note": null
     },
     {
      "name": "Levoflotanet 750 mg / 30 mL concentrate for i.v. infusion",
@@ -5081,7 +5465,9 @@
      "manufacturer": null,
      "price_egp": "101",
      "availability": "Available",
-     "source": "eg-levofloxacin"
+     "source": "eg-levofloxacin",
+     "pack": null,
+     "price_note": null
     }
    ],
    "reconstitution": {
@@ -5343,7 +5729,9 @@
      "manufacturer": "Hikma",
      "price_egp": "93",
      "availability": "Availability unknown",
-     "source": "eg-colistin"
+     "source": "eg-colistin",
+     "pack": "1 vial",
+     "price_note": null
     },
     {
      "name": "Rotacolibiotic 1 m.i.u. (80mg) pd for inj./inf./inhal. 1 vial",
@@ -5351,7 +5739,9 @@
      "manufacturer": "Egypharma",
      "price_egp": "249",
      "availability": "Unavailable",
-     "source": "eg-colistin"
+     "source": "eg-colistin",
+     "pack": "1 vial",
+     "price_note": null
     },
     {
      "name": "Colistimethate sodium 1 m.i.u. pd for inj./inf./oral 10 vials",
@@ -5359,7 +5749,9 @@
      "manufacturer": "U.g.p Pharma",
      "price_egp": "3226",
      "availability": "Availability unknown",
-     "source": "eg-colistin"
+     "source": "eg-colistin",
+     "pack": "10 vials",
+     "price_note": null
     },
     {
      "name": "Colixin 1 m.i.u. pd for inj./inf./inh. 30 vials",
@@ -5367,15 +5759,19 @@
      "manufacturer": "Pharmis Biofarmaceutica / Onco Pharm",
      "price_egp": "9679",
      "availability": "Unavailable",
-     "source": "eg-colistin"
+     "source": "eg-colistin",
+     "pack": "30 vials",
+     "price_note": null
     },
     {
      "name": "Colomycin 1 m.i.u. pd for inj. inf. or inh. 10 vials (illegal import)",
      "name_ar": "كولوميسن حقن",
      "manufacturer": "Forest Laboratories Uk Limited",
-     "price_egp": "0",
+     "price_egp": null,
      "availability": "Availability unknown",
-     "source": "eg-colistin"
+     "source": "eg-colistin",
+     "pack": "10 vials",
+     "price_note": "No public price: the listing marks this entry as an illegal import."
     }
    ],
    "reconstitution": {

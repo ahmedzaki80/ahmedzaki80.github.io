@@ -159,6 +159,10 @@
         rows.forEach(function (r) {
             Object.keys(r).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); });
         });
+        // A column that is empty in every row tells the reader nothing.
+        keys = keys.filter(function (k) {
+            return rows.some(function (r) { return r[k] !== null && r[k] !== undefined && r[k] !== ''; });
+        });
         var head = keys.map(function (k) { return '<th>' + esc(label(k)) + '</th>'; }).join('');
         var body = rows.map(function (r) {
             return '<tr>' + keys.map(function (k) {
