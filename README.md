@@ -89,7 +89,8 @@ and `search_aliases`, so add aliases when a pharmacist is likely to type a diffe
 - Stage 2 (done): three-workspace homepage, Oncology preserved at `/oncology/`, shells for the new
   workspaces.
 - Stage 3: antibiotics database, 11 drugs, per-field provenance, in three reviewed waves.
-  Wave 1 done: meropenem, piperacillin/tazobactam, vancomycin.
+  Done: all 11 drugs (meropenem, piperacillin/tazobactam, vancomycin, ceftriaxone, cefepime,
+  ceftazidime, imipenem/cilastatin, amikacin, gentamicin, levofloxacin, colistin).
 - Stage 4: IV preparation, renal dose adjustment and infusion rate calculators.
 - Stage 5: in-browser tests page and a mobile regression pass.
 - Stage 6: documentation for adding drugs and for the verification workflow.
@@ -99,7 +100,10 @@ and `search_aliases`, so add aliases when a pharmacist is likely to type a diffe
 - The Oncology workspace is a single 5,799-line file with no automated tests. Its features are
   verified by hand on each change.
 - `oncology/drugs.json` is 778 KB and is fetched in full on the first search.
-- Eight of the eleven antibiotic records are not published yet.
 - Y-site compatibility, drug-by-drug incompatibilities, light protection and container-specific
-  stability are marked as requiring verification in the antibiotic records: the product labels
+  stability are marked as requiring verification in most antibiotic records: the product labels
   read do not give them.
+- Imipenem/cilastatin has no current UK SmPC, so that record uses the FDA label, and its paediatric
+  weight-based table and haemodialysis section are marked as requiring verification.
+- The Egyptian Drug Authority register is behind an image captcha, so Egyptian presentations come
+  from a public Egyptian price and availability listing and are labelled as such.
