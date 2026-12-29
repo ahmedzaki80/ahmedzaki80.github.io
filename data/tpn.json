@@ -85,6 +85,22 @@
    "url": "https://www.clinicalnutritionopenscience.com/article/S2667-2685(25)00004-X/fulltext",
    "read": "2026-12-30",
    "note": "Open access. Used only for its statement on the maximum lipid dose including non-nutritional sources, and the soybean-oil limit in long-term PN."
+  },
+  "dgem-renal-2009": {
+   "type": "guideline",
+   "title": "Parenteral nutrition in patients with renal failure - Guidelines on Parenteral Nutrition, Chapter 17",
+   "publisher": "German Medical Science / DGEM",
+   "url": "https://www.egms.de/static/en/journals/gms/2009-7/000070.shtml",
+   "read": "2026-12-30",
+   "note": "Open. Recommendation statements carry their grade in brackets in the original and are quoted here with the same grade."
+  },
+  "dgem-hepatology-2009": {
+   "type": "guideline",
+   "title": "Hepatology - Guidelines on Parenteral Nutrition, Chapter 16",
+   "publisher": "German Medical Science / DGEM",
+   "url": "https://www.egms.de/static/en/journals/gms/2009-7/000071.shtml",
+   "read": "2026-12-30",
+   "note": "Open. Covers alcoholic steatohepatitis, cirrhosis and acute liver failure, with the grade of each statement."
   }
  },
  "sections": [
@@ -415,6 +431,13 @@
      "status": "verified",
      "source": "nice-cg32",
      "section": "refeeding syndrome recommendations"
+    },
+    "energy_adjustment": {
+     "value": "Requirements for energy increase by 12% for each 1 C of fever.",
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "footnote to the table",
+     "note": "From the reference table, which adapts its figures from the ASPEN 2019 dosing recommendations. The fluid figure for fever, about 10 mL/kg/day per 1 C, comes from a different document and is recorded under fluid."
     }
    }
   },
@@ -532,6 +555,184 @@
      "source": null,
      "status": "pending",
      "note": "The guideline read states that any parenteral nutrition prescription includes one daily dose of vitamins and one of trace elements, but the individual amounts have not been read from an open document yet. Left empty."
+    }
+   }
+  },
+  {
+   "id": "vitamins_trace",
+   "title": "Vitamins and trace elements",
+   "intro": "The rules are stated by the guidelines; the amounts come from one open reference table that adapts the ASPEN 2019 dosing recommendations. No open document read here gives the composition of a particular multivitamin or trace element product, so that is left empty.",
+   "fields": {
+    "rule": {
+     "value": "Vitamins and trace elements should be provided to every patient receiving total parenteral nutrition unless there is a contraindication, and supplementation is obligatory once parenteral nutrition has run for more than one week.",
+     "status": "verified",
+     "source": "dgem-ch7",
+     "section": "Supply of vitamins and trace elements during parenteral nutrition under standard conditions"
+    },
+    "standard_dose": {
+     "value": "Every parenteral nutrition prescription includes one daily dose of multivitamins and one daily dose of trace elements.",
+     "status": "verified",
+     "source": "espen-pn-set",
+     "section": "Statement 9, micronutrients"
+    },
+    "basis_of_dose": {
+     "value": "A standard dosage based on current dietary reference intakes for oral feeding is generally recommended, because individual requirements cannot easily be determined; the recommended supplies are estimated requirements, not measured ones.",
+     "status": "verified",
+     "source": "dgem-ch7",
+     "section": "Supply of vitamins and trace elements under standard conditions, and the note to Table 2"
+    },
+    "timing": {
+     "value": "Vitamins should be added just before the bag is used; loss of activity can be reduced by dissolving them in the lipid phase or by using a light-protection cover.",
+     "status": "verified",
+     "source": "dgem-ch7",
+     "section": "Supply of vitamins and trace elements under standard conditions"
+    },
+    "vitamin_amounts": {
+     "value": [
+      {
+       "guideline": "Merck table (after ASPEN 2019)",
+       "population": "Adults on parenteral nutrition",
+       "figure": "Ascorbic acid 200 mg; biotin 60 micrograms; cobalamin 5 micrograms; folate 600 micrograms; niacin 40 mg; pantothenic acid 15 mg; pyridoxine 6 mg; riboflavin 3.6 mg; thiamine 6 mg; vitamin A 990 micrograms; vitamin D 5 micrograms; vitamin E 10 mg; vitamin K 150 micrograms",
+       "source": "merck-pn-table",
+       "section": "Vitamins"
+      }
+     ],
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "Vitamins",
+     "note": "A reference table's daily amounts, adapted from the ASPEN 2019 dosing recommendations. They are reference intakes, not the composition of any product, and not a prescription."
+    },
+    "trace_element_amounts": {
+     "value": [
+      {
+       "guideline": "Merck table (after ASPEN 2019)",
+       "population": "Adults on parenteral nutrition",
+       "figure": "Chromium 10 micrograms or less; copper 0.3 to 0.5 mg; manganese 55 micrograms; selenium 60 to 100 micrograms; zinc 3 to 5 mg",
+       "source": "merck-pn-table",
+       "section": "Minerals"
+      }
+     ],
+     "status": "verified",
+     "source": "merck-pn-table",
+     "section": "Minerals",
+     "note": "Same table and same caveat: reference intakes, not a product's composition."
+    },
+    "deviations": {
+     "value": "A deviation from the standard intake may be indicated in some situations, for example bone marrow transplantation or dialysis, where standard supplementation may not be sufficient.",
+     "status": "verified",
+     "source": "dgem-ch7",
+     "section": "Guidelines on the deviation from standard conditions in the substitution of vitamins and trace elements"
+    },
+    "product_composition": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "No open document read here gives the vitamin or trace element content of a specific product available for parenteral use, so no product-level figures are shown. The amounts above are the reference intakes, and a product's own labelling is the only place its content should come from."
+    }
+   }
+  },
+  {
+   "id": "renal_hepatic",
+   "title": "Renal and hepatic adjustment",
+   "intro": "Two open DGEM chapters, each statement carrying the grade it was given. These are adjustments to the same parenteral nutrition, not a separate recipe, and they are not carried to a patient without the condition named.",
+   "fields": {
+    "renal_route": {
+     "value": "At least partial enteral nutrition should always be aimed for in patients with renal failure who need nutritional support (grade C).",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Preliminary remark / general recommendations"
+    },
+    "renal_start": {
+     "value": "In renal failure, parenteral nutrition should be started slowly, at about 50% of the requirements, to monitor utilisation and prevent metabolic imbalance (grade C).",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "PN in patients with ARF/CRF without renal replacement therapy"
+    },
+    "renal_protein": {
+     "value": "The amino acid or protein requirement is increased in renal failure (grade A). In acute renal failure under continuous renal replacement therapy, studies found a protein catabolic rate of about 1.75 g/kg/day and recommended an intake of that order.",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Metabolic situation in renal failure, and PN with renal replacement therapy",
+     "note": "The 1.75 g/kg/day is the catabolic rate measured in those studies, reported in the chapter; it is not a per-patient prescription and no range for every renal patient is given there."
+    },
+    "renal_energy": {
+     "value": "An energy intake above 30 kcal/kg/day was not associated with further improvement in nitrogen balance and did result in more metabolic complications.",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Metabolic situation in renal failure"
+    },
+    "renal_lipid": {
+     "value": "Lipid emulsions at a triglyceride dose of up to 1 g/kg body weight per day, with regular monitoring of plasma triglycerides (grade C).",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Parenteral nutrition in renal failure, lipids"
+    },
+    "renal_carbohydrate": {
+     "value": "Carbohydrate should be given as glucose (grade C), with normoglycaemia as the goal; insulin is often needed because these patients are insulin resistant (grade A).",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Parenteral nutrition in renal failure, carbohydrates"
+    },
+    "renal_electrolytes": {
+     "value": "Electrolyte intake should be individually determined in renal failure (grade C); potassium and phosphate restriction is generally recommended, and a fast fall in potassium or phosphate can occur after starting parenteral nutrition.",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Electrolytes, and the section on refeeding hypophosphataemia"
+    },
+    "renal_vitamins": {
+     "value": "Patients on renal replacement therapy and malnourished patients without it should receive about double the normal daily requirement of water-soluble vitamins (grade C); a vitamin C intake above 250 mg/day can be disadvantageous and increase oxalate formation (grade B). Selenium should exceed 200 micrograms/day on renal replacement therapy (grade B).",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Vitamins and trace elements in renal failure"
+    },
+    "renal_carnitine": {
+     "value": "L-carnitine 500 mg/day is justified in malnourished and critically ill patients on renal replacement therapy, who lose it (grade C).",
+     "status": "verified",
+     "source": "dgem-renal-2009",
+     "section": "Parenteral nutrition in renal failure"
+    },
+    "hepatic_energy": {
+     "value": "The energy requirement of many patients with cirrhosis is about 1.3 times the basal metabolic rate calculated by formula (grade B); the same 1.3 times figure can be safely assumed in alcoholic steatohepatitis (grade C). In acute liver failure, measure energy expenditure where possible or estimate it with a formula (grade C).",
+     "status": "verified",
+     "source": "dgem-hepatology-2009",
+     "section": "Cirrhosis, alcoholic steatohepatitis, acute liver failure"
+    },
+    "hepatic_protein": {
+     "value": "Amino acids 1.2 g/kg/day in compensated cirrhosis without severe malnutrition and 1.5 g/kg/day in decompensated cirrhosis with severe malnutrition (grade A). In alcoholic steatohepatitis the same 1.2 and 1.5 g/kg/day figures apply (grade C). In acute or sub-acute liver failure, 0.8 to 1.2 g/kg/day (no grade stated for that sentence).",
+     "status": "verified",
+     "source": "dgem-hepatology-2009",
+     "section": "Cirrhosis, alcoholic steatohepatitis, acute liver failure"
+    },
+    "hepatic_carbohydrate": {
+     "value": "Glucose should cover 50 to 60% of non-protein energy (grade C); if hyperglycaemia occurs, reduce carbohydrate to 2 to 3 g/kg/day and give insulin as needed (grade C), because parenteral-nutrition-related hyperglycaemia should be avoided (grade A). In acute liver failure, 2 to 3 g/kg/day of glucose is mandatory to prevent or treat hypoglycaemia.",
+     "status": "verified",
+     "source": "dgem-hepatology-2009",
+     "section": "Cirrhosis, and acute liver failure"
+    },
+    "hepatic_lipid": {
+     "value": "Lipids should come from an emulsion with a reduced polyunsaturated fatty acid content compared with pure soybean oil, covering 40 to 50% of non-protein energy (grade C). In acute liver failure, glucose and lipid together at 0.8 to 1.2 g/kg/day of lipid.",
+     "status": "verified",
+     "source": "dgem-hepatology-2009",
+     "section": "Cirrhosis, and acute liver failure"
+    },
+    "hepatic_encephalopathy": {
+     "value": "A standard amino acid solution in encephalopathy grade II or less, and a liver-adapted complete solution with increased branched-chain amino acids in grades III to IV.",
+     "status": "verified",
+     "source": "dgem-hepatology-2009",
+     "section": "Cirrhosis, encephalopathy"
+    },
+    "hepatic_glucose_infusion": {
+     "value": "A patient who can be fed orally or enterally but must abstain from food, including nocturnal fasting, for more than 12 hours should receive a basal glucose infusion of 2 to 3 g/kg/day (grade C).",
+     "status": "verified",
+     "source": "dgem-hepatology-2009",
+     "section": "Alcoholic steatohepatitis and cirrhosis"
+    },
+    "no_open_source": {
+     "value": null,
+     "status": "no_data",
+     "source": null,
+     "section": "",
+     "note": "Neither chapter gives a fluid or sodium target specific to renal or hepatic failure beyond individualising electrolytes, so none is shown. The general fluid figures in the previous section stand, with the caveat that they do not apply unchanged to a patient in renal failure or with ascites."
     }
    }
   }
