@@ -922,3 +922,12 @@ table.rec-table tr:last-child td {
 .ref-list li:target {
     background: #fffbe9;
 }
+
+.calc-note {
+    margin: 10px 0;
+    padding: 10px 12px;
+    border-left: 3px solid #cfe2f5;
+    background: #f6faff;
+    font-size: 14px;
+    color: #33405a;
+}

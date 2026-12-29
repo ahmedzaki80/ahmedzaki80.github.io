@@ -102,12 +102,37 @@
         var r5 = C.ivPreparation({ dose: 500, vialStrength: 500, reconstitutedConcentration: 0, finalVolume: 100 });
         ok('iv: refuses a zero concentration', !r5.ok);
 
+        // C9: a single stated infusion concentration is a ceiling, not a band.
+        var s1 = C.ivPreparation({ dose: 1000, vialStrength: 1000, reconstitutedConcentration: 100, finalVolume: 100, concentrationRange: { min: 50, max: 50 }, unit: 'mg' });
+        ok('iv: 1 g in 100 mL under a single stated 50 mg/mL is not flagged', s1.ok && s1.warnings.length === 0, JSON.stringify(s1.warnings));
+        close('iv: 1 g in 100 mL is 10 mg/mL', s1.finalConcentration, 10);
+        ok('iv: the single stated concentration is reported as a note', s1.notes.length === 1 && /50 mg\/mL/.test(s1.notes[0]), JSON.stringify(s1.notes));
+        var s2 = C.ivPreparation({ dose: 1000, vialStrength: 1000, reconstitutedConcentration: 100, finalVolume: 12, concentrationRange: { min: 50, max: 50 }, unit: 'mg' });
+        ok('iv: warns above a single stated concentration', s2.ok && s2.warnings.some(function (w) { return /above the 50 mg\/mL/.test(w); }), JSON.stringify(s2.warnings));
+
+        // C10: a dose typed in grams into a milligram field.
+        var g1 = C.ivPreparation({ dose: 1, vialStrength: 80, reconstitutedConcentration: 40, finalVolume: 100, unit: 'mg' });
+        ok('iv: a 1 mg gentamicin preparation warns that the volume cannot be measured', g1.ok && g1.warnings.some(function (w) { return /cannot be measured accurately/.test(w); }), JSON.stringify(g1.warnings));
+        var g2 = C.ivPreparation({ dose: 80, vialStrength: 80, reconstitutedConcentration: 40, finalVolume: 100, unit: 'mg' });
+        ok('iv: a normal 80 mg gentamicin preparation carries no volume warning', g2.ok && !g2.warnings.some(function (w) { return /cannot be measured accurately/.test(w); }), JSON.stringify(g2.warnings));
+
+        // C11: the total volume is reported as the drug volume plus the diluent.
+        ok('iv: total volume equals drug volume plus diluent', Math.abs(s1.totalVolume - (s1.drugVolume + s1.diluentVolume)) < 1e-9);
+
+        // C2: a stability range says so in the warning.
+        var v1 = C.ivPreparation({ dose: 1000, vialStrength: 500, reconstitutedConcentration: 50, finalVolume: 250, concentrationRange: { min: 5, max: 10 }, rangeBasis: 'stability', unit: 'mg' });
+        ok('iv: 1 g vancomycin in 250 mL names the stability basis', v1.ok && v1.warnings.some(function (w) { return /states stability/.test(w); }), JSON.stringify(v1.warnings));
+
         var c1 = C.creatinineClearance({ age: 60, weight: 70, serumCreatinine: 1.0, sex: 'male' });
         close('renal: Cockcroft-Gault male 60 y 70 kg SCr 1.0', c1.crcl, 77.78, 0.05);
         var c2 = C.creatinineClearance({ age: 60, weight: 70, serumCreatinine: 1.0, sex: 'female' });
         close('renal: female applies the 0.85 factor', c2.crcl, 66.11, 0.05);
         ok('renal: refuses a zero creatinine', !C.creatinineClearance({ age: 60, weight: 70, serumCreatinine: 0, sex: 'male' }).ok);
         ok('renal: warns in a child', C.creatinineClearance({ age: 8, weight: 25, serumCreatinine: 0.5, sex: 'male' }).warnings.length > 0);
+
+        // C12: a value in micromol/L is rejected with a message that names the unit.
+        var cBad = C.creatinineClearance({ age: 60, weight: 70, serumCreatinine: 88.4, sex: 'male' });
+        ok('renal: rejects 88.4 with a message that names micromol/L', !cBad.ok && /\u00b5mol\/L/.test(cBad.errors.join(' ')), JSON.stringify(cBad.errors));
 
         var i1 = C.infusionRate({ volume: 100, durationMinutes: 30 });
         close('rate: 100 mL over 30 min is 200 mL/h', i1.mlPerHour, 200, 0.001);

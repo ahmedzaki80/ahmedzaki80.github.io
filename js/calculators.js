@@ -99,6 +99,7 @@
             reconstitutedConcentration: c.reconstituted_concentration,
             finalVolume: $('ivVolume').value,
             concentrationRange: { min: c.infusion_min, max: c.infusion_max },
+            rangeBasis: c.range_basis || null,
             unit: c.unit,
         });
 
@@ -137,10 +138,14 @@
             '<li>Drug volume: <strong>' + window.CalcCore.round(res.drugVolume, 2) + ' mL</strong></li>' +
             '<li>Vials needed: <strong>' + res.vials + '</strong></li>' +
             '<li>Diluent volume: <strong>' + window.CalcCore.round(res.diluentVolume, 2) + ' mL</strong></li>' +
-            '<li>Final concentration: <strong>' + window.CalcCore.round(res.finalConcentration, 2) + ' ' + u + '/mL</strong></li>' +
+            '<li>Total volume after adding the drug: <strong>' + window.CalcCore.round(res.totalVolume, 2) + ' mL</strong>' +
+            '<span class="calc-hint"> (' + window.CalcCore.round(res.drugVolume, 2) + ' mL drug + ' +
+            window.CalcCore.round(res.diluentVolume, 2) + ' mL diluent)</span></li>' +
+            '<li>Concentration in that total volume: <strong>' + window.CalcCore.round(res.finalConcentration, 2) + ' ' + u + '/mL</strong></li>' +
             '</ul>' +
             rateHtml +
             (res.warnings.length ? '<p class="calc-warn">' + res.warnings.map(esc).join('<br>') + '</p>' : '') +
+            (res.notes && res.notes.length ? '<p class="calc-note">' + res.notes.map(esc).join('<br>') + '</p>' : '') +
             '<p class="calc-src">Reconstituted concentration ' + c.reconstituted_concentration + ' ' + u + '/mL, from ' + chip(c.source) +
             '. Vial strengths from the same source. This is arithmetic on the values shown; check the product information before preparation.</p>' +
             '<p><button class="calc-btn" type="button" data-to-label>Use these on a label \u2192</button></p>';

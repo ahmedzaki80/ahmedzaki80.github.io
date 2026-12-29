@@ -56,11 +56,13 @@
             <label class="field-label" for="ivVial">Vial strength</label>
             <select id="ivVial" class="calc-input"><option value="">Select a vial</option></select>
 
-            <label class="field-label" for="ivDose">Prescribed dose <span id="ivUnit" class="muted">mg</span></label>
+            <label class="field-label" for="ivDose">Prescribed dose in <span id="ivUnit" class="muted">mg</span></label>
             <input id="ivDose" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 1000">
+            <p class="calc-hint">Enter the dose in the unit shown. 1 g is entered as 1000, not as 1.</p>
 
-            <label class="field-label" for="ivVolume">Final infusion volume (mL)</label>
+            <label class="field-label" for="ivVolume">Total volume after the drug is added (mL)</label>
             <input id="ivVolume" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 100">
+            <p class="calc-hint">The volume of the bag once the drug is in it, not the size of the bag before. The result shows the arithmetic line by line.</p>
 
             <label class="field-label" for="ivMinutes">Infusion duration (minutes)</label>
             <input id="ivMinutes" class="calc-input" type="number" min="0" step="any" placeholder="e.g. 30">
@@ -94,6 +96,7 @@
                 <div>
                     <label class="field-label" for="rnScr">Serum creatinine (mg/dL)</label>
                     <input id="rnScr" class="calc-input" type="number" min="0" step="any">
+                    <p class="calc-hint">Milligrams per decilitre. A value in µmol/L is divided by 88.4 first (88.4 µmol/L = 1 mg/dL).</p>
                 </div>
             </div>
 

@@ -35,11 +35,35 @@
         }
 
         var warnings = [];
+        var notes = [];
+        var unit = input.unit || 'mg';
         var range = input.concentrationRange || {};
+
         if (range.min == null || range.max == null) {
             warnings.push('The label read does not state a concentration range for this product, so the final concentration cannot be checked against it. Verify against the product information.');
+        } else if (range.min === range.max) {
+            // The label states one concentration for infusion, not a band. Below it
+            // is a normal dilution; only exceeding it contradicts the label.
+            if (finalConcentration > range.max) {
+                warnings.push('The final concentration (' + round(finalConcentration, 2) + ' ' + unit + '/mL) is above the ' +
+                    range.max + ' ' + unit + '/mL the label states for infusion.');
+            } else {
+                notes.push('The label states ' + range.max + ' ' + unit + '/mL for infusion. This preparation is ' +
+                    round(finalConcentration, 2) + ' ' + unit + '/mL, below that.');
+            }
         } else if (finalConcentration < range.min || finalConcentration > range.max) {
-            warnings.push('The final concentration is outside the label range of ' + range.min + ' to ' + range.max + ' ' + (input.unit || 'mg') + '/mL.');
+            var basis = input.rangeBasis === 'stability'
+                ? ' for which the label states stability'
+                : '';
+            warnings.push('The final concentration is outside the ' + range.min + ' to ' + range.max + ' ' + unit +
+                '/mL range' + basis + '.');
+        }
+
+        // A dose typed in grams into a milligram field gives a volume no syringe can
+        // measure and a concentration that looks plausible. Say so.
+        if (drugVolume < 0.2) {
+            warnings.push('The drug volume is only ' + round(drugVolume, 3) + ' mL, which cannot be measured accurately. ' +
+                'Check the dose: this field takes ' + unit + ', so 1 g is entered as 1000.');
         }
 
         return {
@@ -48,7 +72,9 @@
             vials: vials,
             diluentVolume: diluentVolume,
             finalConcentration: finalConcentration,
+            totalVolume: finalVolume,
             warnings: warnings,
+            notes: notes,
         };
     }
 
@@ -61,7 +87,7 @@
         var errors = [];
         if (!(age > 0) || age > 120) errors.push('Enter an age between 1 and 120 years.');
         if (!(weight > 0) || weight > 400) errors.push('Enter a body weight between 1 and 400 kg.');
-        if (!(scr > 0) || scr > 20) errors.push('Enter a serum creatinine between 0 and 20 mg/dL.');
+        if (!(scr > 0) || scr > 20) errors.push('Enter a serum creatinine between 0 and 20 mg/dL. If your value is in \u00b5mol/L, divide it by 88.4 first: 88.4 \u00b5mol/L is 1 mg/dL.');
         if (errors.length) return { ok: false, errors: errors };
 
         var crcl = ((140 - age) * weight) / (72 * scr);

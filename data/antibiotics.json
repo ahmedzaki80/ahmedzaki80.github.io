@@ -1840,6 +1840,7 @@
     "reconstituted_concentration": 50,
     "infusion_min": 5,
     "infusion_max": 10,
+    "range_basis": "stability",
     "diluents": [
      "0.9% sodium chloride",
      "5% dextrose",
