@@ -306,6 +306,17 @@
                 rangeBasis: c.range_basis || null,
                 unit: c.unit,
             });
+            if (c.calculable === false) {
+                // The record says it cannot be prepared from what it holds; it must say why.
+                ok('calc: ' + id + ' says why it cannot be calculated from the record', typeof c.note === 'string' && c.note.length > 0, String(c.note));
+                return;
+            }
+            if (c.ready_to_use === true) {
+                // A solution supplied ready to use has no reconstitution step; the volume is the solution given.
+                var asSupplied = typeof c.concentration_as_supplied === 'number' ? c.concentration_as_supplied : c.reconstituted_concentration;
+                ok('calc: ' + id + ' records the concentration as supplied', typeof asSupplied === 'number' && asSupplied > 0, String(asSupplied));
+                return;
+            }
             ok('calc: ' + id + ' can be prepared from its record', res.ok, JSON.stringify(res.errors));
             ok('calc: ' + id + ' gives a positive drug volume', res.ok && res.drugVolume > 0);
         });
