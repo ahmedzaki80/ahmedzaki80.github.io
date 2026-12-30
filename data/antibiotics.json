@@ -464,6 +464,38 @@
    "url": "https://drugs.doseshq.com/en/drugs/be41b0fe-e279-4620-8c0e-a40b12ce7783/linezolid-200mg-100ml-i-v-vial",
    "read": "2026-12-30",
    "note": "Market listing, not regulator-confirmed."
+  },
+  "smpc-ertapenem-1g": {
+   "type": "uk_smpc",
+   "title": "INVANZ 1g powder for concentrate for solution for infusion - Summary of Product Characteristics",
+   "holder": "Merck Sharp & Dohme",
+   "url": "https://www.medicines.org.uk/emc/product/1713/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 4.2, 6.2, 6.3, 6.4, 6.5, 6.6."
+  },
+  "smpc-teicoplanin-400": {
+   "type": "uk_smpc",
+   "title": "Teicoplanin 400mg powder for solution for injection/infusion or oral solution vials - Summary of Product Characteristics",
+   "holder": "(holder not captured in the read text)",
+   "url": "https://www.medicines.org.uk/emc/product/14611/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 6.3."
+  },
+  "eg-invanz-1g": {
+   "type": "market_listing",
+   "title": "Invanz 1 gm pd. for i.v. inf. or i.m. inj",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/db834f89-3fde-46e7-aea3-b70c42296bd1/invanz-1-gm-pd-for-i-v-inf-or-i-m-inj",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-targocid-200": {
+   "type": "market_listing",
+   "title": "Targocid 200 mg vial for i.v./i.m. injection",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/ar/drugs/d0c6c413-2eaf-4ba3-aa6c-0ee9b2abfcb0/%D8%AA%D8%A7%D8%B1%D8%AC%D9%88%D8%B3%D9%8A%D8%AF-200%D9%85%D8%AC%D9%85-%D9%81%D9%8A%D8%A7%D9%84",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
   }
  },
  "drug_order": [
@@ -485,7 +517,9 @@
   "ciprofloxacin",
   "ampicillin",
   "clindamycin",
-  "linezolid"
+  "linezolid",
+  "ertapenem",
+  "teicoplanin"
  ],
  "drugs": {
   "meropenem": {
@@ -1099,9 +1133,11 @@
        "Cefotaxime",
        "Ciprofloxacin",
        "Clindamycin",
+       "Ertapenem",
        "Levofloxacin",
        "Linezolid",
-       "Metronidazole"
+       "Metronidazole",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -1960,10 +1996,12 @@
        "Ceftriaxone",
        "Ciprofloxacin",
        "Clindamycin",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
-       "Metronidazole"
+       "Metronidazole",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -3287,9 +3325,11 @@
        "Cefotaxime",
        "Ciprofloxacin",
        "Clindamycin",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Linezolid",
-       "Metronidazole"
+       "Metronidazole",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -4476,11 +4516,13 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -5307,12 +5349,14 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
        "Meropenem",
        "Metronidazole",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -6391,11 +6435,13 @@
        "Ceftriaxone",
        "Ciprofloxacin",
        "Clindamycin",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -6920,11 +6966,13 @@
        "Ceftriaxone",
        "Ciprofloxacin",
        "Clindamycin",
+       "Ertapenem",
        "Gentamicin",
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
        "Piperacillin / Tazobactam",
+       "Teicoplanin",
        "Vancomycin"
       ]
      },
@@ -7691,9 +7739,11 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Gentamicin",
        "Linezolid",
-       "Metronidazole"
+       "Metronidazole",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -8361,9 +8411,11 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Linezolid",
-       "Metronidazole"
+       "Metronidazole",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -8853,11 +8905,13 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Linezolid",
        "Meropenem",
        "Metronidazole",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -9288,10 +9342,12 @@
        "Ceftriaxone",
        "Ciprofloxacin",
        "Clindamycin",
+       "Ertapenem",
        "Gentamicin",
        "Levofloxacin",
        "Linezolid",
-       "Metronidazole"
+       "Metronidazole",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -9798,12 +9854,14 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
        "Meropenem",
        "Metronidazole",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -10168,9 +10226,11 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Linezolid",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -10556,9 +10616,11 @@
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Linezolid",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -11097,8 +11159,10 @@
        "Ampicillin / sulbactam",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Linezolid",
+       "Teicoplanin",
        "Vancomycin"
       ]
      },
@@ -11652,9 +11716,11 @@
        "Ceftriaxone",
        "Clindamycin",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
        "Levofloxacin",
-       "Linezolid"
+       "Linezolid",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -12129,8 +12195,10 @@
        "Ceftazidime",
        "Ceftriaxone",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
-       "Piperacillin / Tazobactam"
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -12799,7 +12867,9 @@
       "pairs_without_data": [
        "Ampicillin / sulbactam",
        "Colistimethate sodium",
+       "Ertapenem",
        "Imipenem / Cilastatin",
+       "Teicoplanin",
        "Vancomycin"
       ]
      },
@@ -13332,7 +13402,9 @@
       "pairs_with_data": 16,
       "pairs_without_data": [
        "Cefepime",
-       "Cefotaxime"
+       "Cefotaxime",
+       "Ertapenem",
+       "Teicoplanin"
       ]
      },
      "citations": [
@@ -13449,13 +13521,478 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "ertapenem": {
+   "id": "ertapenem",
+   "generic_name": "Ertapenem",
+   "atc": {
+    "value": "J01DH03",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, carbapenem (group 1)",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Intra-abdominal infections",
+     "Community-acquired pneumonia",
+     "Complicated urinary tract infections including pyelonephritis",
+     "Complicated skin and soft tissue infections",
+     "Acute pelvic infections",
+     "Prophylaxis of surgical site infection in colorectal surgery"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for concentrate for solution for infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "1 g"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Invanz 1 gm pd. for i.v. inf. or i.m. inj",
+     "name_ar": "انفانز 1جم فيال للحقن عضل/وريد",
+     "manufacturer": "Merck Sharp & Dohme",
+     "price_egp": "912",
+     "availability": "Availability unknown",
+     "source": "eg-invanz-1g",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": "Sodium chloride 0.9% only. Do not use solvents or infusion fluids containing dextrose for reconstitution or administration.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "6.2 and 6.6"
+    },
+    "incompatibilities": {
+     "value": "Dextrose-containing solvents and infusion fluids must not be used. In the absence of compatibility studies it must not be mixed with other medicinal products except those named in section 6.6.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 3 of the 19 other antibiotics in this module (2 compatible, 1 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Gentamicin, Levofloxacin, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Ciprofloxacin, Ampicillin, Clindamycin, Linezolid.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "1.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Katip 2017 (3997)",
+       "reference": "Katip W. Am J Health-Syst Pharm ; 74:14 : 1099-1102 2017",
+       "stabilis_bibliography": [
+        "3997"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 3,
+      "compatible": 2,
+      "incompatible": 1,
+      "pairs_with_data": 3,
+      "pairs_without_data": [
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Cefazolin",
+       "Cefepime",
+       "Cefotaxime",
+       "Ceftazidime",
+       "Ceftriaxone",
+       "Ciprofloxacin",
+       "Clindamycin",
+       "Gentamicin",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Linezolid",
+       "Metronidazole",
+       "Piperacillin / Tazobactam",
+       "Teicoplanin",
+       "Vancomycin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit"
+      },
+      {
+       "record": "3997",
+       "citation": "Katip W. Am J Health-Syst Pharm ; 74:14 : 1099-1102 2017"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 2 years. Do not store above 25 C.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "after_dilution": {
+     "value": "Diluted solutions at about 20 mg/mL are physically and chemically stable for 6 hours at 25 C or 24 hours at 2-8 C; use within 4 hours of removal from the refrigerator. Do not freeze.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "reconstitution": {
+     "value": "Reconstitute the 1 g vial with 10 mL of water for injection or sodium chloride 0.9% to about 100 mg/mL; shake well.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "dilution": {
+     "value": "Dilute immediately after reconstitution in sodium chloride 0.9%: transfer into a 50 mL bag, or withdraw and discard 10 mL from a 50 mL vial before transferring.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "container": {
+     "value": "15 mL type I glass vials with a grey butyl stopper and a white plastic cap on a coloured aluminium band seal; packs of 1 or 10.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "6.5"
+    }
+   },
+   "dosing": {
+    "adult": {
+     "value": "1 g once a day by the intravenous route, for adults and adolescents 13 to 17 years.",
+     "source": "smpc-ertapenem-1g",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     1000
+    ],
+    "reconstituted_concentration": 100,
+    "infusion_min": 20,
+    "infusion_max": 20,
+    "range_basis": "about 20 mg/mL after dilution of the 1 g dose",
+    "diluents": [
+     "water for injection",
+     "0.9% sodium chloride"
+    ],
+    "source": "smpc-ertapenem-1g",
+    "note": "Reconstituted at about 100 mg/mL, then diluted to about 20 mg/mL for infusion. Dextrose must not be used.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 15,
+    "fields_pending": 0,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  },
+  "teicoplanin": {
+   "id": "teicoplanin",
+   "generic_name": "Teicoplanin",
+   "atc": {
+    "value": "J01XA02",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, glycopeptide",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Complicated skin and soft tissue infections",
+     "Bone and joint infections",
+     "Hospital-acquired pneumonia",
+     "Community-acquired pneumonia",
+     "Complicated urinary tract infections",
+     "Endocarditis",
+     "Peritonitis associated with continuous ambulatory peritoneal dialysis"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "200 mg"
+     },
+     {
+      "strength": "400 mg"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Targocid 200 mg vial for i.v./i.m. injection",
+     "name_ar": "تارجوسيد 200مجم فيال",
+     "manufacturer": "(manufacturer not captured in the listing)",
+     "price_egp": "408",
+     "availability": "Unavailable",
+     "source": "eg-targocid-200",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "Sections 6.2 and 6.6 were not captured in the text read."
+    },
+    "incompatibilities": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "Section 6.2 was not captured in the text read."
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 4 of the 19 other antibiotics in this module (0 compatible, 4 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Ampicillin, Clindamycin, Linezolid.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Teicoplanine SmPC (3656)",
+       "reference": "Teicoplanine (Targocid®) - Résumé des caractéristiques du produit",
+       "stabilis_bibliography": [
+        "3656"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "0.025 mg/ml",
+       "other_concentration": "0.1 mg/ml",
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": "Dianéal® PD2 1.5% glucose (Baxter)",
+       "reference_short": "Manduru 1996 (2450)",
+       "reference": "Manduru M, Fariello A, White RL, Fox JL, Bosso JA. Am J Health-Syst Pharm ; 53: 2731 - 2734. 1996",
+       "stabilis_bibliography": [
+        "2450"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "60 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Jim 1993 (289)",
+       "reference": "Jim LK. Ann Pharmacotherapy ; 27: 704-707. 1993",
+       "stabilis_bibliography": [
+        "289"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Teicoplanine SmPC (3656)",
+       "reference": "Teicoplanine (Targocid®) - Résumé des caractéristiques du produit",
+       "stabilis_bibliography": [
+        "3656"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 4,
+      "compatible": 0,
+      "incompatible": 4,
+      "pairs_with_data": 4,
+      "pairs_without_data": [
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Cefazolin",
+       "Cefepime",
+       "Cefotaxime",
+       "Ceftriaxone",
+       "Clindamycin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Linezolid",
+       "Meropenem",
+       "Metronidazole",
+       "Piperacillin / Tazobactam",
+       "Vancomycin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "289",
+       "citation": "Jim LK. Ann Pharmacotherapy ; 27: 704-707. 1993"
+      },
+      {
+       "record": "2450",
+       "citation": "Manduru M, Fariello A, White RL, Fox JL, Bosso JA. Am J Health-Syst Pharm ; 53: 2731 - 2734. 1996"
+      },
+      {
+       "record": "3656",
+       "citation": "Teicoplanine (Targocid®) - Résumé des caractéristiques du produit"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life of the powder as packaged: 36 months.",
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "reconstituted": {
+     "value": "Chemical and physical in-use stability of the reconstituted solution prepared as recommended has been demonstrated for 24 hours at 5 +/- 3 C; from a microbiological point of view use immediately.",
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": null,
+    "source": null,
+    "status": "pending",
+    "note": "The reconstitution volume and diluent were not captured from the sections read, so they are left empty."
+   },
+   "dosing": {
+    "adult": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The loading and maintenance schedule was not captured from the text read."
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     200,
+     400
+    ],
+    "reconstituted_concentration": null,
+    "calculable": false,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [],
+    "source": "smpc-teicoplanin-400",
+    "note": "The reconstitution volume was not captured, so the calculator cannot derive a volume from the record.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 9,
+    "fields_pending": 4,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 19,
-  "egyptian_products": 209,
-  "fields_verified": 443,
-  "fields_pending": 41,
+  "drugs": 21,
+  "egyptian_products": 211,
+  "fields_verified": 467,
+  "fields_pending": 45,
   "fields_no_data": 18,
   "fields_not_applicable": 0
  },
