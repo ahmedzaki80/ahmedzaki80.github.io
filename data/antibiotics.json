@@ -21828,10 +21828,11 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The SmPC section 6.6 gives preparation instructions for infusion bags and syringes and states a final ceftazidime concentration of 8 to 40 mg/mL, but the fluid list itself was not captured in the text read, so no fluid list is recorded here."
+     "value": "Infusion bag: sodium chloride 9 mg/mL (0.9%), dextrose 50 mg/mL (5%), or Lactated Ringer's solution. Infusion syringe: sodium chloride 9 mg/mL (0.9%) or dextrose 50 mg/mL (5%).",
+     "source": "smpc-zavicefta-2-05",
+     "status": "verified",
+     "section": "6.6",
+     "note": "The final concentration must be 8 to 40 mg/mL of ceftazidime; a 2 g dose is the whole reconstituted vial (about 12 mL) in a final volume of 50 to 250 mL in a bag, or 50 mL in a syringe. This corrects the earlier no-data marking, which was a gap in the text read rather than an absence in the SmPC."
     },
     "incompatibilities": {
      "value": "The compatibility of Zavicefta with other medicines has not been established. It must not be mixed with or physically added to solutions containing other medicinal products, and must not be mixed with other medicines except the diluents in section 6.6.",
@@ -22105,10 +22106,32 @@
    },
    "renal": {
     "label": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The SmPC gives doses by creatinine clearance bands in tables that were not captured in the text read, so no renal band is recorded rather than inferred from the normal-function dose."
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "31 to 50",
+       "dose": "1 g ceftazidime / 0.25 g avibactam",
+       "interval": "every 8 hours, over 2 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "16 to 30",
+       "dose": "0.75 g / 0.1875 g",
+       "interval": "every 12 hours, over 2 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "6 to 15",
+       "dose": "0.75 g / 0.1875 g",
+       "interval": "every 24 hours, over 2 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "end stage renal disease, including haemodialysis",
+       "dose": "0.75 g / 0.1875 g",
+       "interval": "every 48 hours, over 2 hours"
+      }
+     ],
+     "source": "smpc-zavicefta-2-05",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Creatinine clearance estimated by the Cockcroft-Gault formula. The combination is a fixed 4:1 product and the recommendations are based on the ceftazidime component. The doses are from pharmacokinetic modelling. Ceftazidime and avibactam are removed by haemodialysis, so on dialysis days the dose is given after haemodialysis. No adjustment is needed above a creatinine clearance of 50 mL/min."
     },
     "institutional": {
      "value": null,
@@ -22149,9 +22172,9 @@
     ]
    },
    "verification": {
-    "fields_verified": 13,
+    "fields_verified": 15,
     "fields_pending": 0,
-    "fields_no_data": 2,
+    "fields_no_data": 0,
     "fields_not_applicable": 0
    }
   },
@@ -22455,10 +22478,42 @@
    },
    "renal": {
     "label": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The SmPC gives doses by creatinine clearance bands in tables that were not captured in the text read, so no renal band is recorded here."
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "above 30 to 50",
+       "dose": "standard dose: 400 mg",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "15 to 30",
+       "dose": "standard dose: 300 mg",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "end stage renal disease, including haemodialysis",
+       "dose": "standard dose: 200 mg",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "above 30 to 50",
+       "dose": "high dose: 400 mg",
+       "interval": "every 8 hours, over 120 minutes"
+      },
+      {
+       "creatinine_clearance_ml_min": "15 to 30",
+       "dose": "high dose: 300 mg",
+       "interval": "every 8 hours, over 120 minutes"
+      },
+      {
+       "creatinine_clearance_ml_min": "end stage renal disease, including haemodialysis",
+       "dose": "high dose: 200 mg",
+       "interval": "every 8 hours, over 120 minutes"
+      }
+     ],
+     "source": "smpc-zinforo-600",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Creatinine clearance calculated by the Cockcroft-Gault formula; the dose follows it and should be adjusted as renal function changes. The high dose applies to complicated skin and soft tissue infection confirmed or suspected to be caused by S. aureus with a ceftaroline MIC of 2 or 4 mg/L. Ceftaroline is haemodialysable, so it is given after haemodialysis on dialysis days. Treatment durations are 5 to 14 days for skin and soft tissue infection and 5 to 7 days for community-acquired pneumonia."
     },
     "institutional": {
      "value": null,
@@ -22506,9 +22561,9 @@
     ]
    },
    "verification": {
-    "fields_verified": 14,
+    "fields_verified": 15,
     "fields_pending": 0,
-    "fields_no_data": 1,
+    "fields_no_data": 0,
     "fields_not_applicable": 0
    }
   },
@@ -22572,13 +22627,11 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": [
-      "0.9% sodium chloride"
-     ],
+     "value": "0.9% sodium chloride, and 5% glucose injection.",
      "source": "smpc-zerbaxa-1-05",
      "status": "verified",
      "section": "6.6",
-     "note": "The preparation instructions read use 0.9% sodium chloride for the infusion bag; the SmPC states no other fluid in the sections read."
+     "note": "Every adult dose is prepared by adding the withdrawn reconstituted volume to a 100 mL bag of either fluid. This corrects the earlier record, which carried 0.9% sodium chloride alone."
     },
     "incompatibilities": {
      "value": "Must not be mixed with other medicinal products except those in section 6.6.",
@@ -22983,10 +23036,42 @@
    },
    "renal": {
     "label": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The SmPC gives doses by creatinine clearance bands in tables that were not captured in the text read, so no renal band is recorded here."
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "30 to 50",
+       "dose": "complicated intra-abdominal infection, complicated urinary tract infection and acute pyelonephritis: 500 mg ceftolozane / 250 mg tazobactam",
+       "interval": "every 8 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "30 to 50",
+       "dose": "hospital-acquired pneumonia including ventilator-associated pneumonia: 1 g / 0.5 g",
+       "interval": "every 8 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "15 to 29",
+       "dose": "complicated intra-abdominal infection, complicated urinary tract infection and acute pyelonephritis: 250 mg / 125 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "15 to 29",
+       "dose": "hospital-acquired pneumonia including ventilator-associated pneumonia: 500 mg / 250 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "end stage renal disease on haemodialysis",
+       "dose": "complicated intra-abdominal infection, complicated urinary tract infection and acute pyelonephritis: single loading dose of 500 mg / 250 mg, then 100 mg / 50 mg",
+       "interval": "maintenance every 8 hours from 8 hours after the loading dose, for the rest of the treatment period"
+      },
+      {
+       "creatinine_clearance_ml_min": "end stage renal disease on haemodialysis",
+       "dose": "hospital-acquired pneumonia including ventilator-associated pneumonia: single loading dose of 1.5 g / 0.75 g, then 300 mg / 150 mg",
+       "interval": "maintenance every 8 hours from 8 hours after the loading dose, for the rest of the treatment period"
+      }
+     ],
+     "source": "smpc-zerbaxa-1-05",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Creatinine clearance estimated by the Cockcroft-Gault formula. All doses are infused over 1 hour. On haemodialysis days the dose is given at the earliest possible time after dialysis is completed. No adjustment is needed above 50 mL/min. The SmPC states there is insufficient information to recommend a regimen for children with moderate or severe renal impairment or end stage renal disease."
     },
     "institutional": {
      "value": null,
@@ -23028,9 +23113,9 @@
     ]
    },
    "verification": {
-    "fields_verified": 13,
+    "fields_verified": 14,
     "fields_pending": 0,
-    "fields_no_data": 1,
+    "fields_no_data": 0,
     "fields_not_applicable": 0
    }
   }
@@ -23038,9 +23123,9 @@
  "summary": {
   "drugs": 41,
   "egyptian_products": 236,
-  "fields_verified": 763,
+  "fields_verified": 767,
   "fields_pending": 33,
-  "fields_no_data": 34,
+  "fields_no_data": 30,
   "fields_not_applicable": 0
  },
  "calculator_support": {
