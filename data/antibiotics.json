@@ -11748,10 +11748,11 @@
      "section": "4.2"
     },
     "iv": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The SmPC read gives the intramuscular volumes and says the product may be given intravenously by bolus or infusion, but the intravenous reconstitution volume is not in the sections read."
+     "value": "The 500 mg vial is dissolved in at least 2 mL and the 1 g vial in at least 4 mL of water for injections, then injected directly into the vein over 3 to 5 minutes, or into the distal end of an infusion tube after clamping it. For a brief infusion, 2 g is dissolved in 100 mL of isotonic sodium chloride or glucose solution and infused over 50 to 60 minutes.",
+     "source": "smpc-cefotaxime-1g",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The SmPC also records potentially life-threatening arrhythmia in a very few patients after rapid intravenous administration through a central venous catheter."
     },
     "container": {
      "value": "10 mL glass vials closed with rubber stoppers and sealed with aluminium caps.",
@@ -11763,7 +11764,7 @@
      "value": null,
      "source": null,
      "status": "no_data",
-     "note": "No aseptic handling statement was captured from the sections read."
+     "note": "Section 6.6 gives the compatible diluents and the in-use stability, and states no aseptic handling requirement."
     }
    },
    "dosing": {
@@ -11836,9 +11837,9 @@
     "calculable": false
    },
    "verification": {
-    "fields_verified": 16,
+    "fields_verified": 17,
     "fields_pending": 0,
-    "fields_no_data": 2,
+    "fields_no_data": 1,
     "fields_not_applicable": 0
    }
   },
@@ -12380,10 +12381,11 @@
      "section": "4.2"
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Section 6.2 was not captured in the text read."
+     "value": "In the absence of compatibility studies this medicinal product must not be mixed with other medicinal products.",
+     "source": "smpc-metronidazole-500",
+     "status": "verified",
+     "section": "6.2",
+     "note": "Section 6.2 gives this general mixing restriction and no drug-by-drug list."
     },
     "y_site": {
      "status": "verified",
@@ -12938,16 +12940,16 @@
    },
    "stability": {
     "unopened": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Shelf life and storage conditions were not captured from the sections read."
+     "value": "Shelf life 3 years. Do not store above 25 C; keep the container in the outer carton to protect from light.",
+     "source": "smpc-metronidazole-500",
+     "status": "verified",
+     "section": "6.3 and 6.4"
     },
     "after_dilution": {
      "value": null,
      "source": null,
-     "status": "pending",
-     "note": "No in-use period after dilution was captured from the sections read."
+     "status": "no_data",
+     "note": "Section 6.3 gives no in-use period after dilution. The product is a ready-to-use solution for infusion, and the SmPC states that after first opening the container unused contents must be discarded and not stored for later use, and that it is for single use only."
     }
    },
    "renal": {
@@ -13016,9 +13018,9 @@
     "calculable": true
    },
    "verification": {
-    "fields_verified": 13,
-    "fields_pending": 3,
-    "fields_no_data": 0,
+    "fields_verified": 15,
+    "fields_pending": 0,
+    "fields_no_data": 1,
     "fields_not_applicable": 0
    }
   },
@@ -13087,16 +13089,17 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Sections 6.2 and 6.6 were not captured in the text read."
+     "value": "Ringer's solution, 0.9% sodium chloride, 5% and 10% dextrose, 0.9% sodium chloride with 5% dextrose, and 10% fructose.",
+     "source": "smpc-ciprofloxacin-2mg",
+     "status": "verified",
+     "section": "6.6"
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Section 6.2 was not captured in the text read."
+     "value": "This medicinal product must not be mixed with other medicinal products except those named in section 6.6. Unless compatibility with other solutions or drugs has been confirmed, the infusion solution must always be administered separately. Incompatibility appears with all infusion solutions and drugs that are physically or chemically unstable at the pH of ciprofloxacin solutions (pH 3.9 to 4.5), for example penicillins and heparin solutions, especially in combination with solutions adjusted to an alkaline pH.",
+     "source": "smpc-ciprofloxacin-2mg",
+     "status": "verified",
+     "section": "6.2",
+     "note": "The visual signs the SmPC names are precipitation, clouding and discoloration. This is the label's own statement; it gives no drug-by-drug list."
     },
     "y_site": {
      "status": "verified",
@@ -13579,24 +13582,52 @@
    },
    "stability": {
     "unopened": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Shelf life and storage conditions were not captured from the sections read."
+     "value": "Shelf life 3 years for glass vials and bottles and 2 years for non-PVC bags. Store below 25 C for glass and below 30 C for non-PVC bags; do not refrigerate or freeze; keep the vial or bottle in the outer carton, or the bag in its overwrap pouch, to protect from light.",
+     "source": "smpc-ciprofloxacin-2mg",
+     "status": "verified",
+     "section": "6.3 and 6.4"
     },
     "after_dilution": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "No in-use period was captured from the sections read."
+     "value": "Use within 42 hours if diluted with the administration fluids. From a microbiological point of view the product should be used immediately; otherwise in-use storage times and conditions are the user's responsibility.",
+     "source": "smpc-ciprofloxacin-2mg",
+     "status": "verified",
+     "section": "6.3",
+     "note": "The container is single dose: use immediately after first opening."
     }
    },
    "renal": {
     "label": {
-     "value": "The dose is determined by indication, severity, susceptibility, renal function and body weight; the SmPC has a separate renal and hepatic impairment section.",
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "above 60",
+       "serum_creatinine_umol_l": "below 124",
+       "dose": "usual dosage"
+      },
+      {
+       "creatinine_clearance_ml_min": "30 to 60",
+       "serum_creatinine_umol_l": "124 to 168",
+       "dose": "200 to 400 mg every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 30",
+       "serum_creatinine_umol_l": "above 169",
+       "dose": "200 to 400 mg every 24 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "haemodialysis",
+       "serum_creatinine_umol_l": "above 169",
+       "dose": "200 to 400 mg every 24 hours, after dialysis"
+      },
+      {
+       "creatinine_clearance_ml_min": "peritoneal dialysis",
+       "serum_creatinine_umol_l": "above 169",
+       "dose": "200 to 400 mg every 24 hours"
+      }
+     ],
      "source": "smpc-ciprofloxacin-2mg",
      "status": "verified",
-     "section": "4.2"
+     "section": "4.2",
+     "note": "Starting and maintenance doses for patients with impaired renal function. Creatinine clearance is in mL/min/1.73 m2. No dose adjustment is required in impaired liver function, and dosing in children with impaired renal or hepatic function has not been studied. Elderly patients receive a dose selected on the severity of the infection and their creatinine clearance."
     },
     "institutional": {
      "value": null,
@@ -13615,10 +13646,87 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose is set by indication and renal function; it was not captured from the text read, so no figure is recorded."
+     "value": [
+      {
+       "indication": "Infections of the lower respiratory tract",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "7 to 14 days"
+      },
+      {
+       "indication": "Acute exacerbation of chronic sinusitis, chronic suppurative otitis media",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "7 to 14 days"
+      },
+      {
+       "indication": "Malignant external otitis",
+       "dose": "400 mg three times a day",
+       "interval": "28 days up to 3 months"
+      },
+      {
+       "indication": "Complicated and uncomplicated pyelonephritis",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "7 to 21 days, and longer than 21 days in some circumstances such as abscesses"
+      },
+      {
+       "indication": "Bacterial prostatitis",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "2 to 4 weeks (acute)"
+      },
+      {
+       "indication": "Epididymo-orchitis and pelvic inflammatory disease",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "at least 14 days"
+      },
+      {
+       "indication": "Diarrhoea caused by bacterial pathogens including Shigella spp. other than Shigella dysenteriae type 1, and empirical treatment of severe travellers' diarrhoea",
+       "dose": "400 mg twice daily",
+       "interval": "1 day"
+      },
+      {
+       "indication": "Diarrhoea caused by Shigella dysenteriae type 1",
+       "dose": "400 mg twice daily",
+       "interval": "5 days"
+      },
+      {
+       "indication": "Diarrhoea caused by Vibrio cholerae",
+       "dose": "400 mg twice daily",
+       "interval": "3 days"
+      },
+      {
+       "indication": "Typhoid fever",
+       "dose": "400 mg twice daily",
+       "interval": "7 days"
+      },
+      {
+       "indication": "Intra-abdominal infections due to Gram-negative bacteria",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "5 to 14 days"
+      },
+      {
+       "indication": "Infections of the skin and soft tissue",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "7 to 14 days"
+      },
+      {
+       "indication": "Bone and joint infections",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "maximum of 3 months"
+      },
+      {
+       "indication": "Neutropenic patients with fever suspected to be due to a bacterial infection",
+       "dose": "400 mg twice daily to 400 mg three times a day",
+       "interval": "continued over the entire period of neutropenia, with other antibacterial agents as official guidance directs"
+      },
+      {
+       "indication": "Inhalation anthrax, post-exposure prophylaxis and curative treatment where parenteral treatment is needed",
+       "dose": "400 mg twice daily",
+       "interval": "60 days from confirmation of Bacillus anthracis exposure"
+      }
+     ],
+     "source": "smpc-ciprofloxacin-2mg",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults. The total duration includes switching to oral therapy as soon as possible. The infusion takes 60 minutes for 400 mg and 30 minutes for 100 mg and 200 mg."
     }
    },
    "calc": {
@@ -13645,8 +13753,8 @@
     "calculable": true
    },
    "verification": {
-    "fields_verified": 9,
-    "fields_pending": 5,
+    "fields_verified": 14,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -15971,16 +16079,16 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Sections 6.2 and 6.6 were not captured in the text read."
+     "value": "Sodium chloride 9 mg/mL (0.9%), Ringer solution, Ringer-lactate solution, 5% dextrose, 10% dextrose, and 0.18% sodium chloride with 4% glucose.",
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "6.6"
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Section 6.2 was not captured in the text read."
+     "value": "Teicoplanin and aminoglycosides are incompatible when mixed directly and must not be mixed before injection. In combination therapy with other antibiotics the preparation must be administered separately. The product must not be mixed with other medicinal products except those named in section 6.6.",
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "6.2"
     },
     "y_site": {
      "status": "verified",
@@ -16117,13 +16225,36 @@
      "source": null,
      "status": "not_supplied",
      "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    },
+    "label": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "any, days 1 to 4",
+       "dose": "no adjustment",
+       "interval": "loading and maintenance as for normal renal function, adjusting to keep the trough at or above 10 mg/L by HPLC or 15 mg/L by FPIA"
+      },
+      {
+       "creatinine_clearance_ml_min": "30 to 80",
+       "dose": "half the maintenance dose",
+       "interval": "either the usual dose every two days, or half the dose once a day"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 30, and haemodialysis",
+       "dose": "one third of the maintenance dose",
+       "interval": "either the usual dose every third day, or one third of the dose once a day"
+      }
+     ],
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Dose adjustment is not required until the fourth day of treatment; from then the maintenance dose is adjusted to keep the serum trough at or above 10 mg/L by HPLC or 15 mg/L by FPIA. Teicoplanin is not removed by haemodialysis."
     }
    },
    "reconstitution": {
-    "value": null,
-    "source": null,
-    "status": "pending",
-    "note": "The reconstitution volume and diluent were not captured from the sections read, so they are left empty."
+    "value": "Reconstitute the 200 mg and 400 mg vials with 3.14 mL of water for injections, added slowly with the vial rotated until all the powder has dissolved, to avoid foaming; if foam forms, let the solution stand for about 15 minutes. The 3.0 mL withdrawn contains the nominal teicoplanin dose. Only clear and yellowish solutions should be used. The product is for single use only.",
+    "source": "smpc-teicoplanin-400",
+    "status": "verified",
+    "section": "6.6"
    },
    "dosing": {
     "adult": {
@@ -16191,8 +16322,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 13,
-    "fields_pending": 3,
+    "fields_verified": 17,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -22876,8 +23007,8 @@
  "summary": {
   "drugs": 41,
   "egyptian_products": 236,
-  "fields_verified": 743,
-  "fields_pending": 52,
+  "fields_verified": 755,
+  "fields_pending": 41,
   "fields_no_data": 34,
   "fields_not_applicable": 0
  },

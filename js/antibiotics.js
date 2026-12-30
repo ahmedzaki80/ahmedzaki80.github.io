@@ -110,6 +110,7 @@
         dose: 'Dose',
         interval: 'Interval',
         creatinine_clearance_ml_min: 'Creatinine clearance (mL/min)',
+        serum_creatinine_umol_l: 'Serum creatinine (µmol/L)',
         gfr_ml_min_1_73m2: 'GFR (mL/min/1.73 m²)',
         source: 'Source'
     };
