@@ -528,6 +528,70 @@
    "url": "https://drugs.doseshq.com/en/drugs/bfecb791-3335-4d44-8aeb-d0557beec943/sulbacef-1-5-gm-i-v-i-m-inj-vial",
    "read": "2026-12-30",
    "note": "Market listing, not regulator-confirmed."
+  },
+  "smpc-cefuroxime-750": {
+   "type": "uk_smpc",
+   "title": "Cefuroxime 750mg powder for solution for injection or infusion - Summary of Product Characteristics",
+   "holder": "(holder not captured in the read text)",
+   "url": "https://www.medicines.org.uk/emc/product/149/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 6.3, 6.4."
+  },
+  "smpc-cefoxitin-1g": {
+   "type": "uk_smpc",
+   "title": "Renoxitin 1g Powder for solution for injection or Infusion - Summary of Product Characteristics",
+   "holder": "(holder not captured in the read text)",
+   "url": "https://www.medicines.org.uk/emc/product/10505/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 6.3, 6.4, 6.6."
+  },
+  "smpc-flucloxacillin-1g": {
+   "type": "uk_smpc",
+   "title": "Flucloxacillin 1g Powder for Solution for Injection or Infusion - Summary of Product Characteristics",
+   "holder": "(holder not captured in the read text)",
+   "url": "https://www.medicines.org.uk/emc/product/2239/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 6.2, 6.3, 6.4."
+  },
+  "smpc-benzylpenicillin-600": {
+   "type": "uk_smpc",
+   "title": "Benzylpenicillin sodium 600mg Powder for solution for injection/infusion vials - Summary of Product Characteristics",
+   "holder": "(holder not captured in the read text)",
+   "url": "https://www.medicines.org.uk/emc/product/102024/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 6.2, 6.3, 6.4."
+  },
+  "eg-cefumax-750": {
+   "type": "market_listing",
+   "title": "Cefumax 750mg i.m./i.v. vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/86b177ec-3cd2-4e93-bec6-850f9ee12e2e/cefumax-750mg-i-m-i-v-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-plucefox-2g": {
+   "type": "market_listing",
+   "title": "Plucefox 2 gm i.m./i.v. vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/1673f5a4-8c0b-488e-8009-f8f703a1cc5e/plucefox-2-gm-i-m-i-v-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-flumox-1g": {
+   "type": "market_listing",
+   "title": "Flumox 1gm i.m/i.v. vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/e7bfe65d-5da9-45bb-97ef-405bb987ee81/flumox-1gm-i-m-i-v-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-benzylpenicillin-1miu": {
+   "type": "market_listing",
+   "title": "Benzyl penicillin 1 m.i.u. vial",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/34b84ad9-2bec-4ed5-9072-38296ef5406d/benzyl-penicillin-1-m-i-u-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
   }
  },
  "drug_order": [
@@ -553,7 +617,11 @@
   "ertapenem",
   "teicoplanin",
   "amoxicillin-clavulanate",
-  "cefoperazone-sulbactam"
+  "cefoperazone-sulbactam",
+  "cefuroxime",
+  "cefoxitin",
+  "flucloxacillin",
+  "benzylpenicillin"
  ],
  "drugs": {
   "meropenem": {
@@ -1163,13 +1231,17 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
+       "Flucloxacillin",
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
@@ -2026,15 +2098,19 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
@@ -3360,12 +3436,16 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
        "Metronidazole",
@@ -4550,15 +4630,19 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
@@ -5385,15 +5469,19 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
@@ -6474,14 +6562,18 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
@@ -7006,15 +7098,19 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
+       "Flucloxacillin",
        "Gentamicin",
        "Levofloxacin",
        "Linezolid",
@@ -7783,13 +7879,17 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Gentamicin",
        "Linezolid",
        "Metronidazole",
@@ -8457,13 +8557,17 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
        "Metronidazole",
@@ -8950,16 +9054,20 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
        "Meropenem",
@@ -9391,14 +9499,18 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
+       "Flucloxacillin",
        "Gentamicin",
        "Levofloxacin",
        "Linezolid",
@@ -9903,16 +10015,20 @@
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
@@ -10278,15 +10394,19 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
        "Piperacillin / Tazobactam",
@@ -10670,15 +10790,19 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
        "Piperacillin / Tazobactam",
@@ -11220,10 +11344,14 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefoperazone / sulbactam",
+       "Cefoxitin",
+       "Cefuroxime",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
        "Teicoplanin",
@@ -11775,14 +11903,18 @@
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftriaxone",
+       "Cefuroxime",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
@@ -12257,13 +12389,17 @@
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
@@ -12935,9 +13071,13 @@
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefoperazone / sulbactam",
+       "Cefoxitin",
+       "Cefuroxime",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Teicoplanin",
        "Vancomycin"
@@ -13472,10 +13612,14 @@
       "pairs_with_data": 16,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
+       "Benzylpenicillin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
+       "Cefuroxime",
        "Ertapenem",
+       "Flucloxacillin",
        "Teicoplanin"
       ]
      },
@@ -13718,14 +13862,18 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cefuroxime",
        "Ciprofloxacin",
        "Clindamycin",
+       "Flucloxacillin",
        "Gentamicin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
@@ -13969,14 +14117,18 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Cefoxitin",
        "Ceftriaxone",
+       "Cefuroxime",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
+       "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
@@ -14444,9 +14596,13 @@
       "pairs_with_data": 17,
       "pairs_without_data": [
        "Ampicillin / sulbactam",
+       "Benzylpenicillin",
        "Cefepime",
        "Cefoperazone / sulbactam",
+       "Cefoxitin",
+       "Cefuroxime",
        "Colistimethate sodium",
+       "Flucloxacillin",
        "Teicoplanin"
       ]
      },
@@ -14746,13 +14902,1458 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0
    }
+  },
+  "cefuroxime": {
+   "id": "cefuroxime",
+   "generic_name": "Cefuroxime",
+   "atc": {
+    "value": "J01DC02",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (second generation)",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Respiratory tract infections",
+     "Urinary tract infections",
+     "Skin and soft tissue infections",
+     "Bone and joint infections",
+     "Gonorrhoea",
+     "Surgical prophylaxis",
+     "The formulary lists the full set under its indications section"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "250 mg"
+     },
+     {
+      "strength": "750 mg"
+     },
+     {
+      "strength": "1500 mg"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Cefumax 750mg i.m./i.v. vial",
+     "name_ar": "سيفوماكس750مجم فيال-2مياه",
+     "manufacturer": "Pharco B",
+     "price_egp": "19.2",
+     "availability": "Availability unknown",
+     "source": "eg-cefumax-750",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "Sections 6.2 and 6.6 were not captured in the text read."
+    },
+    "incompatibilities": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "Section 6.2 was not captured in the text read."
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 9 of the 23 other antibiotics in this module (9 compatible, 7 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Ampicillin, Ertapenem, Teicoplanin, Cefoperazone / sulbactam.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cefuroxime SmPC (3687)",
+       "reference": "Cefuroxime sodium - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3687"
+       ]
+      },
+      {
+       "other_drug": "Amoxicillin / clavulanic acid",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "100/10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Boudi 2023 (3824)",
+       "reference": "Boudi S, Roy H, Forest JM, Leclair G. Pharmactuel 2023;56,3:91-98 2023",
+       "stabilis_bibliography": [
+        "3824"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible — precipitation after 24 hours",
+       "diluent": "Glucose 5%",
+       "reference_short": "Elmore 1996 (285)",
+       "reference": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Clin Ther ; 18: 246-255. 1996",
+       "stabilis_bibliography": [
+        "285"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "9 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Marble 1988 (644)",
+       "reference": "Marble DA, Bosso JA, Townsend RJ. Drug Intell Clin Pharm ; 22: 54-57. 1988",
+       "stabilis_bibliography": [
+        "644"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "9 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Marble 1988 (644)",
+       "reference": "Marble DA, Bosso JA, Townsend RJ. Drug Intell Clin Pharm ; 22: 54-57. 1988",
+       "stabilis_bibliography": [
+        "644"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cefuroxime SmPC (3687)",
+       "reference": "Cefuroxime sodium - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3687"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin SmPC (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Linezolid",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "None",
+       "reference_short": "Trissel 2000 (1925)",
+       "reference": "Trissel LA , Williams KY, Gilbert DL. J Am Pharm Assoc ; 40: 515-519. 2000",
+       "stabilis_bibliography": [
+        "1925"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "7.5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "None",
+       "reference_short": "Barnes 1990 (961)",
+       "reference": "Barnes AR. J Clin Pharm Ther ; 15: 187-196. 1990",
+       "stabilis_bibliography": [
+        "961"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Metronidazole SmPC (3594)",
+       "reference": "Metronidazole (Flagyl®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3594"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 >> 150 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "10 >> 150 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 16,
+      "compatible": 9,
+      "incompatible": 7,
+      "pairs_with_data": 9,
+      "pairs_without_data": [
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftazidime",
+       "Ceftriaxone",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "285",
+       "citation": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Clin Ther ; 18: 246-255. 1996"
+      },
+      {
+       "record": "644",
+       "citation": "Marble DA, Bosso JA, Townsend RJ. Drug Intell Clin Pharm ; 22: 54-57. 1988"
+      },
+      {
+       "record": "961",
+       "citation": "Barnes AR. J Clin Pharm Ther ; 15: 187-196. 1990"
+      },
+      {
+       "record": "1674",
+       "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998"
+      },
+      {
+       "record": "1925",
+       "citation": "Trissel LA , Williams KY, Gilbert DL. J Am Pharm Assoc ; 40: 515-519. 2000"
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit"
+      },
+      {
+       "record": "3594",
+       "citation": "Metronidazole (Flagyl®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3687",
+       "citation": "Cefuroxime sodium - Summary of Product Characteristics"
+      },
+      {
+       "record": "3824",
+       "citation": "Boudi S, Roy H, Forest JM, Leclair G. Pharmactuel 2023;56,3:91-98 2023"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years before reconstitution. Do not store above 25 C; keep the vial in the outer carton to protect from light.",
+     "source": "smpc-cefuroxime-750",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "reconstituted": {
+     "value": "From a microbiological point of view use immediately; in-use storage is the user's responsibility.",
+     "source": "smpc-cefuroxime-750",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": null,
+    "source": null,
+    "status": "pending",
+    "note": "The reconstitution volume and diluent were not captured from the sections read."
+   },
+   "dosing": {
+    "adult": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The adult dose schedule was not captured from the text read."
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     250,
+     750,
+     1500
+    ],
+    "reconstituted_concentration": null,
+    "calculable": false,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [],
+    "source": "smpc-cefuroxime-750",
+    "note": "The reconstitution volume was not captured, so the calculator cannot derive a volume from the record.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 9,
+    "fields_pending": 4,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  },
+  "cefoxitin": {
+   "id": "cefoxitin",
+   "generic_name": "Cefoxitin",
+   "atc": {
+    "value": "J01DC01",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (second generation, cephamycin)",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Intra-abdominal infections",
+     "Gynaecological infections",
+     "Urinary tract infections",
+     "Skin and soft tissue infections",
+     "Bone and joint infections",
+     "Septicaemia",
+     "Surgical prophylaxis",
+     "The formulary lists the full set under its indications section"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "1 g"
+     },
+     {
+      "strength": "2 g"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Plucefox 2 gm i.m./i.v. vial",
+     "name_ar": "بلوسيفوكس 2 جم فيال",
+     "manufacturer": "Chemipharm",
+     "price_egp": "166",
+     "availability": "Unavailable",
+     "source": "eg-plucefox-2g",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The solvent list in section 6.6 was not captured beyond water for injections."
+    },
+    "incompatibilities": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "Section 6.2 was not captured in the text read."
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 9 of the 23 other antibiotics in this module (10 compatible, 8 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Ciprofloxacin, Ampicillin, Ertapenem, Teicoplanin, Cefoperazone / sulbactam.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Amoxicillin / clavulanic acid",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "100/10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Boudi 2023 (3824)",
+       "reference": "Boudi S, Roy H, Forest JM, Leclair G. Pharmactuel 2023;56,3:91-98 2023",
+       "stabilis_bibliography": [
+        "3824"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "9 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Bosso 1985 (418)",
+       "reference": "Bosso JA, Townsend RJ. Am J Hosp Pharm ; 42: 2211-2214. 1985",
+       "stabilis_bibliography": [
+        "418"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Clindamycin SmPC (3526)",
+       "reference": "Clindamycin (Dalacin®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3526"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "9 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Bosso 1985 (418)",
+       "reference": "Bosso JA, Townsend RJ. Am J Hosp Pharm ; 42: 2211-2214. 1985",
+       "stabilis_bibliography": [
+        "418"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Clindamycin SmPC (3526)",
+       "reference": "Clindamycin (Dalacin®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3526"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin SmPC (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Côté 2019 (4389)",
+       "reference": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel ;52,4:206-213 2019",
+       "stabilis_bibliography": [
+        "4389"
+       ]
+      },
+      {
+       "other_drug": "Linezolid",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "None",
+       "reference_short": "Trissel 2000 (1925)",
+       "reference": "Trissel LA , Williams KY, Gilbert DL. J Am Pharm Assoc ; 40: 515-519. 2000",
+       "stabilis_bibliography": [
+        "1925"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "None",
+       "reference_short": "Das 1985 (631)",
+       "reference": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985",
+       "stabilis_bibliography": [
+        "631"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": "None",
+       "reference_short": "Bisaillon 1983 (1035)",
+       "reference": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983",
+       "stabilis_bibliography": [
+        "1035"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Metronidazole SmPC (3594)",
+       "reference": "Metronidazole (Flagyl®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3594"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 >> 180 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "50 & 180 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Incompatible — turbidity in 4 hours",
+       "diluent": "Glucose 5%",
+       "reference_short": "Trissel 1998 (1674)",
+       "reference": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998",
+       "stabilis_bibliography": [
+        "1674"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 18,
+      "compatible": 10,
+      "incompatible": 8,
+      "pairs_with_data": 9,
+      "pairs_without_data": [
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Ceftazidime",
+       "Ceftriaxone",
+       "Cefuroxime",
+       "Ciprofloxacin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Levofloxacin",
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "418",
+       "citation": "Bosso JA, Townsend RJ. Am J Hosp Pharm ; 42: 2211-2214. 1985"
+      },
+      {
+       "record": "631",
+       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
+      },
+      {
+       "record": "1035",
+       "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
+      },
+      {
+       "record": "1674",
+       "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998"
+      },
+      {
+       "record": "1925",
+       "citation": "Trissel LA , Williams KY, Gilbert DL. J Am Pharm Assoc ; 40: 515-519. 2000"
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics"
+      },
+      {
+       "record": "3526",
+       "citation": "Clindamycin (Dalacin®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit"
+      },
+      {
+       "record": "3594",
+       "citation": "Metronidazole (Flagyl®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3824",
+       "citation": "Boudi S, Roy H, Forest JM, Leclair G. Pharmactuel 2023;56,3:91-98 2023"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "4389",
+       "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel ;52,4:206-213 2019"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years.",
+     "source": "smpc-cefoxitin-1g",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "reconstituted": {
+     "value": "Chemical and physical in-use stability demonstrated for 8 hours at 25 C and at 2-8 C in water for injections.",
+     "source": "smpc-cefoxitin-1g",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "after_dilution": {
+     "value": "After dilution of the reconstituted solution: 4 hours at 25 C; do not refrigerate.",
+     "source": "smpc-cefoxitin-1g",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Reconstitute with water for injections: 1 g in 10 mL, or as little as 2 mL since 1 g is soluble in that volume.",
+    "source": "smpc-cefoxitin-1g",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The adult dose schedule was not captured from the text read."
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     1000,
+     2000
+    ],
+    "reconstituted_concentration": 100,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [
+     "water for injections"
+    ],
+    "source": "smpc-cefoxitin-1g",
+    "note": "1 g in 10 mL is 100 mg/mL.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 11,
+    "fields_pending": 3,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  },
+  "flucloxacillin": {
+   "id": "flucloxacillin",
+   "generic_name": "Flucloxacillin",
+   "atc": {
+    "value": "J01CF05",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, penicillinase-resistant penicillin",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Skin and soft tissue infections",
+     "Bone and joint infections",
+     "Endocarditis",
+     "Respiratory tract infections",
+     "The formulary lists the full set under its indications section"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "250 mg"
+     },
+     {
+      "strength": "500 mg"
+     },
+     {
+      "strength": "1 g"
+     },
+     {
+      "strength": "2 g"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Flumox 1gm i.m/i.v. vial",
+     "name_ar": "فلوموكس 1جم فيال عضل/وريد",
+     "manufacturer": "Eipico",
+     "price_egp": "26",
+     "availability": "Availability unknown",
+     "source": "eg-flumox-1g",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "Sections 6.2 and 6.6 were not captured in full."
+    },
+    "incompatibilities": {
+     "value": "Incompatible with amiodarone, atropine sulphate, buprenorphine, calcium gluconate, chlorpromazine hydrochloride, ciprofloxacin, clarithromycin, diazepam and others listed in section 6.2.",
+     "source": "smpc-flucloxacillin-1g",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 6 of the 23 other antibiotics in this module (2 compatible, 6 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Clindamycin, Linezolid, Ertapenem, Teicoplanin, Amoxicillin / clavulanic acid, Cefoperazone / sulbactam.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Flucloxacillin SmPC (3522)",
+       "reference": "Flucloxacillin - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3522"
+       ]
+      },
+      {
+       "other_drug": "Ampicillin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Beatson 1987 (1232)",
+       "reference": "Beatson C, Taylor A. Br J Pharm Pract ; 9: 223-226, 236. 1987",
+       "stabilis_bibliography": [
+        "1232"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "40 >> 240 mg/ml",
+       "other_concentration": "40 >> 180 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Sodium chloride 0.9%",
+       "reference_short": "Thalhammer 2005 (3091)",
+       "reference": "Thalhammer F, Maier-Salamon A, Jäger W. Wien Med Wochenschr ; 155, 13-14: 337-343. 2005",
+       "stabilis_bibliography": [
+        "3091"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": "None",
+       "reference_short": "Janknegt 1989 (1357)",
+       "reference": "Janknegt R, Schrouff GGM, Hooymans PM, Hermens WJHH, Lohman JJHM. Ann Pharmacotherapy ; 23: 91-92. 1989",
+       "stabilis_bibliography": [
+        "1357"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ciprofloxacin SmPC (3529)",
+       "reference": "Ciprofloxacin – Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3529"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — immediate precipitation",
+       "diluent": null,
+       "reference_short": "Flucloxacillin SmPC (3522)",
+       "reference": "Flucloxacillin - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3522"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin SmPC (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "250 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": "Glucose 5%",
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother ; 68: 1179-1182. 2013",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 8,
+      "compatible": 2,
+      "incompatible": 6,
+      "pairs_with_data": 6,
+      "pairs_without_data": [
+       "Amoxicillin / clavulanic acid",
+       "Ampicillin / sulbactam",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftriaxone",
+       "Cefuroxime",
+       "Clindamycin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Linezolid",
+       "Meropenem",
+       "Metronidazole",
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1232",
+       "citation": "Beatson C, Taylor A. Br J Pharm Pract ; 9: 223-226, 236. 1987"
+      },
+      {
+       "record": "1357",
+       "citation": "Janknegt R, Schrouff GGM, Hooymans PM, Hermens WJHH, Lohman JJHM. Ann Pharmacotherapy ; 23: 91-92. 1989"
+      },
+      {
+       "record": "3091",
+       "citation": "Thalhammer F, Maier-Salamon A, Jäger W. Wien Med Wochenschr ; 155, 13-14: 337-343. 2005"
+      },
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother ; 68: 1179-1182. 2013"
+      },
+      {
+       "record": "3522",
+       "citation": "Flucloxacillin - Summary of Product Characteristics"
+      },
+      {
+       "record": "3529",
+       "citation": "Ciprofloxacin – Summary of Product Characteristics"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years. Do not store above 25 C.",
+     "source": "smpc-flucloxacillin-1g",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "reconstituted": {
+     "value": "Chemical and physical in-use stability demonstrated for 24 hours at 2-8 C.",
+     "source": "smpc-flucloxacillin-1g",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": null,
+    "source": null,
+    "status": "pending",
+    "note": "The reconstitution volume and diluent were not captured from the sections read."
+   },
+   "dosing": {
+    "adult": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The adult dose schedule was not captured from the text read."
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     250,
+     500,
+     1000,
+     2000
+    ],
+    "reconstituted_concentration": null,
+    "calculable": false,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [],
+    "source": "smpc-flucloxacillin-1g",
+    "note": "The reconstitution volume was not captured, so the calculator cannot derive a volume from the record.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 10,
+    "fields_pending": 3,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  },
+  "benzylpenicillin": {
+   "id": "benzylpenicillin",
+   "generic_name": "Benzylpenicillin",
+   "atc": {
+    "value": "J01CE01",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, penicillin",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Pneumonia",
+     "Meningitis",
+     "Endocarditis",
+     "Cellulitis and other skin infections",
+     "Gas gangrene",
+     "Diphtheria, anthrax, tetanus and other specific infections",
+     "The formulary lists the full set under its indications section"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "600 mg (1 MIU)"
+     },
+     {
+      "strength": "3 g"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Benzyl penicillin 1 m.i.u. vial",
+     "name_ar": "بنزيل بنسلين 1مليون وحدة دولية فيال",
+     "manufacturer": "Misr",
+     "price_egp": "15",
+     "availability": "Availability unknown",
+     "source": "eg-benzylpenicillin-1miu",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The full diluent list was not captured from the sections read."
+    },
+    "incompatibilities": {
+     "value": "Must not be given through the same syringe or giving set as amphotericin B, cimetidine, cytarabine, flucloxacillin, hydroxyzine, methylprednisolone or promethazine.",
+     "source": "smpc-benzylpenicillin-600",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 5 of the 23 other antibiotics in this module (2 compatible, 4 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Ampicillin, Clindamycin, Linezolid, Ertapenem, Teicoplanin, Amoxicillin / clavulanic acid, Cefoperazone / sulbactam.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine SmPC (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Ciprofloxacin SmPC (3529)",
+       "reference": "Ciprofloxacin – Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3529"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin SmPC (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin SmPC (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Levofloxacin",
+       "this_concentration": "0.5 MUI/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Glucose 5%",
+       "reference_short": "Saltsmann 1999 (1072)",
+       "reference": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm ; 56: 1458-1459. 1999",
+       "stabilis_bibliography": [
+        "1072"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "0.5 MUI/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": "Water for Injection",
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 6,
+      "compatible": 2,
+      "incompatible": 4,
+      "pairs_with_data": 5,
+      "pairs_without_data": [
+       "Amoxicillin / clavulanic acid",
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftazidime",
+       "Ceftriaxone",
+       "Cefuroxime",
+       "Clindamycin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Imipenem / Cilastatin",
+       "Linezolid",
+       "Metronidazole",
+       "Piperacillin / Tazobactam",
+       "Teicoplanin",
+       "Vancomycin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1072",
+       "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm ; 56: 1458-1459. 1999"
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics"
+      },
+      {
+       "record": "3529",
+       "citation": "Ciprofloxacin – Summary of Product Characteristics"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 36 months. Store below 25 C.",
+     "source": "smpc-benzylpenicillin-600",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "reconstituted": {
+     "value": "From a microbiological point of view use immediately; in-use storage is the user's responsibility.",
+     "source": "smpc-benzylpenicillin-600",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "For patients who must not receive extra sodium, do not reconstitute in sodium-containing liquids such as sodium chloride injection or Ringer's solution.",
+    "source": "smpc-benzylpenicillin-600",
+    "status": "verified",
+    "section": "4.4 and 6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": null,
+     "source": null,
+     "status": "pending",
+     "note": "The adult dose schedule was not captured from the text read."
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     600,
+     3000
+    ],
+    "reconstituted_concentration": null,
+    "calculable": false,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [],
+    "source": "smpc-benzylpenicillin-600",
+    "note": "The reconstitution volume was not captured, so the calculator cannot derive a volume from the record.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 11,
+    "fields_pending": 2,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 23,
-  "egyptian_products": 213,
-  "fields_verified": 495,
-  "fields_pending": 48,
+  "drugs": 27,
+  "egyptian_products": 217,
+  "fields_verified": 536,
+  "fields_pending": 60,
   "fields_no_data": 20,
   "fields_not_applicable": 0
  },
