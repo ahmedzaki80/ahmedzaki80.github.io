@@ -820,6 +820,51 @@
    "url": "https://drugs.doseshq.com/en/drugs/055362fb-eeb7-4340-8104-5cd9adc6ca9b/rifocin-250mg-1-amp",
    "read": "2026-12-30",
    "note": "Market listing, not regulator-confirmed."
+  },
+  "smpc-zavicefta-2-05": {
+   "type": "uk_smpc",
+   "title": "Zavicefta 2 g/0.5 g powder for concentrate for solution for infusion - Summary of Product Characteristics",
+   "url": "https://www.medicines.org.uk/emc/product/2465/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 4.1, 4.2, 6.2, 6.3, 6.4, 6.6."
+  },
+  "smpc-zinforo-600": {
+   "type": "uk_smpc",
+   "title": "Zinforo 600 mg powder for concentrate for solution for infusion - Summary of Product Characteristics",
+   "url": "https://www.medicines.org.uk/emc/product/4297/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 4.1, 4.2, 6.2, 6.3, 6.4, 6.6."
+  },
+  "smpc-zerbaxa-1-05": {
+   "type": "uk_smpc",
+   "title": "Zerbaxa 1 g/0.5 g powder for concentrate for solution for infusion - Summary of Product Characteristics",
+   "url": "https://www.medicines.org.uk/emc/product/5009/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 4.1, 4.2, 6.2, 6.3, 6.4, 6.6."
+  },
+  "eg-zavicefta-2-05": {
+   "type": "market_listing",
+   "title": "Zavicefta 2/0.5 gm conc. i.v. inf. vial (Glaxo Smithkline / Pfizer)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/75c0d9cc-d53d-4f2e-a340-ccddd9c6b4f4/zavicefta-2-0-5-gm-conc-i-v-inf-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-zinforo-600": {
+   "type": "market_listing",
+   "title": "Zinforo 600 mg powder for i.v. infusion vial (Pfizer)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/83e7d0e8-b335-49c0-bced-803d95ba8305/zinforo-600-mg-powder-for-iv-inf-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-zerbaxa-1-05": {
+   "type": "market_listing",
+   "title": "Zerbaxa 1000/500mg vial (Ramco)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/d531abd5-4c40-4d99-a02f-0fbe6c718291/zerbaxa-1000-500mg-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
   }
  },
  "drug_order": [
@@ -860,7 +905,10 @@
   "clarithromycin",
   "thiamphenicol",
   "lincomycin",
-  "rifampicin"
+  "rifampicin",
+  "ceftazidime-avibactam",
+  "ceftaroline",
+  "ceftolozane-tazobactam"
  ],
  "drugs": {
   "meropenem": {
@@ -1251,7 +1299,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 37 other antibiotics in this module (18 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 12 pairs of the 40 other antibiotics in this module (20 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -1495,13 +1543,37 @@
        "stabilis_bibliography": [
         "4319"
        ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "25 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 20,
-      "compatible": 18,
+      "entries": 22,
+      "compatible": 20,
       "incompatible": 2,
-      "pairs_with_data": 10,
+      "pairs_with_data": 12,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -1513,6 +1585,7 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Cefuroxime",
        "Cephradine",
        "Chloramphenicol",
@@ -1546,6 +1619,10 @@
        "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
       },
       {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
+      },
+      {
        "record": "3997",
        "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
       },
@@ -1556,6 +1633,10 @@
       {
        "record": "4389",
        "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213"
+      },
+      {
+       "record": "5238",
+       "citation": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026"
       }
      ]
     },
@@ -2020,7 +2101,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 37 other antibiotics in this module (15 compatible entries, 16 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
+     "value": "Stabilis 4.0 holds Y-site results for 9 pairs of the 40 other antibiotics in this module (16 compatible entries, 16 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -2398,13 +2479,25 @@
        "stabilis_bibliography": [
         "81"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "40/5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 31,
-      "compatible": 15,
+      "entries": 32,
+      "compatible": 16,
       "incompatible": 16,
-      "pairs_with_data": 8,
+      "pairs_with_data": 9,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -2416,7 +2509,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -2485,6 +2580,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "3841",
@@ -3079,7 +3178,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 12 pairs of the 37 other antibiotics in this module (30 compatible entries, 31 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Metronidazole, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 14 pairs of the 40 other antibiotics in this module (35 compatible entries, 35 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Cefuroxime, Cephradine, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Metronidazole, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -3815,13 +3914,121 @@
        "stabilis_bibliography": [
         "3588"
        ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "8 & 20 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "25 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": null,
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "20 & 40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "8 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "5 & 10 mg/ml",
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
       }
      ],
      "coverage": {
-      "entries": 61,
-      "compatible": 30,
-      "incompatible": 31,
-      "pairs_with_data": 12,
+      "entries": 70,
+      "compatible": 35,
+      "incompatible": 35,
+      "pairs_with_data": 14,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -3833,6 +4040,7 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Cefuroxime",
        "Cephradine",
        "Ciprofloxacin",
@@ -3936,6 +4144,10 @@
        "citation": "Vancomycine (Vancocin®) - Résumé des caractéristiques du produit. Sandoz 2011"
       },
       {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
+      },
+      {
        "record": "3841",
        "citation": "Nicholas O?Donnell J, Venkatesan N, Manek M, Rhodes N.J, Scheetz M.H. Am J Health-Syst Pharm 2016;73:241-246"
       },
@@ -3962,6 +4174,10 @@
       {
        "record": "4957",
        "citation": "Stabilis newsletter 69 (June 2025), no primary study cited"
+      },
+      {
+       "record": "5238",
+       "citation": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026"
       },
       {
        "record": "81",
@@ -4924,7 +5140,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 37 other antibiotics in this module (3 compatible entries, 7 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 40 other antibiotics in this module (4 compatible entries, 7 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -5050,13 +5266,25 @@
        "stabilis_bibliography": [
         "99"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 10,
-      "compatible": 3,
+      "entries": 11,
+      "compatible": 4,
       "incompatible": 7,
-      "pairs_with_data": 6,
+      "pairs_with_data": 7,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -5068,7 +5296,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Cefuroxime",
        "Cephradine",
        "Chloramphenicol",
@@ -5115,6 +5345,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "4319",
@@ -5749,7 +5983,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 37 other antibiotics in this module (8 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 40 other antibiotics in this module (9 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -5899,13 +6133,25 @@
        "stabilis_bibliography": [
         "3548"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 12,
-      "compatible": 8,
+      "entries": 13,
+      "compatible": 9,
       "incompatible": 4,
-      "pairs_with_data": 3,
+      "pairs_with_data": 4,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -5918,7 +6164,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -5971,6 +6219,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "4957",
@@ -6688,7 +6940,7 @@
      "note": "Compatible at concentrations between 1 and 40 mg/mL."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 37 other antibiotics in this module (14 compatible entries, 13 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 40 other antibiotics in this module (15 compatible entries, 13 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -7020,13 +7272,25 @@
        "stabilis_bibliography": [
         "99"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 27,
-      "compatible": 14,
+      "entries": 28,
+      "compatible": 15,
       "incompatible": 13,
-      "pairs_with_data": 7,
+      "pairs_with_data": 8,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -7038,6 +7302,8 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -7116,6 +7382,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "3883",
@@ -7526,7 +7796,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 37 other antibiotics in this module (3 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 40 other antibiotics in this module (5 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -7590,13 +7860,37 @@
        "stabilis_bibliography": [
         "99"
        ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "25 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "5/5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 5,
-      "compatible": 3,
+      "entries": 7,
+      "compatible": 5,
       "incompatible": 2,
-      "pairs_with_data": 5,
+      "pairs_with_data": 7,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -7608,6 +7902,7 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
@@ -7642,12 +7937,20 @@
        "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
       },
       {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
+      },
+      {
        "record": "3997",
        "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
       },
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "5238",
+       "citation": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026"
       },
       {
        "record": "99",
@@ -8169,7 +8472,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 37 other antibiotics in this module (11 compatible entries, 10 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
+     "value": "Stabilis 4.0 holds Y-site results for 14 pairs of the 40 other antibiotics in this module (13 compatible entries, 13 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -8427,13 +8730,73 @@
        "stabilis_bibliography": [
         "3549"
        ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine 2012 (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine 2012 (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine 2012 (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
       }
      ],
      "coverage": {
-      "entries": 21,
-      "compatible": 11,
-      "incompatible": 10,
-      "pairs_with_data": 11,
+      "entries": 26,
+      "compatible": 13,
+      "incompatible": 13,
+      "pairs_with_data": 14,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -8481,6 +8844,10 @@
        "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
       },
       {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
+      {
        "record": "3332",
        "citation": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012"
       },
@@ -8507,6 +8874,10 @@
       {
        "record": "3586",
        "citation": "Piperacilline tazobactam Actavis® - Résumé des caractéristiques du produit 2010"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "3883",
@@ -8937,7 +9308,7 @@
      "note": "No mixing statement was captured from the SmPC sections read."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 37 other antibiotics in this module (12 compatible entries, 6 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
+     "value": "Stabilis 4.0 holds Y-site results for 13 pairs of the 40 other antibiotics in this module (14 compatible entries, 12 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -9165,13 +9536,109 @@
        "stabilis_bibliography": [
         "99"
        ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin 2015 (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin 2011 (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin 2015 (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin 2011 (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin 2015 (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin 2011 (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011",
+       "stabilis_bibliography": [
+        "3520"
+       ]
       }
      ],
      "coverage": {
-      "entries": 18,
-      "compatible": 12,
-      "incompatible": 6,
-      "pairs_with_data": 10,
+      "entries": 26,
+      "compatible": 14,
+      "incompatible": 12,
+      "pairs_with_data": 13,
       "pairs_without_data": [
        "Amikacin",
        "Amoxicillin / clavulanic acid",
@@ -9232,6 +9699,10 @@
        "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
       },
       {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
+      {
        "record": "3332",
        "citation": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012"
       },
@@ -9262,6 +9733,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "3883",
@@ -9635,7 +10110,7 @@
      "note": "Section 6.2, read 2026-12-29."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 37 other antibiotics in this module (3 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 40 other antibiotics in this module (5 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -9687,13 +10162,37 @@
        "stabilis_bibliography": [
         "1800"
        ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 4,
-      "compatible": 3,
+      "entries": 6,
+      "compatible": 5,
       "incompatible": 1,
-      "pairs_with_data": 4,
+      "pairs_with_data": 6,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -9707,6 +10206,7 @@
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -9738,6 +10238,14 @@
       {
        "record": "1800",
        "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
+      {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       }
      ]
     },
@@ -10062,7 +10570,7 @@
      "note": "The SmPC does not state a general mixing rule for colistimethate in the sections read."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 37 other antibiotics in this module (6 compatible entries, 0 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 40 other antibiotics in this module (7 compatible entries, 0 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -10138,13 +10646,25 @@
        "stabilis_bibliography": [
         "3997"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "4.5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 6,
-      "compatible": 6,
+      "entries": 7,
+      "compatible": 7,
       "incompatible": 0,
-      "pairs_with_data": 5,
+      "pairs_with_data": 6,
       "pairs_without_data": [
        "Amikacin",
        "Amoxicillin / clavulanic acid",
@@ -10159,6 +10679,8 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -10181,6 +10703,10 @@
       ]
      },
      "citations": [
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
+      },
       {
        "record": "3997",
        "citation": "Katip W. Am J Health-Syst Pharm 2017;74:14:1099-1102"
@@ -10582,7 +11108,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 37 other antibiotics in this module (3 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Azithromycin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 40 other antibiotics in this module (4 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Azithromycin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -10670,13 +11196,25 @@
        "stabilis_bibliography": [
         "99"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "20/10 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 7,
-      "compatible": 3,
+      "entries": 8,
+      "compatible": 4,
       "incompatible": 4,
-      "pairs_with_data": 4,
+      "pairs_with_data": 5,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -10688,7 +11226,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -10729,6 +11269,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "99",
@@ -10892,7 +11436,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 37 other antibiotics in this module (9 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 40 other antibiotics in this module (9 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -11091,7 +11635,10 @@
        "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -11341,7 +11888,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 37 other antibiotics in this module (9 compatible entries, 5 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 40 other antibiotics in this module (10 compatible entries, 5 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -11511,13 +12058,25 @@
        "stabilis_bibliography": [
         "99"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 14,
-      "compatible": 9,
+      "entries": 15,
+      "compatible": 10,
       "incompatible": 5,
-      "pairs_with_data": 7,
+      "pairs_with_data": 8,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -11529,7 +12088,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -11575,6 +12136,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "4254",
@@ -11757,7 +12322,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 13 pairs of the 37 other antibiotics in this module (26 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 16 pairs of the 40 other antibiotics in this module (29 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -12143,13 +12708,49 @@
        "stabilis_bibliography": [
         "1035"
        ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "25 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 32,
-      "compatible": 26,
+      "entries": 35,
+      "compatible": 29,
       "incompatible": 6,
-      "pairs_with_data": 13,
+      "pairs_with_data": 16,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -12219,6 +12820,10 @@
        "citation": "Jim LK. Ann Pharmacotherapy ; 27: 704-707. 1993"
       },
       {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
+      {
        "record": "3547",
        "citation": "Title : Aztréonam (Azactam®) - Résumé des caractéristiques du produit Sanofi-Aventis France  2011"
       },
@@ -12231,12 +12836,20 @@
        "citation": "Metronidazole (Flagyl®) - Summary of Product Characteristics"
       },
       {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
+      },
+      {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
       },
       {
        "record": "434",
        "citation": "Goodwin SD, Nix DE, Heyd A, Wilton JH. Am J Hosp Pharm ; 48: 2166-2171. 1991"
+      },
+      {
+       "record": "5238",
+       "citation": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026"
       },
       {
        "record": "631",
@@ -12422,7 +13035,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 37 other antibiotics in this module (18 compatible entries, 11 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 12 pairs of the 40 other antibiotics in this module (20 compatible entries, 11 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -12772,13 +13385,37 @@
        "stabilis_bibliography": [
         "285"
        ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 29,
-      "compatible": 18,
+      "entries": 31,
+      "compatible": 20,
       "incompatible": 11,
-      "pairs_with_data": 10,
+      "pairs_with_data": 12,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -12789,6 +13426,7 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -12831,6 +13469,10 @@
        "citation": "Jim LK. Ann Pharmacotherapy ; 27: 704-707. 1993"
       },
       {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
+      {
        "record": "3385",
        "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. J Antimicrob Chemother ; 68: 1179-1182. 2013"
       },
@@ -12841,6 +13483,10 @@
       {
        "record": "3529",
        "citation": "Ciprofloxacin – Summary of Product Characteristics"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "3883",
@@ -13021,7 +13667,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 37 other antibiotics in this module (14 compatible entries, 9 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 40 other antibiotics in this module (14 compatible entries, 9 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -13316,7 +13962,10 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -13565,7 +14214,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 16 pairs of the 37 other antibiotics in this module (37 compatible entries, 8 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 17 pairs of the 40 other antibiotics in this module (38 compatible entries, 8 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftazidime / avibactam, Ceftolozane / tazobactam, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -14107,13 +14756,25 @@
        "stabilis_bibliography": [
         "432"
        ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
       }
      ],
      "coverage": {
-      "entries": 45,
-      "compatible": 37,
+      "entries": 46,
+      "compatible": 38,
       "incompatible": 8,
-      "pairs_with_data": 16,
+      "pairs_with_data": 17,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin / sulbactam",
@@ -14121,6 +14782,8 @@
        "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Cefuroxime",
        "Cephradine",
        "Chloramphenicol",
@@ -14154,6 +14817,10 @@
       {
        "record": "1925",
        "citation": "Trissel LA , Williams KY, Gilbert DL. J Am Pharm Assoc ; 40: 515-519. 2000"
+      },
+      {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
       },
       {
        "record": "3526",
@@ -14372,7 +15039,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 17 pairs of the 37 other antibiotics in this module (25 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Ertapenem, Flucloxacillin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 18 pairs of the 40 other antibiotics in this module (26 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Ertapenem, Flucloxacillin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -14698,13 +15365,25 @@
        "stabilis_bibliography": [
         "1925"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 27,
-      "compatible": 25,
+      "entries": 28,
+      "compatible": 26,
       "incompatible": 2,
-      "pairs_with_data": 17,
+      "pairs_with_data": 18,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Azithromycin",
@@ -14714,6 +15393,8 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime / avibactam",
        "Cefuroxime",
        "Cephradine",
        "Chloramphenicol",
@@ -14752,6 +15433,10 @@
       {
        "record": "3560",
        "citation": "Linezolid (Zyvox®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "3997",
@@ -14922,7 +15607,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 37 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 40 other antibiotics in this module (3 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -14960,13 +15645,25 @@
        "stabilis_bibliography": [
         "4319"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 3,
-      "compatible": 2,
+      "entries": 4,
+      "compatible": 3,
       "incompatible": 1,
-      "pairs_with_data": 3,
+      "pairs_with_data": 4,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -14980,7 +15677,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -15008,6 +15707,10 @@
       {
        "record": "3549",
        "citation": "Amikacine B Braun - Résumé des caractéristiques du produit"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "3997",
@@ -15176,7 +15879,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 37 other antibiotics in this module (0 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 40 other antibiotics in this module (0 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Thiamphenicol, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -15246,6 +15949,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -15428,7 +16134,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 18 pairs of the 37 other antibiotics in this module (16 compatible entries, 9 incompatible entries). No study is recorded for: Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Flucloxacillin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 18 pairs of the 40 other antibiotics in this module (16 compatible entries, 9 incompatible entries). No study is recorded for: Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Ceftolozane / tazobactam, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Flucloxacillin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -15745,6 +16451,9 @@
        "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Cefuroxime",
        "Cephradine",
        "Chloramphenicol",
@@ -16138,7 +16847,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 37 other antibiotics in this module (10 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 12 pairs of the 40 other antibiotics in this module (11 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -16356,13 +17065,25 @@
        "stabilis_bibliography": [
         "99"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 18,
-      "compatible": 10,
+      "entries": 19,
+      "compatible": 11,
       "incompatible": 8,
-      "pairs_with_data": 11,
+      "pairs_with_data": 12,
       "pairs_without_data": [
        "Ampicillin",
        "Ampicillin / sulbactam",
@@ -16373,7 +17094,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cephradine",
        "Chloramphenicol",
@@ -16432,6 +17155,10 @@
       {
        "record": "3824",
        "citation": "Boudi S, Roy H, Forest JM, Leclair G. Pharmactuel 2023;56,3:91-98 2023"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "4319",
@@ -16594,7 +17321,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 37 other antibiotics in this module (12 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Lincomycin, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 40 other antibiotics in this module (12 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Lincomycin, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -16853,7 +17580,10 @@
        "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -17088,7 +17818,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 37 other antibiotics in this module (2 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 40 other antibiotics in this module (2 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -17205,6 +17935,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -17401,7 +18134,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 37 other antibiotics in this module (2 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 40 other antibiotics in this module (3 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -17475,13 +18208,25 @@
        "stabilis_bibliography": [
         "4319"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "0.1 MUI/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 6,
-      "compatible": 2,
+      "entries": 7,
+      "compatible": 3,
       "incompatible": 4,
-      "pairs_with_data": 5,
+      "pairs_with_data": 6,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -17494,7 +18239,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -17537,6 +18284,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "4319",
@@ -18085,7 +18836,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 1 pair of the 37 other antibiotics in this module (0 compatible entries, 1 incompatible entry). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 2 pairs of the 40 other antibiotics in this module (1 compatible entry, 1 incompatible entry). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag.",
      "studies": [
       {
@@ -18099,13 +18850,25 @@
        "stabilis_bibliography": [
         "3385"
        ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "1,6 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
       }
      ],
      "coverage": {
-      "entries": 1,
-      "compatible": 0,
+      "entries": 2,
+      "compatible": 1,
       "incompatible": 1,
-      "pairs_with_data": 1,
+      "pairs_with_data": 2,
       "pairs_without_data": [
        "Amikacin",
        "Amoxicillin / clavulanic acid",
@@ -18121,6 +18884,8 @@
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -18146,6 +18911,10 @@
       ]
      },
      "citations": [
+      {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
       {
        "record": "3385",
        "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. Stability and compatibility of vancomycin for administration by continuous infusion. J Antimicrob Chemother ; 68: 1179-1182. 2013"
@@ -18320,7 +19089,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 13 pairs of the 37 other antibiotics in this module (2 compatible entries, 11 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 15 pairs of the 40 other antibiotics in this module (4 compatible entries, 11 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftazidime / avibactam, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -18478,13 +19247,37 @@
        "stabilis_bibliography": [
         "1800"
        ]
+      },
+      {
+       "other_drug": "Ceftaroline fosamil",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "2,22 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 13,
-      "compatible": 2,
+      "entries": 15,
+      "compatible": 4,
       "incompatible": 11,
-      "pairs_with_data": 13,
+      "pairs_with_data": 15,
       "pairs_without_data": [
        "Ampicillin",
        "Ampicillin / sulbactam",
@@ -18495,6 +19288,7 @@
        "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
+       "Ceftazidime / avibactam",
        "Cephradine",
        "Chloramphenicol",
        "Clarithromycin",
@@ -18518,8 +19312,16 @@
        "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
       },
       {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
+      {
        "record": "3824",
        "citation": "Boudi S, Roy H, Forest JM, Leclair G. Compatibilité physique de l'association amoxicilline-acide clavulanique en injection avec plusieurs autres médicaments lors d'une administration en Y. Pharmactuel 2023;56,3:91-98 2023"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       },
       {
        "record": "4319",
@@ -18681,7 +19483,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 37 other antibiotics in this module (3 compatible entries, 0 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 40 other antibiotics in this module (4 compatible entries, 0 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -18719,13 +19521,25 @@
        "stabilis_bibliography": [
         "3332"
        ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 3,
-      "compatible": 3,
+      "entries": 4,
+      "compatible": 4,
       "incompatible": 0,
-      "pairs_with_data": 3,
+      "pairs_with_data": 4,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -18739,7 +19553,9 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -18767,6 +19583,10 @@
       {
        "record": "3332",
        "citation": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
       }
      ]
     }
@@ -18930,7 +19750,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 18 pairs of the 37 other antibiotics in this module (33 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 20 pairs of the 40 other antibiotics in this module (36 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Ceftaroline fosamil, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -19400,13 +20220,49 @@
        "stabilis_bibliography": [
         "94"
        ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "25 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime / avibactam",
+       "this_concentration": "10 & 20 mg/ml",
+       "other_concentration": "8,25 & 50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "O'Donnell 1580 (4548)",
+       "reference": "O'Donnell J.N, Xu A, Lodise T.P. Intravenous Compatibility of Ceftazidime/Avibactam and Aztreonam Using Simulated and Actual Y-site Administration. Clin Ther ; 42, 8: 1580-1586. 2020",
+       "stabilis_bibliography": [
+        "4548"
+       ]
+      },
+      {
+       "other_drug": "Ceftolozane / tazobactam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "10/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
       }
      ],
      "coverage": {
-      "entries": 39,
-      "compatible": 33,
+      "entries": 42,
+      "compatible": 36,
       "incompatible": 6,
-      "pairs_with_data": 18,
+      "pairs_with_data": 20,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Azithromycin",
@@ -19414,6 +20270,7 @@
        "Cefepime",
        "Cefoperazone",
        "Cefoperazone / sulbactam",
+       "Ceftaroline fosamil",
        "Cephradine",
        "Chloramphenicol",
        "Clarithromycin",
@@ -19463,6 +20320,10 @@
        "citation": "Title : Amikacine B Braun - Résumé des caractéristiques du produit. B Braun  2012"
       },
       {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
+      },
+      {
        "record": "419",
        "citation": "Stabilis record 419"
       },
@@ -19487,8 +20348,16 @@
        "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Compatibilité physique des médicaments administrés en Y aux soins intensifs, en particulier la dexmédétomidine, le lévosimendan et la kétamine. Pharmactuel ;52,4:206-213 2019"
       },
       {
+       "record": "4548",
+       "citation": "O'Donnell J.N, Xu A, Lodise T.P. Intravenous Compatibility of Ceftazidime/Avibactam and Aztreonam Using Simulated and Actual Y-site Administration. Clin Ther ; 42, 8: 1580-1586. 2020"
+      },
+      {
        "record": "500",
        "citation": "Tucker DR, Sieradzan R. Visual compatibility of ciprofloxacin lactate with five broad-spectrum antimicrobial agents during simulated Y-site injection. Am J Hosp Pharm ; 45: 1910-1911. 1988"
+      },
+      {
+       "record": "5238",
+       "citation": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026"
       },
       {
        "record": "644",
@@ -19667,7 +20536,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 2 pairs of the 37 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "value": "Stabilis 4.0 holds Y-site results for 2 pairs of the 40 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Lincomycin, Linezolid, Meropenem, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -19726,7 +20595,10 @@
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
+       "Ceftaroline fosamil",
        "Ceftazidime",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
        "Ceftriaxone",
        "Cefuroxime",
        "Cephradine",
@@ -20486,14 +21358,1283 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0
    }
+  },
+  "ceftazidime-avibactam": {
+   "id": "ceftazidime-avibactam",
+   "generic_name": "Ceftazidime / avibactam",
+   "atc": {
+    "value": "J01DD52",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Cephalosporin combination, third-generation cephalosporin with a beta-lactamase inhibitor",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Complicated intra-abdominal infection",
+     "Complicated urinary tract infection, including pyelonephritis",
+     "Hospital-acquired pneumonia, including ventilator-associated pneumonia",
+     "Bacteraemia associated with, or suspected to be associated with, any of the above",
+     "Infections due to aerobic Gram-negative organisms in patients with limited treatment options"
+    ],
+    "source": "smpc-zavicefta-2-05",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states the last indication is for adults and paediatric patients from birth with limited treatment options."
+   },
+   "formulations": {
+    "value": [
+     "Powder for concentrate for solution for infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "2 g ceftazidime with 0.5 g avibactam (fixed 4:1)"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "note": "The SmPC states doses are expressed as total grams of the combination, and that dosage recommendations are based on the ceftazidime component only."
+   },
+   "route": {
+    "value": "Intravenous infusion",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Zavicefta 2/0.5 gm conc. i.v. inf. vial",
+     "name_ar": "زافيسيفتا 2/0.5جم فيال وريد",
+     "manufacturer": "Glaxo Smithkline / Pfizer",
+     "price_egp": "3631",
+     "availability": "Availability unknown",
+     "source": "eg-zavicefta-2-05",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The SmPC section 6.6 gives preparation instructions for infusion bags and syringes and states a final ceftazidime concentration of 8 to 40 mg/mL, but the fluid list itself was not captured in the text read, so no fluid list is recorded here."
+    },
+    "incompatibilities": {
+     "value": "The compatibility of Zavicefta with other medicines has not been established. It must not be mixed with or physically added to solutions containing other medicinal products, and must not be mixed with other medicines except the diluents in section 6.6.",
+     "source": "smpc-zavicefta-2-05",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 40 other antibiotics in this module (8 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Lincomycin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine 2012 (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin 2015 (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin 2011 (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": "25 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "25 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "25 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "8,25 & 50 mg/ml",
+       "other_concentration": "10 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "O'Donnell 1580 (4548)",
+       "reference": "O'Donnell J.N, Xu A, Lodise T.P. Intravenous Compatibility of Ceftazidime/Avibactam and Aztreonam Using Simulated and Actual Y-site Administration. Clin Ther ; 42, 8: 1580-1586. 2020",
+       "stabilis_bibliography": [
+        "4548"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "25 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "8 & 20 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "25 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Chen 2026 (5238)",
+       "reference": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026",
+       "stabilis_bibliography": [
+        "5238"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": null,
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "20 & 40 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "8 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 14,
+      "compatible": 8,
+      "incompatible": 6,
+      "pairs_with_data": 7,
+      "pairs_without_data": [
+       "Amoxicillin / clavulanic acid",
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime",
+       "Ceftolozane / tazobactam",
+       "Ceftriaxone",
+       "Cefuroxime",
+       "Cephradine",
+       "Chloramphenicol",
+       "Ciprofloxacin",
+       "Clarithromycin",
+       "Clindamycin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Levofloxacin",
+       "Lincomycin",
+       "Linezolid",
+       "Moxifloxacin",
+       "Piperacillin / Tazobactam",
+       "Rifampicin",
+       "Teicoplanin",
+       "Thiamphenicol",
+       "Tigecycline"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3984",
+       "citation": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017"
+      },
+      {
+       "record": "4548",
+       "citation": "O'Donnell J.N, Xu A, Lodise T.P. Intravenous Compatibility of Ceftazidime/Avibactam and Aztreonam Using Simulated and Actual Y-site Administration. Clin Ther ; 42, 8: 1580-1586. 2020"
+      },
+      {
+       "record": "5238",
+       "citation": "Chen F, Ding H, Liu S, Chen Z, Tang L, Tong T. Physical compatibility of ceftazidime-avibactam withselected intravenous antimicrobials in simulated Y-site administration EJHP ;33:171–175.  2026"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Dry powder: 3 years.",
+     "source": "smpc-zavicefta-2-05",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "reconstituted": {
+     "value": "The reconstituted vial should be used immediately; the total time from starting reconstitution to completing preparation of the infusion must not exceed 30 minutes.",
+     "source": "smpc-zavicefta-2-05",
+     "status": "verified",
+     "section": "6.3 and 6.6"
+    },
+    "after_dilution": {
+     "value": "At a ceftazidime concentration of 8 mg/mL: up to 12 hours at 2-8 C followed by up to 4 hours at not more than 25 C. At 8 to 40 mg/mL: up to 4 hours at not more than 25 C.",
+     "source": "smpc-zavicefta-2-05",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The SmPC gives doses by creatinine clearance bands in tables that were not captured in the text read, so no renal band is recorded rather than inferred from the normal-function dose."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Reconstitute the powder with water for injections and dilute the concentrate immediately before use, to a final ceftazidime concentration of 8 to 40 mg/mL. Each vial is for single use, and the whole preparation must be finished within 30 minutes of starting reconstitution.",
+    "source": "smpc-zavicefta-2-05",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": "For adults with creatinine clearance above 50 mL/min: 2 g/0.5 g every 8 hours by 2-hour infusion. Duration 5 to 14 days for complicated intra-abdominal infection, 5 to 10 days for complicated urinary tract infection, and 7 to 14 days for hospital-acquired or ventilator-associated pneumonia. Give with metronidazole when anaerobic pathogens are involved, and with a Gram-positive agent when these are involved.",
+     "source": "smpc-zavicefta-2-05",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     2500
+    ],
+    "reconstituted_concentration": null,
+    "calculable": false,
+    "infusion_min": 8,
+    "infusion_max": 40,
+    "diluents": [],
+    "source": "smpc-zavicefta-2-05",
+    "note": "The SmPC states the final ceftazidime concentration range of 8 to 40 mg/mL but the dilution volumes were not captured in the text read, so the calculator does not derive a volume. Vial strength is the total of ceftazidime plus avibactam.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 13,
+    "fields_pending": 0,
+    "fields_no_data": 2,
+    "fields_not_applicable": 0
+   }
+  },
+  "ceftaroline": {
+   "id": "ceftaroline",
+   "generic_name": "Ceftaroline fosamil",
+   "atc": {
+    "value": "J01DI02",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (fifth generation)",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Complicated skin and soft tissue infections",
+     "Community-acquired pneumonia"
+    ],
+    "source": "smpc-zinforo-600",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states these for neonates, infants, children, adolescents and adults."
+   },
+   "formulations": {
+    "value": [
+     "Powder for concentrate for solution for infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "400 mg"
+     },
+     {
+      "strength": "600 mg"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous infusion",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Zinforo 600 mg powder for i.v. infusion vial",
+     "name_ar": "زنفورو 600مجم 10 بودر فيال",
+     "manufacturer": "Pfizer",
+     "price_egp": "1103",
+     "availability": "Availability unknown",
+     "source": "eg-zinforo-600",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "Sodium chloride 0.9%",
+      "Dextrose 5%",
+      "Sodium chloride 0.45% with dextrose 2.5%",
+      "Lactated Ringer's solution"
+     ],
+     "source": "smpc-zinforo-600",
+     "status": "verified",
+     "section": "6.6",
+     "note": "The SmPC allows a 250 mL, 100 mL or 50 mL bag according to the patient's volume requirements."
+    },
+    "incompatibilities": {
+     "value": "Must not be mixed with other medicinal products except those in section 6.6.",
+     "source": "smpc-zinforo-600",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 40 other antibiotics in this module (8 compatible entries, 3 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftazidime / avibactam, Ceftolozane / tazobactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Clarithromycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Meropenem, Piperacillin / Tazobactam, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline, Vancomycin.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine 2012 (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin 2015 (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin 2011 (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Levofloxacin",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      },
+      {
+       "other_drug": "Moxifloxacin",
+       "this_concentration": "2,22 mg/ml",
+       "other_concentration": "1,6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Singh 2163 (3249)",
+       "reference": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011",
+       "stabilis_bibliography": [
+        "3249"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 11,
+      "compatible": 8,
+      "incompatible": 3,
+      "pairs_with_data": 8,
+      "pairs_without_data": [
+       "Amoxicillin / clavulanic acid",
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Aztreonam",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftazidime",
+       "Ceftazidime / avibactam",
+       "Ceftolozane / tazobactam",
+       "Ceftriaxone",
+       "Cefuroxime",
+       "Cephradine",
+       "Chloramphenicol",
+       "Clarithromycin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Imipenem / Cilastatin",
+       "Lincomycin",
+       "Linezolid",
+       "Meropenem",
+       "Piperacillin / Tazobactam",
+       "Rifampicin",
+       "Teicoplanin",
+       "Thiamphenicol",
+       "Tigecycline",
+       "Vancomycin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3249",
+       "citation": "Singh BM, Dedhiya MG, Dinunzio J, Chan P, Kupiec TC, Trissel LA, Laudano JB. Compatibility of ceftaroline fosamil for injection with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 68: 2163-2169. 2011"
+      },
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Dry powder: 3 years. Store below 30 C and keep in the original package to protect from light.",
+     "source": "smpc-zinforo-600",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "reconstituted": {
+     "value": "The reconstituted vial should be diluted immediately; the interval from starting reconstitution to completing the infusion must not exceed 30 minutes.",
+     "source": "smpc-zinforo-600",
+     "status": "verified",
+     "section": "6.3 and 6.6"
+    },
+    "after_dilution": {
+     "value": "Chemical and physical in-use stability demonstrated for up to 12 hours at 2-8 C and 6 hours at 25 C.",
+     "source": "smpc-zinforo-600",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The SmPC gives doses by creatinine clearance bands in tables that were not captured in the text read, so no renal band is recorded here."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Reconstitute with 20 mL of sterile water for injections, shake, and transfer to an infusion bag or bottle of a listed diluent. The infusion concentration must not exceed 12 mg/mL ceftaroline fosamil.",
+    "source": "smpc-zinforo-600",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": "Standard dose 600 mg every 12 hours by infusion over 5 to 60 minutes, for 5 to 14 days in complicated skin and soft tissue infection and 5 to 7 days in community-acquired pneumonia. High dose 600 mg every 8 hours over 120 minutes for skin infection confirmed or suspected to be caused by Staphylococcus aureus with a ceftaroline MIC of 2 or 4 mg/L.",
+     "source": "smpc-zinforo-600",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The SmPC states that infusion times under 60 minutes and the high-dose recommendation rest on pharmacokinetic and pharmacodynamic analyses only."
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     400,
+     600
+    ],
+    "reconstituted_concentration": null,
+    "calculable": false,
+    "infusion_min": null,
+    "infusion_max": 12,
+    "diluents": [
+     "0.9% sodium chloride",
+     "5% dextrose",
+     "0.45% sodium chloride with 2.5% dextrose",
+     "lactated Ringer's"
+    ],
+    "source": "smpc-zinforo-600",
+    "note": "The SmPC gives 20 mL of water for reconstitution and a ceiling of 12 mg/mL in the infusion bag, but the bag volume varies with the patient, so the calculator does not derive a volume. 600 mg in 20 mL is 30 mg/mL as the concentrate.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 0,
+    "fields_no_data": 1,
+    "fields_not_applicable": 0
+   }
+  },
+  "ceftolozane-tazobactam": {
+   "id": "ceftolozane-tazobactam",
+   "generic_name": "Ceftolozane / tazobactam",
+   "atc": {
+    "value": "J01DI54",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Cephalosporin combination with a beta-lactamase inhibitor",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Complicated intra-abdominal infection",
+     "Acute pyelonephritis",
+     "Complicated urinary tract infection",
+     "Hospital-acquired pneumonia, including ventilator-associated pneumonia (adults 18 years or older)"
+    ],
+    "source": "smpc-zerbaxa-1-05",
+    "status": "verified",
+    "section": "4.1"
+   },
+   "formulations": {
+    "value": [
+     "Powder for concentrate for solution for infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "1 g ceftolozane with 0.5 g tazobactam"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous infusion",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Zerbaxa 1000/500mg vial",
+     "name_ar": "زيرباكسا 1000/500مجم فيال",
+     "manufacturer": "Ramco",
+     "price_egp": "2600",
+     "availability": "Availability unknown",
+     "source": "eg-zerbaxa-1-05",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "0.9% sodium chloride"
+     ],
+     "source": "smpc-zerbaxa-1-05",
+     "status": "verified",
+     "section": "6.6",
+     "note": "The preparation instructions read use 0.9% sodium chloride for the infusion bag; the SmPC states no other fluid in the sections read."
+    },
+    "incompatibilities": {
+     "value": "Must not be mixed with other medicinal products except those in section 6.6.",
+     "source": "smpc-zerbaxa-1-05",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 22 pairs of the 40 other antibiotics in this module (23 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Cephradine, Chloramphenicol, Clarithromycin, Clindamycin, Flucloxacillin, Lincomycin, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Amikacine 2012 (3549)",
+       "reference": "Amikacine B Braun - Résumé des caractéristiques du produit 2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ampicillin / sulbactam",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "20/10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Cefazolin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Cefuroxime",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "30 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Gentamicin 2015 (3643)",
+       "reference": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015",
+       "stabilis_bibliography": [
+        "3643"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Cidomycin 2011 (3520)",
+       "reference": "Cidomycin - Summary of product Chracteristics 2011",
+       "stabilis_bibliography": [
+        "3520"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "5/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Cefepime",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Colistimethate sodium",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "4.5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Ertapenem",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Levofloxacin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Linezolid",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Benzylpenicillin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "0.1 MUI/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "40/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Tigecycline",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "1 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "10/5 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Thabit 2015 (3828)",
+       "reference": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015",
+       "stabilis_bibliography": [
+        "3828"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "15 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "15 mg/ml",
+       "other_concentration": "5 & 10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Meyer 2017 (3984)",
+       "reference": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017",
+       "stabilis_bibliography": [
+        "3984"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 27,
+      "compatible": 23,
+      "incompatible": 4,
+      "pairs_with_data": 22,
+      "pairs_without_data": [
+       "Amoxicillin / clavulanic acid",
+       "Ampicillin",
+       "Cefoperazone",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftaroline fosamil",
+       "Ceftazidime / avibactam",
+       "Cephradine",
+       "Chloramphenicol",
+       "Clarithromycin",
+       "Clindamycin",
+       "Flucloxacillin",
+       "Lincomycin",
+       "Moxifloxacin",
+       "Rifampicin",
+       "Teicoplanin",
+       "Thiamphenicol"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3520",
+       "citation": "Cidomycin - Summary of product Chracteristics 2011"
+      },
+      {
+       "record": "3549",
+       "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
+      },
+      {
+       "record": "3643",
+       "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics 2015"
+      },
+      {
+       "record": "3828",
+       "citation": "Thabit A.K, Hamada Y, Nicolau D.P. Ceftozolane/tazobactam physical compatibility during simulated Y-site administration. ASHP Midyear  2015"
+      },
+      {
+       "record": "3984",
+       "citation": "Meyer K, Santarossa M, Danziger L.H, Wenzler E. Compatibility of Ceftazidime-Avibactam, Ceftolozane-Tazobactam and Piperacillin-Tazobactam with Vancomycin in Dextrose 5% in Water. Hosp Pharm ,52;3 : 221-228 2017"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years. Store in a refrigerator at 2-8 C and in the original package to protect from light.",
+     "source": "smpc-zerbaxa-1-05",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "after_dilution": {
+     "value": "After reconstitution and dilution, chemical and physical in-use stability demonstrated for 24 hours at room temperature or 4 days at 2-8 C. The product is photosensitive and should be protected from light when not in the original carton.",
+     "source": "smpc-zerbaxa-1-05",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The SmPC gives doses by creatinine clearance bands in tables that were not captured in the text read, so no renal band is recorded here."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Reconstitute each vial with 10 mL of water for injections or 0.9% sodium chloride and shake gently; the final volume is about 11.4 mL at about 132 mg/mL (88 mg/mL ceftolozane and 44 mg/mL tazobactam). The reconstituted solution is not for direct injection: withdraw the contents and add to an infusion bag of 0.9% sodium chloride. A 2 g/1 g dose uses two vials in 100 mL.",
+    "source": "smpc-zerbaxa-1-05",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": "Creatinine clearance above 50 mL/min: 1 g ceftolozane with 0.5 g tazobactam every 8 hours by 1-hour infusion for complicated intra-abdominal infection (4 to 14 days, with metronidazole when anaerobes are suspected) and for complicated urinary tract infection or acute pyelonephritis (7 days); 2 g with 1 g every 8 hours for hospital-acquired or ventilator-associated pneumonia (8 to 14 days).",
+     "source": "smpc-zerbaxa-1-05",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     1500
+    ],
+    "reconstituted_concentration": 132,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [
+     "0.9% sodium chloride"
+    ],
+    "source": "smpc-zerbaxa-1-05",
+    "note": "10 mL in the vial gives about 11.4 mL at about 132 mg/mL (88 mg/mL ceftolozane, 44 mg/mL tazobactam), and the dose is then added to 100 mL of sodium chloride 0.9%. Vial strength is the total of ceftolozane plus tazobactam; the SmPC states no infusion concentration range, so the calculator applies none.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 13,
+    "fields_pending": 0,
+    "fields_no_data": 1,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 38,
-  "egyptian_products": 233,
-  "fields_verified": 688,
+  "drugs": 41,
+  "egyptian_products": 236,
+  "fields_verified": 728,
   "fields_pending": 60,
-  "fields_no_data": 30,
+  "fields_no_data": 34,
   "fields_not_applicable": 0
  },
  "calculator_support": {
