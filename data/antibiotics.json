@@ -17109,16 +17109,29 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Sections 6.2 and 6.6 were not captured in the text read."
+     "value": [
+      "0.9% sodium chloride",
+      "5% dextrose",
+      "0.18% sodium chloride with 4% dextrose",
+      "5% dextrose with 0.9% sodium chloride",
+      "5% dextrose with 0.45% sodium chloride",
+      "5% dextrose with 0.225% sodium chloride",
+      "10% dextrose",
+      "Lactated Ringer's injection",
+      "M/6 sodium lactate injection",
+      "Compound sodium lactate injection (Hartmann's solution)"
+     ],
+     "source": "smpc-cefuroxime-750",
+     "status": "verified",
+     "section": "6.6",
+     "note": "The SmPC adds that cefuroxime 5 mg/mL in 5% or 10% xylitol injection is for intravenous use only, that solutions containing up to 1% lidocaine are for intramuscular use only, and that stability in 0.9% sodium chloride or 5% dextrose is not affected by hydrocortisone sodium phosphate. It also records compatibility when admixed with heparin 10 and 50 units/mL, and with potassium chloride 10 and 40 mEq/L, in 0.9% sodium chloride."
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Section 6.2 was not captured in the text read."
+     "value": "This medicinal product must not be mixed with other medicinal products except those mentioned in section 6.6.",
+     "source": "smpc-cefuroxime-750",
+     "status": "verified",
+     "section": "6.2",
+     "note": "Section 6.2 gives this general restriction and no drug-by-drug list."
     },
     "y_site": {
      "status": "verified",
@@ -17478,10 +17491,11 @@
     }
    },
    "reconstitution": {
-    "value": null,
-    "source": null,
-    "status": "pending",
-    "note": "The reconstitution volume and diluent were not captured from the sections read."
+    "value": "750 mg vial: 3 mL of water for injections for intramuscular use, giving a suspension of about 216 mg/mL; at least 6 mL for an intravenous bolus, giving about 116 mg/mL; at least 6 mL for an intravenous infusion, the reconstituted solution then added to 50 or 100 mL of a compatible infusion fluid.",
+    "source": "smpc-cefuroxime-750",
+    "status": "verified",
+    "section": "6.6",
+    "note": "The SmPC states the concentrations account for the displacement factor of the powder, so the volume after reconstitution is greater than the volume of water added."
    },
    "dosing": {
     "adult": {
@@ -17538,8 +17552,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 10,
-    "fields_pending": 3,
+    "fields_verified": 13,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -17610,16 +17624,29 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The solvent list in section 6.6 was not captured beyond water for injections."
+     "value": [
+      "0.9% sodium chloride",
+      "5% or 10% glucose",
+      "5% glucose with 0.9% sodium chloride",
+      "5% glucose buffered with 0.02% sodium bicarbonate",
+      "5% glucose with 0.2% or 0.45% sodium chloride",
+      "Ringer's lactate solution",
+      "5% glucose with Ringer lactate",
+      "5% or 10% fructose in water for injections",
+      "10% fructose in saline",
+      "M/6 sodium lactate solution"
+     ],
+     "source": "smpc-cefoxitin-1g",
+     "status": "verified",
+     "section": "6.6",
+     "note": "The reconstituted solution is added immediately to 40 mL of one of these fluids, so that 1 g or 2 g in 50 mL gives 20 to 40 mg/mL. The SmPC states the diluted solution must not be refrigerated."
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Section 6.2 was not captured in the text read."
+     "value": "This medicinal product must not be mixed with other medicinal products except those mentioned in section 6.6. It may be given together with other antibiotics, intravenously with separate syringes or infusions, but the antibiotics must not be mixed in the same syringe or infusion.",
+     "source": "smpc-cefoxitin-1g",
+     "status": "verified",
+     "section": "6.2 and 6.6",
+     "note": "Section 6.2 gives the general restriction and section 6.6 the rule for giving it alongside another antibiotic; neither gives a drug-by-drug incompatibility list."
     },
     "y_site": {
      "status": "verified",
@@ -18045,8 +18072,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 13,
-    "fields_pending": 2,
+    "fields_verified": 15,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -18120,16 +18147,18 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "Sections 6.2 and 6.6 were not captured in full."
-    },
-    "incompatibilities": {
-     "value": "Incompatible with amiodarone, atropine sulphate, buprenorphine, calcium gluconate, chlorpromazine hydrochloride, ciprofloxacin, clarithromycin, diazepam and others listed in section 6.2.",
+     "value": "Water for injections, sodium chloride 0.9%, glucose 5%, and sodium chloride 0.18% with glucose 4%. The reconstituted solution may also be injected suitably diluted into the drip tube over three to four minutes.",
      "source": "smpc-flucloxacillin-1g",
      "status": "verified",
-     "section": "6.2"
+     "section": "4.2",
+     "note": "The SmPC names these four fluids as those it may be added to. Its section 6.6 says only \"None\", so no longer list of infusion fluids is stated."
+    },
+    "incompatibilities": {
+     "value": "Flucloxacillin may be given with other antibiotics, including ampicillin, for a wider spectrum. Given with an aminoglycoside, the two must not be mixed in the syringe, container or giving set, as precipitation may occur. It must not be mixed with blood products or other proteinaceous fluids such as protein hydrolysates, or with intravenous lipid emulsions. The drugs the SmPC lists as incompatible with flucloxacillin are amiodarone, atropine sulphate, buprenorphine, calcium gluconate, chlorpromazine hydrochloride, ciprofloxacin, clarithromycin, diazepam, dobutamine hydrochloride, erythromycin lactobionate, gentamicin sulphate, metoclopramide hydrochloride, morphine sulphate, netilmicin sulphate, ofloxacin, papaveretum, pethidine hydrochloride, prochlorperazine edisylate, promethazine hydrochloride, tobramycin and verapamil hydrochloride.",
+     "source": "smpc-flucloxacillin-1g",
+     "status": "verified",
+     "section": "6.2",
+     "note": "The complete list as the SmPC gives it, in its own order."
     },
     "y_site": {
      "status": "verified",
@@ -18331,10 +18360,10 @@
     }
    },
    "reconstitution": {
-    "value": null,
-    "source": null,
-    "status": "pending",
-    "note": "The reconstitution volume and diluent were not captured from the sections read."
+    "value": "Intravenous: dissolve 250 to 500 mg in 5 to 10 mL, or 1 g in 15 to 20 mL, of water for injections and give by slow intravenous injection over three to four minutes. Intramuscular: 1.5 mL of water for injections to the 250 mg vial, 2 mL to the 500 mg vial. Intrapleural: 250 mg in 5 to 10 mL. Intra-articular: 250 to 500 mg in up to 5 mL of water for injections or 0.5% lignocaine hydrochloride solution. Nebuliser: 125 to 250 mg in 3 mL of water for injections.",
+    "source": "smpc-flucloxacillin-1g",
+    "status": "verified",
+    "section": "4.2"
    },
    "dosing": {
     "adult": {
@@ -18387,8 +18416,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 11,
-    "fields_pending": 2,
+    "fields_verified": 13,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -18458,16 +18487,18 @@
    ],
    "compatibility": {
     "infusion_fluids": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The full diluent list was not captured from the sections read."
-    },
-    "incompatibilities": {
-     "value": "Must not be given through the same syringe or giving set as amphotericin B, cimetidine, cytarabine, flucloxacillin, hydroxyzine, methylprednisolone or promethazine.",
+     "value": "Sodium chloride injection or water for injections: 4 mL to dissolve for intravenous injection, at least 10 mL for intravenous infusion, and 1.6 to 2.0 mL for intramuscular injection. Only freshly prepared solutions are to be used, and reconstituted solutions are intended for immediate administration.",
      "source": "smpc-benzylpenicillin-600",
      "status": "verified",
-     "section": "6.2"
+     "section": "6.6",
+     "note": "The SmPC names these two diluents for reconstitution and states no separate list of infusion fluids."
+    },
+    "incompatibilities": {
+     "value": "Benzylpenicillin sodium and solutions containing metal ions must be administered separately. It must not be given in the same syringe or giving set as amphotericin B, cimetidine, cytarabine, flucloxacillin, hydroxyzine, methylprednisolone or promethazine, being incompatible with them. In the absence of compatibility studies the product must not be mixed with other medicinal products.",
+     "source": "smpc-benzylpenicillin-600",
+     "status": "verified",
+     "section": "6.2",
+     "note": "This completes the section 6.2 statement: the earlier record carried the named drugs but not the metal-ion rule or the general restriction."
     },
     "y_site": {
      "status": "verified",
@@ -18726,8 +18757,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 12,
-    "fields_pending": 1,
+    "fields_verified": 13,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -23007,8 +23038,8 @@
  "summary": {
   "drugs": 41,
   "egyptian_products": 236,
-  "fields_verified": 755,
-  "fields_pending": 41,
+  "fields_verified": 763,
+  "fields_pending": 33,
   "fields_no_data": 34,
   "fields_not_applicable": 0
  },
