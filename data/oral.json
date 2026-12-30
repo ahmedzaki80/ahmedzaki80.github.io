@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "module": "oral-antibiotics",
+ "status": "started",
+ "generated": "2026-12-31",
+ "last_verified": "2026-12-31",
+ "policy": {
+  "scope": "Oral antibacterials sold in Egypt, taken from the Egyptian National Antimicrobial Formulary 2023. The intravenous module is separate because an oral record is about the dose, the dosage forms, absorption and interactions rather than about preparation.",
+  "primary_source": "The product's own approved information for the exact oral presentation: the UK Summary of Product Characteristics (emc) for the capsules, or another label where no current UK SmPC exists. Each record names the label it used.",
+  "field_provenance": "Every clinical field carries the source it came from and the date the source was read. A field with no readable source is left empty and marked, never filled from memory or from a similar drug.",
+  "states": "Every field carries one of four states: verified, pending (a source exists but has not been read), no_data (the source was read and states nothing on the point) and not_applicable.",
+  "products": "Egyptian presentations and prices come from a public Egyptian price and availability listing, named as such, not from the regulator register, which is behind a captcha.",
+  "use": "Clinical decision support only. Every value must be checked against the current product information and local policy before a dose is given."
+ },
+ "sources": {
+  "smpc-cefalexin-500": {
+   "type": "uk_smpc",
+   "title": "Keflex Capsules 500 mg (Cefalexin 500 mg capsules) - Summary of Product Characteristics",
+   "holder": "Flynn Pharma Limited",
+   "pl": "PL 13621/0021",
+   "url": "https://www.medicines.org.uk/emc/product/9141/smpc",
+   "revision": "02/06/2025",
+   "read": "2026-12-31"
+  },
+  "smpc-amoxicillin-500": {
+   "type": "uk_smpc",
+   "title": "Amoxicillin 500 mg Capsules - Summary of Product Characteristics",
+   "holder": "Brown & Burk UK Limited",
+   "pl": "PL 25298/0089",
+   "url": "https://www.medicines.org.uk/emc/product/10638/smpc",
+   "revision": "09/10/2025",
+   "read": "2026-12-31"
+  },
+  "enf2023": {
+   "type": "national_formulary",
+   "title": "Egyptian National Antimicrobial Formulary 2023",
+   "url": "https://dev.edaegypt.gov.eg/media/xuqj5id2/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
+   "read": "2026-12-31"
+  }
+ },
+ "drug_order": [
+  "cephalexin",
+  "amoxicillin"
+ ],
+ "drugs": {
+  "cephalexin": {
+   "id": "cephalexin",
+   "generic_name": "Cephalexin",
+   "atc": {
+    "value": "J01DB01",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (first generation)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Capsule 250 mg and 500 mg",
+     "Tablet 250 mg, 500 mg and 1 g",
+     "Oral suspension 125 mg/5 mL and 250 mg/5 mL",
+     "Vial 500 mg and 1 g (the parenteral presentations are covered by the intravenous module, not here)"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Bone infections caused by Staphylococcus aureus and/or Proteus mirabilis",
+     "Genitourinary tract infections, including acute prostatitis, caused by Escherichia coli, P. mirabilis and Klebsiella pneumoniae",
+     "Otitis media caused by Streptococcus pneumoniae, Haemophilus influenzae, S. aureus, Streptococcus pyogenes and Moraxella catarrhalis",
+     "Respiratory tract infections including pharyngitis, caused by S. pneumoniae and S. pyogenes",
+     "Skin and skin structure infections caused by S. aureus and/or S. pyogenes"
+    ],
+    "source": "smpc-cefalexin-500",
+    "status": "verified",
+    "section": "4.1"
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Most infections",
+       "dose": "500 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Skin and soft tissue infection, streptococcal pharyngitis, mild uncomplicated urinary tract infection",
+       "dose": "250 mg every 6 hours, or 500 mg every 12 hours",
+       "interval": "as above"
+      },
+      {
+       "indication": "Adult daily range",
+       "dose": "1 g to 4 g daily",
+       "interval": "in divided doses"
+      },
+      {
+       "indication": "Beta-haemolytic streptococcal infection",
+       "dose": "therapeutic dose",
+       "interval": "for at least 10 days"
+      }
+     ],
+     "source": "smpc-cefalexin-500",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children, usual daily dose",
+       "dose": "25 to 50 mg/kg per day",
+       "interval": "in divided doses"
+      },
+      {
+       "group": "Children under 5 years",
+       "dose": "125 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "Children 5 years and over",
+       "dose": "250 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "Otitis media",
+       "dose": "75 to 100 mg/kg per day",
+       "interval": "in 4 divided doses"
+      }
+     ],
+     "source": "smpc-cefalexin-500",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "markedly impaired renal function",
+       "dose": "reduce the dose",
+       "interval": "the SmPC gives no creatinine clearance bands"
+      },
+      {
+       "creatinine_clearance_ml_min": "dialysis for renal failure",
+       "dose": "the daily dose should not exceed 500 mg",
+       "interval": "per day"
+      }
+     ],
+     "source": "smpc-cefalexin-500",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults and children of 40 kg or more unless the row says otherwise."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Cephalexin is acid stable and may be given without regard to meals. Absorption is slightly reduced if it is taken with food.",
+     "source": "smpc-cefalexin-500",
+     "status": "verified",
+     "section": "4.5"
+    },
+    "method": {
+     "value": "For oral use.",
+     "source": "smpc-cefalexin-500",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Probenecid inhibits the renal excretion of cephalexin.",
+     "In a single study of 12 healthy subjects given single 500 mg doses of cefalexin and metformin, metformin Cmax and AUC rose by an average of 34% and 24% and metformin renal clearance fell by an average of 14%; no side effects were reported and the clinical significance is unclear."
+    ],
+    "source": "smpc-cefalexin-500",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "Shelf life 3 years.",
+     "source": "smpc-cefalexin-500",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Do not store above 30 C.",
+     "source": "smpc-cefalexin-500",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-cefalexin-500",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 12,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  },
+  "amoxicillin": {
+   "id": "amoxicillin",
+   "generic_name": "Amoxicillin",
+   "atc": {
+    "value": "J01CA04",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, penicillin",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Capsule 250 mg and 500 mg",
+     "Tablet 125 mg, 875 mg and 1 g",
+     "Extended-release tablet 775 mg",
+     "Powder for oral suspension 125, 200, 250 and 400 mg/5 mL",
+     "Oral drops 100 mg/mL",
+     "Powder for injection 250 mg, 500 mg and 1 g (parenteral presentations belong to the intravenous module)"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Ear, nose and throat infections (pharyngitis, tonsillitis, otitis media)",
+     "Genitourinary tract infections",
+     "Helicobacter pylori eradication (in combination)",
+     "Lower respiratory tract infections",
+     "Skin and soft tissue infections",
+     "Typhoid and paratyphoid fever",
+     "Lyme disease",
+     "Prophylaxis of endocarditis"
+    ],
+    "source": "smpc-amoxicillin-500",
+    "status": "verified",
+    "section": "4.1"
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Acute bacterial sinusitis, acute otitis media, acute cystitis, acute pyelonephritis, dental abscess with spreading cellulitis",
+       "dose": "250 to 500 mg every 8 hours, or 750 mg to 1 g every 12 hours; for severe infections 750 mg to 1 g every 8 hours",
+       "interval": "acute cystitis may be treated with 3 g twice daily for one day"
+      },
+      {
+       "indication": "Acute streptococcal tonsillitis and pharyngitis, acute exacerbations of chronic bronchitis, community-acquired pneumonia",
+       "dose": "500 mg every 8 hours, or 750 mg to 1 g every 12 hours; for severe infections 750 mg to 1 g every 8 hours",
+       "interval": "for 10 days"
+      },
+      {
+       "indication": "Typhoid and paratyphoid fever, prosthetic joint infection",
+       "dose": "500 mg to 2 g every 8 hours",
+       "interval": "as directed by the treating protocol"
+      },
+      {
+       "indication": "Prophylaxis of endocarditis",
+       "dose": "2 g orally",
+       "interval": "single dose 30 to 60 minutes before the procedure"
+      },
+      {
+       "indication": "Helicobacter pylori eradication",
+       "dose": "750 mg to 1 g twice daily",
+       "interval": "with a proton pump inhibitor and another antibiotic, for 7 days"
+      },
+      {
+       "indication": "Lyme disease, early stage",
+       "dose": "500 mg to 1 g every 8 hours, maximum 4 g/day in divided doses",
+       "interval": "for 14 days (10 to 21 days)"
+      },
+      {
+       "indication": "Lyme disease, late stage with systemic involvement",
+       "dose": "500 mg to 2 g every 8 hours, maximum 6 g/day in divided doses",
+       "interval": "for 10 to 30 days"
+      }
+     ],
+     "source": "smpc-amoxicillin-500",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children under 40 kg, sinusitis, otitis media, pneumonia, cystitis, pyelonephritis, dental abscess, tonsillitis and pharyngitis",
+       "dose": "20 to 90 mg/kg per day, or 40 to 90 mg/kg per day for tonsillitis and pharyngitis",
+       "interval": "in divided doses"
+      },
+      {
+       "group": "Typhoid and paratyphoid fever",
+       "dose": "100 mg/kg per day",
+       "interval": "in three divided doses"
+      },
+      {
+       "group": "Prophylaxis of endocarditis",
+       "dose": "50 mg/kg orally",
+       "interval": "single dose 30 to 60 minutes before the procedure"
+      },
+      {
+       "group": "Lyme disease, early stage",
+       "dose": "25 to 50 mg/kg per day",
+       "interval": "in three divided doses for 10 to 21 days"
+      },
+      {
+       "group": "Lyme disease, late stage",
+       "dose": "100 mg/kg per day",
+       "interval": "in three divided doses for 10 to 30 days"
+      }
+     ],
+     "source": "smpc-amoxicillin-500",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "above 30",
+       "dose": "no adjustment necessary",
+       "interval": "adults and children of 40 kg or more"
+      },
+      {
+       "creatinine_clearance_ml_min": "10 to 30",
+       "dose": "maximum 500 mg twice daily (children under 40 kg: 15 mg/kg twice daily, maximum 500 mg twice daily)",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 10",
+       "dose": "maximum 500 mg per day (children under 40 kg: 15 mg/kg as a single daily dose, maximum 500 mg)",
+       "interval": "once daily"
+      },
+      {
+       "creatinine_clearance_ml_min": "haemodialysis",
+       "dose": "500 mg every 24 hours, with a further 500 mg before and after haemodialysis (children under 40 kg: 15 mg/kg per day, with 15 mg/kg before and after)",
+       "interval": "every 24 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "peritoneal dialysis",
+       "dose": "maximum 500 mg per day",
+       "interval": "once daily"
+      }
+     ],
+     "source": "smpc-amoxicillin-500",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults and children of 40 kg or more unless the row says otherwise."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Absorption of amoxicillin is unimpaired by food.",
+     "source": "smpc-amoxicillin-500",
+     "status": "verified",
+     "section": "4.5"
+    },
+    "method": {
+     "value": "For oral use. The capsules may be used in children; children weighing 40 kg or more take the adult dosage.",
+     "source": "smpc-amoxicillin-500",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "The SmPC section read names no interaction that changes the oral dose; check the full product information before combining with other medicines."
+    ],
+    "source": "smpc-amoxicillin-500",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "For blister packs 36 months; for HDPE bulk packs 18 months.",
+     "source": "smpc-amoxicillin-500",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Store below 30 C.",
+     "source": "smpc-amoxicillin-500",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-amoxicillin-500",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 12,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  }
+ },
+ "summary": {
+  "drugs": 2,
+  "fields_verified": 24,
+  "fields_pending": 2,
+  "fields_no_data": 0,
+  "fields_not_applicable": 0
+ }
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oral antibacterials — MedInfo</title>
+<meta name="description" content="MedInfo oral antibacterial records: dosage forms sold in Egypt, adult and paediatric dosing, renal adjustment, interactions and storage, with the label cited for every field.">
+<meta name="theme-color" content="#0b5cab">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+
+<body>
+<noscript><p style="margin:16px;padding:12px 14px;border-left:3px solid #c98a00;background:#fff8e6;font-family:Arial,sans-serif;font-size:15px;color:#3d4858">This page builds its content in your browser, so it needs JavaScript. With JavaScript off you will see nothing here. The underlying data file is readable on its own at <a href="/data/oral.json">/data/oral.json</a>, and every clinical value in it names its source and the date it was read.</p></noscript>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="logo" href="/">Med<span>Info</span></a>
+
+        <nav aria-label="Primary">
+            <ul class="site-nav">
+                <li><a href="/">Home</a></li>
+                <li><a href="/oncology/">Oncology</a></li>
+                <li><a href="/antibiotics/" aria-current="page">Antibiotics</a></li>
+                <li><a href="/nutrition/">Nutrition</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="page">
+    <div class="wrap">
+
+        <p class="crumb"><a href="/">Home</a> / <a href="/antibiotics/">Antibiotics</a> / Oral</p>
+
+        <h1>Oral antibacterials</h1>
+        <p class="lead">
+            The oral counterpart of the intravenous module: dosage forms sold in Egypt, adult and
+            paediatric dosing, renal adjustment, food and interactions, and storage, with the
+            product label cited next to every clinical field.
+        </p>
+
+        <div class="banner banner-dev" role="status">
+            <strong>The oral section is being built, drug by drug.</strong>
+            Two records are published so far. A record with no Egyptian price yet says so rather
+            than showing an empty column, and any field the label does not cover is marked rather
+            than filled.
+        </div>
+
+        <p class="calc-link">
+            <a class="calc-btn" href="/antibiotics/" style="display:inline-block;text-decoration:none;">← Intravenous records</a>
+        </p>
+
+        <div class="search-row">
+            <label class="sr-only" for="oralSearch">Search oral antibacterials</label>
+            <input id="oralSearch" type="search" placeholder="Search an oral antibacterial" autocomplete="off">
+            <p class="search-meta" id="oralCount">Loading…</p>
+        </div>
+
+        <ul class="drug-list" id="oralList"></ul>
+
+        <section class="panel">
+            <h2>How these records differ from the intravenous ones</h2>
+            <p>
+                An oral record is about the dose, the dosage form, absorption and interactions, not
+                about preparation. Reconstitution, dilution, Y-site compatibility and infusion
+                stability are the business of the intravenous record for the same molecule, and the
+                two are kept apart so neither carries a figure that belongs to the other.
+            </p>
+            <p>
+                The drug list is taken from the Egyptian National Antimicrobial Formulary 2023. Each
+                record names the label it was built from and the date that label was read.
+            </p>
+        </section>
+
+        <div class="disclaimer">
+            <strong>Clinical decision support only.</strong>
+            Verify every dose against the current product information and your institutional
+            protocol before prescribing or dispensing.
+        </div>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>© 2026 MedInfo — Evidence-Based Drug Information</p>
+        <p>Information should always be verified against current official references.</p>
+    </div>
+</footer>
+
+<script src="/js/oral.js"></script>
+</body>
+</html>
