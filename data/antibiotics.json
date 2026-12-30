@@ -924,7 +924,7 @@
     "source": "smpc-meropenem-1g",
     "status": "verified"
    },
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "indications": {
     "value": [
      "Severe pneumonia, including hospital-acquired and ventilator-associated pneumonia",
@@ -1641,10 +1641,11 @@
      ]
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "No drug-by-drug incompatibility list is given in the SmPC beyond the general mixing restriction."
+     "value": "This medicinal product must not be mixed with other medicinal products except those mentioned in section 6.6.",
+     "source": "smpc-meropenem-1g",
+     "status": "verified",
+     "section": "6.2",
+     "note": "Section 6.2 gives this general restriction and no drug-by-drug list."
     }
    },
    "dosing": {
@@ -1816,8 +1817,8 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 38,
-    "fields_pending": 3,
+    "fields_verified": 39,
+    "fields_pending": 2,
     "fields_no_data": 1,
     "fields_not_applicable": 0
    },
@@ -1855,7 +1856,7 @@
     "source": "smpc-piptazo-4-05",
     "status": "verified"
    },
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "indications": {
     "value": [
      "Severe pneumonia, including hospital-acquired and ventilator-associated pneumonia",
@@ -2612,10 +2613,11 @@
      ]
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
+     "value": "Must not be mixed with other medicinal products except those named in section 6.6. Given with another antibiotic, for example an aminoglycoside, the drugs must be administered separately: mixing with an aminoglycoside in vitro can substantially inactivate the aminoglycoside. It should not be mixed with other drugs in a syringe or infusion bottle because compatibility has not been established, and should be given through an infusion set separate from any other drug unless compatibility is proven. It must not be used with solutions containing sodium bicarbonate because of chemical instability, Lactated Ringer's (Hartmann's) solution is not compatible with it, and it must not be added to blood products or albumin hydrolysates.",
+     "source": "smpc-piptazo-4-05",
+     "status": "verified",
+     "section": "6.2",
+     "note": "This replaces a note saying the SmPC gives no list: its section 6.2 does state these rules, which had not been read when the record was built."
     }
    },
    "dosing": {
@@ -2756,8 +2758,8 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 29,
-    "fields_pending": 4,
+    "fields_verified": 30,
+    "fields_pending": 3,
     "fields_no_data": 2,
     "fields_not_applicable": 0
    },
@@ -2797,7 +2799,7 @@
     "source": "smpc-vancomycin-1g",
     "status": "verified"
    },
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "indications": {
     "value": [
      "Complicated skin and soft tissue infections (intravenous)",
@@ -4198,10 +4200,11 @@
      ]
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
+     "value": "Vancomycin solutions have a low pH (2.5 to 4.5) that may cause chemical or physical instability when mixed with other compounds, and mixing with alkaline solutions should be avoided. Mixtures of vancomycin and beta-lactam antibiotics have been shown to be physically incompatible, the likelihood of precipitation rising with higher vancomycin concentrations; intravenous lines should be flushed adequately between the two, and vancomycin solutions diluted to 5 mg/mL or less. The product must not be mixed with other solutions for infusion except those listed in section 6.6.",
+     "source": "smpc-vancomycin-1g",
+     "status": "verified",
+     "section": "6.2",
+     "note": "This replaces a note saying the SmPC gives no list: section 6.2 states these rules. The SmPC also records precipitation after intravitreal injection of vancomycin with ceftazidime, an unapproved route, using separate syringes and needles."
     }
    },
    "dosing": {
@@ -4441,8 +4444,8 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 40,
-    "fields_pending": 3,
+    "fields_verified": 41,
+    "fields_pending": 2,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    },
@@ -5526,7 +5529,7 @@
     "source": "cefepime-1g",
     "status": "verified"
    },
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "indications": {
     "value": [
      "Lower respiratory tract infections, including nosocomial and community-acquired pneumonia",
@@ -6231,10 +6234,11 @@
      ]
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
+     "value": "Cefepime must not be mixed with other medicinal products or solutions except those mentioned in section 6.6. There is a physical-chemical incompatibility with metronidazole, vancomycin, gentamicin, tobramycin, netilmicin and aminophylline; where concomitant intravenous administration is indicated, these substances should not be given together with cefepime or through the same intravenous route.",
+     "source": "cefepime-1g",
+     "status": "verified",
+     "section": "6.2",
+     "note": "This replaces a note saying the SmPC gives no list: section 6.2 names these six."
     }
    },
    "dosing": {
@@ -6366,8 +6370,8 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 30,
-    "fields_pending": 3,
+    "fields_verified": 31,
+    "fields_pending": 2,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    },
@@ -6407,7 +6411,7 @@
     "source": "ceftazidime-1g",
     "status": "verified"
    },
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "indications": {
     "value": [
      "Nosocomial pneumonia",
@@ -7410,10 +7414,11 @@
      ]
     },
     "incompatibilities": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "No drug-by-drug incompatibility list is given in the SmPC sections read."
+     "value": "In the absence of compatibility studies this medicinal product must not be mixed with other medicinal products. Ceftazidime is less stable in sodium bicarbonate injection than in other intravenous fluids, so that is not recommended as a diluent. Ceftazidime and aminoglycosides should not be mixed in the same giving set or syringe. Precipitation has been reported when vancomycin is added to ceftazidime in solution, so giving sets and intravenous lines should be flushed between the two. Ceftazidime is incompatible with aminophylline, and there is a possible incompatibility with pentamidine.",
+     "source": "ceftazidime-1g",
+     "status": "verified",
+     "section": "6.2",
+     "note": "This replaces a note saying the SmPC gives no list: section 6.2 states these rules."
     }
    },
    "dosing": {
@@ -7554,8 +7559,8 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 28,
-    "fields_pending": 3,
+    "fields_verified": 29,
+    "fields_pending": 2,
     "fields_no_data": 1,
     "fields_not_applicable": 0
    },
@@ -23123,8 +23128,8 @@
  "summary": {
   "drugs": 41,
   "egyptian_products": 236,
-  "fields_verified": 767,
-  "fields_pending": 33,
+  "fields_verified": 772,
+  "fields_pending": 28,
   "fields_no_data": 30,
   "fields_not_applicable": 0
  },
