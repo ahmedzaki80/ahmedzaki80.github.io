@@ -865,6 +865,15 @@
    "url": "https://drugs.doseshq.com/en/drugs/d531abd5-4c40-4d99-a02f-0fbe6c718291/zerbaxa-1000-500mg-vial",
    "read": "2026-12-30",
    "note": "Market listing, not regulator-confirmed."
+  },
+  "fda-amp-sulb-wg": {
+   "type": "fda_label",
+   "title": "Ampicillin and Sulbactam for Injection, USP (WG Critical Care, LLC) - prescribing information, DailyMed",
+   "holder": "WG Critical Care, LLC",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72a37674-8cb2-4b40-aac8-d345ffcf22f2",
+   "revision": "January 2027",
+   "read": "2026-12-30",
+   "note": "Read for the container, storage and dilution-table statements. It is a generic ampicillin/sulbactam label, not the Unasyn label already in this record; where the two differ the record names each."
   }
  },
  "drug_order": [
@@ -11012,10 +11021,11 @@
      "status": "verified"
     },
     "container": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The label read does not state the vial or container material."
+     "value": "Glass vials, single-dose, containing a sterile white to off-white dry powder. Discard any unused portion.",
+     "source": "fda-amp-sulb-wg",
+     "status": "verified",
+     "section": "HOW SUPPLIED",
+     "note": "Re-read from the label on 2026-12-30: the earlier no-data marking was a gap in the text read, not an absence in the document."
     },
     "aseptic": {
      "value": "Allow the solution to stand after dissolution so foam disperses, then inspect for complete dissolution before use.",
@@ -11094,13 +11104,13 @@
      "value": null,
      "source": null,
      "status": "no_data",
-     "note": "The label read does not state a light-protection requirement."
+     "note": "The label's storage statement gives 20 to 25 C for the dry powder before reconstitution and states no light-protection requirement."
     },
     "container_specific": {
      "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "No container-specific stability is stated in the label read."
+     "source": "fda-amp-sulb-wg",
+     "status": "pending",
+     "note": "The label does give this: its Table 5 lists in-use periods for diluted solutions held in infusion bags, by diluent and by maximum concentration, from 2 hours at 25 C for 5% dextrose at 30 mg/mL up to 72 hours at 4 C for water for injections or 0.9% sodium chloride at 30 mg/mL. The table has not been transcribed into the record yet, because its row pairing is ambiguous in the text extraction and a mispaired row would put a wrong expiry in a pharmacist's hands."
     }
    },
    "compatibility": {
@@ -11327,9 +11337,9 @@
     ]
    },
    "verification": {
-    "fields_verified": 21,
-    "fields_pending": 1,
-    "fields_no_data": 3,
+    "fields_verified": 22,
+    "fields_pending": 2,
+    "fields_no_data": 1,
     "fields_not_applicable": 0
    },
    "calc": {
@@ -23133,9 +23143,9 @@
  "summary": {
   "drugs": 41,
   "egyptian_products": 236,
-  "fields_verified": 776,
-  "fields_pending": 28,
-  "fields_no_data": 26,
+  "fields_verified": 777,
+  "fields_pending": 29,
+  "fields_no_data": 24,
   "fields_not_applicable": 0
  },
  "calculator_support": {
