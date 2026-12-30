@@ -669,6 +669,65 @@
    "url": "https://drugs.doseshq.com/en/drugs/d64c2b3b-2550-4aea-b684-bd7067fc3974/moxifloxacin-el-nile-400mg-250ml-sol-for-inf",
    "read": "2026-12-30",
    "note": "Market listing, not regulator-confirmed."
+  },
+  "smpc-azithromycin-500": {
+   "type": "uk_smpc",
+   "title": "Zedbac 500 mg powder for solution for infusion - Summary of Product Characteristics",
+   "holder": "Aspire Pharma Ltd",
+   "pl": "PL 35533/0026",
+   "url": "https://www.medicines.org.uk/emc/product/1276/smpc",
+   "revision": "22/06/2022",
+   "read": "2026-12-30",
+   "note": "Sections used: 4.1, 4.2, 6.2, 6.3, 6.6."
+  },
+  "smpc-tigecycline-50": {
+   "type": "uk_smpc",
+   "title": "Tigecycline 50 mg powder for solution for infusion - Summary of Product Characteristics",
+   "url": "https://www.medicines.org.uk/emc/product/9232/smpc",
+   "read": "2026-12-30",
+   "note": "Sections used: 4.1, 4.2, 6.2, 6.3, 6.4, 6.6."
+  },
+  "smpc-aztreonam-1g": {
+   "type": "smpc",
+   "title": "Azactam 1 g powder for solution for injection or infusion - Summary of Product Characteristics",
+   "holder": "Bristol-Myers Squibb Pharmaceuticals",
+   "pl": "PA 1418/021/001",
+   "url": "https://assets.hpra.ie/products/Human/12772/Licence_PA1418-021-001_16012026120032.pdf",
+   "revision": "16 January 2026",
+   "read": "2026-12-30",
+   "note": "Sections used: 4.1, 4.2, 6.2, 6.3, 6.4, 6.6."
+  },
+  "eg-zithromax-500-vial": {
+   "type": "market_listing",
+   "title": "Zithromax 500mg vial (Pfizer)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/7ce941eb-e19e-4fc7-bc2c-c54aea53506c/zithromax-500mg-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-azrolanta-500-vial": {
+   "type": "market_listing",
+   "title": "Azrolanta 500 mg vial (New Boston Pharmaceuticals)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/c7603b2b-4825-42a0-acc0-aec8c9b1ef47/azrolanta-500-mg-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-tygacil-50": {
+   "type": "market_listing",
+   "title": "Tygacil 50 mg powder for i.v. infusion vial (Pfizer)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/f32efb3c-2efe-4363-8c1a-a5e34199158d/tygacil-50-mg-pd-for-i-v-inf-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-azactam-1g": {
+   "type": "market_listing",
+   "title": "Azactam 1 gm vial i.v./i.m. (Bristol-Myers Squibb)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/f6383e7a-5211-4044-9632-7b3310294005/azactam-1-gm-vial-i-v-i-m-cancelled",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed. The listing marks this product as cancelled."
   }
  },
  "drug_order": [
@@ -701,7 +760,10 @@
   "benzylpenicillin",
   "cephradine",
   "cefoperazone",
-  "moxifloxacin"
+  "moxifloxacin",
+  "azithromycin",
+  "tigecycline",
+  "aztreonam"
  ],
  "drugs": {
   "meropenem": {
@@ -1092,7 +1154,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 29 other antibiotics in this module (15 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 32 other antibiotics in this module (18 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -1300,13 +1362,49 @@
        "stabilis_bibliography": [
         "4319"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Compatibility of Y-site Injection of Meropenem Trihydrate With 101 Other Injectable Drugs. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Côté 2019 (4389)",
+       "reference": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Compatibilité physique des médicaments administrés en Y aux soins intensifs, en particulier la dexmédétomidine, le lévosimendan et la kétamine. Pharmactuel ;52,4:206-213 2019",
+       "stabilis_bibliography": [
+        "4389"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "50 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Compatibility of Y-site Injection of Meropenem Trihydrate With 101 Other Injectable Drugs. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
       }
      ],
      "coverage": {
-      "entries": 17,
-      "compatible": 15,
+      "entries": 20,
+      "compatible": 18,
       "incompatible": 2,
-      "pairs_with_data": 8,
+      "pairs_with_data": 10,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -1328,17 +1426,18 @@
        "Linezolid",
        "Metronidazole",
        "Moxifloxacin",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
       {
-       "record": "266",
-       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
-      },
-      {
        "record": "2335",
        "citation": "Canann D, Tyler L.S, Barker B, Condie C. Am J Health-Syst Pharm 2009;66, 8:727-729"
+      },
+      {
+       "record": "266",
+       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
       },
       {
        "record": "3549",
@@ -1819,7 +1918,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (13 compatible entries, 15 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 32 other antibiotics in this module (15 compatible entries, 16 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -2161,13 +2260,49 @@
        "stabilis_bibliography": [
         "3385"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "112.5 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Tigecycline",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2012 (3332)",
+       "reference": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012",
+       "stabilis_bibliography": [
+        "3332"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "40/5 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1994 (81)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of piperacillin sodium plus tazobactam with selected drugs during simulated Y-site injection. Am J Hosp Pharm ; 51: 672-678. 1994",
+       "stabilis_bibliography": [
+        "81"
+       ]
       }
      ],
      "coverage": {
-      "entries": 28,
-      "compatible": 13,
-      "incompatible": 15,
-      "pairs_with_data": 5,
+      "entries": 31,
+      "compatible": 15,
+      "incompatible": 16,
+      "pairs_with_data": 8,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -2197,16 +2332,20 @@
      },
      "citations": [
       {
-       "record": "81",
-       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678."
-      },
-      {
        "record": "1674",
        "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522."
       },
       {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
+      {
        "record": "2475",
        "citation": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379."
+      },
+      {
+       "record": "3332",
+       "citation": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012"
       },
       {
        "record": "3365",
@@ -2259,6 +2398,10 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "81",
+       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678."
       }
      ]
     },
@@ -2829,7 +2972,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 29 other antibiotics in this module (28 compatible entries, 28 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 32 other antibiotics in this module (30 compatible entries, 30 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -3505,17 +3648,66 @@
        "stabilis_bibliography": [
         "3385"
        ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Trissel 2560 (284)",
+       "reference": "Trissel LA, Xu QA, Martinez JF. Compatibility and stability of aztreonam and vancomycin hydrochloride. Am J Health-Syst Pharm ; 52: 2560-2564. 1995",
+       "stabilis_bibliography": [
+        "284"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "4 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 2560 (284)",
+       "reference": "Trissel LA, Xu QA, Martinez JF. Compatibility and stability of aztreonam and vancomycin hydrochloride. Am J Health-Syst Pharm ; 52: 2560-2564. 1995",
+       "stabilis_bibliography": [
+        "284"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "66.67 mg/ml",
+       "other_concentration": "200 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Chandler 1970 (94)",
+       "reference": "Chandler SW, Folstad J, Trissel LA. Aztreonam-vancomycin incompatibility. Am J Hosp Pharm ; 47: 1970. 1990",
+       "stabilis_bibliography": [
+        "94"
+       ]
       }
      ],
      "coverage": {
-      "entries": 56,
-      "compatible": 28,
-      "incompatible": 28,
-      "pairs_with_data": 10,
+      "entries": 60,
+      "compatible": 30,
+      "incompatible": 30,
+      "pairs_with_data": 11,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone",
@@ -3531,22 +3723,11 @@
        "Imipenem / Cilastatin",
        "Linezolid",
        "Metronidazole",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
-      {
-       "record": "81",
-       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678."
-      },
-      {
-       "record": "95",
-       "citation": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77."
-      },
-      {
-       "record": "266",
-       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
-      },
       {
        "record": "1072",
        "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459."
@@ -3582,6 +3763,14 @@
       {
        "record": "2475",
        "citation": "Wade J, Cooper M, Ragan R. Hosp Pharm 2015;50: 376-379."
+      },
+      {
+       "record": "266",
+       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
+      },
+      {
+       "record": "284",
+       "citation": "Trissel LA, Xu QA, Martinez JF. Compatibility and stability of aztreonam and vancomycin hydrochloride. Am J Health-Syst Pharm ; 52: 2560-2564. 1995"
       },
       {
        "record": "3101",
@@ -3646,6 +3835,22 @@
       {
        "record": "4957",
        "citation": "Stabilis newsletter 69 (June 2025), no primary study cited"
+      },
+      {
+       "record": "81",
+       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm 1994;51: 672-678."
+      },
+      {
+       "record": "94",
+       "citation": "Chandler SW, Folstad J, Trissel LA. Aztreonam-vancomycin incompatibility. Am J Hosp Pharm ; 47: 1970. 1990"
+      },
+      {
+       "record": "95",
+       "citation": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77."
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     },
@@ -4592,7 +4797,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 29 other antibiotics in this module (2 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 32 other antibiotics in this module (3 compatible entries, 7 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -4694,13 +4899,37 @@
        "stabilis_bibliography": [
         "3523"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "66.7 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 8,
-      "compatible": 2,
-      "incompatible": 6,
-      "pairs_with_data": 4,
+      "entries": 10,
+      "compatible": 3,
+      "incompatible": 7,
+      "pairs_with_data": 6,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -4726,17 +4955,18 @@
        "Metronidazole",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
       {
-       "record": "95",
-       "citation": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77."
-      },
-      {
        "record": "1674",
        "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm 1998;33: 1515-1522."
+      },
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
       },
       {
        "record": "3520",
@@ -4757,6 +4987,14 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "95",
+       "citation": "Pritts D, Hancock D. Am J Hosp Pharm 1991;48: 77."
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -5379,7 +5617,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (8 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 32 other antibiotics in this module (8 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -5540,6 +5778,8 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone",
@@ -5562,7 +5802,8 @@
        "Metronidazole",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
@@ -6310,7 +6551,7 @@
      "note": "Compatible at concentrations between 1 and 40 mg/mL."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (13 compatible entries, 12 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 32 other antibiotics in this module (14 compatible entries, 13 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -6618,13 +6859,37 @@
        "stabilis_bibliography": [
         "3883"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "80 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 25,
-      "compatible": 13,
-      "incompatible": 12,
-      "pairs_with_data": 5,
+      "entries": 27,
+      "compatible": 14,
+      "incompatible": 13,
+      "pairs_with_data": 7,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -6649,7 +6914,8 @@
        "Metronidazole",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
@@ -6668,6 +6934,10 @@
       {
        "record": "1759",
        "citation": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647."
+      },
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
       },
       {
        "record": "1877",
@@ -6720,6 +6990,10 @@
       {
        "record": "4389",
        "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     },
@@ -7110,7 +7384,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 32 other antibiotics in this module (3 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline, Vancomycin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -7150,13 +7424,37 @@
        "stabilis_bibliography": [
         "4319"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 3,
-      "compatible": 2,
-      "incompatible": 1,
-      "pairs_with_data": 3,
+      "entries": 5,
+      "compatible": 3,
+      "incompatible": 2,
+      "pairs_with_data": 5,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -7183,10 +7481,15 @@
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin",
+       "Tigecycline",
        "Vancomycin"
       ]
      },
      "citations": [
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
       {
        "record": "3549",
        "citation": "Amikacine B Braun - Résumé des caractéristiques du produit 2012"
@@ -7198,6 +7501,10 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     },
@@ -7715,7 +8022,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 29 other antibiotics in this module (9 compatible entries, 8 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 32 other antibiotics in this module (11 compatible entries, 10 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -7925,13 +8232,61 @@
        "stabilis_bibliography": [
         "3385"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Tigecycline",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2012 (3332)",
+       "reference": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012",
+       "stabilis_bibliography": [
+        "3332"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Title 2012 (3549)",
+       "reference": "Title : Amikacine B Braun - Résumé des caractéristiques du produit. B Braun  2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
       }
      ],
      "coverage": {
-      "entries": 17,
-      "compatible": 9,
-      "incompatible": 8,
-      "pairs_with_data": 8,
+      "entries": 21,
+      "compatible": 11,
+      "incompatible": 10,
+      "pairs_with_data": 11,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -7966,8 +8321,16 @@
        "citation": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647."
       },
       {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
+      {
        "record": "2141",
        "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
+      },
+      {
+       "record": "3332",
+       "citation": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012"
       },
       {
        "record": "3385",
@@ -8004,6 +8367,10 @@
       {
        "record": "4389",
        "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel 2019;52,4:206-213"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     },
@@ -8418,7 +8785,7 @@
      "note": "No mixing statement was captured from the SmPC sections read."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 29 other antibiotics in this module (9 compatible entries, 5 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 32 other antibiotics in this module (12 compatible entries, 6 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -8598,13 +8965,61 @@
        "stabilis_bibliography": [
         "3385"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "21 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Tigecycline",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2012 (3332)",
+       "reference": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012",
+       "stabilis_bibliography": [
+        "3332"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "0.2 & 0.8 mg/ml",
+       "other_concentration": "10 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Bell 1444 (19)",
+       "reference": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986",
+       "stabilis_bibliography": [
+        "19"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 14,
-      "compatible": 9,
-      "incompatible": 5,
-      "pairs_with_data": 7,
+      "entries": 18,
+      "compatible": 12,
+      "incompatible": 6,
+      "pairs_with_data": 10,
       "pairs_without_data": [
        "Amikacin",
        "Amoxicillin / clavulanic acid",
@@ -8632,10 +9047,6 @@
      },
      "citations": [
       {
-       "record": "266",
-       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
-      },
-      {
        "record": "1072",
        "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459."
       },
@@ -8644,12 +9055,28 @@
        "citation": "Servais H, Tulkens PM. Antimicrob Agents Chemother 2001;45: 2643-2647."
       },
       {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
+      {
+       "record": "19",
+       "citation": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986"
+      },
+      {
        "record": "2141",
        "citation": "Barinian N, Chanteux H, Viaene E, Servais H, Tulkens PM. J Antimicrob Chemother 2003;51: 651-658."
       },
       {
        "record": "2335",
        "citation": "Canann D, Tyler L.S, Barker B, Condie C. Am J Health-Syst Pharm 2009;66, 8:727-729"
+      },
+      {
+       "record": "266",
+       "citation": "Patel PR. Am J Health-Syst Pharm 1996;53: 2853-2855."
+      },
+      {
+       "record": "3332",
+       "citation": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012"
       },
       {
        "record": "3385",
@@ -8686,6 +9113,10 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm 2020;55, 5: 332-337."
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -9047,7 +9478,7 @@
      "note": "Section 6.2, read 2026-12-29."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (3 compatible entries, 0 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 32 other antibiotics in this module (3 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -9087,17 +9518,30 @@
        "stabilis_bibliography": [
         "1072"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
       }
      ],
      "coverage": {
-      "entries": 3,
+      "entries": 4,
       "compatible": 3,
-      "incompatible": 0,
-      "pairs_with_data": 3,
+      "incompatible": 1,
+      "pairs_with_data": 4,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -9120,13 +9564,18 @@
        "Metronidazole",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
       {
        "record": "1072",
        "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm 1999;56: 1458-1459."
+      },
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
       }
      ]
     },
@@ -9451,7 +9900,7 @@
      "note": "The SmPC does not state a general mixing rule for colistimethate in the sections read."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (6 compatible entries, 0 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 32 other antibiotics in this module (6 compatible entries, 0 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -9539,6 +9988,8 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -9558,7 +10009,8 @@
        "Linezolid",
        "Metronidazole",
        "Moxifloxacin",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
@@ -9963,7 +10415,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (2 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 32 other antibiotics in this module (3 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Azithromycin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -10039,16 +10491,29 @@
        "stabilis_bibliography": [
         "1674"
        ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "20/10 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 6,
-      "compatible": 2,
+      "entries": 7,
+      "compatible": 3,
       "incompatible": 4,
-      "pairs_with_data": 3,
+      "pairs_with_data": 4,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
+       "Azithromycin",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -10072,7 +10537,8 @@
        "Metronidazole",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
@@ -10091,6 +10557,10 @@
       {
        "record": "3643",
        "citation": "Gentamicin sulphate (Cidomycin) - Summary of Product Characteristics"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -10250,7 +10720,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 29 other antibiotics in this module (8 compatible entries, 5 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 32 other antibiotics in this module (9 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -10408,13 +10878,37 @@
        "stabilis_bibliography": [
         "1674"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "200 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 13,
-      "compatible": 8,
-      "incompatible": 5,
-      "pairs_with_data": 6,
+      "entries": 15,
+      "compatible": 9,
+      "incompatible": 6,
+      "pairs_with_data": 8,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -10438,18 +10932,11 @@
        "Linezolid",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
-      {
-       "record": "260",
-       "citation": "Szof C, Walker PC. Am J Hosp Pharm ; 50: 2054, 2057. 1993"
-      },
-      {
-       "record": "281",
-       "citation": "Belliveau PP, Nightingale CH, Quintiliani R. Am J Health-Syst Pharm ; 52: 1561-1563. 1995"
-      },
       {
        "record": "1035",
        "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
@@ -10461,6 +10948,18 @@
       {
        "record": "1674",
        "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998"
+      },
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
+      {
+       "record": "260",
+       "citation": "Szof C, Walker PC. Am J Hosp Pharm ; 50: 2054, 2057. 1993"
+      },
+      {
+       "record": "281",
+       "citation": "Belliveau PP, Nightingale CH, Quintiliani R. Am J Health-Syst Pharm ; 52: 1561-1563. 1995"
       },
       {
        "record": "3520",
@@ -10481,6 +10980,10 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -10661,7 +11164,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 29 other antibiotics in this module (7 compatible entries, 5 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 32 other antibiotics in this module (9 compatible entries, 5 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -10807,17 +11310,42 @@
        "stabilis_bibliography": [
         "1674"
        ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "5 & 20 mg/ml",
+       "other_concentration": "10 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Riley 1986 (426)",
+       "reference": "Riley CM, James MJ. Stability of intravenous admixtures containing aztreonam and cefazolin. Am J Hosp Pharm ; 43: 925-927. 1986",
+       "stabilis_bibliography": [
+        "426"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 12,
-      "compatible": 7,
+      "entries": 14,
+      "compatible": 9,
       "incompatible": 5,
-      "pairs_with_data": 6,
+      "pairs_with_data": 7,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
        "Benzylpenicillin",
        "Cefepime",
        "Cefoperazone",
@@ -10837,14 +11365,11 @@
        "Linezolid",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
-      {
-       "record": "631",
-       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
-      },
       {
        "record": "1035",
        "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
@@ -10874,8 +11399,20 @@
        "citation": "D&#39;Huart E, Vigneron J, Demoré B. Pharmaceutical Technology in Hospital Pharmacy ;4,1:29-40 2019"
       },
       {
+       "record": "426",
+       "citation": "Riley CM, James MJ. Stability of intravenous admixtures containing aztreonam and cefazolin. Am J Hosp Pharm ; 43: 925-927. 1986"
+      },
+      {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "631",
+       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -11038,7 +11575,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 29 other antibiotics in this module (24 compatible entries, 3 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Teicoplanin, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 12 pairs of the 32 other antibiotics in this module (24 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Teicoplanin, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -11364,17 +11901,54 @@
        "stabilis_bibliography": [
         "81"
        ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "10 & 20 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Bell 1444 (19)",
+       "reference": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986",
+       "stabilis_bibliography": [
+        "19"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "5 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Title 2011 (3547)",
+       "reference": "Title : Aztréonam (Azactam®) - Résumé des caractéristiques du produit Sanofi-Aventis France  2011",
+       "stabilis_bibliography": [
+        "3547"
+       ]
       }
      ],
      "coverage": {
-      "entries": 27,
+      "entries": 30,
       "compatible": 24,
-      "incompatible": 3,
-      "pairs_with_data": 11,
+      "incompatible": 6,
+      "pairs_with_data": 12,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
        "Benzylpenicillin",
        "Cefoperazone",
        "Cefoperazone / sulbactam",
@@ -11389,17 +11963,30 @@
        "Linezolid",
        "Moxifloxacin",
        "Teicoplanin",
+       "Tigecycline",
        "Vancomycin"
       ]
      },
      "citations": [
       {
+       "record": "1035",
+       "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
+      },
+      {
        "record": "11",
        "citation": "Bailey LC, Orosz ST. Am J Health-Syst Pharm ; 54: 424-427. 1997"
       },
       {
-       "record": "81",
-       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm ; 51: 672-678. 1994"
+       "record": "1243",
+       "citation": "Rovers JP, Meneilly G, Souny PF, Rekhi GS, Drum D. Can J Hosp Pharm ; 42: 143-146. 1989"
+      },
+      {
+       "record": "19",
+       "citation": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986"
+      },
+      {
+       "record": "1988",
+       "citation": "Sprandel KA, Styrszula DE, Deyo K, Sibley C, Rodvold KA. Am J Health-Syst Pharm ; 62: 88-92. 2005"
       },
       {
        "record": "266",
@@ -11422,28 +12009,8 @@
        "citation": "Jim LK. Ann Pharmacotherapy ; 27: 704-707. 1993"
       },
       {
-       "record": "434",
-       "citation": "Goodwin SD, Nix DE, Heyd A, Wilton JH. Am J Hosp Pharm ; 48: 2166-2171. 1991"
-      },
-      {
-       "record": "631",
-       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
-      },
-      {
-       "record": "649",
-       "citation": "Das Gupta V. Int J Pharm Compound ; 1: 280-281. 1997"
-      },
-      {
-       "record": "1035",
-       "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
-      },
-      {
-       "record": "1243",
-       "citation": "Rovers JP, Meneilly G, Souny PF, Rekhi GS, Drum D. Can J Hosp Pharm ; 42: 143-146. 1989"
-      },
-      {
-       "record": "1988",
-       "citation": "Sprandel KA, Styrszula DE, Deyo K, Sibley C, Rodvold KA. Am J Health-Syst Pharm ; 62: 88-92. 2005"
+       "record": "3547",
+       "citation": "Title : Aztréonam (Azactam®) - Résumé des caractéristiques du produit Sanofi-Aventis France  2011"
       },
       {
        "record": "3548",
@@ -11456,6 +12023,26 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "434",
+       "citation": "Goodwin SD, Nix DE, Heyd A, Wilton JH. Am J Hosp Pharm ; 48: 2166-2171. 1991"
+      },
+      {
+       "record": "631",
+       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
+      },
+      {
+       "record": "649",
+       "citation": "Das Gupta V. Int J Pharm Compound ; 1: 280-281. 1997"
+      },
+      {
+       "record": "81",
+       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm ; 51: 672-678. 1994"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -11625,7 +12212,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 29 other antibiotics in this module (15 compatible entries, 10 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 32 other antibiotics in this module (18 compatible entries, 11 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Moxifloxacin, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -11927,13 +12514,61 @@
        "stabilis_bibliography": [
         "3385"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "1 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Tucker 1910 (500)",
+       "reference": "Tucker DR, Sieradzan R. Visual compatibility of ciprofloxacin lactate with five broad-spectrum antimicrobial agents during simulated Y-site injection. Am J Hosp Pharm ; 45: 1910-1911. 1988",
+       "stabilis_bibliography": [
+        "500"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Elmore 1996 (285)",
+       "reference": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Stability and compatibility of admixtures of intravenous ciprofloxacin and selected drugs. Clin Ther ; 18: 246-255. 1996",
+       "stabilis_bibliography": [
+        "285"
+       ]
       }
      ],
      "coverage": {
-      "entries": 25,
-      "compatible": 15,
-      "incompatible": 10,
-      "pairs_with_data": 8,
+      "entries": 29,
+      "compatible": 18,
+      "incompatible": 11,
+      "pairs_with_data": 10,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
@@ -11955,10 +12590,19 @@
        "Levofloxacin",
        "Linezolid",
        "Moxifloxacin",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
+      {
+       "record": "1500",
+       "citation": "Melonakos TK. Ann Pharmacotherapy ; 30: 87. 1996"
+      },
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
       {
        "record": "285",
        "citation": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Clin Ther ; 18: 246-255. 1996"
@@ -11970,18 +12614,6 @@
       {
        "record": "289",
        "citation": "Jim LK. Ann Pharmacotherapy ; 27: 704-707. 1993"
-      },
-      {
-       "record": "434",
-       "citation": "Goodwin SD, Nix DE, Heyd A, Wilton JH. Am J Hosp Pharm ; 48: 2166-2171. 1991"
-      },
-      {
-       "record": "500",
-       "citation": "Tucker DR, Sieradzan R. Am J Hosp Pharm ; 45: 1910-1911. 1988"
-      },
-      {
-       "record": "1500",
-       "citation": "Melonakos TK. Ann Pharmacotherapy ; 30: 87. 1996"
       },
       {
        "record": "3385",
@@ -12002,6 +12634,18 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "434",
+       "citation": "Goodwin SD, Nix DE, Heyd A, Wilton JH. Am J Hosp Pharm ; 48: 2166-2171. 1991"
+      },
+      {
+       "record": "500",
+       "citation": "Tucker DR, Sieradzan R. Am J Hosp Pharm ; 45: 1910-1911. 1988"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -12162,7 +12806,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 29 other antibiotics in this module (12 compatible entries, 9 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 32 other antibiotics in this module (14 compatible entries, 9 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -12416,16 +13060,41 @@
        "stabilis_bibliography": [
         "1674"
        ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "5 & 20 mg/ml",
+       "other_concentration": "10 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "James 1095 (422)",
+       "reference": "James MJ, Riley CM. Stability of intravenous admixtures of aztreonam and ampicillin. Am J Hosp Pharm ; 42: 1095-1100. 1985",
+       "stabilis_bibliography": [
+        "422"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 21,
-      "compatible": 12,
+      "entries": 23,
+      "compatible": 14,
       "incompatible": 9,
-      "pairs_with_data": 10,
+      "pairs_with_data": 11,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin / sulbactam",
+       "Azithromycin",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefoperazone",
@@ -12442,14 +13111,11 @@
        "Imipenem / Cilastatin",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
-      {
-       "record": "631",
-       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
-      },
       {
        "record": "1035",
        "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
@@ -12503,8 +13169,20 @@
        "citation": "Gentamicin sulphate (Cidomycin®) - Summary of Product Characteristics"
       },
       {
+       "record": "422",
+       "citation": "James MJ, Riley CM. Stability of intravenous admixtures of aztreonam and ampicillin. Am J Hosp Pharm ; 42: 1095-1100. 1985"
+      },
+      {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "631",
+       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -12667,7 +13345,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 14 pairs of the 29 other antibiotics in this module (29 compatible entries, 7 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Moxifloxacin, Teicoplanin, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 16 pairs of the 32 other antibiotics in this module (37 compatible entries, 8 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Moxifloxacin, Teicoplanin, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -13101,13 +13779,121 @@
        "stabilis_bibliography": [
         "81"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "3 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "3 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "6 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2010 (3526)",
+       "reference": "Title : Clindamycin (Dalacin®) - Summary of Product Characteristics Pharmacia  2010",
+       "stabilis_bibliography": [
+        "3526"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "60 mg/ml",
+       "other_concentration": "200 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Marble 1988 (644)",
+       "reference": "Marble DA, Bosso JA, Townsend RJ. Compatibility of clindamycin phosphate with aztreonam in polypropylene syringes and with cefoperazone sodium, cefonicid sodium, and cefuroxime sodium in partial-fill glass bottles. Drug Intell Clin Pharm ; 22: 54-57. 1988",
+       "stabilis_bibliography": [
+        "644"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "9 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Marble 1732 (432)",
+       "reference": "Marble DA, Bosso JA, Townsend RJ. Stability of clindamycin phosphate with aztreonam, ceftazidime sodium, ceftriaxone sodium, or piperacillin sodium in two intravenous solutions. Am J Hosp Pharm ; 43: 1732-1736. 1986",
+       "stabilis_bibliography": [
+        "432"
+       ]
       }
      ],
      "coverage": {
-      "entries": 36,
-      "compatible": 29,
-      "incompatible": 7,
-      "pairs_with_data": 14,
+      "entries": 45,
+      "compatible": 37,
+      "incompatible": 8,
+      "pairs_with_data": 16,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin / sulbactam",
@@ -13123,42 +13909,11 @@
        "Imipenem / Cilastatin",
        "Moxifloxacin",
        "Teicoplanin",
+       "Tigecycline",
        "Vancomycin"
       ]
      },
      "citations": [
-      {
-       "record": "81",
-       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm ; 51: 672-678. 1994"
-      },
-      {
-       "record": "418",
-       "citation": "Bosso JA, Townsend RJ. Am J Hosp Pharm ; 42: 2211-2214. 1985"
-      },
-      {
-       "record": "421",
-       "citation": "Foley PT, Bosso JA, Bair JN, Townsend RJ. Am J Hosp Pharm ; 42: 839-843. 1985"
-      },
-      {
-       "record": "423",
-       "citation": "Mansur JM, Abramowitz PW, Lerner SA, Smith RB, Townsend RJ. Am J Hosp Pharm ; 42: 332-335. 1985"
-      },
-      {
-       "record": "432",
-       "citation": "Marble DA, Bosso JA, Townsend RJ. Am J Hosp Pharm ; 43: 1732-1736. 1986"
-      },
-      {
-       "record": "434",
-       "citation": "Goodwin SD, Nix DE, Heyd A, Wilton JH. Am J Hosp Pharm ; 48: 2166-2171. 1991"
-      },
-      {
-       "record": "565",
-       "citation": "Marble DA, Bosso JA, Townsend RJ. Drug Intell Clin Pharm ; 20: 960-963. 1986"
-      },
-      {
-       "record": "639",
-       "citation": "Zbrozek AS, Marble DA, Bosso JA, Bair JN, Townsend RJ. Drug Intell Clin Pharm ; 21: 806-810. 1987"
-      },
       {
        "record": "1035",
        "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
@@ -13166,6 +13921,10 @@
       {
        "record": "1072",
        "citation": "Saltsmann CL, Tom CM, Mitchell A, Fan JH, Gailey RA. Am J Health-Syst Pharm ; 56: 1458-1459. 1999"
+      },
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
       },
       {
        "record": "1925",
@@ -13184,8 +13943,52 @@
        "citation": "Metronidazole (Flagyl®) - Summary of Product Characteristics"
       },
       {
+       "record": "418",
+       "citation": "Bosso JA, Townsend RJ. Am J Hosp Pharm ; 42: 2211-2214. 1985"
+      },
+      {
+       "record": "419",
+       "citation": "Stabilis record 419"
+      },
+      {
+       "record": "421",
+       "citation": "Foley PT, Bosso JA, Bair JN, Townsend RJ. Am J Hosp Pharm ; 42: 839-843. 1985"
+      },
+      {
+       "record": "423",
+       "citation": "Mansur JM, Abramowitz PW, Lerner SA, Smith RB, Townsend RJ. Am J Hosp Pharm ; 42: 332-335. 1985"
+      },
+      {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "432",
+       "citation": "Marble DA, Bosso JA, Townsend RJ. Am J Hosp Pharm ; 43: 1732-1736. 1986"
+      },
+      {
+       "record": "434",
+       "citation": "Goodwin SD, Nix DE, Heyd A, Wilton JH. Am J Hosp Pharm ; 48: 2166-2171. 1991"
+      },
+      {
+       "record": "565",
+       "citation": "Marble DA, Bosso JA, Townsend RJ. Drug Intell Clin Pharm ; 20: 960-963. 1986"
+      },
+      {
+       "record": "639",
+       "citation": "Zbrozek AS, Marble DA, Bosso JA, Bair JN, Townsend RJ. Drug Intell Clin Pharm ; 21: 806-810. 1987"
+      },
+      {
+       "record": "644",
+       "citation": "Marble DA, Bosso JA, Townsend RJ. Compatibility of clindamycin phosphate with aztreonam in polypropylene syringes and with cefoperazone sodium, cefonicid sodium, and cefuroxime sodium in partial-fill glass bottles. Drug Intell Clin Pharm ; 22: 54-57. 1988"
+      },
+      {
+       "record": "81",
+       "citation": "Trissel LA, Martinez JF. Am J Hosp Pharm ; 51: 672-678. 1994"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -13344,7 +14147,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 16 pairs of the 29 other antibiotics in this module (23 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ertapenem, Flucloxacillin, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 17 pairs of the 32 other antibiotics in this module (25 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ertapenem, Flucloxacillin, Moxifloxacin, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -13646,15 +14449,40 @@
        "stabilis_bibliography": [
         "1925"
        ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Zhang 2000 (1658)",
+       "reference": "Zhang Y, Xu QA, Trissel LA, Willimas KY. Compatibility and stability of linezolid injection admixed with aztreonam or piperacillin sodium. J Am Pharm Assoc ; 40: 520-524. 2000",
+       "stabilis_bibliography": [
+        "1658"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 2000 (1925)",
+       "reference": "Trissel LA , Williams KY, Gilbert DL. Compatibility screening of linezolid injection during simulated Y-site administration with other drugs and infusion solutions. J Am Pharm Assoc ; 40: 515-519. 2000",
+       "stabilis_bibliography": [
+        "1925"
+       ]
       }
      ],
      "coverage": {
-      "entries": 25,
-      "compatible": 23,
+      "entries": 27,
+      "compatible": 25,
       "incompatible": 2,
-      "pairs_with_data": 16,
+      "pairs_with_data": 17,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
+       "Azithromycin",
        "Benzylpenicillin",
        "Cefepime",
        "Cefoperazone",
@@ -13666,10 +14494,15 @@
        "Ertapenem",
        "Flucloxacillin",
        "Moxifloxacin",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
+      {
+       "record": "1658",
+       "citation": "Zhang Y, Xu QA, Trissel LA, Willimas KY. Compatibility and stability of linezolid injection admixed with aztreonam or piperacillin sodium. J Am Pharm Assoc ; 40: 520-524. 2000"
+      },
       {
        "record": "1659",
        "citation": "Xu QA, Trissel LA, Williams KY. J Am Pharm Assoc ; 40: 509-514. 2000"
@@ -13859,7 +14692,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 32 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -13908,6 +14741,8 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -13930,6 +14765,7 @@
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin",
+       "Tigecycline",
        "Vancomycin"
       ]
      },
@@ -14105,7 +14941,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 29 other antibiotics in this module (0 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 32 other antibiotics in this module (0 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -14166,6 +15002,8 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -14187,6 +15025,7 @@
        "Metronidazole",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
+       "Tigecycline",
        "Vancomycin"
       ]
      },
@@ -14349,7 +15188,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 17 pairs of the 29 other antibiotics in this module (15 compatible entries, 9 incompatible entries). No study is recorded for: Ampicillin / sulbactam, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Colistimethate sodium, Flucloxacillin, Moxifloxacin, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 18 pairs of the 32 other antibiotics in this module (16 compatible entries, 9 incompatible entries). No study is recorded for: Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Colistimethate sodium, Flucloxacillin, Moxifloxacin, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -14639,15 +15478,28 @@
        "stabilis_bibliography": [
         "3824"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "100/10 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Boudi 2023 (3824)",
+       "reference": "Boudi S, Roy H, Forest JM, Leclair G. Compatibilité physique de l'association amoxicilline-acide clavulanique en injection avec plusieurs autres médicaments lors d'une administration en Y. Pharmactuel 2023;56,3:91-98 2023",
+       "stabilis_bibliography": [
+        "3824"
+       ]
       }
      ],
      "coverage": {
-      "entries": 24,
-      "compatible": 15,
+      "entries": 25,
+      "compatible": 16,
       "incompatible": 9,
-      "pairs_with_data": 17,
+      "pairs_with_data": 18,
       "pairs_without_data": [
        "Ampicillin / sulbactam",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefepime",
        "Cefoperazone",
@@ -14658,7 +15510,8 @@
        "Colistimethate sodium",
        "Flucloxacillin",
        "Moxifloxacin",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
@@ -15040,7 +15893,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 9 pairs of the 29 other antibiotics in this module (9 compatible entries, 7 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 32 other antibiotics in this module (10 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -15234,13 +16087,37 @@
        "stabilis_bibliography": [
         "1674"
        ]
+      },
+      {
+       "other_drug": "Azithromycin",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "30 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 16,
-      "compatible": 9,
-      "incompatible": 7,
-      "pairs_with_data": 9,
+      "entries": 18,
+      "compatible": 10,
+      "incompatible": 8,
+      "pairs_with_data": 11,
       "pairs_without_data": [
        "Ampicillin",
        "Ampicillin / sulbactam",
@@ -15261,29 +16138,26 @@
        "Levofloxacin",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
-      {
-       "record": "285",
-       "citation": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Clin Ther ; 18: 246-255. 1996"
-      },
-      {
-       "record": "644",
-       "citation": "Marble DA, Bosso JA, Townsend RJ. Drug Intell Clin Pharm ; 22: 54-57. 1988"
-      },
-      {
-       "record": "961",
-       "citation": "Barnes AR. J Clin Pharm Ther ; 15: 187-196. 1990"
-      },
       {
        "record": "1674",
        "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998"
       },
       {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
+      {
        "record": "1925",
        "citation": "Trissel LA , Williams KY, Gilbert DL. J Am Pharm Assoc ; 40: 515-519. 2000"
+      },
+      {
+       "record": "285",
+       "citation": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Clin Ther ; 18: 246-255. 1996"
       },
       {
        "record": "3520",
@@ -15312,6 +16186,18 @@
       {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "644",
+       "citation": "Marble DA, Bosso JA, Townsend RJ. Drug Intell Clin Pharm ; 22: 54-57. 1988"
+      },
+      {
+       "record": "961",
+       "citation": "Barnes AR. J Clin Pharm Ther ; 15: 187-196. 1990"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -15458,7 +16344,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 9 pairs of the 29 other antibiotics in this module (10 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 32 other antibiotics in this module (12 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Azithromycin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -15676,16 +16562,41 @@
        "stabilis_bibliography": [
         "1674"
        ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "10 & 20 mg/ml",
+       "other_concentration": "10 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Bell 1444 (19)",
+       "reference": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986",
+       "stabilis_bibliography": [
+        "19"
+       ]
+      },
+      {
+       "other_drug": "Aztreonam",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
       }
      ],
      "coverage": {
-      "entries": 18,
-      "compatible": 10,
+      "entries": 20,
+      "compatible": 12,
       "incompatible": 8,
-      "pairs_with_data": 9,
+      "pairs_with_data": 10,
       "pairs_without_data": [
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -15703,18 +16614,11 @@
        "Levofloxacin",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
-      {
-       "record": "418",
-       "citation": "Bosso JA, Townsend RJ. Am J Hosp Pharm ; 42: 2211-2214. 1985"
-      },
-      {
-       "record": "631",
-       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
-      },
       {
        "record": "1035",
        "citation": "Bisaillon S, Sarrazin R. J Parenter Sci Technol ; 37: 129-132. 1983"
@@ -15722,6 +16626,10 @@
       {
        "record": "1674",
        "citation": "Trissel LA, Gilbert DL, Martinez JF. Hosp Pharm ; 33: 1515-1522. 1998"
+      },
+      {
+       "record": "19",
+       "citation": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986"
       },
       {
        "record": "1925",
@@ -15752,12 +16660,24 @@
        "citation": "Boudi S, Roy H, Forest JM, Leclair G. Pharmactuel 2023;56,3:91-98 2023"
       },
       {
+       "record": "418",
+       "citation": "Bosso JA, Townsend RJ. Am J Hosp Pharm ; 42: 2211-2214. 1985"
+      },
+      {
        "record": "4319",
        "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Hosp Pharm ; 55, 5: 332-337. 2020"
       },
       {
        "record": "4389",
        "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Pharmactuel ;52,4:206-213 2019"
+      },
+      {
+       "record": "631",
+       "citation": "Das Gupta V, Stewart KR. J Parenter Sci Technol ; 39: 145-148. 1985"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
       }
      ]
     }
@@ -15913,7 +16833,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 29 other antibiotics in this module (2 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 32 other antibiotics in this module (2 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -16021,6 +16941,8 @@
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -16041,7 +16963,8 @@
        "Metronidazole",
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
@@ -16218,7 +17141,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (2 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Vancomycin.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 32 other antibiotics in this module (2 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Tigecycline, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -16303,6 +17226,8 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
        "Cefazolin",
        "Cefepime",
        "Cefoperazone",
@@ -16323,6 +17248,7 @@
        "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin",
+       "Tigecycline",
        "Vancomycin"
       ]
      },
@@ -16894,7 +17820,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 1 pair of the 29 other antibiotics in this module (0 compatible entries, 1 incompatible entry). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Piperacillin / Tazobactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 1 pair of the 32 other antibiotics in this module (0 compatible entries, 1 incompatible entry). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Piperacillin / Tazobactam, Teicoplanin, Tigecycline.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag.",
      "studies": [
       {
@@ -16920,6 +17846,8 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
@@ -16943,7 +17871,8 @@
        "Meropenem",
        "Metronidazole",
        "Piperacillin / Tazobactam",
-       "Teicoplanin"
+       "Teicoplanin",
+       "Tigecycline"
       ]
      },
      "citations": [
@@ -17027,12 +17956,1354 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "azithromycin": {
+   "id": "azithromycin",
+   "generic_name": "Azithromycin",
+   "atc": {
+    "value": "J01FA10",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, macrolide",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Community-acquired pneumonia where initial intravenous therapy is required",
+     "Pelvic inflammatory disease where initial intravenous therapy is required"
+    ],
+    "source": "smpc-azithromycin-500",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC read covers the intravenous powder only. The formulary lists a wider set of indications for azithromycin as a substance, including acute exacerbation of COPD, otitis media, uncomplicated skin infection and urethritis; those are not carried here because the intravenous SmPC read does not state them."
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "note": "The formulary also lists tablets, capsules, oral suspension and eye drops; this record covers the intravenous form."
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "500 mg"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous infusion only",
+    "source": "smpc-azithromycin-500",
+    "status": "verified",
+    "section": "4.2 and 6.6",
+    "note": "The SmPC states the product must not be given as an intravenous bolus or an intramuscular injection."
+   },
+   "egyptian_products": [
+    {
+     "name": "Zithromax 500mg vial",
+     "name_ar": "زيثروماكس 500مجم فيال",
+     "manufacturer": "Pfizer",
+     "price_egp": "160",
+     "availability": "Unavailable",
+     "source": "eg-zithromax-500-vial",
+     "pack": null,
+     "price_note": "The listing reports no active supplier offer for this box."
+    },
+    {
+     "name": "Azrolanta 500 mg vial",
+     "name_ar": "ازرولانتا 500 مجم فيال",
+     "manufacturer": "New Boston Pharmaceuticals",
+     "price_egp": "126",
+     "availability": "Availability unknown",
+     "source": "eg-azrolanta-500-vial",
+     "pack": null,
+     "price_note": "The listing does not confirm the strength of this box; the name carries 500 mg but the strength field says \"not confirmed, check the box\"."
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "0.9% sodium chloride",
+      "0.45% sodium chloride",
+      "5% dextrose in water",
+      "Lactated Ringer's solution",
+      "5% dextrose in 0.3% sodium chloride",
+      "5% dextrose in 0.45% sodium chloride"
+     ],
+     "source": "smpc-azithromycin-500",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "incompatibilities": {
+     "value": "Must not be mixed with other medicinal products except the infusion fluids in section 6.6. Other intravenous substances, additives or medicinal products must not be added to it or infused simultaneously through the same intravenous line.",
+     "source": "smpc-azithromycin-500",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 13 pairs of the 32 other antibiotics in this module (2 compatible entries, 11 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin, Tigecycline, Vancomycin.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Cefotaxime",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "200 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "80 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "66.7 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Cefuroxime",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "100 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "30 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "21 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Amoxicillin / clavulanic acid",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "100/10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Boudi 2023 (3824)",
+       "reference": "Boudi S, Roy H, Forest JM, Leclair G. Compatibilité physique de l'association amoxicilline-acide clavulanique en injection avec plusieurs autres médicaments lors d'une administration en Y. Pharmactuel 2023;56,3:91-98 2023",
+       "stabilis_bibliography": [
+        "3824"
+       ]
+      },
+      {
+       "other_drug": "Levofloxacin",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Compatibility of Y-site Injection of Meropenem Trihydrate With 101 Other Injectable Drugs. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "2 mg/ml",
+       "other_concentration": "112.5 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Voytilla 2002 (1800)",
+       "reference": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002",
+       "stabilis_bibliography": [
+        "1800"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 13,
+      "compatible": 2,
+      "incompatible": 11,
+      "pairs_with_data": 13,
+      "pairs_without_data": [
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Aztreonam",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone",
+       "Cefoperazone / sulbactam",
+       "Cefoxitin",
+       "Cephradine",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Linezolid",
+       "Metronidazole",
+       "Moxifloxacin",
+       "Teicoplanin",
+       "Tigecycline",
+       "Vancomycin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1800",
+       "citation": "Voytilla KL, Tyler LS, Rusho WJ. Visual compatibility of azithromycin with 24 commonly used drugs during simulated Y-site delivery. Am J Health-Syst Pharm ; 59: 853-855. 2002"
+      },
+      {
+       "record": "3824",
+       "citation": "Boudi S, Roy H, Forest JM, Leclair G. Compatibilité physique de l'association amoxicilline-acide clavulanique en injection avec plusieurs autres médicaments lors d'une administration en Y. Pharmactuel 2023;56,3:91-98 2023"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Compatibility of Y-site Injection of Meropenem Trihydrate With 101 Other Injectable Drugs. Hosp Pharm ; 55, 5: 332-337. 2020"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years.",
+     "source": "smpc-azithromycin-500",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "reconstituted": {
+     "value": "Reconstituted concentrate: chemically and physically stable for 24 hours stored below 25 C.",
+     "source": "smpc-azithromycin-500",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "after_dilution": {
+     "value": "Diluted solutions: chemically and physically stable for 24 hours at or below 25 C, or 72 hours stored at 2-8 C.",
+     "source": "smpc-azithromycin-500",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No dose adjustment in mild to moderate renal impairment (GFR 10 to 80 mL/min); caution in severe renal impairment (GFR below 10 mL/min), where systemic exposure rises.",
+     "source": "smpc-azithromycin-500",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Add 4.8 mL of sterile water for injections to the 500 mg vial and shake until dissolved: 100 mg/mL. The concentrate must be diluted before use: transfer 5 mL to 500 mL of a listed diluent for 1.0 mg/mL, or to 250 mL for 2.0 mg/mL.",
+    "source": "smpc-azithromycin-500",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": "Community-acquired pneumonia: 500 mg as a single intravenous dose daily for at least two consecutive days, followed by oral azithromycin 500 mg daily to 7 to 10 days in total. Pelvic inflammatory disease: 500 mg intravenously daily for one or two days, followed by oral azithromycin 250 mg daily to 7 days. Infuse over at least 60 minutes.",
+     "source": "smpc-azithromycin-500",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     500
+    ],
+    "reconstituted_concentration": 100,
+    "infusion_min": 1.0,
+    "infusion_max": 2.0,
+    "diluents": [
+     "0.9% sodium chloride",
+     "0.45% sodium chloride",
+     "5% dextrose",
+     "lactated Ringer's",
+     "5% dextrose in 0.3% sodium chloride",
+     "5% dextrose in 0.45% sodium chloride"
+    ],
+    "source": "smpc-azithromycin-500",
+    "note": "4.8 mL in the 500 mg vial gives 100 mg/mL; the SmPC dilutes 5 mL of that to 500 mL (1 mg/mL) or 250 mL (2 mg/mL), which is the range applied here.",
+    "dose_units": [
+     "mg"
+    ]
+   },
+   "verification": {
+    "fields_verified": 15,
+    "fields_pending": 0,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  },
+  "tigecycline": {
+   "id": "tigecycline",
+   "generic_name": "Tigecycline",
+   "atc": {
+    "value": "J01AA12",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, glycylcycline",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Complicated skin and soft tissue infections, excluding diabetic foot infections",
+     "Complicated intra-abdominal infections"
+    ],
+    "source": "smpc-tigecycline-50",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC read states these two. The formulary also lists community-acquired pneumonia; that is not carried here because the SmPC read does not state it, and both sources state that tigecycline is not indicated for diabetic foot infection or for hospital-acquired or ventilator-associated pneumonia."
+   },
+   "formulations": {
+    "value": [
+     "Powder for concentrate for solution for infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "50 mg"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous infusion only",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Tygacil 50 mg powder for i.v. infusion vial",
+     "name_ar": "تيجاسيل 50مجم حقنة وريد فيال",
+     "manufacturer": "Pfizer",
+     "price_egp": "839",
+     "availability": "Available",
+     "source": "eg-tygacil-50",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "0.9% sodium chloride 9 mg/mL",
+      "5% dextrose 50 mg/mL"
+     ],
+     "source": "smpc-tigecycline-50",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "incompatibilities": {
+     "value": "Must not be given through the same Y-site as amphotericin B, amphotericin B lipid complex, diazepam, esomeprazole, omeprazole, or any intravenous solution that could raise the pH above 7. Must not be mixed with other medicinal products except those in section 6.6.",
+     "source": "smpc-tigecycline-50",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 32 other antibiotics in this module (3 compatible entries, 0 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Teicoplanin, Vancomycin.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2012 (3332)",
+       "reference": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012",
+       "stabilis_bibliography": [
+        "3332"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2012 (3332)",
+       "reference": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012",
+       "stabilis_bibliography": [
+        "3332"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2012 (3332)",
+       "reference": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012",
+       "stabilis_bibliography": [
+        "3332"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 3,
+      "compatible": 3,
+      "incompatible": 0,
+      "pairs_with_data": 3,
+      "pairs_without_data": [
+       "Amoxicillin / clavulanic acid",
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Azithromycin",
+       "Aztreonam",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftazidime",
+       "Ceftriaxone",
+       "Cefuroxime",
+       "Cephradine",
+       "Ciprofloxacin",
+       "Clindamycin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Linezolid",
+       "Meropenem",
+       "Metronidazole",
+       "Moxifloxacin",
+       "Teicoplanin",
+       "Vancomycin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3332",
+       "citation": "Title : Tigecycline (Tigacyl®) - Summary of Product characteristics Pfizer  2012"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 2 years. Store below 25 C.",
+     "source": "smpc-tigecycline-50",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "reconstituted": {
+     "value": "Chemical and physical in-use stability demonstrated in 0.9% sodium chloride or 5% dextrose; the product may be stored refrigerated at 2-8 C for up to 48 hours after immediate transfer of the reconstituted solution into the intravenous bag.",
+     "source": "smpc-tigecycline-50",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No dosage adjustment is necessary in patients with renal impairment or in patients undergoing haemodialysis. Severe hepatic impairment (Child Pugh C): reduce the dose by 50%, to 25 mg every 12 hours after the 100 mg loading dose.",
+     "source": "smpc-tigecycline-50",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Reconstitute the 50 mg vial with 5.3 mL of sodium chloride 9 mg/mL (0.9%) or dextrose 50 mg/mL (5%) to 10 mg/mL, swirl gently, then withdraw 5 mL immediately and add it to a 100 mL intravenous bag. A 100 mg dose uses two vials into one 100 mL bag.",
+    "source": "smpc-tigecycline-50",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": "Initial dose 100 mg, then 50 mg every 12 hours for 5 to 14 days, by intravenous infusion over 30 to 60 minutes.",
+     "source": "smpc-tigecycline-50",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     50
+    ],
+    "reconstituted_concentration": 10,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [
+     "0.9% sodium chloride",
+     "5% dextrose"
+    ],
+    "source": "smpc-tigecycline-50",
+    "note": "5.3 mL in the 50 mg vial gives 10 mg/mL; 5 mL of that goes into a 100 mL bag, so the bag concentration depends on the bag volume rather than on a stated range. The SmPC states no concentration limit for the infusion, so the calculator applies none.",
+    "dose_units": [
+     "mg"
+    ]
+   },
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 0,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
+  },
+  "aztreonam": {
+   "id": "aztreonam",
+   "generic_name": "Aztreonam",
+   "atc": {
+    "value": "J01DF01",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, monobactam",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Urinary tract infections, including pyelonephritis and cystitis",
+     "Gonorrhoea, acute uncomplicated urogenital or anorectal",
+     "Lower respiratory tract infections, including pneumonia and bronchitis, and lung infection in cystic fibrosis",
+     "Bacteraemia and septicaemia",
+     "Meningitis caused by Haemophilus influenzae or Neisseria meningitidis",
+     "Bone and joint infections",
+     "Skin and soft tissue infections, including those of postoperative wounds, ulcers and burns",
+     "Intra-abdominal infections: peritonitis",
+     "Gynaecological infections: pelvic inflammatory disease, endometritis and pelvic cellulitis"
+    ],
+    "source": "smpc-aztreonam-1g",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states that aztreonam gives Gram-negative cover only and should not be used alone as initial blind therapy; it names the addition of a Gram-positive agent until sensitivities are known."
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "1 g"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "note": "The SmPC read also describes a 0.5 g vial and gives dilution volumes for both; the formulary lists the 1 g vial only."
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Azactam 1 gm vial i.v./i.m.",
+     "name_ar": "ازاكتام حقن 1 جم فيال",
+     "manufacturer": "Bristol-Myers Squibb",
+     "price_egp": "35",
+     "availability": "Availability unknown",
+     "source": "eg-azactam-1g",
+     "pack": null,
+     "price_note": "The listing marks this product as cancelled, so the price is the last listed one."
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "0.9% sodium chloride",
+      "5% glucose",
+      "5% mannitol",
+      "10% mannitol",
+      "sodium lactate",
+      "0.9% sodium chloride with 5% glucose",
+      "0.45% sodium chloride with 5% glucose",
+      "0.2% sodium chloride with 5% glucose",
+      "Ringer's solution",
+      "Hartmann's solution (compound sodium lactate)"
+     ],
+     "source": "smpc-aztreonam-1g",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "incompatibilities": {
+     "value": "Must not be mixed with other medicinal products except the infusion fluids in section 6.6.",
+     "source": "smpc-aztreonam-1g",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 18 pairs of the 32 other antibiotics in this module (33 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Azithromycin, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Moxifloxacin, Teicoplanin, Tigecycline.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
+     "studies": [
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Amikacin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Chemical instability",
+       "diluent": null,
+       "reference_short": "Title 2012 (3549)",
+       "reference": "Title : Amikacine B Braun - Résumé des caractéristiques du produit. B Braun  2012",
+       "stabilis_bibliography": [
+        "3549"
+       ]
+      },
+      {
+       "other_drug": "Ampicillin",
+       "this_concentration": "10 & 20 mg/ml",
+       "other_concentration": "5 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "James 1095 (422)",
+       "reference": "James MJ, Riley CM. Stability of intravenous admixtures of aztreonam and ampicillin. Am J Hosp Pharm ; 42: 1095-1100. 1985",
+       "stabilis_bibliography": [
+        "422"
+       ]
+      },
+      {
+       "other_drug": "Ampicillin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Ampicillin / sulbactam",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "20/10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Cefazolin",
+       "this_concentration": "10 & 20 mg/ml",
+       "other_concentration": "5 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Riley 1986 (426)",
+       "reference": "Riley CM, James MJ. Stability of intravenous admixtures containing aztreonam and cefazolin. Am J Hosp Pharm ; 43: 925-927. 1986",
+       "stabilis_bibliography": [
+        "426"
+       ]
+      },
+      {
+       "other_drug": "Cefazolin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Cefotaxime",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Cefoxitin",
+       "this_concentration": "10 & 20 mg/ml",
+       "other_concentration": "10 & 20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Bell 1444 (19)",
+       "reference": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986",
+       "stabilis_bibliography": [
+        "19"
+       ]
+      },
+      {
+       "other_drug": "Cefoxitin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Ceftazidime",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "40 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Ceftriaxone",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "20 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Cefuroxime",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "30 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "1 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "1 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Tucker 1910 (500)",
+       "reference": "Tucker DR, Sieradzan R. Visual compatibility of ciprofloxacin lactate with five broad-spectrum antimicrobial agents during simulated Y-site injection. Am J Hosp Pharm ; 45: 1910-1911. 1988",
+       "stabilis_bibliography": [
+        "500"
+       ]
+      },
+      {
+       "other_drug": "Ciprofloxacin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Elmore 1996 (285)",
+       "reference": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Stability and compatibility of admixtures of intravenous ciprofloxacin and selected drugs. Clin Ther ; 18: 246-255. 1996",
+       "stabilis_bibliography": [
+        "285"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "3 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "3 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "6 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Stabilis",
+       "reference": "Stabilis record 419",
+       "stabilis_bibliography": [
+        "419"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Title 2010 (3526)",
+       "reference": "Title : Clindamycin (Dalacin®) - Summary of Product Characteristics Pharmacia  2010",
+       "stabilis_bibliography": [
+        "3526"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "200 mg/ml",
+       "other_concentration": "60 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Marble 1988 (644)",
+       "reference": "Marble DA, Bosso JA, Townsend RJ. Compatibility of clindamycin phosphate with aztreonam in polypropylene syringes and with cefoperazone sodium, cefonicid sodium, and cefuroxime sodium in partial-fill glass bottles. Drug Intell Clin Pharm ; 22: 54-57. 1988",
+       "stabilis_bibliography": [
+        "644"
+       ]
+      },
+      {
+       "other_drug": "Clindamycin",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "9 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Marble 1732 (432)",
+       "reference": "Marble DA, Bosso JA, Townsend RJ. Stability of clindamycin phosphate with aztreonam, ceftazidime sodium, ceftriaxone sodium, or piperacillin sodium in two intravenous solutions. Am J Hosp Pharm ; 43: 1732-1736. 1986",
+       "stabilis_bibliography": [
+        "432"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "10 & 20 mg/ml",
+       "other_concentration": "0.2 & 0.8 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Bell 1444 (19)",
+       "reference": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986",
+       "stabilis_bibliography": [
+        "19"
+       ]
+      },
+      {
+       "other_drug": "Gentamicin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Imipenem / Cilastatin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "10 & 20 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Bell 1444 (19)",
+       "reference": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986",
+       "stabilis_bibliography": [
+        "19"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "5 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Metronidazole",
+       "this_concentration": null,
+       "other_concentration": null,
+       "y_site_result": "Incompatible — Unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Title 2011 (3547)",
+       "reference": "Title : Aztréonam (Azactam®) - Résumé des caractéristiques du produit Sanofi-Aventis France  2011",
+       "stabilis_bibliography": [
+        "3547"
+       ]
+      },
+      {
+       "other_drug": "Linezolid",
+       "this_concentration": "20 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Zhang 2000 (1658)",
+       "reference": "Zhang Y, Xu QA, Trissel LA, Willimas KY. Compatibility and stability of linezolid injection admixed with aztreonam or piperacillin sodium. J Am Pharm Assoc ; 40: 520-524. 2000",
+       "stabilis_bibliography": [
+        "1658"
+       ]
+      },
+      {
+       "other_drug": "Linezolid",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "2 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 2000 (1925)",
+       "reference": "Trissel LA , Williams KY, Gilbert DL. Compatibility screening of linezolid injection during simulated Y-site administration with other drugs and infusion solutions. J Am Pharm Assoc ; 40: 515-519. 2000",
+       "stabilis_bibliography": [
+        "1925"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Côté 2019 (4389)",
+       "reference": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Compatibilité physique des médicaments administrés en Y aux soins intensifs, en particulier la dexmédétomidine, le lévosimendan et la kétamine. Pharmactuel ;52,4:206-213 2019",
+       "stabilis_bibliography": [
+        "4389"
+       ]
+      },
+      {
+       "other_drug": "Meropenem",
+       "this_concentration": "100 mg/ml",
+       "other_concentration": "50 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Lessard 2020 (4319)",
+       "reference": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Compatibility of Y-site Injection of Meropenem Trihydrate With 101 Other Injectable Drugs. Hosp Pharm ; 55, 5: 332-337. 2020",
+       "stabilis_bibliography": [
+        "4319"
+       ]
+      },
+      {
+       "other_drug": "Piperacillin / Tazobactam",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "40/5 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1994 (81)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of piperacillin sodium plus tazobactam with selected drugs during simulated Y-site injection. Am J Hosp Pharm ; 51: 672-678. 1994",
+       "stabilis_bibliography": [
+        "81"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Trissel 2560 (284)",
+       "reference": "Trissel LA, Xu QA, Martinez JF. Compatibility and stability of aztreonam and vancomycin hydrochloride. Am J Health-Syst Pharm ; 52: 2560-2564. 1995",
+       "stabilis_bibliography": [
+        "284"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "4 mg/ml",
+       "other_concentration": "1 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 2560 (284)",
+       "reference": "Trissel LA, Xu QA, Martinez JF. Compatibility and stability of aztreonam and vancomycin hydrochloride. Am J Health-Syst Pharm ; 52: 2560-2564. 1995",
+       "stabilis_bibliography": [
+        "284"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "40 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Compatible",
+       "diluent": null,
+       "reference_short": "Trissel 1086 (99)",
+       "reference": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995",
+       "stabilis_bibliography": [
+        "99"
+       ]
+      },
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "200 mg/ml",
+       "other_concentration": "66.67 mg/ml",
+       "y_site_result": "Incompatible",
+       "diluent": null,
+       "reference_short": "Chandler 1970 (94)",
+       "reference": "Chandler SW, Folstad J, Trissel LA. Aztreonam-vancomycin incompatibility. Am J Hosp Pharm ; 47: 1970. 1990",
+       "stabilis_bibliography": [
+        "94"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 39,
+      "compatible": 33,
+      "incompatible": 6,
+      "pairs_with_data": 18,
+      "pairs_without_data": [
+       "Amoxicillin / clavulanic acid",
+       "Azithromycin",
+       "Benzylpenicillin",
+       "Cefepime",
+       "Cefoperazone",
+       "Cefoperazone / sulbactam",
+       "Cephradine",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Levofloxacin",
+       "Moxifloxacin",
+       "Teicoplanin",
+       "Tigecycline"
+      ]
+     },
+     "citations": [
+      {
+       "record": "1658",
+       "citation": "Zhang Y, Xu QA, Trissel LA, Willimas KY. Compatibility and stability of linezolid injection admixed with aztreonam or piperacillin sodium. J Am Pharm Assoc ; 40: 520-524. 2000"
+      },
+      {
+       "record": "19",
+       "citation": "Bell RG, Lipford LC, Massanari MJ, Riley CM. Stability of intravenous admixtures of aztreonam and cefoxitin, gentamicin, metronidazole, or tobramycin. Am J Hosp Pharm ; 43: 1444-1453. 1986"
+      },
+      {
+       "record": "1925",
+       "citation": "Trissel LA , Williams KY, Gilbert DL. Compatibility screening of linezolid injection during simulated Y-site administration with other drugs and infusion solutions. J Am Pharm Assoc ; 40: 515-519. 2000"
+      },
+      {
+       "record": "284",
+       "citation": "Trissel LA, Xu QA, Martinez JF. Compatibility and stability of aztreonam and vancomycin hydrochloride. Am J Health-Syst Pharm ; 52: 2560-2564. 1995"
+      },
+      {
+       "record": "285",
+       "citation": "Elmore RL, Contois ME, Kelly J, Noe A, Poirier A. Stability and compatibility of admixtures of intravenous ciprofloxacin and selected drugs. Clin Ther ; 18: 246-255. 1996"
+      },
+      {
+       "record": "3526",
+       "citation": "Title : Clindamycin (Dalacin®) - Summary of Product Characteristics Pharmacia  2010"
+      },
+      {
+       "record": "3547",
+       "citation": "Title : Aztréonam (Azactam®) - Résumé des caractéristiques du produit Sanofi-Aventis France  2011"
+      },
+      {
+       "record": "3549",
+       "citation": "Title : Amikacine B Braun - Résumé des caractéristiques du produit. B Braun  2012"
+      },
+      {
+       "record": "419",
+       "citation": "Stabilis record 419"
+      },
+      {
+       "record": "422",
+       "citation": "James MJ, Riley CM. Stability of intravenous admixtures of aztreonam and ampicillin. Am J Hosp Pharm ; 42: 1095-1100. 1985"
+      },
+      {
+       "record": "426",
+       "citation": "Riley CM, James MJ. Stability of intravenous admixtures containing aztreonam and cefazolin. Am J Hosp Pharm ; 43: 925-927. 1986"
+      },
+      {
+       "record": "4319",
+       "citation": "Lessard J-J, Caron E, Schérer H, Forest J-M, Leclair G. Compatibility of Y-site Injection of Meropenem Trihydrate With 101 Other Injectable Drugs. Hosp Pharm ; 55, 5: 332-337. 2020"
+      },
+      {
+       "record": "432",
+       "citation": "Marble DA, Bosso JA, Townsend RJ. Stability of clindamycin phosphate with aztreonam, ceftazidime sodium, ceftriaxone sodium, or piperacillin sodium in two intravenous solutions. Am J Hosp Pharm ; 43: 1732-1736. 1986"
+      },
+      {
+       "record": "4389",
+       "citation": "Côté K, Correal F, Metras M.E, Friciu M, Forest J.M, Leclair G. Compatibilité physique des médicaments administrés en Y aux soins intensifs, en particulier la dexmédétomidine, le lévosimendan et la kétamine. Pharmactuel ;52,4:206-213 2019"
+      },
+      {
+       "record": "500",
+       "citation": "Tucker DR, Sieradzan R. Visual compatibility of ciprofloxacin lactate with five broad-spectrum antimicrobial agents during simulated Y-site injection. Am J Hosp Pharm ; 45: 1910-1911. 1988"
+      },
+      {
+       "record": "644",
+       "citation": "Marble DA, Bosso JA, Townsend RJ. Compatibility of clindamycin phosphate with aztreonam in polypropylene syringes and with cefoperazone sodium, cefonicid sodium, and cefuroxime sodium in partial-fill glass bottles. Drug Intell Clin Pharm ; 22: 54-57. 1988"
+      },
+      {
+       "record": "81",
+       "citation": "Trissel LA, Martinez JF. Compatibility of piperacillin sodium plus tazobactam with selected drugs during simulated Y-site injection. Am J Hosp Pharm ; 51: 672-678. 1994"
+      },
+      {
+       "record": "94",
+       "citation": "Chandler SW, Folstad J, Trissel LA. Aztreonam-vancomycin incompatibility. Am J Hosp Pharm ; 47: 1970. 1990"
+      },
+      {
+       "record": "99",
+       "citation": "Trissel LA, Martinez JF. Compatibility of aztreonam with selected drugs during simulated Y-site administration. Am J Health-Syst Pharm ; 52: 1086-1090. 1995"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years. Do not store above 25 C.",
+     "source": "smpc-aztreonam-1g",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "reconstituted": {
+     "value": "Stable for 24 hours at 2-8 C when reconstituted with the recommended infusion solution to a final concentration not exceeding 2% w/v; 8 hours for a glucose intravenous infusion.",
+     "source": "smpc-aztreonam-1g",
+     "status": "verified",
+     "section": "6.3"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "Creatinine clearance 10 to 30 mL/min per 1.73 m2: after the usual initial dose, halve the dose. Creatinine clearance below 10 mL/min per 1.73 m2, including haemodialysis: give the usual initial dose, then one quarter of it at the usual 6, 8 or 12 hour interval, and one eighth of the initial dose after each haemodialysis session in serious infection. Chronic liver disease with cirrhosis: a 20 to 25% dose reduction is recommended for long-term treatment.",
+     "source": "smpc-aztreonam-1g",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Intramuscular: at least 3 mL of water for injections or 0.9% sodium chloride per gram (1.5 mL for a 0.5 g vial), deep injection into a large muscle mass. Intravenous injection: 6 to 10 mL of water for injections, injected slowly over 3 to 5 minutes. Intravenous infusion: reconstitute each gram with at least 3 mL of water for injections, then dilute to not more than 1 g per 50 mL and infuse over 20 to 60 minutes.",
+    "source": "smpc-aztreonam-1g",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": "1 to 8 g daily in equally divided doses; the usual dose is 3 to 4 g daily and the maximum 8 g daily. Urinary tract infection 500 mg or 1 g every 8 or 12 hours; moderately severe systemic infection 1 g or 2 g every 8 or 12 hours; severe or life-threatening infection, including Pseudomonas aeruginosa, 2 g every 6 to 8 hours; cystic fibrosis 2 g every 6 to 8 hours; gonorrhoea 1 g as a single intramuscular dose.",
+     "source": "smpc-aztreonam-1g",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     500,
+     1000
+    ],
+    "reconstituted_concentration": 333,
+    "infusion_min": null,
+    "infusion_max": 20,
+    "diluents": [
+     "water for injections",
+     "0.9% sodium chloride",
+     "5% glucose",
+     "5% mannitol",
+     "10% mannitol",
+     "sodium lactate",
+     "Ringer's solution",
+     "Hartmann's solution"
+    ],
+    "source": "smpc-aztreonam-1g",
+    "note": "At least 3 mL per gram gives about 333 mg/mL for the initial reconstitution; the infusion is then diluted to not more than 1 g per 50 mL, which is 20 mg/mL, and that ceiling is what the calculator applies. The SmPC states no lower concentration limit for the infusion.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 0,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 30,
-  "egyptian_products": 223,
-  "fields_verified": 580,
+  "drugs": 33,
+  "egyptian_products": 227,
+  "fields_verified": 623,
   "fields_pending": 60,
   "fields_no_data": 23,
   "fields_not_applicable": 0
