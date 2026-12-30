@@ -2,8 +2,8 @@
  "schema_version": 1,
  "module": "antibiotics",
  "status": "all_11_published",
- "generated": "2026-12-29",
- "last_verified": "2026-12-29",
+ "generated": "2026-12-30",
+ "last_verified": "2026-12-30",
  "policy": {
   "primary_source": "The product's own approved information: the UK Summary of Product Characteristics (emc) for the exact presentation, or the FDA label where no current UK SmPC exists (imipenem/cilastatin). Each record names the label it used.",
   "field_provenance": "Every clinical field carries the source it came from and the date the source was read. A field with no readable source is left empty and marked unverified; it is never filled from memory, from another drug, or from a secondary summary.",
@@ -592,6 +592,83 @@
    "url": "https://drugs.doseshq.com/en/drugs/34b84ad9-2bec-4ed5-9072-38296ef5406d/benzyl-penicillin-1-m-i-u-vial",
    "read": "2026-12-30",
    "note": "Market listing, not regulator-confirmed."
+  },
+  "smpc-cephradine-velosef-1g": {
+   "type": "smpc",
+   "title": "Velosef for Injection 1 g - Summary of Product Characteristics",
+   "holder": "Bristol-Myers Squibb Pharmaceuticals Limited",
+   "pl": "PA 2/14/10",
+   "url": "https://assets.hpra.ie/products/Human/12752/LicenseSPC_PA0002-014-010_17112006020408.pdf",
+   "revision": "January 2006",
+   "read": "2026-12-30",
+   "note": "HPRA copy of the SmPC; the product is now listed among withdrawn medicines in Ireland. Sections used: 4.2, 6.2, 6.3, 6.4, 6.6."
+  },
+  "smpc-cefoperazone-cefobid": {
+   "type": "fda_label",
+   "title": "CEFOBID (sterile cefoperazone) for intravenous or intramuscular use - prescribing information",
+   "holder": "Pfizer (Roerig Division)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/050551s048lbl.pdf",
+   "revision": "March 2025",
+   "read": "2026-12-30",
+   "note": "US labelling; no current European SmPC for cefoperazone was found. Sections used: indications and usage, dosage and administration, reconstitution, storage and stability."
+  },
+  "smpc-moxifloxacin-kabipac": {
+   "type": "smpc",
+   "title": "Moxifloxacin 400 mg/250 ml Solution for Infusion, KabiPac bottles - Summary of Product Characteristics",
+   "holder": "Fresenius Kabi",
+   "pl": "PA 2059/013/001",
+   "url": "https://assets.hpra.ie/products/Human/30242/Licence_PA2059-013-001_18022025111006.pdf",
+   "revision": "18 February 2025",
+   "read": "2026-12-30",
+   "note": "Sections used: 2, 3, 4.1, 4.2, 6.2, 6.3, 6.4, 6.6."
+  },
+  "eg-cephradine-500": {
+   "type": "market_listing",
+   "title": "Cephradine 500mg vial u.s.p.30 (Eipico)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/1c8d6bb3-327a-4d8b-a825-b2e2392d4c9e/cephradine-500mg-vial-u-s-p-30",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-cephradine-1g": {
+   "type": "market_listing",
+   "title": "Cephradine 1gm vial u.s.p.30 (Eipico)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/e7e11083-729a-4853-bc2e-7353adc54bb4/cephradine-1gm-vial-u-s-p-30",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-cefoperazone-500": {
+   "type": "market_listing",
+   "title": "Cefoperazone 500 mg vial for i.m./i.v (Rameda / Sigma)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/1e94d003-25db-4e6a-b161-94ba39aff596/cefoperazone-500-mg-vial-for-i-m-i-v",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-cefoperazone-1g": {
+   "type": "market_listing",
+   "title": "Cefoperazone 1 gm i.m./i.v. vial (Rameda / Sigma)",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/8afd0a0f-24ec-4603-bb24-da8d56428bd4/cefoperazone-1-gm-i-m-i-v-vial",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-moxifloxacin-fk-400": {
+   "type": "market_listing",
+   "title": "Moxifloxacin Fresenius Kabi 400mg/250ml solution for infusion",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/01ba5e18-1a9c-4a8c-994e-20e954d3610a/moxifloxacin-fresenius-kabi-400mg-250ml-sol-for-inf",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
+  },
+  "eg-moxifloxacin-elnile-400": {
+   "type": "market_listing",
+   "title": "Moxifloxacin - El Nile 400mg/250ml solution for infusion",
+   "publisher": "Dose Drugs public price listing",
+   "url": "https://drugs.doseshq.com/en/drugs/d64c2b3b-2550-4aea-b684-bd7067fc3974/moxifloxacin-el-nile-400mg-250ml-sol-for-inf",
+   "read": "2026-12-30",
+   "note": "Market listing, not regulator-confirmed."
   }
  },
  "drug_order": [
@@ -621,7 +698,10 @@
   "cefuroxime",
   "cefoxitin",
   "flucloxacillin",
-  "benzylpenicillin"
+  "benzylpenicillin",
+  "cephradine",
+  "cefoperazone",
+  "moxifloxacin"
  ],
  "drugs": {
   "meropenem": {
@@ -1012,7 +1092,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 8 of the 10 other antibiotics in this module (15 compatible, 2 incompatible entries). No study is recorded for: Cefepime, Levofloxacin.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 29 other antibiotics in this module (15 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -1234,10 +1314,12 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
@@ -1245,6 +1327,7 @@
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -1454,16 +1537,7 @@
     "fields_verified": 38,
     "fields_pending": 3,
     "fields_no_data": 1,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [
-     "stability.light_protection"
-    ],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -1745,7 +1819,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 of the 10 other antibiotics in this module (13 compatible, 15 incompatible entries). No study is recorded for: Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (13 compatible entries, 15 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -2101,12 +2175,14 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
@@ -2115,6 +2191,7 @@
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -2333,16 +2410,7 @@
     "fields_verified": 29,
     "fields_pending": 4,
     "fields_no_data": 2,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [
-     "stability.light_protection"
-    ],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg piperacillin",
@@ -2761,7 +2829,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 9 of the 10 other antibiotics in this module (28 compatible, 27 incompatible entries). No study is recorded for: Imipenem / Cilastatin.",
+     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 29 other antibiotics in this module (28 compatible entries, 28 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -3425,23 +3493,37 @@
        "stabilis_bibliography": [
         "3385"
        ]
+      },
+      {
+       "other_drug": "Moxifloxacin",
+       "this_concentration": "10 mg/ml",
+       "other_concentration": "1.6 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. Stability and compatibility of vancomycin for administration by continuous infusion. J Antimicrob Chemother ; 68: 1179-1182. 2013",
+       "stabilis_bibliography": [
+        "3385"
+       ]
       }
      ],
      "coverage": {
-      "entries": 55,
+      "entries": 56,
       "compatible": 28,
-      "incompatible": 27,
-      "pairs_with_data": 9,
+      "incompatible": 28,
+      "pairs_with_data": 10,
       "pairs_without_data": [
        "Amoxicillin / clavulanic acid",
        "Ampicillin",
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
        "Cefazolin",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
@@ -3814,14 +3896,7 @@
     "fields_verified": 40,
     "fields_pending": 3,
     "fields_no_data": 0,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -4517,7 +4592,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 4 of the 10 other antibiotics in this module (2 compatible, 6 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 29 other antibiotics in this module (2 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -4633,11 +4708,13 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -4647,6 +4724,7 @@
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -4807,14 +4885,7 @@
     "fields_verified": 29,
     "fields_pending": 2,
     "fields_no_data": 0,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -5308,7 +5379,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 of the 10 other antibiotics in this module (8 compatible, 4 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium.",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (8 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -5471,12 +5542,14 @@
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
        "Cefazolin",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -5487,6 +5560,7 @@
        "Linezolid",
        "Meropenem",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -5665,14 +5739,7 @@
     "fields_verified": 30,
     "fields_pending": 3,
     "fields_no_data": 0,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -6243,7 +6310,7 @@
      "note": "Compatible at concentrations between 1 and 40 mg/mL."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 of the 10 other antibiotics in this module (13 compatible, 12 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Imipenem / Cilastatin, Levofloxacin.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (13 compatible entries, 12 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -6565,11 +6632,13 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
@@ -6578,6 +6647,7 @@
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -6801,14 +6871,7 @@
     "fields_verified": 28,
     "fields_pending": 3,
     "fields_no_data": 1,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -7047,7 +7110,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 of the 10 other antibiotics in this module (2 compatible, 1 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Ceftazidime, Gentamicin, Levofloxacin.",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Vancomycin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -7101,12 +7164,14 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
@@ -7115,6 +7180,7 @@
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin",
        "Vancomycin"
@@ -7262,16 +7328,7 @@
     "fields_verified": 27,
     "fields_pending": 2,
     "fields_no_data": 2,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [
-     "stability.light_protection"
-    ],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg imipenem",
@@ -7658,7 +7715,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 8 of the 10 other antibiotics in this module (9 compatible, 8 incompatible entries). No study is recorded for: Gentamicin, Colistimethate sodium.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 29 other antibiotics in this module (9 compatible entries, 8 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -7881,10 +7938,12 @@
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
        "Cefazolin",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -7893,6 +7952,7 @@
        "Gentamicin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -8087,14 +8147,7 @@
     "fields_verified": 30,
     "fields_pending": 3,
     "fields_no_data": 0,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -8365,7 +8418,7 @@
      "note": "No mixing statement was captured from the SmPC sections read."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 7 of the 10 other antibiotics in this module (9 compatible, 5 incompatible entries). No study is recorded for: Imipenem / Cilastatin, Amikacin, Colistimethate sodium.",
+     "value": "Stabilis 4.0 holds Y-site results for 7 pairs of the 29 other antibiotics in this module (9 compatible entries, 5 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -8559,10 +8612,12 @@
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
        "Cefazolin",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -8571,6 +8626,7 @@
        "Imipenem / Cilastatin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -8753,19 +8809,7 @@
     "fields_verified": 23,
     "fields_pending": 2,
     "fields_no_data": 4,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [
-     "stability.after_dilution",
-     "stability.light_protection",
-     "compatibility.infusion_fluids",
-     "compatibility.mixing"
-    ],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -9003,7 +9047,7 @@
      "note": "Section 6.2, read 2026-12-29."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 of the 10 other antibiotics in this module (3 compatible, 0 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Colistimethate sodium.",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (3 compatible entries, 0 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -9057,12 +9101,14 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -9072,6 +9118,7 @@
        "Linezolid",
        "Meropenem",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -9185,14 +9232,7 @@
     "fields_verified": 23,
     "fields_pending": 2,
     "fields_no_data": 0,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -9411,7 +9451,7 @@
      "note": "The SmPC does not state a general mixing rule for colistimethate in the sections read."
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 5 of the 10 other antibiotics in this module (6 compatible, 0 incompatible entries). No study is recorded for: Ceftriaxone, Cefepime, Amikacin, Gentamicin, Levofloxacin.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (6 compatible entries, 0 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it; lines that differ only in citation are merged. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -9502,11 +9542,13 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Ertapenem",
@@ -9515,6 +9557,7 @@
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -9680,16 +9723,7 @@
     "fields_verified": 31,
     "fields_pending": 2,
     "fields_no_data": 2,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences"
-    ],
-    "no_data_fields": [
-     "compatibility.mixing"
-    ],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "IU",
@@ -9929,7 +9963,7 @@
      "status": "verified"
     },
     "y_site": {
-     "value": "Stabilis 4.0 holds Y-site results for 3 of the 11 other antibiotics in this module (2 compatible, 4 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium.",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (2 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "source": "stabilis",
      "status": "verified",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
@@ -10018,12 +10052,14 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -10034,6 +10070,7 @@
        "Linezolid",
        "Meropenem",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -10100,19 +10137,7 @@
     "fields_verified": 21,
     "fields_pending": 1,
     "fields_no_data": 3,
-    "fields_not_applicable": 0,
-    "pending_fields": [
-     "reconstitution.manufacturer_differences",
-     "renal.institutional"
-    ],
-    "no_data_fields": [
-     "stability.light_protection",
-     "stability.container_specific",
-     "reconstitution.container"
-    ],
-    "not_applicable_fields": [
-     "renal.institutional"
-    ]
+    "fields_not_applicable": 0
    },
    "calc": {
     "unit": "mg",
@@ -10225,7 +10250,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 6 of the 15 other antibiotics in this module (8 compatible, 5 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Colistimethate sodium, Ampicillin / sulbactam, Cefazolin, Ciprofloxacin.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 29 other antibiotics in this module (8 compatible entries, 5 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -10397,11 +10422,13 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -10409,6 +10436,7 @@
        "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -10633,7 +10661,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 6 of the 15 other antibiotics in this module (7 compatible, 5 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Ciprofloxacin.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 29 other antibiotics in this module (7 compatible entries, 5 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -10792,12 +10820,14 @@
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Colistimethate sodium",
@@ -10805,6 +10835,7 @@
        "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -11007,7 +11038,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 11 of the 15 other antibiotics in this module (24 compatible, 3 incompatible entries). No study is recorded for: Vancomycin, Imipenem / Cilastatin, Colistimethate sodium, Ampicillin / sulbactam.",
+     "value": "Stabilis 4.0 holds Y-site results for 11 pairs of the 29 other antibiotics in this module (24 compatible entries, 3 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Moxifloxacin, Teicoplanin, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -11345,15 +11376,18 @@
        "Ampicillin",
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
        "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Linezolid",
+       "Moxifloxacin",
        "Teicoplanin",
        "Vancomycin"
       ]
@@ -11591,7 +11625,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 8 of the 15 other antibiotics in this module (15 compatible, 10 incompatible entries). No study is recorded for: Ceftriaxone, Cefepime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium, Cefotaxime, Cefazolin.",
+     "value": "Stabilis 4.0 holds Y-site results for 8 pairs of the 29 other antibiotics in this module (15 compatible entries, 10 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Moxifloxacin, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -11906,11 +11940,13 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
@@ -11918,6 +11954,7 @@
        "Imipenem / Cilastatin",
        "Levofloxacin",
        "Linezolid",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -12125,7 +12162,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 10 of the 18 other antibiotics in this module (12 compatible, 9 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Ceftazidime, Imipenem / Cilastatin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin.",
+     "value": "Stabilis 4.0 holds Y-site results for 10 pairs of the 29 other antibiotics in this module (12 compatible entries, 9 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -12391,16 +12428,19 @@
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
        "Cefazolin",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Colistimethate sodium",
        "Ertapenem",
        "Flucloxacillin",
        "Imipenem / Cilastatin",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -12627,7 +12667,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 14 of the 18 other antibiotics in this module (29 compatible, 7 incompatible entries). No study is recorded for: Vancomycin, Imipenem / Cilastatin, Colistimethate sodium, Ampicillin / sulbactam.",
+     "value": "Stabilis 4.0 holds Y-site results for 14 pairs of the 29 other antibiotics in this module (29 compatible entries, 7 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Moxifloxacin, Teicoplanin, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -13072,13 +13112,16 @@
        "Amoxicillin / clavulanic acid",
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Colistimethate sodium",
        "Ertapenem",
        "Flucloxacillin",
        "Imipenem / Cilastatin",
+       "Moxifloxacin",
        "Teicoplanin",
        "Vancomycin"
       ]
@@ -13301,7 +13344,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 16 of the 18 other antibiotics in this module (23 compatible, 2 incompatible entries). No study is recorded for: Cefepime, Cefotaxime.",
+     "value": "Stabilis 4.0 holds Y-site results for 16 pairs of the 29 other antibiotics in this module (23 compatible entries, 2 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Ertapenem, Flucloxacillin, Moxifloxacin, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -13614,12 +13657,15 @@
        "Amoxicillin / clavulanic acid",
        "Benzylpenicillin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Ertapenem",
        "Flucloxacillin",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -13813,7 +13859,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 3 of the 19 other antibiotics in this module (2 compatible, 1 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Gentamicin, Levofloxacin, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Ciprofloxacin, Ampicillin, Clindamycin, Linezolid.",
+     "value": "Stabilis 4.0 holds Y-site results for 3 pairs of the 29 other antibiotics in this module (2 compatible entries, 1 incompatible entry). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -13865,12 +13911,14 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Clindamycin",
        "Flucloxacillin",
@@ -13879,6 +13927,7 @@
        "Levofloxacin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin",
        "Vancomycin"
@@ -14056,7 +14105,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 4 of the 19 other antibiotics in this module (0 compatible, 4 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Ampicillin, Clindamycin, Linezolid.",
+     "value": "Stabilis 4.0 holds Y-site results for 4 pairs of the 29 other antibiotics in this module (0 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -14120,11 +14169,13 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
@@ -14134,6 +14185,7 @@
        "Linezolid",
        "Meropenem",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Vancomycin"
       ]
@@ -14297,7 +14349,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 17 of the 21 other antibiotics in this module (15 compatible, 9 incompatible entries). No study is recorded for: Cefepime, Colistimethate sodium, Ampicillin / sulbactam, Teicoplanin.",
+     "value": "Stabilis 4.0 holds Y-site results for 17 pairs of the 29 other antibiotics in this module (15 compatible entries, 9 incompatible entries). No study is recorded for: Ampicillin / sulbactam, Benzylpenicillin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefoxitin, Cefuroxime, Cephradine, Colistimethate sodium, Flucloxacillin, Moxifloxacin, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -14598,11 +14650,14 @@
        "Ampicillin / sulbactam",
        "Benzylpenicillin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefoxitin",
        "Cefuroxime",
+       "Cephradine",
        "Colistimethate sodium",
        "Flucloxacillin",
+       "Moxifloxacin",
        "Teicoplanin"
       ]
      },
@@ -14985,7 +15040,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 9 of the 23 other antibiotics in this module (9 compatible, 7 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Ampicillin, Ertapenem, Teicoplanin, Cefoperazone / sulbactam.",
+     "value": "Stabilis 4.0 holds Y-site results for 9 pairs of the 29 other antibiotics in this module (9 compatible entries, 7 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cephradine, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Levofloxacin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -15192,16 +15247,19 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
+       "Cephradine",
        "Colistimethate sodium",
        "Ertapenem",
        "Flucloxacillin",
        "Imipenem / Cilastatin",
        "Levofloxacin",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -15400,7 +15458,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 9 of the 23 other antibiotics in this module (10 compatible, 8 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Ceftazidime, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Ciprofloxacin, Ampicillin, Ertapenem, Teicoplanin, Cefoperazone / sulbactam.",
+     "value": "Stabilis 4.0 holds Y-site results for 9 pairs of the 29 other antibiotics in this module (10 compatible entries, 8 incompatible entries). No study is recorded for: Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Colistimethate sodium, Ertapenem, Flucloxacillin, Levofloxacin, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -15631,16 +15689,19 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Ciprofloxacin",
        "Colistimethate sodium",
        "Ertapenem",
        "Flucloxacillin",
        "Levofloxacin",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -15852,7 +15913,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 6 of the 23 other antibiotics in this module (2 compatible, 6 incompatible entries). No study is recorded for: Meropenem, Piperacillin / Tazobactam, Ceftriaxone, Cefepime, Imipenem / Cilastatin, Levofloxacin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Clindamycin, Linezolid, Ertapenem, Teicoplanin, Amoxicillin / clavulanic acid, Cefoperazone / sulbactam.",
+     "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 29 other antibiotics in this module (2 compatible entries, 6 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -15963,11 +16024,13 @@
        "Benzylpenicillin",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
@@ -15976,6 +16039,7 @@
        "Linezolid",
        "Meropenem",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin"
       ]
@@ -16154,7 +16218,7 @@
     "y_site": {
      "status": "verified",
      "source": "stabilis",
-     "value": "Stabilis 4.0 holds Y-site results for 5 of the 23 other antibiotics in this module (2 compatible, 4 incompatible entries). No study is recorded for: Piperacillin / Tazobactam, Vancomycin, Ceftriaxone, Cefepime, Ceftazidime, Imipenem / Cilastatin, Colistimethate sodium, Ampicillin / sulbactam, Cefotaxime, Cefazolin, Metronidazole, Ampicillin, Clindamycin, Linezolid, Ertapenem, Teicoplanin, Amoxicillin / clavulanic acid, Cefoperazone / sulbactam.",
+     "value": "Stabilis 4.0 holds Y-site results for 5 pairs of the 29 other antibiotics in this module (2 compatible entries, 4 incompatible entries). No study is recorded for: Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Linezolid, Metronidazole, Moxifloxacin, Piperacillin / Tazobactam, Teicoplanin, Vancomycin.",
      "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag. Where Stabilis holds both a compatible and an incompatible result for the same pair, both are shown.",
      "studies": [
       {
@@ -16241,12 +16305,14 @@
        "Ampicillin / sulbactam",
        "Cefazolin",
        "Cefepime",
+       "Cefoperazone",
        "Cefoperazone / sulbactam",
        "Cefotaxime",
        "Cefoxitin",
        "Ceftazidime",
        "Ceftriaxone",
        "Cefuroxime",
+       "Cephradine",
        "Clindamycin",
        "Colistimethate sodium",
        "Ertapenem",
@@ -16254,6 +16320,7 @@
        "Imipenem / Cilastatin",
        "Linezolid",
        "Metronidazole",
+       "Moxifloxacin",
        "Piperacillin / Tazobactam",
        "Teicoplanin",
        "Vancomycin"
@@ -16347,14 +16414,627 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "cephradine": {
+   "id": "cephradine",
+   "generic_name": "Cephradine",
+   "atc": {
+    "value": "J01DB09",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (first generation)",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Infections of the respiratory tract",
+     "Infections of the urinary tract",
+     "Infections of bones and joints",
+     "Infections of the skin and skin structure",
+     "The formulary lists the full set under its indications section"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "note": "The formulary also lists capsules, tablets and oral suspension for cephradine; this record covers the parenteral form only."
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "250 mg"
+     },
+     {
+      "strength": "500 mg"
+     },
+     {
+      "strength": "1 g"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Cephradine 500mg vial u.s.p.30",
+     "name_ar": "سيفرادين 500 مجم فيال",
+     "manufacturer": "Eipico",
+     "price_egp": "9.50",
+     "availability": "Availability unknown",
+     "source": "eg-cephradine-500",
+     "pack": null,
+     "price_note": null
+    },
+    {
+     "name": "Cephradine 1gm vial u.s.p.30",
+     "name_ar": "سيفرادين 1جرام 1فيال",
+     "manufacturer": "Eipico",
+     "price_egp": "12",
+     "availability": "Availability unknown",
+     "source": "eg-cephradine-1g",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "Sterile water for injections",
+      "5% dextrose injection",
+      "10% dextrose injection",
+      "0.9% sodium chloride injection",
+      "Sodium lactate injection (M/6 sodium lactate)",
+      "Dextrose and sodium chloride injection",
+      "Lactated Ringer's injection",
+      "Ringer's injection",
+      "5% dextrose in lactated Ringer's injection",
+      "5% dextrose in Ringer's injection"
+     ],
+     "source": "smpc-cephradine-velosef-1g",
+     "status": "verified",
+     "section": "6.6",
+     "note": "The list is the label's suitable reconstitution and infusion solutions. Sterile water for injections is named as a reconstitution solution and is not to be used as the infusion vehicle on its own."
+    },
+    "incompatibilities": {
+     "value": "None known.",
+     "source": "smpc-cephradine-velosef-1g",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "y_site": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "Stabilis 4.0 holds no entry for cephradine, so no Y-site rows exist to record. The field is left empty rather than inferred from another cephalosporin."
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years. Do not store above 25 C.",
+     "source": "smpc-cephradine-velosef-1g",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "reconstituted": {
+     "value": "Solutions for intramuscular and direct intravenous injection: chemical and physical in-use stability demonstrated for 2 hours at 25 C and 12 hours at 2-8 C.",
+     "source": "smpc-cephradine-velosef-1g",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "after_dilution": {
+     "value": "Intravenous infusion at 10 mg/mL in water for injections, glucose 5% or sodium chloride 0.9%: 12 hours at 25 C and 1 week at 2-8 C. At 50 mg/mL: 10 hours at 25 C or 48 hours at 2-8 C. For prolonged infusions replace the infusion every 10 hours with a freshly prepared solution.",
+     "source": "smpc-cephradine-velosef-1g",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "light_protection": {
+     "value": "Protect solutions of cefradine from concentrated light or direct sunlight.",
+     "source": "smpc-cephradine-velosef-1g",
+     "status": "verified",
+     "section": "6.6"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "Creatinine clearance more than 20 mL/min: 500 mg every 6 hours. 5 to 20 mL/min: 250 mg every 6 hours. Less than 5 mL/min: 250 mg every 12 hours. Chronic intermittent haemodialysis: 250 mg at the start of the session, repeated after 6 to 12 hours, then 36 to 48 hours after the first dose, and again at the start of the next session if more than 30 hours have passed.",
+     "source": "enf2023",
+     "status": "verified"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Intramuscular: add 4.0 mL of sterile water for injections or 0.9% sodium chloride injection to the 1 g vial and shake to dissolve. Intravenous injection: add 10 mL of sterile water for injections, 5% dextrose injection or 0.9% sodium chloride injection to the 1 g vial and inject slowly into a vein over 3 to 5 minutes. Intravenous infusion: reconstitute with 10 mL and transfer the whole contents to the infusion diluent.",
+    "source": "smpc-cephradine-velosef-1g",
+    "status": "verified",
+    "section": "6.6"
+   },
+   "dosing": {
+    "adult": {
+     "value": "2 to 4 g daily in 4 divided doses intravenously or intramuscularly; up to 8 g daily may be given parenterally in severe infections. Surgical infection prophylaxis: 1 to 2 g by intramuscular or intravenous injection before operation, with further parenteral or oral doses as appropriate.",
+     "source": "enf2023",
+     "status": "verified"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     250,
+     500,
+     1000
+    ],
+    "reconstituted_concentration": 100,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [
+     "water for injections",
+     "5% dextrose",
+     "0.9% sodium chloride",
+     "sodium lactate M/6",
+     "dextrose and sodium chloride",
+     "lactated Ringer's",
+     "Ringer's",
+     "5% dextrose in lactated Ringer's",
+     "5% dextrose in Ringer's"
+    ],
+    "source": "smpc-cephradine-velosef-1g",
+    "note": "1 g in 10 mL is 100 mg/mL for intravenous use; the intramuscular route uses 4.0 mL for the same 1 g. The label gives in-use stability at 10 mg/mL and 50 mg/mL for infusion but states no concentration range for administration, so the calculator applies none.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 15,
+    "fields_pending": 0,
+    "fields_no_data": 1,
+    "fields_not_applicable": 0
+   }
+  },
+  "cefoperazone": {
+   "id": "cefoperazone",
+   "generic_name": "Cefoperazone",
+   "atc": {
+    "value": "J01DD12",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (third generation)",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Respiratory tract infections",
+     "Peritonitis and other intra-abdominal infections",
+     "Bacterial septicaemia",
+     "Infections of the skin and skin structures",
+     "Pelvic inflammatory disease, endometritis and other infections of the female genital tract",
+     "Urinary tract infections",
+     "Some enterococcal infections"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "formulations": {
+    "value": [
+     "Powder for solution for injection or infusion"
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "500 mg"
+     },
+     {
+      "strength": "1 g"
+     },
+     {
+      "strength": "2 g"
+     }
+    ],
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "route": {
+    "value": "Intravenous, intramuscular",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Cefoperazone 500 mg vial for i.m./i.v",
+     "name_ar": "سيفوبرازون 0.5 جم1فيال",
+     "manufacturer": "Rameda / Sigma",
+     "price_egp": "12.75",
+     "availability": "Unavailable",
+     "source": "eg-cefoperazone-500",
+     "pack": null,
+     "price_note": "The listing reports no active supplier offer for this box."
+    },
+    {
+     "name": "Cefoperazone 1 gm i.m./i.v. vial",
+     "name_ar": "سيفوبيرازون 1جم عضل /وريد",
+     "manufacturer": "Rameda / Sigma",
+     "price_egp": "18",
+     "availability": "Unavailable",
+     "source": "eg-cefoperazone-1g",
+     "pack": null,
+     "price_note": "The listing reports no active supplier offer for this box."
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "5% dextrose injection",
+      "0.9% sodium chloride injection",
+      "5% dextrose and 0.9% sodium chloride injection",
+      "5% dextrose and 0.2% sodium chloride injection",
+      "10% dextrose injection",
+      "5% dextrose and lactated Ringer's injection",
+      "lactated Ringer's injection",
+      "Normosol M and 5% dextrose injection",
+      "Normosol R"
+     ],
+     "source": "smpc-cefoperazone-cefobid",
+     "status": "verified",
+     "section": "Reconstitution, table 4",
+     "note": "The label also names sterile water for injection and bacteriostatic water for injection as reconstitution solutions but not as infusion vehicles."
+    },
+    "incompatibilities": {
+     "value": "Solutions of cefoperazone and an aminoglycoside must not be directly mixed: the label states a physical incompatibility between them. Where both are needed it directs sequential intermittent intravenous infusion with separate secondary tubing and irrigation of the primary line with an approved diluent between doses.",
+     "source": "smpc-cefoperazone-cefobid",
+     "status": "verified",
+     "section": "Dosage and administration"
+    },
+    "y_site": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "Stabilis 4.0 holds no entry for cefoperazone on its own, and its cefoperazone-with-sulbactam entry holds no Y-site rows either, so no Y-site rows exist to record. The field is left empty rather than taken from the combination product."
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Store at or below 25 C (77 F) and protect from light before reconstitution; protection from light is not necessary after reconstitution.",
+     "source": "smpc-cefoperazone-cefobid",
+     "status": "verified",
+     "section": "Storage and stability"
+    },
+    "shelf_life": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The US label states storage conditions but no shelf life, and no current European SmPC for cefoperazone was found, so no shelf life is recorded."
+    },
+    "reconstituted": {
+     "value": "24 hours at 15-25 C and 5 days at 2-8 C in the listed diluents, at the concentrations the label gives for each. Frozen solutions keep 3 weeks (dextrose-containing diluents at the stated concentrations) or 5 weeks (sodium chloride 0.9% or water for injections at 300 mg/mL) at -20 to -10 C; thaw at room temperature, discard unused portions and do not refreeze.",
+     "source": "smpc-cefoperazone-cefobid",
+     "status": "verified",
+     "section": "Storage and stability"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No dosage adjustment is required for renal impairment. Do not exceed 4 g daily in liver disease or biliary obstruction, or 1 to 2 g daily when hepatic and renal impairment are both present; monitor plasma concentrations if higher doses are used.",
+     "source": "enf2023",
+     "status": "verified"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "value": "Reconstitute with a minimum of 2.8 mL per gram of cefoperazone, with 5 mL per gram recommended for ease of reconstitution, using any compatible solution; withdraw the whole quantity and dilute for infusion to between 2 and 50 mg/mL. Intermittent infusion over 15 to 30 minutes; continuous infusion at 2 to 25 mg/mL. For intramuscular use at 250 mg/mL or more the label directs a two-step dilution with sterile water and 2% lidocaine to give about 0.5% lidocaine.",
+    "source": "smpc-cefoperazone-cefobid",
+    "status": "verified",
+    "section": "Reconstitution"
+   },
+   "dosing": {
+    "adult": {
+     "value": "2 to 4 g daily in equally divided doses every 12 hours. Severe infections or less sensitive organisms: 6 to 12 g daily in 2, 3 or 4 doses of 1.5 to 4 g. Streptococcus pyogenes: continue for at least 10 days.",
+     "source": "enf2023",
+     "status": "verified"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     500,
+     1000,
+     2000
+    ],
+    "reconstituted_concentration": 200,
+    "infusion_min": 2,
+    "infusion_max": 50,
+    "diluents": [
+     "5% dextrose",
+     "0.9% sodium chloride",
+     "5% dextrose and 0.9% sodium chloride",
+     "5% dextrose and 0.2% sodium chloride",
+     "10% dextrose",
+     "5% dextrose and lactated Ringer's",
+     "lactated Ringer's"
+    ],
+    "source": "smpc-cefoperazone-cefobid",
+    "note": "5 mL per gram gives 200 mg/mL for the initial reconstitution; the label recommends 2 to 50 mg/mL for intravenous administration and 2 to 25 mg/mL for continuous infusion, which is the range applied here.",
+    "dose_units": [
+     "mg",
+     "g"
+    ]
+   },
+   "verification": {
+    "fields_verified": 13,
+    "fields_pending": 0,
+    "fields_no_data": 2,
+    "fields_not_applicable": 0
+   }
+  },
+  "moxifloxacin": {
+   "id": "moxifloxacin",
+   "generic_name": "Moxifloxacin",
+   "atc": {
+    "value": "J01MA14",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "drug_class": {
+    "value": "Antibiotic, fluoroquinolone",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "last_verified": "2026-12-30",
+   "indications": {
+    "value": [
+     "Community-acquired pneumonia",
+     "Complicated skin and skin structure infections"
+    ],
+    "source": "smpc-moxifloxacin-kabipac",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC read covers these two indications for the 400 mg/250 mL infusion. The formulary lists a wider set for moxifloxacin, including acute bacterial exacerbation of chronic bronchitis, acute bacterial rhinosinusitis, complicated intra-abdominal infections and plague; those are not carried here because the infusion SmPC read does not state them."
+   },
+   "formulations": {
+    "value": [
+     "Solution for infusion, 400 mg in 250 mL (1.6 mg/mL)"
+    ],
+    "source": "smpc-moxifloxacin-kabipac",
+    "status": "verified",
+    "section": "2 and 3"
+   },
+   "vials": {
+    "value": [
+     {
+      "strength": "400 mg in 250 mL"
+     }
+    ],
+    "source": "smpc-moxifloxacin-kabipac",
+    "status": "verified",
+    "section": "2"
+   },
+   "route": {
+    "value": "Intravenous",
+    "source": "enf2023",
+    "status": "verified"
+   },
+   "egyptian_products": [
+    {
+     "name": "Moxifloxacin Fresenius Kabi 400mg/250ml sol. for inf",
+     "name_ar": "موكسيفلوكساسين فريسينيوس كابي 400 مجم/250 مل محلول",
+     "manufacturer": "Fresenius Kabi",
+     "price_egp": "171",
+     "availability": "Availability unknown",
+     "source": "eg-moxifloxacin-fk-400",
+     "pack": null,
+     "price_note": null
+    },
+    {
+     "name": "Moxifloxacin - El Nile 400mg/250ml sol. for inf",
+     "name_ar": "موكسيفلوكساسين 400مجم /250مل محلول للاطفال",
+     "manufacturer": "El Nile.",
+     "price_egp": "80.50",
+     "availability": "Availability unknown",
+     "source": "eg-moxifloxacin-elnile-400",
+     "pack": null,
+     "price_note": null
+    }
+   ],
+   "compatibility": {
+    "infusion_fluids": {
+     "value": [
+      "Water for injections",
+      "Sodium chloride 0.9%",
+      "Glucose 5%",
+      "Glucose 10%",
+      "Ringer's solution",
+      "Compound sodium lactate (Hartmann's) solution"
+     ],
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "6.6",
+     "note": "These are the co-infusions the SmPC states were found compatible with the 400 mg/250 mL solution."
+    },
+    "incompatibilities": {
+     "value": "Incompatible with sodium chloride 10% and 20% solutions and with sodium bicarbonate 4.2% and 8.4% solutions. The product must not be mixed with other medicinal products except the co-infusion fluids in section 6.6.",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "6.2"
+    },
+    "mixing": {
+     "value": "The solution for infusion should not be co-infused with other medicinal products.",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "6.6"
+    },
+    "y_site": {
+     "status": "verified",
+     "source": "stabilis",
+     "value": "Stabilis 4.0 holds Y-site results for 1 pair of the 29 other antibiotics in this module (0 compatible entries, 1 incompatible entry). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftazidime, Ceftriaxone, Cefuroxime, Cephradine, Ciprofloxacin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Gentamicin, Imipenem / Cilastatin, Levofloxacin, Linezolid, Meropenem, Metronidazole, Piperacillin / Tazobactam, Teicoplanin.",
+     "note": "From Stabilis 4.0 only, read 2026-12-30. Each line is one result at its own concentrations and diluent, with the citation Stabilis gives it. Stabilis records mixing at the Y-site: this is not infusion-fluid compatibility and not co-administration in one bag.",
+     "studies": [
+      {
+       "other_drug": "Vancomycin",
+       "this_concentration": "1.6 mg/ml",
+       "other_concentration": "10 mg/ml",
+       "y_site_result": "Incompatible — unspecified incompatibility",
+       "diluent": null,
+       "reference_short": "Raverdi 2013 (3385)",
+       "reference": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. Stability and compatibility of vancomycin for administration by continuous infusion. J Antimicrob Chemother ; 68: 1179-1182. 2013",
+       "stabilis_bibliography": [
+        "3385"
+       ]
+      }
+     ],
+     "coverage": {
+      "entries": 1,
+      "compatible": 0,
+      "incompatible": 1,
+      "pairs_with_data": 1,
+      "pairs_without_data": [
+       "Amikacin",
+       "Amoxicillin / clavulanic acid",
+       "Ampicillin",
+       "Ampicillin / sulbactam",
+       "Benzylpenicillin",
+       "Cefazolin",
+       "Cefepime",
+       "Cefoperazone",
+       "Cefoperazone / sulbactam",
+       "Cefotaxime",
+       "Cefoxitin",
+       "Ceftazidime",
+       "Ceftriaxone",
+       "Cefuroxime",
+       "Cephradine",
+       "Ciprofloxacin",
+       "Clindamycin",
+       "Colistimethate sodium",
+       "Ertapenem",
+       "Flucloxacillin",
+       "Gentamicin",
+       "Imipenem / Cilastatin",
+       "Levofloxacin",
+       "Linezolid",
+       "Meropenem",
+       "Metronidazole",
+       "Piperacillin / Tazobactam",
+       "Teicoplanin"
+      ]
+     },
+     "citations": [
+      {
+       "record": "3385",
+       "citation": "Raverdi V, Ampe E, Hecq JD, Tulkens PM. Stability and compatibility of vancomycin for administration by continuous infusion. J Antimicrob Chemother ; 68: 1179-1182. 2013"
+      }
+     ]
+    }
+   },
+   "stability": {
+    "unopened": {
+     "value": "Shelf life 3 years. Do not refrigerate or freeze. Keep the bottle in the outer carton to protect from light.",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "6.3 and 6.4"
+    },
+    "in_use": {
+     "value": "Chemical and physical in-use stability demonstrated for 24 hours at 25 C.",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "precipitation": {
+     "value": "At cool storage temperatures precipitation may occur which re-dissolves at room temperature, so the infusion solution should not be stored below 8 C.",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "6.6"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No adjustment of dosage is required in patients with mild to severely impaired renal function or in patients on chronic dialysis (haemodialysis or continuous ambulatory peritoneal dialysis).",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "reconstitution": {
+    "none": {
+     "value": "Supplied as a ready-to-use solution for infusion; no reconstitution or dilution is required.",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "3 and 6.6"
+    }
+   },
+   "dosing": {
+    "adult": {
+     "value": "400 mg once daily by intravenous infusion over 60 minutes. Intravenous treatment may be followed by oral moxifloxacin 400 mg tablets when clinically indicated; total treatment is 7 to 14 days for community-acquired pneumonia and 7 to 21 days for complicated skin and skin structure infections.",
+     "source": "smpc-moxifloxacin-kabipac",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "calc": {
+    "unit": "mg",
+    "vial_strengths": [
+     400
+    ],
+    "reconstituted_concentration": 1.6,
+    "infusion_min": null,
+    "infusion_max": null,
+    "diluents": [],
+    "source": "smpc-moxifloxacin-kabipac",
+    "note": "Supplied ready to infuse at 1.6 mg/mL: 400 mg in 250 mL. There is nothing to reconstitute.",
+    "ready_to_use": true,
+    "concentration_as_supplied": 1.6,
+    "dose_units": [
+     "mg"
+    ]
+   },
+   "verification": {
+    "fields_verified": 16,
+    "fields_pending": 0,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 27,
-  "egyptian_products": 217,
-  "fields_verified": 536,
+  "drugs": 30,
+  "egyptian_products": 223,
+  "fields_verified": 580,
   "fields_pending": 60,
-  "fields_no_data": 20,
+  "fields_no_data": 23,
   "fields_not_applicable": 0
  },
  "calculator_support": {
