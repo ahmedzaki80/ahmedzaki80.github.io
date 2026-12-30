@@ -9077,7 +9077,7 @@
     "source": "gentamicin",
     "status": "verified"
    },
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "indications": {
     "value": [
      "Urinary tract infections",
@@ -9307,10 +9307,11 @@
      ]
     },
     "mixing": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "No mixing statement was captured from the SmPC sections read."
+     "value": "In general, gentamicin injection should not be mixed. The SmPC names penicillins, cephalosporins, erythromycin, heparins and sodium bicarbonate as incompatible in mixed solution with it. Dilution in the body obviates the danger of physical and chemical incompatibility, so gentamicin may be given concurrently with those drugs either as a bolus injection into the drip tubing with adequate flushing, or at separate sites; carbenicillin should only be given at a separate site. Carbon dioxide may be liberated when the two solutions are added, normally dissolving but sometimes forming small bubbles.",
+     "source": "gentamicin",
+     "status": "verified",
+     "section": "6.2",
+     "note": "Re-read from the section named here on 2026-12-30. The earlier no-data marking was a gap in the text read, not an absence in the document."
     },
     "y_site": {
      "value": "Stabilis 4.0 holds Y-site results for 13 pairs of the 40 other antibiotics in this module (14 compatible entries, 12 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Benzylpenicillin, Cefazolin, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Colistimethate sodium, Ertapenem, Flucloxacillin, Imipenem / Cilastatin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol.",
@@ -9874,9 +9875,9 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 23,
+    "fields_verified": 24,
     "fields_pending": 2,
-    "fields_no_data": 4,
+    "fields_no_data": 3,
     "fields_not_applicable": 0
    },
    "calc": {
@@ -10390,7 +10391,7 @@
     "source": "colistin-1",
     "status": "verified"
    },
-   "last_verified": "2026-12-29",
+   "last_verified": "2026-12-30",
    "indications": {
     "value": [
      "Serious infections due to selected aerobic Gram-negative pathogens in patients with limited treatment options (intravenous)",
@@ -10569,10 +10570,11 @@
      "status": "verified"
     },
     "mixing": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The SmPC does not state a general mixing rule for colistimethate in the sections read."
+     "value": "Mixed infusions, injections and nebuliser solutions involving colistimethate sodium should be avoided.",
+     "source": "colistin-1",
+     "status": "verified",
+     "section": "6.2",
+     "note": "Re-read from the section named here on 2026-12-30. The earlier no-data marking was a gap in the text read, not an absence in the document."
     },
     "y_site": {
      "value": "Stabilis 4.0 holds Y-site results for 6 pairs of the 40 other antibiotics in this module (7 compatible entries, 0 incompatible entries). No study is recorded for: Amikacin, Amoxicillin / clavulanic acid, Ampicillin, Ampicillin / sulbactam, Azithromycin, Aztreonam, Benzylpenicillin, Cefazolin, Cefepime, Cefoperazone, Cefoperazone / sulbactam, Cefotaxime, Cefoxitin, Ceftaroline fosamil, Ceftazidime / avibactam, Ceftriaxone, Cefuroxime, Cephradine, Chloramphenicol, Ciprofloxacin, Clarithromycin, Clindamycin, Ertapenem, Flucloxacillin, Gentamicin, Levofloxacin, Lincomycin, Linezolid, Metronidazole, Moxifloxacin, Rifampicin, Teicoplanin, Thiamphenicol, Tigecycline.",
@@ -10870,9 +10872,9 @@
     "status": "verified"
    },
    "verification": {
-    "fields_verified": 31,
+    "fields_verified": 32,
     "fields_pending": 2,
-    "fields_no_data": 2,
+    "fields_no_data": 1,
     "fields_not_applicable": 0
    },
    "calc": {
@@ -12250,10 +12252,11 @@
      "section": "6.3"
     },
     "container": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "Container material was not captured from the sections read."
+     "value": "20 mL type I colourless glass vial with a bromobutyl rubber stopper, sealed with an aluminium flip-off cap, in a carton. Pack sizes 1 or 10 vials.",
+     "source": "smpc-cefazolin-2g",
+     "status": "verified",
+     "section": "6.5",
+     "note": "Re-read from the section named here on 2026-12-30. The earlier no-data marking was a gap in the text read, not an absence in the document."
     }
    },
    "dosing": {
@@ -12315,9 +12318,9 @@
     "calculable": true
    },
    "verification": {
-    "fields_verified": 16,
+    "fields_verified": 17,
     "fields_pending": 0,
-    "fields_no_data": 1,
+    "fields_no_data": 0,
     "fields_not_applicable": 0
    }
   },
@@ -16829,10 +16832,11 @@
      "section": "6.3 and 6.6"
     },
     "container": {
-     "value": null,
-     "source": null,
-     "status": "no_data",
-     "note": "The container material was not captured in the sections read."
+     "value": "Clear type III glass vial with a bromobutyl rubber closure and an aluminium cap with a plastic flip-off lid. Pack size 10 vials.",
+     "source": "smpc-coamoxiclav-1000-200",
+     "status": "verified",
+     "section": "6.5",
+     "note": "Re-read from the section named here on 2026-12-30. The earlier no-data marking was a gap in the text read, not an absence in the document."
     }
    },
    "dosing": {
@@ -16866,9 +16870,9 @@
     ]
    },
    "verification": {
-    "fields_verified": 16,
+    "fields_verified": 17,
     "fields_pending": 0,
-    "fields_no_data": 1,
+    "fields_no_data": 0,
     "fields_not_applicable": 0
    }
   },
@@ -18863,10 +18867,11 @@
      "note": "The list is the label's suitable reconstitution and infusion solutions. Sterile water for injections is named as a reconstitution solution and is not to be used as the infusion vehicle on its own."
     },
     "incompatibilities": {
-     "value": "None known.",
+     "value": "Section 6.2 says \"None known\". Section 4.5 adds that active drug substances of high molecular weight are incompatible with cephalosporins in parenteral mixtures.",
      "source": "smpc-cephradine-velosef-1g",
      "status": "verified",
-     "section": "6.2"
+     "section": "6.2 and 4.5",
+     "note": "The \"None known\" is the SmPC's own section 6.2 statement; the 4.5 sentence was missing from the record and is the one a pharmacist would act on, so both are carried."
     },
     "y_site": {
      "value": null,
@@ -23128,9 +23133,9 @@
  "summary": {
   "drugs": 41,
   "egyptian_products": 236,
-  "fields_verified": 772,
+  "fields_verified": 776,
   "fields_pending": 28,
-  "fields_no_data": 30,
+  "fields_no_data": 26,
   "fields_not_applicable": 0
  },
  "calculator_support": {
