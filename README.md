@@ -17,7 +17,7 @@ GitHub Pages: <https://ahmedzaki80.github.io/>
 /antibiotics/drug.html       One antibiotic record, read by ?id=
 /antibiotics/calculators.html  IV preparation, renal dose adjustment, infusion rate
 /antibiotics/labels.html     Printable IV preparation labels
-/data/antibiotics.json       11 antibiotic records with per-field provenance
+/data/antibiotics.json       antibiotic records with per-field provenance (count in summary.drugs)
 /js/antibiotics.js           List, search and record rendering
 /js/calculators.js           Calculator interface
 /js/calc-core.js             Calculator logic (no DOM; used by the tests page)
@@ -151,7 +151,7 @@ volume and the rate. Expiry and prepared-by are optional and print only when fil
 resolves to a real source, that no verified field is empty, that every unverified field explains
 itself, that every record has a last-reviewed date and an empty institutional slot, that the
 calculator blocks are internally consistent, that the calculators handle their edge cases, and
-that a label builds for all eleven records with the fields it must carry, in both orientations.
+that a label builds for every record with the fields it must carry, in both orientations.
 226 checks; all should pass before a push.
 
 ## Known limitations
@@ -164,7 +164,7 @@ that a label builds for all eleven records with the fields it must carry, in bot
   read do not give them.
 - Imipenem/cilastatin has no current UK SmPC, so that record uses the FDA label; its paediatric
   weight-based table and haemodialysis section are marked as requiring verification.
-- The IV preparation calculator covers nine of the eleven drugs. For imipenem/cilastatin and
+- The IV preparation calculator covers the drugs whose record carries the values it needs. For imipenem/cilastatin and
   colistin the labels give a reconstitution volume but no stated concentration, so the calculator
   stops and says so.
 - The Egyptian Drug Authority register is behind an image captcha, so Egyptian presentations come
@@ -177,7 +177,7 @@ that a label builds for all eleven records with the fields it must carry, in bot
 ## Roadmap
 
 - Stage 2: three-workspace homepage, oncology preserved at `/oncology/`, shells. Done.
-- Stage 3: eleven antibiotic records with per-field provenance. Done.
+- Stage 3: the first eleven antibiotic records with per-field provenance. Done.
 - Stage 4: three calculators plus the tests page. Done.
 - Stage 5: mobile pass at 390 px alongside each stage. Done per stage.
 - Stage 6: this document.

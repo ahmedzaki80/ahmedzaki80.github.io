@@ -70,7 +70,7 @@
                         and premedication labels.
                     </p>
                     <ul class="facts">
-                        <li>61 drugs, 191 presentations</li>
+                        <li id="oncCardFacts">Oncology drugs and presentations</li>
                         <li>Vial &amp; bag calculator</li>
                         <li>Preparation and premedication labels</li>
                     </ul>
@@ -87,14 +87,14 @@
                             <line x1="11.1" y1="20.2" x2="20.9" y2="20.2"></line>
                         </svg>
                     </span>
-                    <span class="badge badge-dev">11 records published</span>
+                    <span class="badge badge-dev" id="abCardBadge">Antibiotic records published</span>
                     <h3>Antibiotics &amp; Antimicrobials</h3>
                     <p>
                         IV admixture, dilution, stability and renal dose adjustment for
                         antimicrobials, with a source recorded for every clinical field.
                     </p>
                     <ul class="facts">
-                        <li>11 drugs, 198 Egyptian products</li>
+                        <li id="abCardFacts">Antibiotic drugs and Egyptian products</li>
                         <li>Preparation, stability, dosing and renal adjustment</li>
                         <li>Source cited for every clinical field</li>
                     </ul>
@@ -144,5 +144,30 @@
     </div>
 </footer>
 
+<script>
+// The antibiotics card counts come from the published data, so they cannot drift from it.
+(function () {
+    fetch('/data/antibiotics.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        if (!d || !d.summary) return;
+        var badge = document.getElementById('abCardBadge');
+        var facts = document.getElementById('abCardFacts');
+        if (badge) badge.textContent = d.summary.drugs + ' records published';
+        if (facts) facts.textContent = d.summary.drugs + ' drugs, ' + d.summary.egyptian_products + ' Egyptian products';
+    }).catch(function () { /* the static fallback text stays if the data cannot be read */ });
+})();
+// The oncology card counts come from that module's own drug file.
+(function () {
+    fetch('/oncology/drugs.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        if (!d) return;
+        var keys = Object.keys(d);
+        var presentations = keys.reduce(function (n, k) {
+            var v = d[k] || {};
+            return n + ((v.presentations || v.products || []).length);
+        }, 0);
+        var facts = document.getElementById('oncCardFacts');
+        if (facts) facts.textContent = keys.length + ' drugs, ' + presentations + ' presentations';
+    }).catch(function () { /* the static fallback text stays if the data cannot be read */ });
+})();
+</script>
 </body>
 </html>

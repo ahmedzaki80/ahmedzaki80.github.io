@@ -419,8 +419,14 @@
             var items = order.map(function (id) { return data.drugs[id]; });
 
             if (count) {
-                count.textContent = items.length + ' of 11 records published · ' + data.summary.egyptian_products +
-                    ' Egyptian products listed';
+                // Both numbers come from the data, so the line stays true as records are added.
+                count.textContent = items.length + ' of ' + order.length + ' records published · ' +
+                    data.summary.egyptian_products + ' Egyptian products listed';
+            }
+
+            var banner = document.getElementById('abBanner');
+            if (banner) {
+                banner.textContent = 'All ' + order.length + ' antibiotic records are published and sourced.';
             }
 
             function paint(q) {
