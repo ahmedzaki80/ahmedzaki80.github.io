@@ -174,6 +174,11 @@
                 var f = (dr.compatibility || {}).y_site;
                 var tag = 'y-site ' + id;
                 if (!f) { ok(tag + ': present', false); return; }
+                if (f.status === 'no_data') {
+                    // The database has no entry for this drug; the field must say so rather than sit empty.
+                    ok(tag + ': says the database holds no entry', typeof f.note === 'string' && /no entry/i.test(f.note), String(f.note));
+                    return;
+                }
                 ok(tag + ': is verified from the database', f.status === 'verified' && f.source === 'stabilis', f.status + '/' + f.source);
                 var studies = f.studies || [];
                 ok(tag + ': carries results', studies.length > 0, String(studies.length));
