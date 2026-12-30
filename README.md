@@ -152,7 +152,7 @@ resolves to a real source, that no verified field is empty, that every unverifie
 itself, that every record has a last-reviewed date and an empty institutional slot, that the
 calculator blocks are internally consistent, that the calculators handle their edge cases, and
 that a label builds for every record with the fields it must carry, in both orientations.
-226 checks; all should pass before a push.
+7510 checks; all should pass before a push.
 
 ## Known limitations
 

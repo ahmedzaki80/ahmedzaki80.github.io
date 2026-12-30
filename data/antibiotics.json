@@ -11768,7 +11768,45 @@
    },
    "dosing": {
     "adult": {
-     "value": "1 g every 12 hours for typical infections, 2 g every 12 hours where less sensitive bacteria are suspected, and 2 to 3 g every 8 to 6 hours (6 to 12 g/day) in the critically ill; usually continued 3 to 4 days beyond improvement.",
+     "value": [
+      {
+       "indication": "Typical infections, with sensitivity demonstrated and the bacterium proven or suspected",
+       "dose": "1 g",
+       "interval": "every 12 hours (2 g per day)"
+      },
+      {
+       "indication": "Infections with bacteria of high to medium sensitivity demonstrated or suspected",
+       "dose": "2 g",
+       "interval": "every 12 hours (4 g per day)"
+      },
+      {
+       "indication": "Unclear bacterial illness that cannot be localised, in a critically ill patient",
+       "dose": "2 to 3 g",
+       "interval": "every 8 hours, up to every 6 hours (6 to 12 g per day)"
+      },
+      {
+       "indication": "Gonorrhoea",
+       "dose": "500 mg",
+       "interval": "single dose"
+      },
+      {
+       "indication": "Perioperative prophylaxis",
+       "dose": "1 to 2 g",
+       "interval": "single dose 30 to 60 minutes before the operation, repeated if the operation exceeds 90 minutes"
+      },
+      {
+       "indication": "Lyme borreliosis",
+       "dose": "2 g",
+       "interval": "three times daily for 14 to 21 days"
+      }
+     ],
+     "source": "smpc-cefotaxime-1g",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults and children over 12 years. Daily doses up to 6 g may be divided into at least two administrations 12 hours apart; higher daily doses must be divided into at least 3 to 4 administrations at 8 or 6 hour intervals. The SmPC states the duration depends on the course of the disease and that cefotaxime is generally given for a further 3 to 4 days after improvement."
+    },
+    "maximum": {
+     "value": "12 g per day.",
      "source": "smpc-cefotaxime-1g",
      "status": "verified",
      "section": "4.2"
@@ -11798,7 +11836,7 @@
     "calculable": false
    },
    "verification": {
-    "fields_verified": 15,
+    "fields_verified": 16,
     "fields_pending": 0,
     "fields_no_data": 2,
     "fields_not_applicable": 0
@@ -12214,10 +12252,38 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose table was not captured from the sections read, so no dose is recorded rather than a remembered one."
+     "value": [
+      {
+       "indication": "Infections caused by sensitive micro-organisms",
+       "dose": "1 g to 2 g per day",
+       "interval": "divided into 2-3 equal doses"
+      },
+      {
+       "indication": "Infections caused by moderately sensitive micro-organisms",
+       "dose": "3 g to 4 g per day",
+       "interval": "divided into 3-4 equal doses"
+      },
+      {
+       "indication": "Severe infections",
+       "dose": "up to 6 g per day",
+       "interval": "in three or four equal doses (one dose every 6 to 8 hours)"
+      },
+      {
+       "indication": "Perioperative prophylaxis",
+       "dose": "1 g, 30 to 60 minutes before surgery",
+       "interval": "single dose, with a further 0.5 to 1 g during the operation if it lasts 2 hours or more"
+      }
+     ],
+     "source": "smpc-cefazolin-2g",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults and adolescents above 12 years of age and 40 kg bodyweight or more. The dose and the route depend on the site and severity of the infection and on the clinical and bacteriological progress; local therapeutic guidance should be taken into consideration."
+    },
+    "maximum": {
+     "value": "6 g per day in severe infections.",
+     "source": "smpc-cefazolin-2g",
+     "status": "verified",
+     "section": "4.2"
     }
    },
    "calc": {
@@ -12243,8 +12309,8 @@
     "calculable": true
    },
    "verification": {
-    "fields_verified": 14,
-    "fields_pending": 1,
+    "fields_verified": 16,
+    "fields_pending": 0,
     "fields_no_data": 1,
     "fields_not_applicable": 0
    }
@@ -14100,10 +14166,27 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose table was not captured from the sections read; the section was read only for the method of administration."
+     "value": [
+      {
+       "indication": "Septicaemia, endocarditis, osteomyelitis",
+       "dose": "500 mg",
+       "interval": "four to six times a day, intramuscularly or intravenously, for one to six weeks"
+      },
+      {
+       "indication": "Peritonitis, intra-abdominal sepsis",
+       "dose": "500 mg",
+       "interval": "four times a day, intramuscularly or intravenously"
+      },
+      {
+       "indication": "Meningitis",
+       "dose": "2 g",
+       "interval": "every 6 hours, intravenously"
+      }
+     ],
+     "source": "smpc-ampicillin-500",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Usual adult dosage, including elderly patients. The SmPC states all recommended dosages are a guide only and that in severe infections the dosages above may be increased."
     }
    },
    "calc": {
@@ -14131,8 +14214,8 @@
     "infusion_max": null
    },
    "verification": {
-    "fields_verified": 14,
-    "fields_pending": 1,
+    "fields_verified": 15,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -14929,10 +15012,33 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose was not captured from the sections read; the dilution and infusion-rate table is recorded above."
+     "value": [
+      {
+       "indication": "Serious infections",
+       "dose": "600 mg to 1.2 g per day",
+       "interval": "in two, three or four equal doses"
+      },
+      {
+       "indication": "More severe infections",
+       "dose": "1.2 to 2.7 g per day",
+       "interval": "in two, three or four equal doses"
+      },
+      {
+       "indication": "Life-threatening situations",
+       "dose": "up to 4.8 g daily",
+       "interval": "intravenously (the SmPC records this as doses that have been given)"
+      }
+     ],
+     "source": "smpc-clindamycin-600",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Single intramuscular injections above 600 mg are not recommended, and no more than 1.2 g should be given in a single one-hour infusion. Treatment of beta-haemolytic streptococcal infection should be continued for at least 10 days to guard against rheumatic fever or glomerulonephritis. Age alone does not change the requirement in elderly patients."
+    },
+    "maximum": {
+     "value": "4.8 g per day in life-threatening situations.",
+     "source": "smpc-clindamycin-600",
+     "status": "verified",
+     "section": "4.2"
     }
    },
    "calc": {
@@ -14957,8 +15063,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 14,
-    "fields_pending": 1,
+    "fields_verified": 16,
+    "fields_pending": 0,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -16021,10 +16127,49 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The loading and maintenance schedule was not captured from the text read."
+     "value": [
+      {
+       "indication": "Complicated skin and soft tissue infections, pneumonia, complicated urinary tract infections",
+       "loading": "6 mg/kg bodyweight every 12 hours for 3 intravenous or intramuscular administrations",
+       "maintenance": "6 mg/kg bodyweight intravenously or intramuscularly once a day",
+       "trough_target": "above 15 mg/L (FPIA), measured at day 3 to 5 and once a week during maintenance"
+      },
+      {
+       "indication": "Bone and joint infections",
+       "loading": "12 mg/kg bodyweight every 12 hours for 3 to 5 intravenous administrations",
+       "maintenance": "12 mg/kg bodyweight intravenously or intramuscularly once a day",
+       "trough_target": "above 20 mg/L (FPIA)"
+      },
+      {
+       "indication": "Infective endocarditis",
+       "loading": "12 mg/kg bodyweight every 12 hours for 3 to 5 intravenous administrations",
+       "maintenance": "12 mg/kg bodyweight intravenously or intramuscularly once a day",
+       "trough_target": "30 to 40 mg/L (FPIA), above 30 mg/L during maintenance"
+      }
+     ],
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults and elderly patients with normal renal function. The dose is adjusted on bodyweight whatever the weight of the patient. The loading dose regimen is followed by the maintenance dose; trough concentrations are the SmPC's own targets, which differ by assay (HPLC targets are 10 mg/L for most infections and 15 to 30 mg/L for endocarditis and other severe infections)."
+    },
+    "monitoring": {
+     "value": "Trough serum teicoplanin at steady state, after the loading dose: at least 10 mg/L by HPLC or at least 15 mg/L by FPIA for most Gram-positive infections; 15 to 30 mg/L by HPLC or 30 to 40 mg/L by FPIA for endocarditis and other severe infections. During maintenance, monitoring at least once a week to confirm the concentrations are stable.",
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "duration": {
+     "value": "Duration is decided on clinical response. For infective endocarditis a minimum of 21 days is usually considered appropriate, and treatment should not exceed 4 months.",
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "oral_for_cdi": {
+     "value": "100 to 200 mg orally twice a day for 7 to 14 days",
+     "source": "smpc-teicoplanin-400",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The oral route is used for this indication only."
     }
    },
    "calc": {
@@ -16046,8 +16191,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 9,
-    "fields_pending": 4,
+    "fields_verified": 13,
+    "fields_pending": 3,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -17209,10 +17354,37 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose schedule was not captured from the text read."
+     "value": [
+      {
+       "indication": "Community-acquired pneumonia and acute exacerbations of chronic bronchitis",
+       "dose": "750 mg",
+       "interval": "every 8 hours, intravenously or intramuscularly"
+      },
+      {
+       "indication": "Soft-tissue infections (cellulitis, erysipelas, wound infections), intra-abdominal infections, complicated urinary tract infections including pyelonephritis",
+       "dose": "1.5 g",
+       "interval": "every 8 hours, intravenously or intramuscularly"
+      },
+      {
+       "indication": "Severe infections",
+       "dose": "750 mg every 6 hours, or 1.5 g every 8 hours",
+       "interval": "intravenously"
+      },
+      {
+       "indication": "Surgical prophylaxis, gastrointestinal, gynaecological (including caesarean section) and orthopaedic operations",
+       "dose": "1.5 g with the induction of anaesthesia",
+       "interval": "single dose, which may be supplemented with two 750 mg intramuscular doses after 8 and 16 hours"
+      },
+      {
+       "indication": "Surgical prophylaxis, cardiovascular and oesophageal operations",
+       "dose": "1.5 g with the induction of anaesthesia",
+       "interval": "followed by 750 mg intramuscularly every 8 hours for a further 24 hours"
+      }
+     ],
+     "source": "smpc-cefuroxime-750",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults and children of 40 kg or more. Intravenous injection over 3 to 5 minutes, or infusion over 30 to 60 minutes; not more than 750 mg should be injected at one intramuscular site."
     }
    },
    "calc": {
@@ -17235,8 +17407,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 9,
-    "fields_pending": 4,
+    "fields_verified": 10,
+    "fields_pending": 3,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -17703,10 +17875,23 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose schedule was not captured from the text read."
+     "value": [
+      {
+       "indication": "Adults and adolescents",
+       "dose": "2 g",
+       "interval": "every 4 to 6 hours"
+      }
+     ],
+     "source": "smpc-cefoxitin-1g",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The SmPC states there are very limited clinical safety and efficacy data supporting the dose of cefoxitin and that therapeutic guidelines should be adhered to; the schedule above is what it offers on that basis. In renal impairment an initial loading dose of 2 g may be given, then 2 g every 8 to 12 hours at a creatinine clearance of 50 to 30 mL/min and 2 g every 12 to 24 hours at 29 to 10 mL/min."
+    },
+    "maximum": {
+     "value": "12 g per day.",
+     "source": "smpc-cefoxitin-1g",
+     "status": "verified",
+     "section": "4.2"
     }
    },
    "calc": {
@@ -17729,8 +17914,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 11,
-    "fields_pending": 3,
+    "fields_verified": 13,
+    "fields_pending": 2,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -18022,10 +18207,32 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose schedule was not captured from the text read."
+     "value": [
+      {
+       "indication": "Usual adult dosage, by slow intravenous injection or infusion",
+       "dose": "250 mg to 1 g",
+       "interval": "every six hours"
+      },
+      {
+       "indication": "Severe infections",
+       "dose": "up to 2 g",
+       "interval": "every six hours (the usual doses may be doubled)"
+      },
+      {
+       "indication": "Endocarditis or osteomyelitis",
+       "dose": "up to 8 g daily",
+       "interval": "in divided doses (the SmPC records this as doses that have been suggested)"
+      },
+      {
+       "indication": "Surgical prophylaxis",
+       "dose": "1 to 2 g intravenously at induction of anaesthesia",
+       "interval": "followed by 500 mg six-hourly, intravenously or intramuscularly"
+      }
+     ],
+     "source": "smpc-flucloxacillin-1g",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults including the elderly. Slow intravenous injection over three to four minutes; the solution may also be added to infusion fluids or injected suitably diluted into the drip tube over three to four minutes."
     }
    },
    "calc": {
@@ -18049,8 +18256,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 10,
-    "fields_pending": 3,
+    "fields_verified": 11,
+    "fields_pending": 2,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -18326,10 +18533,47 @@
    },
    "dosing": {
     "adult": {
-     "value": null,
-     "source": null,
-     "status": "pending",
-     "note": "The adult dose schedule was not captured from the text read."
+     "value": [
+      {
+       "indication": "General adult dosage, by intramuscular or intravenous injection",
+       "dose": "600 to 3,600 mg (1 to 6 mega units) daily",
+       "interval": "divided into 4 to 6 doses, depending on the indication"
+      },
+      {
+       "indication": "Serious infections such as adult meningitis",
+       "dose": "up to 14.4 g (24 mega units) per day",
+       "interval": "in divided doses by the intravenous route"
+      },
+      {
+       "indication": "Bacterial endocarditis",
+       "dose": "7.2 to 12 g (12 to 20 mega units) or more daily",
+       "interval": "in divided doses by the intravenous route, often by infusion"
+      },
+      {
+       "indication": "Rapidly spreading gas gangrene",
+       "dose": "up to 43.2 g (72 mega units) per day",
+       "interval": "in divided doses"
+      },
+      {
+       "indication": "Meningococcal disease in adults and children over 12 years",
+       "dose": "2.4 g",
+       "interval": "every 4 hours"
+      },
+      {
+       "indication": "Prevention of group B streptococcal disease of the newborn (given to the mother)",
+       "dose": "3 g (5 mega units) loading dose",
+       "interval": "then 1.5 g (2.5 mega units) every 4 hours until delivery"
+      },
+      {
+       "indication": "Suspected meningococcal disease, single dose before transfer to hospital, in adults and children over 10 years",
+       "dose": "1,200 mg",
+       "interval": "single intravenous or intramuscular dose"
+      }
+     ],
+     "source": "smpc-benzylpenicillin-600",
+     "status": "verified",
+     "section": "4.2",
+     "note": "High doses should be given by intravenous injection or infusion, and intravenous doses above 1.2 g (2 mega units) slowly, taking at least one minute for each 300 mg (0.5 mega unit) to avoid high levels causing irritation of the central nervous system or electrolyte imbalance. The SmPC states elimination may be delayed in elderly patients and that a dose reduction may be necessary."
     }
    },
    "calc": {
@@ -18351,8 +18595,8 @@
     ]
    },
    "verification": {
-    "fields_verified": 11,
-    "fields_pending": 2,
+    "fields_verified": 12,
+    "fields_pending": 1,
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
@@ -22632,8 +22876,8 @@
  "summary": {
   "drugs": 41,
   "egyptian_products": 236,
-  "fields_verified": 728,
-  "fields_pending": 60,
+  "fields_verified": 743,
+  "fields_pending": 52,
   "fields_no_data": 34,
   "fields_not_applicable": 0
  },
