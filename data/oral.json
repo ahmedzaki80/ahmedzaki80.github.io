@@ -36,11 +36,21 @@
    "title": "Egyptian National Antimicrobial Formulary 2023",
    "url": "https://dev.edaegypt.gov.eg/media/xuqj5id2/egyptian-national-antimicrobial-formulary-2023-v1.pdf",
    "read": "2026-12-31"
+  },
+  "smpc-cefixime-200": {
+   "type": "uk_smpc",
+   "title": "Suprax Tablets 200 mg - Summary of Product Characteristics",
+   "holder": "Mercury Pharmaceuticals Ltd",
+   "pl": "PL 12762/0684",
+   "url": "https://www.medicines.org.uk/emc/product/15047/smpc",
+   "revision": "7 July 2026",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
   "cephalexin",
-  "amoxicillin"
+  "amoxicillin",
+  "cefixime"
  ],
  "drugs": {
   "cephalexin": {
@@ -431,12 +441,218 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "cefixime": {
+   "id": "cefixime",
+   "generic_name": "Cefixime",
+   "atc": {
+    "value": "J01DD08",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (third generation)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 200 mg (film-coated)",
+     "Capsule 200 mg and 400 mg",
+     "Powder for oral suspension 100 mg/5 mL and 200 mg/5 mL"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Upper respiratory tract infections, including otitis media, and other upper respiratory infection where the organism is known or suspected to be resistant to other commonly used antibiotics or where treatment failure may carry significant risk",
+     "Lower respiratory tract infection, such as bronchitis",
+     "Urinary tract infections, such as cystitis, cystourethritis and uncomplicated pyelonephritis"
+    ],
+    "source": "smpc-cefixime-200",
+    "status": "verified",
+    "section": "4.1"
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Adults and children over 10 years or weighing more than 50 kg",
+       "dose": "200 to 400 mg daily, according to the severity of the infection",
+       "interval": "as a single dose or in two divided doses; the usual course is 7 days, continued up to 14 days if required"
+      }
+     ],
+     "source": "smpc-cefixime-200",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children, susceptible mild to moderate infection (formulary)",
+       "dose": "8 mg/kg per day, maximum 400 mg per day",
+       "interval": "divided every 12 to 24 hours"
+      },
+      {
+       "group": "Children under 10 years (formulary note)",
+       "dose": "capsules and conventional tablets are not to be used for acute otitis media",
+       "interval": "—"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The 200 mg tablet SmPC states that this tablet is not recommended for children under 10 years and that safety and efficacy have not been established below 6 months, so the children's figures above are the formulary's, for the suspension and other presentations."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "group": "Formulary adult regimen",
+       "dose": "400 mg daily",
+       "interval": "divided every 12 to 24 hours"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "Held beside the SmPC dose above because the two documents state it differently: the formulary gives 400 mg daily, while the SmPC for this tablet gives 200 to 400 mg daily according to severity."
+    },
+    "duration": {
+     "value": "The usual course of treatment is 7 days, continued for up to 14 days if required.",
+     "source": "smpc-cefixime-200",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "20 or more",
+       "dose": "normal dose and schedule",
+       "interval": "unchanged"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 20",
+       "dose": "a dose of 200 mg once daily should not be exceeded",
+       "interval": "once daily"
+      },
+      {
+       "creatinine_clearance_ml_min": "chronic ambulatory peritoneal dialysis or haemodialysis",
+       "dose": "follow the same recommendation as for a creatinine clearance below 20 mL/min",
+       "interval": "once daily"
+      }
+     ],
+     "source": "smpc-cefixime-200",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Elderly patients take the adult dose, with renal function assessed and the dose adjusted in severe renal impairment."
+    },
+    "formulary": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "60 or more",
+       "dose": "no dosage adjustment necessary",
+       "interval": "unchanged"
+      },
+      {
+       "creatinine_clearance_ml_min": "21 to 59",
+       "dose": "260 mg once daily",
+       "interval": "once daily"
+      },
+      {
+       "creatinine_clearance_ml_min": "20 or below",
+       "dose": "170 to 180 mg once daily",
+       "interval": "once daily"
+      },
+      {
+       "creatinine_clearance_ml_min": "intermittent haemodialysis",
+       "dose": "suspension 260 mg once daily (not significantly removed by haemodialysis)",
+       "interval": "once daily"
+      },
+      {
+       "creatinine_clearance_ml_min": "peritoneal dialysis",
+       "dose": "tablet 200 mg once daily, or suspension 170 to 180 mg once daily",
+       "interval": "once daily"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage adjustment",
+     "note": "The formulary bands, held beside the SmPC bands because they are drawn at different thresholds and in different units: 260 mg and 170 to 180 mg are suspension volumes rather than tablet strengths."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Absorption is not significantly modified by the presence of food.",
+     "source": "smpc-cefixime-200",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "method": {
+     "value": "For oral administration.",
+     "source": "smpc-cefixime-200",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Cefixime should be given with caution to patients receiving coumarin-type anticoagulants such as warfarin, because it may enhance their effect and prolong the prothrombin time, with or without bleeding; increases in prothrombin time have been noted with cephalosporins.",
+     "A false positive reaction for glucose in urine may occur with Benedict's or Fehling's solutions or with copper sulphate test tablets, but not with enzymatic glucose oxidase tests.",
+     "A false positive direct Coombs test has been reported during treatment with cephalosporin antibiotics."
+    ],
+    "source": "smpc-cefixime-200",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "2 years.",
+     "source": "smpc-cefixime-200",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Do not store above 25 C.",
+     "source": "smpc-cefixime-200",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-cefixime-200",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 15,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 2,
-  "fields_verified": 24,
-  "fields_pending": 2,
+  "drugs": 3,
+  "fields_verified": 39,
+  "fields_pending": 3,
   "fields_no_data": 0,
   "fields_not_applicable": 0
  }
