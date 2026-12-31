@@ -204,6 +204,16 @@
       "revision": "first authorised 06 June 1986; SPC as printed 22/08/2006",
       "read": "2026-12-31",
       "note": "Irish HPRA-published SPC, PDF. No current UK SmPC for tetracycline capsules was found, so this approved label is the document used; the record says so rather than presenting it as current UK wording."
+    },
+    "et-smpc-cloxacillin-500": {
+      "type": "regulator_smpc",
+      "title": "Cloxacillin Sodium Capsules USP 500 mg - Summary of Product Characteristics",
+      "holder": "Medicamen Biotech Limited",
+      "pl": "Ethiopian Food and Drug Authority certificate 07657/08394/REN/2022",
+      "url": "https://www.efda.gov.et/wp-content/uploads/2023/08/Cloxacillin-Sodium-Capsules_Cloxacillin-Sodium_Medicamen-Biotech-Limited.pdf",
+      "revision": "first authorised 8 August 2022",
+      "read": "2026-12-31",
+      "note": "SmPC published by the Ethiopian Food and Drug Authority, PDF. No UK SmPC for cloxacillin capsules was found, so this approved label is the document used, and the record names it rather than presenting it as UK wording."
     }
   },
   "drug_order": [
@@ -226,7 +236,8 @@
     "phenoxymethylpenicillin",
     "tedizolid",
     "oxytetracycline",
-    "tetracycline"
+    "tetracycline",
+    "cloxacillin"
   ],
   "drugs": {
     "cephalexin": {
@@ -3891,13 +3902,136 @@
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
+    },
+    "cloxacillin": {
+      "id": "cloxacillin",
+      "generic_name": "Cloxacillin",
+      "atc": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label as read here does not print an ATC code, so none is recorded rather than supplied from elsewhere."
+      },
+      "drug_class": {
+        "value": "Antibiotic, penicillinase-resistant penicillin",
+        "source": "et-smpc-cloxacillin-500",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications"
+      },
+      "forms": {
+        "value": [
+          "500 mg capsules (cloxacillin sodium equivalent to cloxacillin 500 mg)"
+        ],
+        "source": "et-smpc-cloxacillin-500",
+        "status": "verified",
+        "section": "2. Qualitative and quantitative composition and 3. Pharmaceutical form"
+      },
+      "indications": {
+        "value": [
+          "Infections due to penicillinase-producing staphylococci that are resistant to benzylpenicillin",
+          "Skin and soft tissue infections, for example abscesses and cellulitis",
+          "Pneumonia",
+          "Endocarditis",
+          "Osteomyelitis"
+        ],
+        "source": "et-smpc-cloxacillin-500",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications",
+        "note": "The label adds that it is used against Gram-positive Staphylococcus aureus in those infections."
+      },
+      "dosing": {
+        "adult": {
+          "value": [
+            {
+              "indication": "Adults and children over 20 kg",
+              "dose": "250 to 500 mg",
+              "interval": "every 6 hours"
+            }
+          ],
+          "source": "et-smpc-cloxacillin-500",
+          "status": "verified",
+          "section": "4.2 Posology"
+        },
+        "paediatric": {
+          "value": [
+            {
+              "group": "Children over 1 month and under 20 kg",
+              "dose": "50 to 100 mg/kg/day in divided doses",
+              "interval": "every 6 hours, up to a maximum of 4 g/day"
+            }
+          ],
+          "source": "et-smpc-cloxacillin-500",
+          "status": "verified",
+          "section": "4.2 Posology"
+        }
+      },
+      "renal": {
+        "label": {
+          "value": "Use with caution in patients with renal impairment; the rate of elimination is reduced. High serum levels, particularly with renal impairment, may increase the risk of seizures.",
+          "source": "et-smpc-cloxacillin-500",
+          "status": "verified",
+          "section": "4.4 Special warnings and precautions for use"
+        },
+        "institutional": {
+          "value": null,
+          "source": null,
+          "status": "not_supplied",
+          "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+        }
+      },
+      "administration": {
+        "method": {
+          "value": "Oral.",
+          "source": "et-smpc-cloxacillin-500",
+          "status": "verified",
+          "section": "4.2 Posology and method of administration"
+        }
+      },
+      "interactions": {
+        "value": [
+          "Cloxacillin is incompatible with aminoglycosides, tetracyclines, erythromycin and polymyxin B."
+        ],
+        "source": "et-smpc-cloxacillin-500",
+        "status": "verified",
+        "section": "4.3 Contraindications"
+      },
+      "stability": {
+        "shelf_life": {
+          "value": "36 months.",
+          "source": "et-smpc-cloxacillin-500",
+          "status": "verified",
+          "section": "6.3 Shelf life"
+        },
+        "storage": {
+          "value": "Store at a temperature not exceeding 30 degrees Celsius in a dry place. Protect from light. Keep out of reach of children.",
+          "source": "et-smpc-cloxacillin-500",
+          "status": "verified",
+          "section": "6.4 Special precautions for storage"
+        }
+      },
+      "egyptian_products": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+      },
+      "references": [
+        "et-smpc-cloxacillin-500"
+      ],
+      "last_verified": "2026-12-31",
+      "verification": {
+        "fields_verified": 10,
+        "fields_pending": 1,
+        "fields_no_data": 1,
+        "fields_not_applicable": 0
+      }
     }
   },
   "summary": {
-    "drugs": 20,
-    "fields_verified": 260,
-    "fields_pending": 20,
-    "fields_no_data": 12,
+    "drugs": 21,
+    "fields_verified": 270,
+    "fields_pending": 21,
+    "fields_no_data": 13,
     "fields_not_applicable": 0
   }
 }
