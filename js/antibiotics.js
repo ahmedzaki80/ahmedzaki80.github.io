@@ -112,14 +112,22 @@
         creatinine_clearance_ml_min: 'Creatinine clearance (mL/min)',
         serum_creatinine_umol_l: 'Serum creatinine (µmol/L)',
         gfr_ml_min_1_73m2: 'GFR (mL/min/1.73 m²)',
-        source: 'Source'
+        source: 'Source',
+        oral: 'Oral presentation',
+        forms: 'Dosage forms',
+        dose_adult: 'Adult dose',
+        missed_dose: 'Missed dose',
+        food: 'Food',
+        hepatic: 'Hepatic impairment',
+        products_egypt: 'Egyptian products',
+        cross_link: 'What this block is'
     };
 
     var SECTION_ORDER = [
         'indications', 'indication_limits', 'formulations', 'vials', 'excipient',
         'sodium_content', 'route', 'egyptian_products', 'reconstitution',
         'administration', 'stability', 'compatibility', 'dosing', 'renal',
-        'references'
+        'oral', 'references'
     ];
 
     function label(key) {
@@ -321,13 +329,14 @@
             var table = renderValue(node, data);
             return table ? '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + table + '</section>' : '';
         }
+        var sectionId = key === 'oral' ? ' id="oral"' : '';
         if (isField(node)) {
             if (node.status !== 'verified') {
-                return '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + renderField(key, node, data) + '</section>';
+                return '<section class="rec-section"' + sectionId + '><h2>' + esc(label(key)) + '</h2>' + renderField(key, node, data) + '</section>';
             }
             var single = renderValue(node.value, data);
             if (!single) return '';
-            return '<section class="rec-section"><h2>' + esc(label(key)) + sourceChip(node.source, data) + '</h2>' +
+            return '<section class="rec-section"' + sectionId + '><h2>' + esc(label(key)) + sourceChip(node.source, data) + '</h2>' +
                 single + (node.note ? '<p class="field-note">' + esc(node.note) + '</p>' : '') + '</section>';
         }
         var inner = '';
@@ -339,7 +348,7 @@
             }
         });
         if (!inner) return '';
-        return '<section class="rec-section"><h2>' + esc(label(key)) + '</h2>' + inner + '</section>';
+        return '<section class="rec-section"' + sectionId + '><h2>' + esc(label(key)) + '</h2>' + inner + '</section>';
     }
 
     function referenceList(drug, data) {
@@ -388,6 +397,7 @@
             '<strong>Not applicable</strong>: the question does not apply to this product.</p>' +
             '<p class="rec-note">Every value below comes from the product label cited beside it. Nothing here is a prescribing instruction: check the current product information and local policy before use.</p>' +
             '<p class="rec-note rec-disclaimer"><strong>Locally prepared reference material pending pharmacist verification. Not a validated dispensing system.</strong></p>' +
+            (drug.oral ? '<p><a class="tag tag-live" style="text-decoration:none;" href="#oral">This record also covers the oral presentation \u2193</a></p>' : '') +
             '<p><a class="calc-btn" style="display:inline-block;text-decoration:none;" href="/antibiotics/labels.html?drug=' +
             encodeURIComponent(drug.id) + '">Print a label for this drug \u2192</a></p>' +
             '</header>';
