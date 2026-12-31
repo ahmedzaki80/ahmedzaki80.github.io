@@ -21,6 +21,7 @@
         storage: 'Storage',
         shelf_life: 'Shelf life',
         order_codes: 'Order codes',
+        allergens: 'Allergens and cultural information',
         card_notes: 'Where the card disagrees with itself',
         egyptian_availability: 'Egyptian availability and price',
         protein_pct: 'Protein',
@@ -31,25 +32,34 @@
 
     var SECTION_ORDER = ['presentation', 'description', 'composition', 'minerals_trace',
         'vitamins', 'energy_distribution', 'indications', 'contraindications',
-        'precautions', 'dosage', 'storage', 'shelf_life', 'order_codes',
+        'precautions', 'dosage', 'storage', 'shelf_life', 'order_codes', 'allergens',
         'card_notes', 'egyptian_availability'];
 
     /* label, unit, decimals. The order here is the order on the page. */
     var COMPOSITION_ROWS = [
         ['energy_kcal', 'Energy', 'kcal', 0],
+        ['energy_kj', 'Energy', 'kJ', 0],
         ['protein_g', 'Protein', 'g', 1],
+        ['protein_casein_g', 'of which casein', 'g', 1],
+        ['protein_whey_g', 'of which whey', 'g', 1],
+        ['protein_soy_g', 'of which soy', 'g', 1],
+        ['protein_pea_g', 'of which pea', 'g', 1],
         ['carbohydrate_g', 'Carbohydrate', 'g', 1],
         ['sugars_g', 'of which sugars', 'g', 1],
         ['lactose_g', 'of which lactose', 'g', 2],
         ['fat_g', 'Fat', 'g', 1],
         ['saturated_g', 'of which saturated fatty acids', 'g', 1],
+        ['mct_g', 'of which medium chain triglycerides', 'g', 1],
         ['monounsaturated_g', 'of which monounsaturated fatty acids', 'g', 1],
         ['polyunsaturated_g', 'of which polyunsaturated fatty acids', 'g', 1],
         ['epa_dha_g', 'of which EPA and DHA', 'g', 2],
+        ['dha_mg', 'DHA', 'mg', 1],
+        ['epa_mg', 'EPA', 'mg', 1],
         ['fibre_g', 'Fibre', 'g', 1],
         ['salt_g', 'Salt', 'g', 2],
         ['water_ml', 'Water', 'ml', 0],
-        ['osmolality_mosmol_l', 'Osmolarity', 'mosmol/l', 0]
+        ['osmolality_mosmol_l', 'Osmolality', 'mosmol/l', 0],
+        ['osmolality_osmol_kg', 'Osmolality', 'mOsmol/kg H2O', 0]
     ];
 
     var MINERAL_ROWS = [
@@ -68,6 +78,7 @@
         ['iron_mg', 'Iron', 'mg', 2],
         ['zinc_mg', 'Zinc', 'mg', 2],
         ['copper_mg', 'Copper', 'mg', 2],
+        ['copper_ug', 'Copper', 'µg', 0],
         ['manganese_mg', 'Manganese', 'mg', 2],
         ['iodine_ug', 'Iodine', 'µg', 1],
         ['chromium_ug', 'Chromium', 'µg', 1],
@@ -91,7 +102,8 @@
         ['biotin_ug', 'Biotin', 'µg', 1],
         ['folic_acid_ug', 'Folic acid', 'µg', 1],
         ['vitamin_c_mg', 'Vitamin C', 'mg', 1],
-        ['choline_mg', 'Choline', 'mg', 1]
+        ['choline_mg', 'Choline', 'mg', 1],
+        ['carotenoids_mg', 'Carotenoids', 'mg', 1]
     ];
 
     var STATE_META = {
@@ -201,8 +213,8 @@
             '<p class="lead">' + esc(rec.manufacturer) +
             ' · ' + esc(figure(kcal, 0)) + ' kcal/ml · ' +
             esc(figure(plainNumber(rec.composition.value.protein_g), 1)) + ' g protein per 100 ml' +
-            (rec.composition.value.fibre_g !== undefined && plainNumber(rec.composition.value.fibre_g) > 0
-                ? ' · with fibre' : ' · fibre free') + '</p>' +
+            (/fibre free/i.test(rec.presentation.value || '') ? ' · fibre free'
+                : (plainNumber(rec.composition.value.fibre_g) > 0 ? ' · with fibre' : ' · fibre free')) + '</p>' +
             '<p class="muted">Every figure names the document it came from and the heading it sits in. ' +
             'Last verified ' + esc(rec.last_verified) + '.</p>';
         SECTION_ORDER.forEach(function (key) {
@@ -220,11 +232,17 @@
        figure; nothing is recomputed here. */
     var COMPARE_ROWS = [
         ['energy_kcal', 'Energy', 'kcal', 0],
+        ['energy_kj', 'Energy', 'kJ', 0],
         ['protein_g', 'Protein', 'g', 1],
+        ['protein_casein_g', 'of which casein', 'g', 1],
+        ['protein_whey_g', 'of which whey', 'g', 1],
+        ['protein_soy_g', 'of which soy', 'g', 1],
+        ['protein_pea_g', 'of which pea', 'g', 1],
         ['carbohydrate_g', 'Carbohydrate', 'g', 1],
         ['fat_g', 'Fat', 'g', 1],
         ['fibre_g', 'Fibre', 'g', 1],
-        ['osmolality_mosmol_l', 'Osmolarity', 'mosmol/l', 0],
+        ['osmolality_mosmol_l', 'Osmolality', 'mosmol/l', 0],
+        ['osmolality_osmol_kg', 'Osmolality', 'mOsmol/kg H2O', 0],
         ['sodium_mg', 'Sodium', 'mg', 0],
         ['potassium_mg', 'Potassium', 'mg', 0],
         ['water_ml', 'Water', 'ml', 0]
@@ -240,8 +258,9 @@
             var rows = COMPARE_ROWS.map(function (r) {
                 var v = c[r[0]];
                 if (v === undefined) v = rec.minerals_trace.value[r[0]];
+                if (v === undefined) return '';
                 return '<tr><th scope="row">' + esc(r[1]) + '</th><td>' +
-                    esc(v === undefined ? '—' : figure(v, r[3])) + ' <span class="muted">' +
+                    esc(figure(v, r[3])) + ' <span class="muted">' +
                     esc(r[2]) + '</span></td></tr>';
             }).join('');
             return '<div class="panel"><h3><a href="/nutrition/enteral-product.html?id=' +

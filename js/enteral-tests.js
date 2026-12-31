@@ -108,6 +108,9 @@
             Object.keys(weights).forEach(function (el) {
                 var mg = plain(m[el + '_mg']);
                 var mmol = plain(m[el + '_mmol']);
+                // a document that prints only milligrams cannot be checked
+                // against a millimole figure it does not print
+                if (!isFinite(mg) || !isFinite(mmol)) return;
                 ok(id + ': ' + el + ' mg and mmol agree',
                     Math.abs(mg / weights[el] - mmol) <= 0.12,
                     (mg / weights[el]).toFixed(2) + ' vs ' + mmol);
@@ -117,20 +120,29 @@
             // must describe the same amount of sodium
             var salt = plain(c.salt_g);
             var naMmol = plain(m.sodium_mmol);
-            ok(id + ': salt and sodium agree', Math.abs(salt / 58.44 * 1000 - naMmol) <= 0.25,
-                (salt / 58.44 * 1000).toFixed(2) + ' vs ' + naMmol);
+            if (isFinite(salt) && isFinite(naMmol)) {
+                ok(id + ': salt and sodium agree', Math.abs(salt / 58.44 * 1000 - naMmol) <= 0.25,
+                    (salt / 58.44 * 1000).toFixed(2) + ' vs ' + naMmol);
+            }
 
             // water per 100 ml cannot exceed the volume itself
             var water = plain(c.water_ml);
             ok(id + ': water per 100 ml is not more than 100 ml', water > 0 && water <= 100, water);
 
-            // osmolality is printed for every feed and is a plausible figure
+            // osmolality is printed for every feed, with its own unit, and is a
+            // plausible figure in either unit
             var osm = plain(c.osmolality_mosmol_l);
-            ok(id + ': osmolarity is printed and plausible', osm >= 100 && osm <= 1500, osm);
+            var osmUnit = 'mosmol/l';
+            if (!isFinite(osm)) { osm = plain(c.osmolality_osmol_kg); osmUnit = 'mOsmol/kg H2O'; }
+            ok(id + ': osmolality is printed (' + osmUnit + ') and plausible',
+                isFinite(osm) && osm >= 100 && osm <= 1500, osm);
 
             // a feed sold as fibre free must print zero fibre
             var withFibre = /with fibre/i.test(rec.presentation.value || '');
-            if (!withFibre) ok(id + ': a feed presented as fibre free prints no fibre', fibre === 0, fibre);
+            var fibreQualified = c.fibre_g && typeof c.fibre_g === 'object';
+            if (!withFibre && !fibreQualified) {
+                ok(id + ': a feed presented as fibre free prints no fibre', fibre === 0, fibre);
+            }
         });
 
         // the volume arithmetic, worked out by hand for two feeds

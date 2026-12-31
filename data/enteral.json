@@ -133,6 +133,16 @@
       "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-1500-complete/Fresubin%201500%20Complete%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
       "read": "2026-12-31",
       "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "nutricia-factsheet-nutrison": {
+      "type": "manufacturer_product_document",
+      "title": "NUTRISON - product factsheet (Australia)",
+      "holder": "Nutricia",
+      "document_code": "NUT1398 / Nutrison Factsheet AU",
+      "revision": "September 2020",
+      "url": "https://nutricia.com.au/content/dam/sn/local/anz/adult/7/2021/02/Nutrison-Factsheet-AUS-Sept-2020.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's factsheet for the Australian product, PDF. It is the document used because it is the manufacturer's own and it is open. Whether the product sold in Egypt is the same formulation is not verified here, and no claim is made that it is."
     }
   },
   "feed_order": [
@@ -147,7 +157,8 @@
     "fresubin-soya-fibre",
     "fresubin-plant-based",
     "fresubin-1000-complete",
-    "fresubin-1500-complete"
+    "fresubin-1500-complete",
+    "nutrison"
   ],
   "feeds": {
     "fresubin-original": {
@@ -2160,13 +2171,200 @@
         "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
       },
       "last_verified": "2026-12-31"
+    },
+    "nutrison": {
+      "id": "nutrison",
+      "name": "Nutrison",
+      "manufacturer": "Nutricia",
+      "document": "nutricia-factsheet-nutrison",
+      "document_code": "Nutrison Factsheet AU (NUT1398)",
+      "document_date": "September 2020",
+      "presentation": {
+        "value": "A nutritionally complete, fibre free, ready-to-use enteral tube feed. Whey-dominant protein blend, with fish oil (DHA and EPA), medium chain triglycerides and carotenoids. Presented as a 500ml plastic bottle and a 1000ml ready-to-hang pack. Low lactose (lactose <2g/100g). No gluten containing ingredients.",
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "FEATURES / Ordering Information",
+        "note": "The factsheet is the Australian one. The formulation sold in Egypt is not verified against it."
+      },
+      "description": {
+        "value": "Water, maltodextrin, vegetable oils (sunflower oil, rapeseed oil, MCT oil), whey protein (from cow's milk), rice flour, cow's milk protein caseinate, pea protein, soy protein, acidity regulator (citric acid), emulsifier (soy lecithin), sodium chloride, fish oil, potassium citrate, tri calcium phosphate, potassium hydroxide, di potassium hydrogen phosphate, calcium hydroxide, carotenoids, choline chloride, potassium chloride, magnesium hydroxide, sodium L-ascorbate, magnesium hydrogen phosphate, ferrous lactate, zinc sulphate, nicotinamide, retinyl acetate, DL-a tocopheryl acetate, copper gluconate, manganese sulphate, sodium selenite, calcium D-pantothenate, chromium chloride, cholecalciferol, D-biotin, thiamin hydrochloride, pteroylmonoglutamic acid, pyridoxine hydrochloride, riboflavin, potassium iodide, sodium fluoride, sodium molybdate, phytomenadione, cyanocobalamin.",
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Ingredients"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 100,
+          "energy_kj": 420,
+          "protein_g": 4,
+          "protein_casein_g": 1,
+          "protein_whey_g": 1.4,
+          "protein_soy_g": 0.8,
+          "protein_pea_g": 0.8,
+          "carbohydrate_g": 12.3,
+          "sugars_g": 0.7,
+          "lactose_g": {
+            "value": 0.025,
+            "qualifier": "≤"
+          },
+          "fat_g": 3.9,
+          "saturated_g": 1,
+          "mct_g": 0.6,
+          "monounsaturated_g": 2.2,
+          "polyunsaturated_g": 0.7,
+          "dha_mg": 13.6,
+          "epa_mg": 20,
+          "fibre_g": {
+            "value": 0.1,
+            "qualifier": "≤"
+          },
+          "water_ml": 85,
+          "osmolality_osmol_kg": 305
+        },
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "NUTRITION INFORMATION, Per 100ml column",
+        "note": "The factsheet prints a per 1000 ml column beside it; this record keeps the per 100 ml column and multiplies it on the page. The factsheet prints no salt figure, so none is recorded here. Its osmolality is printed as mOsmol/kg H2O, not as mosmol/l as the Fresubin cards print it, and the two are kept with their own units rather than converted."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 100,
+          "sodium_mmol": 4.3,
+          "potassium_mg": 150,
+          "potassium_mmol": 3.8,
+          "calcium_mg": 80,
+          "phosphorus_mg": 72,
+          "magnesium_mg": 23,
+          "chloride_mg": 125,
+          "iron_mg": 1.6,
+          "zinc_mg": 1.2,
+          "manganese_mg": 0.33,
+          "copper_ug": 180,
+          "iodine_ug": 13,
+          "molybdenum_ug": 10,
+          "selenium_ug": 5.7,
+          "chromium_ug": 6.7,
+          "fluoride_mg": 0.1
+        },
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "NUTRITION INFORMATION, Minerals and Trace Elements, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 82,
+          "vitamin_d_ug": 1,
+          "vitamin_e_mg_te": 1.3,
+          "vitamin_k_ug": 5.3,
+          "vitamin_c_mg": 10,
+          "thiamin_mg": 0.15,
+          "riboflavin_mg": 0.16,
+          "niacin_mg": 1.8,
+          "vitamin_b6_mg": 0.17,
+          "vitamin_b12_ug": 0.21,
+          "folic_acid_ug": 27,
+          "pantothenic_acid_mg": 0.53,
+          "biotin_ug": 4,
+          "choline_mg": 37,
+          "carotenoids_mg": 0.2
+        },
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "NUTRITION INFORMATION, Vitamins and Other, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 16,
+          "fat_pct": 35,
+          "carbohydrate_pct": 49,
+          "fibre_pct": 0
+        },
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "NUTRITION INFORMATION, the percentages of energy printed against each macronutrient",
+        "note": "The factsheet prints the percentage of energy beside protein, carbohydrate and fat rather than in a separate block."
+      },
+      "indications": {
+        "value": "For the dietary management of disease-related malnutrition, and of patients requiring a residue-restricted diet.",
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Indications"
+      },
+      "contraindications": {
+        "value": [
+          "Not for parenteral use.",
+          "Not suitable for patients with galactosaemia.",
+          "Not suitable for patients with cow's milk protein allergy.",
+          "Not suitable for infants under 1 year of age."
+        ],
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Important Notice",
+        "note": "The factsheet prints these as an 'Important Notice' rather than under a contraindications heading; they are kept under the heading it uses."
+      },
+      "precautions": {
+        "value": [
+          "Use with caution in children aged 1-6 years of age.",
+          "Use with caution in individuals with a seafood allergy.",
+          "A food for special medical purposes; to be used under strict medical supervision."
+        ],
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Important Notice / NUTRITION INFORMATION footer"
+      },
+      "dosage": {
+        "value": "Usage to be determined by a healthcare professional.",
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Directions for Use"
+      },
+      "storage": {
+        "value": "Store in a cool, dry place. Once opened, store in the refrigerator. Discard unused contents after 24 hours.",
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Storage",
+        "note": "This differs from the Fresubin cards, which say to store at room temperature and to use an opened bag within 24 hours without refrigeration. Each is kept with its own document rather than merged."
+      },
+      "shelf_life": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The factsheet prints no shelf life for the unopened product. That is not a statement that it has none; the pack carries it."
+      },
+      "order_codes": {
+        "value": [
+          "500ml plastic bottle 78796",
+          "1000ml pack 40988"
+        ],
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Ordering Information"
+      },
+      "allergens": {
+        "value": [
+          "Contains: cow's milk protein, soy, fish oil.",
+          "Does not contain: wheat, egg, nuts, lupins.",
+          "Halal certified (1000ml pack only).",
+          "No gluten containing ingredients."
+        ],
+        "source": "nutricia-factsheet-nutrison",
+        "status": "verified",
+        "section": "Allergen & Cultural Information"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed."
+      },
+      "last_verified": "2026-12-31"
     }
   },
   "summary": {
-    "feeds": 12,
-    "fields_verified": 149,
-    "fields_pending": 12,
-    "fields_no_data": 9,
+    "feeds": 13,
+    "fields_verified": 162,
+    "fields_pending": 13,
+    "fields_no_data": 10,
     "fields_not_applicable": 0
   }
 }
