@@ -91,6 +91,15 @@
    "revision": "2016",
    "read": "2026-12-31",
    "note": "No UK or Irish SmPC for cefprozil was found, so the FDA label is the document used."
+  },
+  "fda-cefdinir": {
+   "type": "fda_label",
+   "title": "Cefdinir Capsules USP 300 mg - prescribing information (DailyMed)",
+   "holder": "Preferred Pharmaceuticals, Inc.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5142dca-4fb8-467d-910a-e8228e694c94",
+   "revision": "December 2026",
+   "read": "2026-12-31",
+   "note": "No UK or Irish SmPC for cefdinir was found, so the FDA label is the document used."
   }
  },
  "drug_order": [
@@ -101,7 +110,8 @@
   "cefpodoxime",
   "doxycycline",
   "nitrofurantoin",
-  "cefprozil"
+  "cefprozil",
+  "cefdinir"
  ],
  "drugs": {
   "cephalexin": {
@@ -1782,13 +1792,216 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0
    }
+  },
+  "cefdinir": {
+   "id": "cefdinir",
+   "generic_name": "Cefdinir",
+   "atc": {
+    "value": "J01DD15",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (third generation)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Capsule 300 mg",
+     "Powder for oral suspension 125 mg/5 mL and 250 mg/5 mL"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Community-acquired pneumonia in adults and adolescents",
+     "Acute exacerbations of chronic bronchitis in adults and adolescents",
+     "Acute maxillary sinusitis in adults and adolescents",
+     "Pharyngitis and tonsillitis, including group A streptococcal infection, in adults, adolescents and children",
+     "Acute bacterial otitis media in children",
+     "Uncomplicated skin and skin structure infections in adults, adolescents and children"
+    ],
+    "source": "fda-cefdinir",
+    "status": "verified",
+    "section": "Indications and usage"
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Community-acquired pneumonia",
+       "dose": "300 mg",
+       "interval": "every 12 hours for 10 days"
+      },
+      {
+       "indication": "Acute exacerbation of chronic bronchitis",
+       "dose": "300 mg every 12 hours, or 600 mg every 24 hours",
+       "interval": "5 to 10 days twice daily, or 10 days once daily"
+      },
+      {
+       "indication": "Acute maxillary sinusitis",
+       "dose": "300 mg every 12 hours, or 600 mg every 24 hours",
+       "interval": "10 days"
+      },
+      {
+       "indication": "Pharyngitis and tonsillitis",
+       "dose": "300 mg every 12 hours, or 600 mg every 24 hours",
+       "interval": "5 to 10 days twice daily, or 10 days once daily"
+      },
+      {
+       "indication": "Uncomplicated skin and skin structure infection",
+       "dose": "300 mg",
+       "interval": "every 12 hours for 10 days"
+      }
+     ],
+     "source": "fda-cefdinir",
+     "status": "verified",
+     "section": "Dosage and administration",
+     "note": "Adults and adolescents 13 years and older. The total daily dose is 600 mg for every infection. Once-daily dosing has not been studied in pneumonia or skin infection, so those are given twice daily. Capsules may be taken without regard to meals."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children, general dosing for susceptible mild to moderate infection (formulary)",
+       "dose": "14 mg/kg per day",
+       "interval": "in one or two divided doses"
+      },
+      {
+       "group": "Children with a creatinine clearance below 30 mL/min/1.73 m2 (label)",
+       "dose": "7 mg/kg, up to 300 mg",
+       "interval": "once daily"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosing: Pediatric",
+     "note": "The weight-based general dose is the formulary's; the label's own paediatric figures for each indication were not captured in the section read, so none is recorded here."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "group": "Formulary adult summary",
+       "dose": "600 mg total daily dose for all infections",
+       "interval": "once daily for 10 days is as effective as twice daily, except in pneumonia and skin infection where it is given twice daily"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "Held beside the label's table because it states the rule rather than the indication-by-indication rows."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "30 or more",
+       "dose": "the standard dose for that indication",
+       "interval": "unchanged"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 30",
+       "dose": "300 mg",
+       "interval": "once daily"
+      },
+      {
+       "creatinine_clearance_ml_min": "chronic haemodialysis",
+       "dose": "300 mg (or 7 mg/kg)",
+       "interval": "every other day, with a dose at the end of each haemodialysis session"
+      }
+     ],
+     "source": "fda-cefdinir",
+     "status": "verified",
+     "section": "Dosage and administration",
+     "note": "Haemodialysis removes 63% of a dose over a 4-hour session. For children with a creatinine clearance below 30 mL/min/1.73 m2 the label gives 7 mg/kg up to 300 mg once daily."
+    },
+    "hepatic": {
+     "value": "Studies in hepatic impairment were not conducted because cefdinir is not appreciably metabolised; no dosage adjustment is expected to be required.",
+     "source": "fda-cefdinir",
+     "status": "verified",
+     "section": "Special populations"
+    },
+    "elderly": {
+     "value": "Elderly patients do not require dosage adjustment unless they have markedly compromised renal function, a creatinine clearance below 30 mL/min.",
+     "source": "fda-cefdinir",
+     "status": "verified",
+     "section": "Special populations"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "The capsules may be taken without regard to meals. A high-fat meal reduces capsule Cmax and AUC by 16% and 10%, and the suspension by 44% and 33%, reductions the label does not consider clinically significant.",
+     "source": "fda-cefdinir",
+     "status": "verified",
+     "section": "Clinical pharmacology and dosage and administration"
+    },
+    "method": {
+     "value": "Oral, as capsules or suspension.",
+     "source": "fda-cefdinir",
+     "status": "verified",
+     "section": "Dosage and administration"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Antacids: 30 mL of Maalox TC with a 300 mg capsule reduces the rate and extent of absorption by about 40% and prolongs the time to peak by an hour; there is no significant effect if the antacid is given 2 hours before or after, so cefdinir should be taken at least 2 hours before or after an antacid.",
+     "Iron: a 60 mg elemental iron supplement reduced absorption by 80%, and vitamins with 10 mg of elemental iron by 31%; cefdinir should be taken at least 2 hours before or after the supplement. Reddish stools have been reported, mostly in patients also taking iron, from a non-absorbable complex formed with iron in the gut.",
+     "A false positive for urine ketones may occur with nitroprusside tests, and for urine glucose with Clinitest, Benedict's or Fehling's solution; enzymatic glucose oxidase tests should be used.",
+     "Cephalosporins may occasionally induce a positive direct Coombs test."
+    ],
+    "source": "fda-cefdinir",
+    "status": "verified",
+    "section": "Drug interactions"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The label gives a storage temperature and states no shelf-life period for the capsules, so none is recorded."
+    },
+    "storage": {
+     "value": "Store at 20 to 25 C (USP controlled room temperature).",
+     "source": "fda-cefdinir",
+     "status": "verified",
+     "section": "How supplied"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "fda-cefdinir",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 1,
+    "fields_no_data": 1,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 8,
-  "fields_verified": 109,
-  "fields_pending": 8,
-  "fields_no_data": 1,
+  "drugs": 9,
+  "fields_verified": 123,
+  "fields_pending": 9,
+  "fields_no_data": 2,
   "fields_not_applicable": 0
  }
 }
