@@ -175,6 +175,15 @@
       "url": "https://www.medicines.org.uk/emc/product/15480/smpc",
       "revision": "emc last updated 08 Sep 2025",
       "read": "2026-12-31"
+    },
+    "eu-smpc-tedizolid-200": {
+      "type": "eu_smpc",
+      "title": "Sivextro 200 mg film-coated tablets - EU product information (SmPC)",
+      "holder": "Merck Sharp & Dohme B.V. (EU marketing authorisation holder)",
+      "pl": "EU/1/15/991/001",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/sivextro-epar-product-information_en.pdf",
+      "read": "2026-12-31",
+      "note": "European Medicines Agency product information, PDF. Section 4.1 in the text extracted here names the powder for concentrate for solution for infusion; the oral presentations share the active substance and section 4.2 gives the oral dosing, which is what this record keeps."
     }
   },
   "drug_order": [
@@ -194,7 +203,8 @@
     "rifaximin",
     "secnidazole",
     "cotrimoxazole",
-    "phenoxymethylpenicillin"
+    "phenoxymethylpenicillin",
+    "tedizolid"
   ],
   "drugs": {
     "cephalexin": {
@@ -3453,13 +3463,146 @@
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
+    },
+    "tedizolid": {
+      "id": "tedizolid",
+      "generic_name": "Tedizolid",
+      "atc": {
+        "value": "J01XX11",
+        "source": "eu-smpc-tedizolid-200",
+        "status": "verified",
+        "section": "5.1 Pharmacodynamic properties, ATC code"
+      },
+      "drug_class": {
+        "value": "Antibacterial for systemic use, other antibacterials (oxazolidinone)",
+        "source": "eu-smpc-tedizolid-200",
+        "status": "verified",
+        "section": "5.1 Pharmacodynamic properties"
+      },
+      "forms": {
+        "value": [
+          "200 mg film-coated tablets"
+        ],
+        "source": "eu-smpc-tedizolid-200",
+        "status": "verified",
+        "section": "3. Pharmaceutical form"
+      },
+      "indications": {
+        "value": [
+          "Acute bacterial skin and skin structure infections (ABSSSI)"
+        ],
+        "source": "eu-smpc-tedizolid-200",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications",
+        "note": "The 4.1 text extracted here names the powder for concentrate for solution for infusion. Section 4.2 states that the tablets, the powder for oral suspension and the concentrate may all be used as initial therapy and that a patient started parenterally may be switched to an oral presentation, so the indication is kept with that note rather than restated as the tablets' own wording."
+      },
+      "dosing": {
+        "adult": {
+          "value": [
+            {
+              "indication": "Adults, and adolescents and children weighing at least 35 kg",
+              "dose": "200 mg",
+              "interval": "once daily for 6 days"
+            }
+          ],
+          "source": "eu-smpc-tedizolid-200",
+          "status": "verified",
+          "section": "4.2 Posology"
+        },
+        "paediatric": {
+          "value": [
+            {
+              "group": "Children weighing less than 35 kg",
+              "dose": "oral suspension twice daily for 6 days, by weight band",
+              "interval": "twice daily"
+            }
+          ],
+          "source": "eu-smpc-tedizolid-200",
+          "status": "verified",
+          "section": "4.2 Posology and Table 1",
+          "note": "The label's Table 1 gives the suspension volume for each weight band from 1 kg to under 35 kg. This record is for the 200 mg tablet, so the bands are not reproduced here."
+        }
+      },
+      "renal": {
+        "label": {
+          "value": "No dose adjustment is required.",
+          "source": "eu-smpc-tedizolid-200",
+          "status": "verified",
+          "section": "4.2 Renal impairment"
+        },
+        "institutional": {
+          "value": null,
+          "source": null,
+          "status": "not_supplied",
+          "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+        }
+      },
+      "administration": {
+        "method": {
+          "value": "For oral use. The tablets should be swallowed whole.",
+          "source": "eu-smpc-tedizolid-200",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "The tablets may be taken with or without food. After a high-fat meal, peak concentration is reduced by about 26 per cent and delayed by 6 hours, while total exposure is unchanged.",
+          "source": "eu-smpc-tedizolid-200",
+          "status": "verified",
+          "section": "4.2 Method of administration and 5.2 Pharmacokinetic properties"
+        },
+        "missed_dose": {
+          "value": "If a dose is missed it should be given as soon as possible, up to 8 hours before the next scheduled dose. If less than 8 hours remain, wait for the next dose. A double dose should not be given.",
+          "source": "eu-smpc-tedizolid-200",
+          "status": "verified",
+          "section": "4.2 Posology, once daily oral dosing"
+        }
+      },
+      "interactions": {
+        "value": [
+          "The label's section 4.5 is not reproduced here. Section 4.4 carries the warning about tyramine-rich foods, which applies to this product."
+        ],
+        "source": "eu-smpc-tedizolid-200",
+        "status": "verified",
+        "section": "4.4 Special warnings and precautions for use",
+        "note": "Kept as the label's own warning rather than left as an empty list that would read as no interactions."
+      },
+      "stability": {
+        "storage": {
+          "value": "This medicinal product does not require any special storage conditions.",
+          "source": "eu-smpc-tedizolid-200",
+          "status": "verified",
+          "section": "6.4 Special precautions for storage"
+        },
+        "shelf_life": {
+          "value": null,
+          "source": null,
+          "status": "no_data",
+          "note": "Section 6.3 of the label was not captured in the text read here, so the shelf life is not recorded rather than guessed."
+        }
+      },
+      "egyptian_products": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+      },
+      "references": [
+        "eu-smpc-tedizolid-200"
+      ],
+      "last_verified": "2026-12-31",
+      "verification": {
+        "fields_verified": 12,
+        "fields_pending": 1,
+        "fields_no_data": 1,
+        "fields_not_applicable": 0
+      }
     }
   },
   "summary": {
-    "drugs": 17,
-    "fields_verified": 226,
-    "fields_pending": 17,
-    "fields_no_data": 9,
+    "drugs": 18,
+    "fields_verified": 238,
+    "fields_pending": 18,
+    "fields_no_data": 10,
     "fields_not_applicable": 0
   }
 }
