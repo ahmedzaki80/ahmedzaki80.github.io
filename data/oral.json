@@ -157,6 +157,15 @@
    "revision": "ANSM update 01/07/2023",
    "read": "2026-12-31",
    "note": "No UK SmPC exists for secnidazole, so this French RCP is the label used; the figures in the record are its translation. The RCP's own section 10 is left blank by the holder, so the ANSM update date is the revision date given here."
+  },
+  "smpc-cotrimoxazole-480": {
+   "type": "uk_smpc",
+   "title": "Co-Trimoxazole 80/400 mg Tablets - Summary of Product Characteristics",
+   "holder": "Tillomed Laboratories Ltd",
+   "pl": "PL 11311/0352",
+   "url": "https://www.medicines.org.uk/emc/product/11465/smpc",
+   "revision": "16/08/2025",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
@@ -174,7 +183,8 @@
   "spiramycin",
   "fosfomycin",
   "rifaximin",
-  "secnidazole"
+  "secnidazole",
+  "cotrimoxazole"
  ],
  "drugs": {
   "cephalexin": {
@@ -3082,12 +3092,206 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0
    }
+  },
+  "cotrimoxazole": {
+   "id": "cotrimoxazole",
+   "generic_name": "Sulfamethoxazole with trimethoprim (co-trimoxazole)",
+   "atc": {
+    "value": "J01EE01",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, sulfonamide combination (sulfamethoxazole with trimethoprim)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 400 mg sulfamethoxazole with 80 mg trimethoprim, and 800/160 mg (double strength)",
+     "Oral suspension 200 mg sulfamethoxazole with 40 mg trimethoprim per 5 mL"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Treatment and prophylaxis, primary and secondary, of Pneumocystis jiroveci pneumonia",
+     "Treatment and prophylaxis of toxoplasmosis",
+     "Treatment of nocardiosis",
+     "Acute uncomplicated urinary tract infection, where there is bacterial evidence of sensitivity and good reason to prefer the combination to a single antibiotic",
+     "Other infections of the same kind, where sensitivity is shown and the combination is preferred"
+    ],
+    "source": "smpc-cotrimoxazole-480",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states it is not active against Mycobacterium tuberculosis, mycoplasma or Treponema pallidum, and that Pseudomonas aeruginosa is usually insensitive. The formulary entry lists urinary tract infection, acute otitis media, exacerbations of chronic obstructive pulmonary disease, Pneumocystis pneumonia, travellers' diarrhoea and shigellosis; those are the formulary's indications."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Standard dosage for acute infection, adults over 18 years",
+       "dose": "2 tablets (each 80 mg trimethoprim with 400 mg sulfamethoxazole)",
+       "interval": "every 12 hours"
+      },
+      {
+       "indication": "Duration",
+       "dose": "continue until the patient has been symptom free for two days",
+       "interval": "at least 5 days for most patients; reassess if there is no improvement after 7 days"
+      },
+      {
+       "indication": "Acute uncomplicated lower urinary tract infection, short course",
+       "dose": "as an alternative to the standard dosage",
+       "interval": "1 to 3 days"
+      }
+     ],
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Elderly patients take the standard dosage unless the special warnings apply. Where the dose is expressed in tablets, the SmPC means the 80/400 mg adult tablet."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children over 12 and under 18 years",
+       "dose": "2 tablets (80/400 mg each)",
+       "interval": "every 12 hours"
+      },
+      {
+       "group": "Children, general basis",
+       "dose": "about 6 mg trimethoprim with 30 mg sulfamethoxazole per kg per day",
+       "interval": "in two equally divided doses"
+      }
+     ],
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The SmPC covers children from 12 years in its dosing table and states no information for children aged 12 years and under with renal failure. The formulary gives 6 to 12 mg of the trimethoprim component per kg per day from 2 months, with a maximum single dose of 160 mg trimethoprim; that is the formulary's figure."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "group": "Formulary general adult dose",
+       "dose": "1 to 2 double-strength tablets",
+       "interval": "every 12 to 24 hours, with serum creatinine and potassium monitored on high-dose therapy above 5 mg/kg per day of the trimethoprim component"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "Held beside the SmPC because it gives a range and the monitoring rule."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "above 30",
+       "dose": "2 tablets (80/400 mg)",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "15 to 30",
+       "dose": "1 tablet (80/400 mg)",
+       "interval": "every 12 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "below 15",
+       "dose": "not recommended",
+       "interval": "—"
+      }
+     ],
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "4.2",
+     "note": "These bands are for children over 12 years and adults. No information is available for children aged 12 years and under with renal failure."
+    },
+    "hepatic": {
+     "value": "No data are available on dosage in impaired hepatic function.",
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "It may be preferable to take co-trimoxazole with some food or drink to reduce the chance of gastrointestinal disturbance; the presence of food does not appear to delay absorption.",
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "4.2 and 5.2"
+    },
+    "method": {
+     "value": "Oral, as tablets or suspension.",
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Trimethoprim may interfere with serum creatinine estimation by the alkaline picrate reaction, overestimating it by about 10%, and reduces creatinine clearance by lowering tubular secretion from 23% to 9% while glomerular filtration is unchanged.",
+     "Zidovudine may increase the risk of haematological reactions; monitor blood parameters if combined.",
+     "Ciclosporin: reversible deterioration in renal function has been seen after renal transplantation.",
+     "Rifampicin shortens the trimethoprim half-life after about a week, not thought clinically significant.",
+     "Drugs that form cations at physiological pH and are partly excreted by active renal secretion, such as procainamide and amantadine, may compete and raise plasma concentrations of one or both.",
+     "Thiazide diuretics in elderly patients appear to increase the risk of thrombocytopenia with or without purpura.",
+     "Pyrimethamine above 25 mg weekly may produce megaloblastic anaemia with co-trimoxazole.",
+     "Warfarin: the anticoagulant effect is potentiated, so control should be careful during treatment.",
+     "Phenytoin: the half-life is prolonged, so clinical condition and serum levels should be monitored.",
+     "Digoxin: plasma levels may rise in some elderly patients.",
+     "Methotrexate: free plasma levels may rise, and a folate supplement should be considered; trimethoprim also interferes with assays that use Lactobacillus casei dihydrofolate reductase."
+    ],
+    "source": "smpc-cotrimoxazole-480",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "3 years.",
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Store in a dry place below 25 C. Store in the original package to protect from light and moisture.",
+     "source": "smpc-cotrimoxazole-480",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-cotrimoxazole-480",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 15,
-  "fields_verified": 201,
-  "fields_pending": 15,
+  "drugs": 16,
+  "fields_verified": 215,
+  "fields_pending": 16,
   "fields_no_data": 8,
   "fields_not_applicable": 0
  }
