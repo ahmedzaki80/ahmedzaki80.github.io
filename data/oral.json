@@ -82,6 +82,15 @@
    "url": "https://www.medicines.org.uk/emc/product/15362/smpc",
    "revision": "August 2025",
    "read": "2026-12-31"
+  },
+  "fda-cefprozil": {
+   "type": "fda_label",
+   "title": "CEFZIL (cefprozil) Tablets 250 mg and 500 mg, and For Oral Suspension - prescribing information",
+   "holder": "Cephalon, Inc. (FDA label, 2016)",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/050664s026,050665s026lbl.pdf",
+   "revision": "2016",
+   "read": "2026-12-31",
+   "note": "No UK or Irish SmPC for cefprozil was found, so the FDA label is the document used."
   }
  },
  "drug_order": [
@@ -91,7 +100,8 @@
   "cefaclor",
   "cefpodoxime",
   "doxycycline",
-  "nitrofurantoin"
+  "nitrofurantoin",
+  "cefprozil"
  ],
  "drugs": {
   "cephalexin": {
@@ -1565,13 +1575,220 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "cefprozil": {
+   "id": "cefprozil",
+   "generic_name": "Cefprozil",
+   "atc": {
+    "value": "J01DC10",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (second generation)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 250 mg and 500 mg",
+     "Powder for oral suspension 125 mg/5 mL and 250 mg/5 mL"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Mild to moderate acute bacterial exacerbation of chronic bronchitis",
+     "Mild to moderate otitis media",
+     "Mild to moderate pharyngitis and tonsillitis",
+     "Mild to moderate uncomplicated skin and skin-structure infection",
+     "Acute sinusitis (in the label's adult dosing table)"
+    ],
+    "source": "fda-cefprozil",
+    "status": "verified",
+    "section": "Indications and usage, and the adult dosing table",
+    "note": "The formulary lists the first four; the sinusitis line comes from the label's adult dosing table."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Pharyngitis and tonsillitis",
+       "dose": "500 mg",
+       "interval": "every 24 hours for 10 days, and at least 10 days when due to Streptococcus pyogenes"
+      },
+      {
+       "indication": "Acute sinusitis",
+       "dose": "250 mg or 500 mg",
+       "interval": "every 12 hours for 10 days; the higher dose for moderate to severe infection"
+      },
+      {
+       "indication": "Acute bacterial exacerbation of chronic bronchitis",
+       "dose": "500 mg",
+       "interval": "every 12 hours for 10 days"
+      },
+      {
+       "indication": "Uncomplicated skin and skin-structure infection",
+       "dose": "250 mg every 12 hours, or 500 mg every 24 hours, or 500 mg every 12 hours",
+       "interval": "for 10 days"
+      }
+     ],
+     "source": "fda-cefprozil",
+     "status": "verified",
+     "section": "Dosage and administration",
+     "note": "Adults and children 13 years and older."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children 2 to 12 years, pharyngitis or tonsillitis",
+       "dose": "7.5 mg/kg",
+       "interval": "every 12 hours for 10 days, and at least 10 days for S. pyogenes"
+      },
+      {
+       "group": "Children 2 to 12 years, uncomplicated skin and skin-structure infection",
+       "dose": "20 mg/kg",
+       "interval": "every 24 hours for 10 days"
+      },
+      {
+       "group": "Infants and children 6 months to 12 years, otitis media",
+       "dose": "15 mg/kg",
+       "interval": "every 12 hours for 10 days"
+      },
+      {
+       "group": "Infants and children 6 months to 12 years, acute sinusitis",
+       "dose": "7.5 mg/kg or 15 mg/kg",
+       "interval": "every 12 hours for 10 days; the higher dose for moderate to severe infection"
+      }
+     ],
+     "source": "fda-cefprozil",
+     "status": "verified",
+     "section": "Dosage and administration",
+     "note": "Doses are not to exceed the recommended adult doses."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "indication": "Acute bacterial exacerbation of chronic bronchitis (formulary)",
+       "dose": "500 mg",
+       "interval": "every 12 hours for 10 days"
+      },
+      {
+       "indication": "Pharyngitis and tonsillitis (formulary)",
+       "dose": "500 mg",
+       "interval": "every 24 hours for 10 days, at least 10 days if due to S. pyogenes"
+      },
+      {
+       "indication": "Uncomplicated skin and skin-structure infection (formulary)",
+       "dose": "250 mg or 500 mg every 12 hours, or 500 mg every 24 hours",
+       "interval": "for 10 days"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary regimen, held beside the label because it is the document a pharmacist in Egypt works from; the two agree on dose and duration here."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "30 to 120",
+       "dose": "the standard dose for that indication",
+       "interval": "the standard interval"
+      },
+      {
+       "creatinine_clearance_ml_min": "0 to 29",
+       "dose": "50% of the standard dose",
+       "interval": "the standard interval"
+      }
+     ],
+     "source": "fda-cefprozil",
+     "status": "verified",
+     "section": "Renal impairment",
+     "note": "Cefprozil is partly removed by haemodialysis, so it should be given after haemodialysis is completed."
+    },
+    "hepatic": {
+     "value": "No dosage adjustment is necessary in impaired hepatic function.",
+     "source": "fda-cefprozil",
+     "status": "verified",
+     "section": "Hepatic impairment"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Giving the tablet or the suspension with food did not affect the extent of absorption or the peak plasma concentration, but delayed the time to peak by 0.25 to 0.75 hours.",
+     "source": "fda-cefprozil",
+     "status": "verified",
+     "section": "Clinical pharmacology"
+    },
+    "method": {
+     "value": "Administered orally. After mixing, the suspension is stored in a refrigerator and any unused portion discarded after 14 days.",
+     "source": "fda-cefprozil",
+     "status": "verified",
+     "section": "Dosage and administration, How supplied"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Nephrotoxicity has been reported with concomitant aminoglycoside antibiotics and cephalosporins.",
+     "Concomitant probenecid doubled the AUC of cefprozil.",
+     "The bioavailability of the capsule formulation was not affected when taken 5 minutes after an antacid.",
+     "Cephalosporins may give a false positive reaction for glucose in urine with copper reduction tests such as Benedict's or Fehling's solution or Clinitest tablets."
+    ],
+    "source": "fda-cefprozil",
+    "status": "verified",
+    "section": "Drug interactions"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The label gives a storage temperature for the tablets and a 14-day refrigerated limit for the mixed suspension, and states no shelf-life period for either presentation."
+    },
+    "storage": {
+     "value": "Tablets: store at controlled room temperature, 15 to 30 C. After mixing, store the suspension in a refrigerator and discard any unused portion after 14 days.",
+     "source": "fda-cefprozil",
+     "status": "verified",
+     "section": "How supplied"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "fda-cefprozil",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 13,
+    "fields_pending": 1,
+    "fields_no_data": 1,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 7,
-  "fields_verified": 96,
-  "fields_pending": 7,
-  "fields_no_data": 0,
+  "drugs": 8,
+  "fields_verified": 109,
+  "fields_pending": 8,
+  "fields_no_data": 1,
   "fields_not_applicable": 0
  }
 }
