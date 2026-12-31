@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enteral tube feeds — composition, indications and cautions — MedInfo</title>
+<meta name="description" content="Adults: enteral tube feeds compared figure by figure, each from the manufacturer's own product datacard, with the card's indications, contraindications and storage.">
+<meta name="theme-color" content="#0b5cab">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="logo" href="/">Med<span>Info</span></a>
+        <nav aria-label="Primary">
+            <ul class="site-nav">
+                <li><a href="/">Home</a></li>
+                <li><a href="/oncology/">Oncology</a></li>
+                <li><a href="/antibiotics/">Antibiotics</a></li>
+                <li><a href="/nutrition/" aria-current="page">Nutrition</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="page">
+    <div class="wrap">
+        <p class="crumb"><a href="/">Home</a> / <a href="/nutrition/">Clinical Nutrition</a> / Enteral tube feeds</p>
+
+        <h1>Enteral tube feeds</h1>
+        <p class="lead">
+            Adults. What each feed contains, what it is indicated for, what the manufacturer says against it,
+            and how long an opened bag keeps. Every figure names the product document it came from and the
+            heading it sits in.
+        </p>
+
+        <div class="banner banner-plan" role="status">
+            <strong>Clinical decision support only, and not a feeding plan.</strong>
+            A composition table does not set a rate, a volume or a route. The product's own indications and
+            contraindications are the ones printed on its own card, and the feeding plan and monitoring stay with
+            the clinician and local policy.
+        </div>
+
+        <section class="panel">
+            <h2>What is here</h2>
+            <p id="enteralBannerCounts" class="muted">Loading the records…</p>
+            <p class="muted">
+                Each record is one product, read from that product's own datacard. Two feeds are never merged and no
+                figure is carried from one product to another, even where two feeds are close in composition.
+                Not built: paediatric feeds, oral nutritional supplements, home enteral nutrition, and giving drugs
+                through a feeding tube.
+            </p>
+        </section>
+
+        <section class="panel">
+            <h2>Compared per 100 ml</h2>
+            <p class="muted">The same figures for every feed, so two can be read side by side. These are the records'
+                own per-100 ml figures; the page does not recalculate them.</p>
+            <div id="enteralCompare" class="feed-cards"><p class="muted">Loading the comparison…</p></div>
+        </section>
+
+        <section class="panel">
+            <h2>Volume for a target</h2>
+            <p class="muted">Multiplies one feed's own per-100 ml figures by a volume. It is arithmetic, not a
+                feeding plan.</p>
+            <form id="enteralCalc" class="calc-form">
+                <label for="enteralFeed">Feed</label>
+                <select id="enteralFeed"></select>
+                <label for="enteralKcal">Target (kcal)</label>
+                <input id="enteralKcal" type="number" min="1" step="1" inputmode="decimal" value="1500">
+                <button type="submit" class="btn">Show the volume and what it delivers</button>
+            </form>
+            <div id="enteralCalcOut" aria-live="polite"></div>
+        </section>
+
+        <section class="panel">
+            <h2>Records</h2>
+            <label for="enteralSearch">Search the feeds</label>
+            <input id="enteralSearch" type="search" placeholder="feed name" autocomplete="off">
+            <p id="enteralCount" class="muted"></p>
+            <ul id="enteralList" class="plain"><li>Loading…</li></ul>
+        </section>
+
+        <p><a href="/nutrition/enteral-tests.html">Checks for these records</a></p>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>MedInfo · clinical decision support. Values are only as current as the documents named beside them.</p>
+    </div>
+</footer>
+
+<script src="/js/enteral.js"></script>
+</body>
+</html>

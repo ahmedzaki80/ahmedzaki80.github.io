@@ -1205,3 +1205,56 @@ table.rec-table tr:last-child td {
     .site-header, .site-footer, .site-nav, .calc-form, .banner, #tpnSections { display: none !important; }
     .worksheet { border: 1px solid #000; }
 }
+
+/* Figures beside their label stay on one line at every width: a two-column
+   table that stacks on a phone stops being a table. */
+@media (max-width: 640px) {
+    table.rec-table--kv {
+        display: table;
+        min-width: 0;
+    }
+
+    table.rec-table--kv tbody,
+    table.rec-table--kv tr {
+        display: table-row;
+        border: none;
+        margin: 0;
+        padding: 0;
+        background: none;
+    }
+
+    table.rec-table--kv th,
+    table.rec-table--kv td {
+        display: table-cell;
+        width: auto;
+        padding: 6px 10px;
+        font-size: 13px;
+        border-bottom: 1px solid #eef2f7;
+    }
+
+    table.rec-table--kv th {
+        background: #f7fafd;
+        white-space: normal;
+    }
+
+    table.rec-table--kv td::before {
+        content: none;
+    }
+
+    table.rec-table--kv tr:last-child th,
+    table.rec-table--kv tr:last-child td {
+        border-bottom: none;
+    }
+}
+
+/* One card per feed, so two feeds can be read side by side. */
+.feed-cards {
+    display: grid;
+    gap: 14px;
+}
+
+@media (min-width: 720px) {
+    .feed-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

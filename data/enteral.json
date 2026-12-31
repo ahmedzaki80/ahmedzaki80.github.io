@@ -1,0 +1,2172 @@
+{
+  "schema_version": 1,
+  "module": "enteral-nutrition",
+  "status": "started",
+  "generated": "2026-12-31",
+  "last_verified": "2026-12-31",
+  "scope": "Adult enteral tube feeds from the Fresenius Kabi GB range, read from the manufacturer's own datacard for each product. Egyptian availability and price are not yet read for enteral feeds. Paediatric feeds, oral nutritional supplements, home enteral nutrition and drug administration through a feeding tube are not built.",
+  "policy": {
+    "primary_source": "The manufacturer's own product datacard for the exact product, PDF, named on every field with the heading it sits in. A figure with no open document is left empty and marked, never inferred.",
+    "states": "Verified: the value comes from the named document. Data pending verification: a source exists but has not been read. No available data: the document was read and states nothing on the point. Not applicable: the question does not apply here.",
+    "per_product": "Every figure belongs to the product whose card carries it. Nothing is carried from one feed to another, even where two feeds are close in composition.",
+    "arithmetic": "The page multiplies a product's own per-100 ml figures by a volume. That arithmetic is marked as arithmetic; the document states per 100 ml only.",
+    "not_prescribing": "A composition table is not a feeding plan. The rate, the volume, the route and the monitoring are the clinician's, and the product's own indications and contraindications are the ones printed on its card.",
+    "no_fixed_numbers": "No count on the page is written into the copy. Counts are read from the data file at render time."
+  },
+  "sources": {
+    "fk-datacard-fresubin-original": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin Original - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400068",
+      "revision": "January 2025",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-original/Fresubin%C2%AE%20Original%20Tube%20Feed.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-energy": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin Energy - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400026",
+      "revision": "March 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-energy/Fresubin%20Energy%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-original-fibre": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin Original Fibre - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400005",
+      "revision": "March 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-original-fibre/Fresubin%20Original%20Fibre%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-energy-fibre": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin Energy Fibre - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400036",
+      "revision": "April 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-energy-fibre/Fresubin%20Energy%20Fibre%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-hp-energy": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin HP Energy - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400016",
+      "revision": "March 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-hp-energy/Fresubin%20HP%20Energy%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-hp-energy-fibre": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin HP Energy Fibre - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2300003",
+      "revision": "December 2023",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-hp-energy-fibre/Fresubin%20HP%20Energy%20Fibre%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-2kcal-hp": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin 2kcal HP - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400035",
+      "revision": "April 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-2kcal-hp/Fresubin%202kcal%20HP%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-2kcal-hp-fibre": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin 2kcal HP Fibre - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400010",
+      "revision": "January 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-2kcal-hp-fibre/Fresubin%202kcal%20HP%20Fibre%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-soya-fibre": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin Soya Fibre - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400030",
+      "revision": "March 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-soya-fibre/Fresubin%20Soya%20Fibre%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-plant-based": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin PLANT-BASED - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2500011",
+      "revision": "December 2025",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-plant-based-tube-feed/Fresubin%20PLANT-%20BASED%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-1000-complete": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin 1000 Complete - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400015",
+      "revision": "February 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-1000-complete/Fresubin%201000%20Complete%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    },
+    "fk-datacard-fresubin-1500-complete": {
+      "type": "manufacturer_product_document",
+      "title": "Fresubin 1500 Complete - product datacard",
+      "holder": "Fresenius Kabi Ltd (GB)",
+      "document_code": "GB-FreTF-2400066",
+      "revision": "August 2024",
+      "url": "https://www.fresenius-kabi.com/content/dam/fresenius-kabi/gb/products/product-documents/enteral-nutrition/en-datacards/fresubin-1500-complete/Fresubin%201500%20Complete%20Tube%20Feed%20Datacard.pdf.coredownload.inline.pdf",
+      "read": "2026-12-31",
+      "note": "Manufacturer's datacard for the product, PDF. Every figure in this record is from it, under the heading named on the field."
+    }
+  },
+  "feed_order": [
+    "fresubin-original",
+    "fresubin-energy",
+    "fresubin-original-fibre",
+    "fresubin-energy-fibre",
+    "fresubin-hp-energy",
+    "fresubin-hp-energy-fibre",
+    "fresubin-2kcal-hp",
+    "fresubin-2kcal-hp-fibre",
+    "fresubin-soya-fibre",
+    "fresubin-plant-based",
+    "fresubin-1000-complete",
+    "fresubin-1500-complete"
+  ],
+  "feeds": {
+    "fresubin-original": {
+      "id": "fresubin-original",
+      "name": "Fresubin Original",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-original",
+      "document_code": "GB-FreTF-2400068",
+      "document_date": "January 2025",
+      "presentation": {
+        "value": "Nutritionally complete 1kcal/ml tube feed, fibre free, with fish oil. Suitable as a sole source of nutrition. Presented in 500ml and 1000ml EasyBag. Lactose and gluten free.",
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (milk and soya), fat (rapeseed oil, sunflower oil and fish oil), carbohydrate (maltodextrin), vitamins, minerals and trace-elements.",
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 100.0,
+          "protein_g": 3.8,
+          "carbohydrate_g": 14.0,
+          "sugars_g": 0.9,
+          "lactose_g": {
+            "value": 0.03,
+            "qualifier": "≤"
+          },
+          "fat_g": 3.3,
+          "saturated_g": 0.3,
+          "monounsaturated_g": 2.2,
+          "polyunsaturated_g": 0.8,
+          "epa_dha_g": 0.03,
+          "fibre_g": 0.0,
+          "salt_g": 0.19,
+          "water_ml": 84.0,
+          "osmolality_mosmol_l": 220.0
+        },
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 75.0,
+          "sodium_mmol": 3.3,
+          "potassium_mg": 125.0,
+          "potassium_mmol": 3.2,
+          "chloride_mg": 115.0,
+          "chloride_mmol": 3.3,
+          "calcium_mg": 80.0,
+          "calcium_mmol": 2.0,
+          "phosphorus_mg": 63.0,
+          "phosphorus_mmol": 2.0,
+          "magnesium_mg": 25.0,
+          "magnesium_mmol": 1.0,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 1.3,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 26.7,
+          "vitamin_c_mg": 6.7,
+          "choline_mg": 36.7
+        },
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 15.0,
+          "fat_pct": 30.0,
+          "carbohydrate_pct": 55.0,
+          "fibre_pct": 0.0
+        },
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patient, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula plus Refsum's Disease.",
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS OF AGE",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "DO NOT MIX WITH DRUGS",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED",
+          "MONITOR FEEDING RATE"
+        ],
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "To be determined by a healthcare professional according to the patients' needs. As a guide: recommendation for complete nutrition 1500ml/day (1500kcal/day), which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "15 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7079221",
+          "1000ml EasyBag 7688231"
+        ],
+        "source": "fk-datacard-fresubin-original",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-energy": {
+      "id": "fresubin-energy",
+      "name": "Fresubin Energy",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-energy",
+      "document_code": "GB-FreTF-2400026",
+      "document_date": "March 2024",
+      "presentation": {
+        "value": "Nutritionally complete tube feed, fibre free. 1.5kcal/ml energy density with 15% energy from protein. With fish oil. Suitable as a sole source of nutrition. Presented in a 500ml, 1000ml and 1500ml EasyBag. Lactose and gluten free.",
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (milk), fat (rapeseed oil, sunflower oil and fish oil), carbohydrate (maltodextrin), vitamins, minerals and trace-elements.",
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 150.0,
+          "protein_g": 5.6,
+          "carbohydrate_g": 19.0,
+          "sugars_g": 1.2,
+          "lactose_g": {
+            "value": 0.1,
+            "qualifier": "≤"
+          },
+          "fat_g": 5.8,
+          "saturated_g": 0.5,
+          "monounsaturated_g": 3.9,
+          "polyunsaturated_g": 1.4,
+          "epa_dha_g": 0.05,
+          "fibre_g": 0.0,
+          "salt_g": 0.25,
+          "water_ml": 78.0,
+          "osmolality_mosmol_l": 330.0
+        },
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 100.0,
+          "sodium_mmol": 4.4,
+          "potassium_mg": 207.0,
+          "potassium_mmol": 5.3,
+          "chloride_mg": 153.0,
+          "chloride_mmol": 4.3,
+          "calcium_mg": 80.0,
+          "calcium_mmol": 2.0,
+          "phosphorus_mg": 63.0,
+          "phosphorus_mmol": 2.0,
+          "magnesium_mg": 27.0,
+          "magnesium_mmol": 1.1,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 3.0,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 26.7,
+          "vitamin_c_mg": 6.7,
+          "choline_mg": 36.7
+        },
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 15.0,
+          "fat_pct": 35.0,
+          "carbohydrate_pct": 50.0,
+          "fibre_pct": 0.0
+        },
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition, in particular with increased energy needs and/or fluid restrictions. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patient, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula.",
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS OF AGE",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "MONITOR FEEDING RATE",
+          "DO NOT MIX WITH DRUGS",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED"
+        ],
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "To be determined by a healthcare professional according to the patients' needs. As a guide: recommendation for complete nutrition 1500ml/day (2250kcal/day), which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "15 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-energy",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The order codes on this card were not captured in the text extraction read here."
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-original-fibre": {
+      "id": "fresubin-original-fibre",
+      "name": "Fresubin Original Fibre",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-original-fibre",
+      "document_code": "GB-FreTF-2400005",
+      "document_date": "March 2024",
+      "presentation": {
+        "value": "Nutritionally complete 1kcal/ml tube feed with fibre, with fish oil. Suitable as a sole source of nutrition. Presented in a 500ml, 1000ml and 1500ml EasyBag (the 1500ml EasyBag is called Fresubin 1500 Complete). Lactose and gluten free.",
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (milk and soya), fat (rapeseed oil, sunflower oil, and fish oil), carbohydrate (maltodextrin), fibre (inulin, wheat dextrin and cellulose), vitamins, minerals and trace-elements.",
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 100.0,
+          "protein_g": 3.8,
+          "carbohydrate_g": 13.0,
+          "sugars_g": 0.9,
+          "lactose_g": {
+            "value": 0.03,
+            "qualifier": "≤"
+          },
+          "fat_g": 3.3,
+          "saturated_g": 0.3,
+          "monounsaturated_g": 2.2,
+          "polyunsaturated_g": 0.8,
+          "epa_dha_g": 0.03,
+          "fibre_g": 1.5,
+          "salt_g": 0.33,
+          "water_ml": 84.0,
+          "osmolality_mosmol_l": 285.0
+        },
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 133.0,
+          "sodium_mmol": 5.8,
+          "potassium_mg": 155.0,
+          "potassium_mmol": 4.0,
+          "chloride_mg": 153.0,
+          "chloride_mmol": 4.3,
+          "calcium_mg": 80.0,
+          "calcium_mmol": 2.0,
+          "phosphorus_mg": 63.0,
+          "phosphorus_mmol": 2.0,
+          "magnesium_mg": 25.0,
+          "magnesium_mmol": 1.0,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 1.3,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 26.7,
+          "vitamin_c_mg": 6.7,
+          "choline_mg": 36.7
+        },
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 15.0,
+          "fat_pct": 30.0,
+          "carbohydrate_pct": 52.0,
+          "fibre_pct": 3.0
+        },
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, dysphagia, proven inflammatory bowel disease, following total gastrectomy.",
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS OF AGE",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "MONITOR FEEDING RATE",
+          "DO NOT MIX WITH DRUGS",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED"
+        ],
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "To be determined by a healthcare professional according to the patients' needs. As a guide: recommendation for complete nutrition 1500ml (1500kcal)/day, which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "15 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-original-fibre",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The order codes on this card were not captured in the text extraction read here."
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-energy-fibre": {
+      "id": "fresubin-energy-fibre",
+      "name": "Fresubin Energy Fibre",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-energy-fibre",
+      "document_code": "GB-FreTF-2400036",
+      "document_date": "April 2024",
+      "presentation": {
+        "value": "Nutritionally complete tube feed, with fibre. 1.5kcal/ml energy density with 15% energy from protein. With fish oil. Suitable as a sole source of nutrition. Lactose and gluten free. Presented in a 500ml and 1000ml EasyBag (a 1500ml presentation is available as Fresubin 2250 Complete).",
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (milk and soya), fat (rapeseed oil, sunflower oil and fish oil), carbohydrate (maltodextrin), fibre, vitamins, minerals and trace-elements.",
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 150.0,
+          "protein_g": 5.6,
+          "carbohydrate_g": 18.0,
+          "sugars_g": 1.2,
+          "lactose_g": {
+            "value": 0.03,
+            "qualifier": "≤"
+          },
+          "fat_g": 5.8,
+          "saturated_g": 0.5,
+          "monounsaturated_g": 3.9,
+          "polyunsaturated_g": 1.4,
+          "epa_dha_g": 0.05,
+          "fibre_g": 1.5,
+          "salt_g": 0.25,
+          "water_ml": 76.0,
+          "osmolality_mosmol_l": 325.0
+        },
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 100.0,
+          "sodium_mmol": 4.4,
+          "potassium_mg": 207.0,
+          "potassium_mmol": 5.3,
+          "chloride_mg": 153.0,
+          "chloride_mmol": 4.3,
+          "calcium_mg": 67.0,
+          "calcium_mmol": 1.7,
+          "phosphorus_mg": 53.0,
+          "phosphorus_mmol": 1.7,
+          "magnesium_mg": 24.0,
+          "magnesium_mmol": 1.0,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 3.0,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 26.7,
+          "vitamin_c_mg": 6.7,
+          "choline_mg": 36.7
+        },
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 15.0,
+          "fat_pct": 35.0,
+          "carbohydrate_pct": 48.0,
+          "fibre_pct": 2.0
+        },
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition, in particular with increased energy needs and/or fluid restrictions. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patient, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula.",
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS OF AGE",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "MONITOR FEEDING RATE",
+          "DO NOT MIX WITH DRUGS",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED"
+        ],
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "To be determined by a healthcare professional according to the patients' needs. As a guide: recommendation for complete nutrition 1500ml/day (2250kcal/day), which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "15 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7082221",
+          "1000ml EasyBag 7005231"
+        ],
+        "source": "fk-datacard-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-hp-energy": {
+      "id": "fresubin-hp-energy",
+      "name": "Fresubin HP Energy",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-hp-energy",
+      "document_code": "GB-FreTF-2400016",
+      "document_date": "March 2024",
+      "presentation": {
+        "value": "Nutritionally complete tube feed, fibre free, 1.5kcal/ml energy density with 20% energy from protein, with medium chain triglycerides and fish oil. Presented in 500ml and 1000ml EasyBag.",
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The card carries no DESCRIPTION block for this product."
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 150.0,
+          "protein_g": 7.5,
+          "carbohydrate_g": 17.0,
+          "sugars_g": 1.0,
+          "lactose_g": {
+            "value": 0.1,
+            "qualifier": "≤"
+          },
+          "fat_g": 5.8,
+          "saturated_g": 3.7,
+          "monounsaturated_g": 0.6,
+          "polyunsaturated_g": 1.5,
+          "epa_dha_g": 0.05,
+          "fibre_g": 0.0,
+          "salt_g": 0.3,
+          "water_ml": 76.0,
+          "osmolality_mosmol_l": 360.0
+        },
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 120.0,
+          "sodium_mmol": 5.2,
+          "potassium_mg": 234.0,
+          "potassium_mmol": 6.0,
+          "chloride_mg": 184.0,
+          "chloride_mmol": 5.2,
+          "calcium_mg": 80.0,
+          "calcium_mmol": 2.0,
+          "phosphorus_mg": 63.0,
+          "phosphorus_mmol": 2.0,
+          "magnesium_mg": 27.0,
+          "magnesium_mmol": 1.1,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 1.3,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 27.0,
+          "vitamin_c_mg": 6.7,
+          "choline_mg": 26.7
+        },
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 20.0,
+          "fat_pct": 35.0,
+          "carbohydrate_pct": 45.0,
+          "fibre_pct": 0.0
+        },
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patient, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula plus continuous ambulatory peritoneal dialysis (CAPD) and haemodialysis.",
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The card prints no CONTRA-INDICATIONS block for this product. That is not a statement that it has none."
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "MONITOR FEEDING RATE",
+          "DO NOT MIX WITH DRUGS",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED"
+        ],
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "Dosage should be determined by a healthcare professional according to individual patients' needs. As a guide: recommendation for complete nutrition 1500ml (2250kcal)/day, which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "12 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7085221",
+          "1000ml EasyBag 7011231"
+        ],
+        "source": "fk-datacard-fresubin-hp-energy",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-hp-energy-fibre": {
+      "id": "fresubin-hp-energy-fibre",
+      "name": "Fresubin HP Energy Fibre",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-hp-energy-fibre",
+      "document_code": "GB-FreTF-2300003",
+      "document_date": "December 2023",
+      "presentation": {
+        "value": "Nutritionally complete tube feed with fibre, 1.5kcal/ml energy density with 20% energy from protein, with medium chain triglycerides and fish oil. Presented in 500ml and 1000ml EasyBag.",
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The card carries no DESCRIPTION block for this product."
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 150.0,
+          "protein_g": 7.5,
+          "carbohydrate_g": 16.0,
+          "sugars_g": 1.0,
+          "lactose_g": {
+            "value": 0.1,
+            "qualifier": "≤"
+          },
+          "fat_g": 5.8,
+          "saturated_g": 3.7,
+          "monounsaturated_g": 0.6,
+          "polyunsaturated_g": 1.5,
+          "epa_dha_g": 0.05,
+          "fibre_g": 1.5,
+          "salt_g": 0.24,
+          "water_ml": 76.0,
+          "osmolality_mosmol_l": 360.0
+        },
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 95.0,
+          "sodium_mmol": 4.13,
+          "potassium_mg": 234.0,
+          "potassium_mmol": 5.98,
+          "chloride_mg": 150.0,
+          "chloride_mmol": 4.23,
+          "calcium_mg": 80.0,
+          "calcium_mmol": 2.0,
+          "phosphorus_mg": 63.0,
+          "phosphorus_mmol": 2.02,
+          "magnesium_mg": 27.0,
+          "magnesium_mmol": 1.1,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 1.3,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 27.0,
+          "vitamin_c_mg": 6.7,
+          "choline_mg": 26.7
+        },
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 20.0,
+          "fat_pct": 35.0,
+          "carbohydrate_pct": 43.0,
+          "fibre_pct": 2.0
+        },
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "Fresubin HP Energy Fibre is a Food for Special Medical Purposes, prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patient, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula plus CAPD and haemodialysis.",
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The card prints no CONTRA-INDICATIONS block for this product. That is not a statement that it has none."
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "MONITOR FEEDING RATE",
+          "DO NOT MIX WITH DRUGS",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED"
+        ],
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "Dosage should be calculated by a clinician or dietitian according to individual requirements. As a guide: recommendation for complete nutrition 1500ml (2250kcal)/day, which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "12 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7092221",
+          "1000ml EasyBag 7012231"
+        ],
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31",
+      "card_notes": {
+        "value": [
+          "sugars_g: the card prints 1.0 per 100 ml and 17.0 per 1500 ml, which are not the same amount (per 100 ml x 15.0 = 15.0)"
+        ],
+        "source": "fk-datacard-fresubin-hp-energy-fibre",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION",
+        "note": "The card's per 100 ml column and its per 1500 ml column do not describe the same amount for the nutrients listed. The per 100 ml figure is the one this record keeps, and the disagreement is printed here rather than smoothed over."
+      }
+    },
+    "fresubin-2kcal-hp": {
+      "id": "fresubin-2kcal-hp",
+      "name": "Fresubin 2kcal HP",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-2kcal-hp",
+      "document_code": "GB-FreTF-2400035",
+      "document_date": "April 2024",
+      "presentation": {
+        "value": "Nutritionally complete tube feed, fibre free. 2.0 kcal/ml energy density with 20% energy from protein. With medium chain triglycerides (MCT), with fish oil. Suitable as a sole source of nutrition. Gluten and lactose free. Presented in a 500ml EasyBag.",
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid containing protein (milk), fat (rapeseed oil, sunflower oil, MCT oil and fish oil), carbohydrate (glucose syrup), vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 200.0,
+          "protein_g": 10.0,
+          "carbohydrate_g": 18.0,
+          "sugars_g": 2.7,
+          "lactose_g": {
+            "value": 0.5,
+            "qualifier": "≤"
+          },
+          "fat_g": 10.0,
+          "saturated_g": 3.1,
+          "monounsaturated_g": 5.3,
+          "polyunsaturated_g": 1.6,
+          "epa_dha_g": 0.07,
+          "fibre_g": 0.0,
+          "salt_g": 0.15,
+          "water_ml": 69.0,
+          "osmolality_mosmol_l": 420.0
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 750 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 60.0,
+          "sodium_mmol": 2.61,
+          "potassium_mg": 170.0,
+          "potassium_mmol": 4.35,
+          "chloride_mg": 90.0,
+          "chloride_mmol": 2.54,
+          "calcium_mg": 205.0,
+          "calcium_mmol": 5.12,
+          "phosphorus_mg": 120.0,
+          "phosphorus_mmol": 3.87,
+          "magnesium_mg": 20.0,
+          "magnesium_mmol": 0.82,
+          "iron_mg": 2.7,
+          "zinc_mg": 2.4,
+          "copper_mg": 0.27,
+          "manganese_mg": 0.53,
+          "iodine_ug": 26.7,
+          "chromium_ug": 13.0,
+          "molybdenum_ug": 20.0,
+          "fluoride_mg": 0.27,
+          "selenium_ug": 13.0
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 185.0,
+          "beta_carotene_ug_re": 45.0,
+          "vitamin_d_ug": 2.0,
+          "vitamin_e_mg_te": 2.7,
+          "vitamin_k_ug": 13.0,
+          "thiamin_mg": 0.27,
+          "riboflavin_mg": 0.35,
+          "niacin_mg": 3.2,
+          "vitamin_b6_mg": 0.32,
+          "vitamin_b12_ug": 0.53,
+          "pantothenic_acid_mg": 0.93,
+          "biotin_ug": 10.0,
+          "folic_acid_ug": 53.3,
+          "vitamin_c_mg": 13.0
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column",
+        "note": "The card prints no row for: choline_mg."
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 20.0,
+          "fat_pct": 45.0,
+          "carbohydrate_pct": 35.0,
+          "fibre_pct": 0.0
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition, in particular with increased energy and protein needs and/or fluid restrictions. Prescribable on FP10/GP10 for the following indications: for the dietary management of patients with disease related malnutrition requiring a high energy and protein supply within a low volume, including patients with chronic diseases e.g. cancer, cardiac failure, COPD, renal and liver disease.",
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER 3 YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "USE WITH CAUTION FOR CHILDREN UNDER 6 YEARS OF AGE",
+          "DO NOT MIX WITH DRUGS - COAGULATION IN THE DIGESTIVE TRACT E.G. DUE TO DRUG INTERACTION MAY OCCUR",
+          "MONITOR FEEDING RATE",
+          "ENSURE ADEQUATE FLUID AND ELECTROLYTE INTAKE",
+          "PRODUCT IS LOW IN SODIUM",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED"
+        ],
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "Dosage to be determined by a healthcare professional according to patients' needs. As a guide: recommendation for complete nutrition 750ml (1500kcal)/day, which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "12 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7102221"
+        ],
+        "source": "fk-datacard-fresubin-2kcal-hp",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-2kcal-hp-fibre": {
+      "id": "fresubin-2kcal-hp-fibre",
+      "name": "Fresubin 2kcal HP Fibre",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-2kcal-hp-fibre",
+      "document_code": "GB-FreTF-2400010",
+      "document_date": "January 2024",
+      "presentation": {
+        "value": "Nutritionally complete tube feed, with fibre. 2.0 kcal/ml energy density with 20% energy from protein. With medium chain triglycerides (MCT), with fish oil. Suitable as a sole source of nutrition. Presented in a 500ml EasyBag. Lactose and gluten free.",
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid containing protein (milk), fat (rapeseed oil, sunflower oil, MCT oil and fish oil), carbohydrate (glucose syrup), fibre (inulin, wheat dextrin, cellulose), vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 200.0,
+          "protein_g": 10.0,
+          "carbohydrate_g": 17.0,
+          "sugars_g": 2.7,
+          "lactose_g": {
+            "value": 0.5,
+            "qualifier": "≤"
+          },
+          "fat_g": 10.0,
+          "saturated_g": 3.1,
+          "monounsaturated_g": 5.3,
+          "polyunsaturated_g": 1.6,
+          "epa_dha_g": 0.07,
+          "fibre_g": 1.5,
+          "salt_g": 0.15,
+          "water_ml": 68.0,
+          "osmolality_mosmol_l": 420.0
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 750 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 60.0,
+          "sodium_mmol": 2.61,
+          "potassium_mg": 170.0,
+          "potassium_mmol": 4.35,
+          "chloride_mg": 90.0,
+          "chloride_mmol": 2.54,
+          "calcium_mg": 205.0,
+          "calcium_mmol": 5.12,
+          "phosphorus_mg": 120.0,
+          "phosphorus_mmol": 3.87,
+          "magnesium_mg": 20.0,
+          "magnesium_mmol": 0.823,
+          "iron_mg": 2.7,
+          "zinc_mg": 2.4,
+          "copper_mg": 0.27,
+          "manganese_mg": 0.53,
+          "iodine_ug": 26.7,
+          "chromium_ug": 13.3,
+          "molybdenum_ug": 20.0,
+          "fluoride_mg": 0.27,
+          "selenium_ug": 13.3
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 185.0,
+          "beta_carotene_ug_re": 45.0,
+          "vitamin_d_ug": 2.0,
+          "vitamin_e_mg_te": 2.7,
+          "vitamin_k_ug": 13.0,
+          "thiamin_mg": 0.27,
+          "riboflavin_mg": 0.35,
+          "niacin_mg": 3.2,
+          "vitamin_b6_mg": 0.32,
+          "vitamin_b12_ug": 0.53,
+          "pantothenic_acid_mg": 0.93,
+          "biotin_ug": 10.0,
+          "folic_acid_ug": 53.3,
+          "vitamin_c_mg": 13.0
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column",
+        "note": "The card prints no row for: choline_mg."
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 20.0,
+          "fat_pct": 45.0,
+          "carbohydrate_pct": 33.0,
+          "fibre_pct": 2.0
+        },
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition, in particular with increased energy and protein needs and/or fluid restrictions.",
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "USE WITH CAUTION FOR CHILDREN UNDER 6 YEARS OF AGE",
+          "DO NOT MIX WITH DRUGS - COAGULATION IN THE DIGESTIVE TRACT E.G. DUE TO DRUG INTERACTION MAY OCCUR",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED",
+          "MONITOR FEEDING RATE"
+        ],
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "Dosage to be determined by a healthcare professional according to the patients' needs. As a guide: recommendation for complete nutrition 750ml (1500kcal)/day, which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened, use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "12 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7107221"
+        ],
+        "source": "fk-datacard-fresubin-2kcal-hp-fibre",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-soya-fibre": {
+      "id": "fresubin-soya-fibre",
+      "name": "Fresubin Soya Fibre",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-soya-fibre",
+      "document_code": "GB-FreTF-2400030",
+      "document_date": "March 2024",
+      "presentation": {
+        "value": "Nutritionally complete 1 kcal/ml tube feed with 100% soya protein, with fibre, with fish oil. Free from milk protein. Suitable as a sole source of nutrition. Presented in a 500ml EasyBag. Lactose and gluten free.",
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (soya protein), fat (rapeseed oil, sunflower oil and fish oil), carbohydrate (maltodextrin, fructose), fibre (inulin, cellulose and wheat dextrin), vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 100.0,
+          "protein_g": 3.8,
+          "carbohydrate_g": 12.1,
+          "sugars_g": 4.1,
+          "lactose_g": {
+            "value": 0.01,
+            "qualifier": "≤"
+          },
+          "fat_g": 3.6,
+          "saturated_g": 0.3,
+          "monounsaturated_g": 2.4,
+          "polyunsaturated_g": 0.9,
+          "epa_dha_g": 0.03,
+          "fibre_g": 2.0,
+          "salt_g": 0.25,
+          "water_ml": 83.0,
+          "osmolality_mosmol_l": 410.0
+        },
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 100.0,
+          "sodium_mmol": 4.4,
+          "potassium_mg": 133.0,
+          "potassium_mmol": 3.4,
+          "chloride_mg": 153.0,
+          "chloride_mmol": 4.3,
+          "calcium_mg": 80.0,
+          "calcium_mmol": 2.0,
+          "phosphorus_mg": 47.0,
+          "phosphorus_mmol": 1.5,
+          "magnesium_mg": 25.0,
+          "magnesium_mmol": 1.0,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 1.3,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 27.0,
+          "vitamin_c_mg": 6.67,
+          "choline_mg": 37.0
+        },
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 15.0,
+          "fat_pct": 32.0,
+          "carbohydrate_pct": 49.0,
+          "fibre_pct": 4.0
+        },
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition, in particular with cow's milk protein intolerance.",
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS"
+        ],
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS OF AGE",
+          "MONITOR FEEDING RATE",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED",
+          "DO NOT MIX WITH DRUGS"
+        ],
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The card states no dosage guidance for this product."
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "12 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7155221"
+        ],
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31",
+      "card_notes": {
+        "value": [
+          "polyunsaturated_g: the card prints 0.9 per 100 ml and 15.0 per 1500 ml, which are not the same amount (per 100 ml x 15.0 = 13.5)"
+        ],
+        "source": "fk-datacard-fresubin-soya-fibre",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION",
+        "note": "The card's per 100 ml column and its per 1500 ml column do not describe the same amount for the nutrients listed. The per 100 ml figure is the one this record keeps, and the disagreement is printed here rather than smoothed over."
+      }
+    },
+    "fresubin-plant-based": {
+      "id": "fresubin-plant-based",
+      "name": "Fresubin PLANT-BASED",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-plant-based",
+      "document_code": "GB-FreTF-2500011",
+      "document_date": "December 2025",
+      "presentation": {
+        "value": "A nutritionally complete tube feed, 1.5kcal/ml energy density with 20% energy from protein (100% plant protein from soya), with fibre. Suitable as a sole source of nutrition. Suitable for vegans. Free from milk protein, lactose free, gluten free. Unflavoured and ready to use in a 500ml EasyBag.",
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (soya protein), rapeseed oil, carbohydrates (glucose syrup, sucrose), fibre (inulin, cellulose, wheat dextrin), vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 150.0,
+          "protein_g": 7.5,
+          "carbohydrate_g": 16.1,
+          "sugars_g": 6.3,
+          "fat_g": 5.7,
+          "saturated_g": 0.4,
+          "monounsaturated_g": 3.8,
+          "polyunsaturated_g": 1.5,
+          "fibre_g": 2.3,
+          "salt_g": 0.3,
+          "water_ml": 86.0,
+          "osmolality_mosmol_l": 705.0
+        },
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1000 ml column; this record keeps the per 100 ml column and multiplies it on the page. The card prints no row for: lactose_g, epa_dha_g."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 120.0,
+          "sodium_mmol": 5.22,
+          "potassium_mg": 240.0,
+          "potassium_mmol": 6.14,
+          "chloride_mg": 180.0,
+          "chloride_mmol": 5.07,
+          "calcium_mg": 128.0,
+          "calcium_mmol": 3.19,
+          "phosphorus_mg": 100.0,
+          "phosphorus_mmol": 3.23,
+          "magnesium_mg": 27.5,
+          "magnesium_mmol": 1.13,
+          "iron_mg": 2.0,
+          "zinc_mg": 2.1,
+          "copper_mg": 0.24,
+          "manganese_mg": 0.51,
+          "iodine_ug": 22.4,
+          "chromium_ug": 11.0,
+          "molybdenum_ug": 16.0,
+          "fluoride_mg": 0.22,
+          "selenium_ug": 10.0
+        },
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 139.0,
+          "beta_carotene_ug_re": 34.0,
+          "vitamin_d_ug": 3.8,
+          "vitamin_e_mg_te": 2.7,
+          "vitamin_k_ug": 9.8,
+          "thiamin_mg": 0.23,
+          "riboflavin_mg": 0.24,
+          "niacin_mg": 2.6,
+          "vitamin_b6_mg": 0.27,
+          "vitamin_b12_ug": 0.6,
+          "pantothenic_acid_mg": 0.9,
+          "biotin_ug": 6.8,
+          "folic_acid_ug": 31.5,
+          "vitamin_c_mg": 20.0,
+          "choline_mg": 40.0
+        },
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 20.0,
+          "fat_pct": 34.0,
+          "carbohydrate_pct": 43.0,
+          "fibre_pct": 3.0
+        },
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "Intended for the dietary management of patients with or at risk of disease-related malnutrition, in particular with increased energy and protein needs. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patients, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula.",
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER 3 YEARS OF AGE"
+        ],
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED",
+          "DO NOT MIX WITH DRUGS"
+        ],
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The card states no dosage guidance for this product."
+      },
+      "storage": {
+        "value": "Store at room temperature. Shake well before use. Once opened, use within 24 hours. Packaged in a protective atmosphere.",
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "9 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "500ml EasyBag 7270221"
+        ],
+        "source": "fk-datacard-fresubin-plant-based",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-1000-complete": {
+      "id": "fresubin-1000-complete",
+      "name": "Fresubin 1000 Complete",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-1000-complete",
+      "document_code": "GB-FreTF-2400015",
+      "document_date": "February 2024",
+      "presentation": {
+        "value": "A nutritionally complete 1kcal/ml tube feed with fibre. Contains 22% energy from protein. With fish oil. Suitable as sole source of nutrition. Presented in a 1000ml EasyBag. Lactose and gluten free.",
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (milk), fat (rapeseed oil, sunflower oil, fish oil), carbohydrate (maltodextrin), fibre (inulin, wheat dextrin and cellulose), vitamins, minerals and trace-elements.",
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 100.0,
+          "protein_g": 5.5,
+          "carbohydrate_g": 12.5,
+          "sugars_g": 1.1,
+          "lactose_g": {
+            "value": 0.04,
+            "qualifier": "≤"
+          },
+          "fat_g": 2.7,
+          "saturated_g": 0.23,
+          "monounsaturated_g": 1.8,
+          "polyunsaturated_g": 0.67,
+          "epa_dha_g": 0.05,
+          "fibre_g": 2.0,
+          "salt_g": 0.38,
+          "water_ml": 82.5,
+          "osmolality_mosmol_l": 300.0
+        },
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1000 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 153.0,
+          "sodium_mmol": 6.66,
+          "potassium_mg": 213.0,
+          "potassium_mmol": 5.45,
+          "chloride_mg": 153.0,
+          "chloride_mmol": 4.32,
+          "calcium_mg": 85.0,
+          "calcium_mmol": 2.12,
+          "phosphorus_mg": 66.0,
+          "phosphorus_mmol": 2.13,
+          "magnesium_mg": 35.0,
+          "magnesium_mmol": 1.44,
+          "iron_mg": 2.0,
+          "zinc_mg": 1.5,
+          "copper_mg": 0.2,
+          "manganese_mg": 0.4,
+          "iodine_ug": 20.0,
+          "chromium_ug": 10.0,
+          "molybdenum_ug": 15.0,
+          "fluoride_mg": 0.2,
+          "selenium_ug": 10.0
+        },
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 138.0,
+          "beta_carotene_ug_re": 33.0,
+          "vitamin_d_ug": 2.0,
+          "vitamin_e_mg_te": 2.0,
+          "vitamin_k_ug": 10.0,
+          "thiamin_mg": 0.2,
+          "riboflavin_mg": 0.26,
+          "niacin_mg": 1.2,
+          "vitamin_b6_mg": 0.24,
+          "vitamin_b12_ug": 0.4,
+          "pantothenic_acid_mg": 0.7,
+          "biotin_ug": 7.5,
+          "folic_acid_ug": 40.0,
+          "vitamin_c_mg": 10.0,
+          "choline_mg": 55.0
+        },
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 22.0,
+          "fat_pct": 24.0,
+          "carbohydrate_pct": 50.0,
+          "fibre_pct": 4.0
+        },
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition, in particular with increased protein and low energy needs. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patient, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula.",
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS OF AGE",
+          "MONITOR FEEDING RATE",
+          "DO NOT USE IF BAG IS DAMAGED OR SWOLLEN OR CONTENT IS COAGULATED",
+          "DO NOT MIX WITH DRUGS"
+        ],
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "Dosage should be determined by a healthcare professional according to patients' needs. Recommendation for complete nutrition 1000ml (1000kcal)/day, which meets the average adult recommended daily requirements for vitamins, minerals and trace-elements.",
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "12 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-1000-complete",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The order codes on this card were not captured in the text extraction read here."
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    },
+    "fresubin-1500-complete": {
+      "id": "fresubin-1500-complete",
+      "name": "Fresubin 1500 Complete",
+      "manufacturer": "Fresenius Kabi",
+      "document": "fk-datacard-fresubin-1500-complete",
+      "document_code": "GB-FreTF-2400066",
+      "document_date": "August 2024",
+      "presentation": {
+        "value": "Nutritionally complete 1kcal/ml tube feed, with fibre, with fish oil. Suitable as a sole source of nutrition. Presented in a 1500ml EasyBag (500ml and 1000ml available as Fresubin Original Fibre). Lactose and gluten free.",
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "PRESENTATION"
+      },
+      "description": {
+        "value": "An unflavoured liquid consisting of protein (milk and soya), fat (rapeseed oil, sunflower oil and fish oil), carbohydrate (maltodextrin), fibre (inulin, wheat dextrin and cellulose), vitamins, minerals and trace-elements.",
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "DESCRIPTION"
+      },
+      "composition": {
+        "value": {
+          "energy_kcal": 100.0,
+          "protein_g": 3.8,
+          "carbohydrate_g": 13.0,
+          "sugars_g": 0.9,
+          "lactose_g": {
+            "value": 0.03,
+            "qualifier": "≤"
+          },
+          "fat_g": 3.3,
+          "saturated_g": 0.3,
+          "monounsaturated_g": 2.2,
+          "polyunsaturated_g": 0.8,
+          "epa_dha_g": 0.03,
+          "fibre_g": 1.5,
+          "salt_g": 0.33,
+          "water_ml": 84.0,
+          "osmolality_mosmol_l": 285.0
+        },
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "NUTRITIONAL COMPOSITION, Per 100ml column",
+        "note": "The card also prints a per 1500 ml column; this record keeps the per 100 ml column and multiplies it on the page."
+      },
+      "minerals_trace": {
+        "value": {
+          "sodium_mg": 133.0,
+          "sodium_mmol": 5.8,
+          "potassium_mg": 155.0,
+          "potassium_mmol": 4.0,
+          "chloride_mg": 153.0,
+          "chloride_mmol": 4.3,
+          "calcium_mg": 80.0,
+          "calcium_mmol": 2.0,
+          "phosphorus_mg": 63.0,
+          "phosphorus_mmol": 2.0,
+          "magnesium_mg": 25.0,
+          "magnesium_mmol": 1.0,
+          "iron_mg": 1.3,
+          "zinc_mg": 1.2,
+          "copper_mg": 0.13,
+          "manganese_mg": 0.27,
+          "iodine_ug": 13.3,
+          "chromium_ug": 6.7,
+          "molybdenum_ug": 10.0,
+          "fluoride_mg": 0.13,
+          "selenium_ug": 6.7
+        },
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "MINERALS AND TRACE ELEMENTS, Per 100ml column"
+      },
+      "vitamins": {
+        "value": {
+          "vitamin_a_ug_re": 92.0,
+          "beta_carotene_ug_re": 22.0,
+          "vitamin_d_ug": 1.3,
+          "vitamin_e_mg_te": 1.3,
+          "vitamin_k_ug": 6.7,
+          "thiamin_mg": 0.13,
+          "riboflavin_mg": 0.17,
+          "niacin_mg": 1.6,
+          "vitamin_b6_mg": 0.16,
+          "vitamin_b12_ug": 0.27,
+          "pantothenic_acid_mg": 0.47,
+          "biotin_ug": 5.0,
+          "folic_acid_ug": 26.7,
+          "vitamin_c_mg": 6.7,
+          "choline_mg": 36.7
+        },
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "VITAMINS AND OTHER NUTRIENTS, Per 100ml column"
+      },
+      "energy_distribution": {
+        "value": {
+          "protein_pct": 15.0,
+          "fat_pct": 30.0,
+          "carbohydrate_pct": 52.0,
+          "fibre_pct": 3.0
+        },
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "ENERGY DISTRIBUTION"
+      },
+      "indications": {
+        "value": "For the dietary management of patients with or at risk of disease related malnutrition. Prescribable on FP10/GP10 for the following indications: for the dietary management of disease related malnutrition, short bowel syndrome, intractable malabsorption, pre-operative preparation of malnourished patients, dysphagia, proven inflammatory bowel disease, following total gastrectomy, bowel fistula.",
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "INDICATIONS FOR USE"
+      },
+      "contraindications": {
+        "value": [
+          "FOR ENTERAL USE ONLY",
+          "NOT SUITABLE FOR CHILDREN UNDER THREE YEARS",
+          "NOT SUITABLE FOR PATIENTS WITH GALACTOSAEMIA"
+        ],
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "CONTRA-INDICATIONS"
+      },
+      "precautions": {
+        "value": [
+          "TO BE USED UNDER MEDICAL SUPERVISION",
+          "ENSURE ADEQUATE FLUID INTAKE",
+          "USE WITH CAUTION IN CHILDREN UNDER 6 YEARS OF AGE"
+        ],
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "PRECAUTIONS"
+      },
+      "dosage": {
+        "value": "To be determined by a healthcare professional according to the patients' needs. As a guide: recommendation for complete nutrition 1500ml/day (1500kcal/day), which meets the average adult recommended daily requirements for vitamins, minerals and trace elements.",
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "DOSAGE"
+      },
+      "storage": {
+        "value": "Store at room temperature. Once opened, use within 24 hours. Shake well before use.",
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "STORAGE"
+      },
+      "shelf_life": {
+        "value": "15 months from date of manufacture.",
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "SHELF LIFE"
+      },
+      "order_codes": {
+        "value": [
+          "1500ml EasyBag 7581241"
+        ],
+        "source": "fk-datacard-fresubin-1500-complete",
+        "status": "verified",
+        "section": "ORDER CODES"
+      },
+      "egyptian_availability": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+      },
+      "last_verified": "2026-12-31"
+    }
+  },
+  "summary": {
+    "feeds": 12,
+    "fields_verified": 149,
+    "fields_pending": 12,
+    "fields_no_data": 9,
+    "fields_not_applicable": 0
+  }
+}
