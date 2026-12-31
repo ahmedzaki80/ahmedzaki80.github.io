@@ -129,6 +129,15 @@
    "revision": "updated 06/03/2025",
    "read": "2026-12-31",
    "note": "No UK SmPC exists for spiramycin, so this French RCP is the label used. The record translates its figures; the document is in French and the translation is the record's, not the holder's."
+  },
+  "smpc-fosfomycin-3g": {
+   "type": "uk_smpc",
+   "title": "Monuril 3 g granules for oral solution (fosfomycin trometamol) - Summary of Product Characteristics",
+   "holder": "Zambon UK Limited",
+   "pl": "PL 31654/0006",
+   "url": "https://www.medicines.org.uk/emc/product/7329/smpc",
+   "revision": "17/05/2021",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
@@ -143,7 +152,8 @@
   "cefdinir",
   "erythromycin",
   "roxithromycin",
-  "spiramycin"
+  "spiramycin",
+  "fosfomycin"
  ],
  "drugs": {
   "cephalexin": {
@@ -2556,12 +2566,166 @@
     "fields_no_data": 2,
     "fields_not_applicable": 0
    }
+  },
+  "fosfomycin": {
+   "id": "fosfomycin",
+   "generic_name": "Fosfomycin",
+   "atc": {
+    "value": "J01XX01",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, miscellaneous",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Granules for oral solution, 3 g sachet"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Acute, uncomplicated cystitis in women and female adolescents over 12 years",
+     "Perioperative antibiotic prophylaxis for transrectal prostate biopsy in adult men"
+    ],
+    "source": "smpc-fosfomycin-3g",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states the indications narrowly and directs the prescriber to official guidance on antibacterial use. The formulary lists uncomplicated cystitis only."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Acute uncomplicated cystitis in women and female adolescents over 12 years",
+       "dose": "3 g fosfomycin",
+       "interval": "once"
+      },
+      {
+       "indication": "Perioperative prophylaxis for transrectal prostate biopsy",
+       "dose": "3 g fosfomycin",
+       "interval": "3 hours before the procedure, and 3 g 24 hours after it"
+      }
+     ],
+     "source": "smpc-fosfomycin-3g",
+     "status": "verified",
+     "section": "4.2",
+     "note": "For cystitis the sachet is taken on an empty stomach, about 2 to 3 hours before or after a meal, preferably at bedtime and after emptying the bladder, dissolved in a glass of water and taken immediately."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children under 12 years (formulary)",
+       "dose": "2 g",
+       "interval": "single dose"
+      },
+      {
+       "group": "Children 12 years and over (formulary)",
+       "dose": "3 g",
+       "interval": "single dose"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The SmPC states that safety and efficacy below 12 years have not been established, so the children's figures above are the formulary's and the SmPC does not support them. The formulary also states the oral form should not be used for pyelonephritis or perinephric abscess."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "group": "Formulary adult dose, acute uncomplicated cystitis",
+       "dose": "3 g",
+       "interval": "single dose"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "Held beside the SmPC because it is the document a pharmacist in Egypt works from; the two agree."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "Use is not recommended in patients with renal impairment, a creatinine clearance below 10 mL/min.",
+     "source": "smpc-fosfomycin-3g",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Food may delay absorption and slightly lower peak plasma and urinary concentrations, so the sachet is best taken on an empty stomach or about 2 to 3 hours after a meal.",
+     "source": "smpc-fosfomycin-3g",
+     "status": "verified",
+     "section": "4.2 and 4.5"
+    },
+    "method": {
+     "value": "Dissolve the granules in a glass of water and take immediately after preparation.",
+     "source": "smpc-fosfomycin-3g",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Metoclopramide lowers serum and urinary concentrations of fosfomycin and should be avoided; other drugs that increase gastrointestinal motility may have a similar effect.",
+     "Food may delay absorption, with a slight fall in peak plasma and urinary concentrations.",
+     "As with any antibiotic, cases of increased oral anticoagulant activity have been reported, with the difficulty of attributing a changed INR to the infection or its treatment; fosfomycin is not among the classes the SmPC names as more often involved."
+    ],
+    "source": "smpc-fosfomycin-3g",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "Three years. After reconstitution in water the solution is stable at room temperature for 24 hours.",
+     "source": "smpc-fosfomycin-3g",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Store away from direct sunlight.",
+     "source": "smpc-fosfomycin-3g",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-fosfomycin-3g",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 13,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 12,
-  "fields_verified": 161,
-  "fields_pending": 12,
+  "drugs": 13,
+  "fields_verified": 174,
+  "fields_pending": 13,
   "fields_no_data": 6,
   "fields_not_applicable": 0
  }
