@@ -73,6 +73,15 @@
    "url": "https://www.medicines.org.uk/emc/product/13082/smpc",
    "revision": "17/03/2026",
    "read": "2026-12-31"
+  },
+  "smpc-nitrofurantoin-100pr": {
+   "type": "uk_smpc",
+   "title": "MacroBID 100 mg Prolonged-release Capsules (Nitrofurantoin 100 mg Prolonged-Release Capsules) - Summary of Product Characteristics",
+   "holder": "ADVANZ Pharma",
+   "pl": "PL 12762/0052",
+   "url": "https://www.medicines.org.uk/emc/product/15362/smpc",
+   "revision": "August 2025",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
@@ -81,7 +90,8 @@
   "cefixime",
   "cefaclor",
   "cefpodoxime",
-  "doxycycline"
+  "doxycycline",
+  "nitrofurantoin"
  ],
  "drugs": {
   "cephalexin": {
@@ -1369,12 +1379,198 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "nitrofurantoin": {
+   "id": "nitrofurantoin",
+   "generic_name": "Nitrofurantoin",
+   "atc": {
+    "value": "J01XE01",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, miscellaneous (nitrofuran)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 100 mg",
+     "Capsule 50 mg and 100 mg",
+     "Prolonged-release capsule 100 mg"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Treatment of, and prophylaxis against, acute or recurrent uncomplicated lower urinary tract infection or pyelitis, whether spontaneous or following surgery, in adults and children over 12 years",
+     "Specifically for infection due to susceptible strains of Escherichia coli, Enterococci, Staphylococci, Citrobacter, Klebsiella and Enterobacter"
+    ],
+    "source": "smpc-nitrofurantoin-100pr",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states that most Proteus and Serratia strains are resistant, that all Pseudomonas strains are resistant, and that the product is not indicated for renal cortical or perinephric abscesses."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Acute or recurrent uncomplicated urinary tract infection and pyelitis (prolonged-release capsule)",
+       "dose": "100 mg",
+       "interval": "twice daily for seven days"
+      },
+      {
+       "indication": "Surgical prophylaxis (prolonged-release capsule)",
+       "dose": "100 mg",
+       "interval": "twice daily on the day of the procedure and for three days afterwards"
+      }
+     ],
+     "source": "smpc-nitrofurantoin-100pr",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Adults and children over 12 years. The dose is taken with food or milk, for example at meal times."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "indication": "Acute uncomplicated cystitis (immediate-release)",
+       "dose": "50 to 100 mg",
+       "interval": "four times daily for 7 days, or for at least 3 days after the urine becomes sterile"
+      },
+      {
+       "indication": "Long-term suppressive therapy",
+       "dose": "50 to 100 mg",
+       "interval": "once daily at bedtime may be adequate"
+      },
+      {
+       "indication": "Dual-release capsules",
+       "dose": "100 mg",
+       "interval": "every 12 hours for 7 days"
+      },
+      {
+       "indication": "Continuous prophylaxis of recurrent cystitis",
+       "dose": "50 to 100 mg",
+       "interval": "once daily at bedtime"
+      },
+      {
+       "indication": "Postcoital prophylaxis",
+       "dose": "50 to 100 mg as a single dose",
+       "interval": "within 2 hours of intercourse"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary's immediate-release and prophylaxis regimens, which the prolonged-release capsule SmPC does not cover."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children 1 month and over (formulary, macrocrystal capsules or microcrystal suspension)",
+       "dose": "5 to 7 mg/kg per day",
+       "interval": "in 4 divided doses for 7 days, or for at least 3 days after the urine becomes sterile"
+      },
+      {
+       "group": "Children 1 month and over, long-term suppressive therapy (formulary)",
+       "dose": "1 mg/kg per day",
+       "interval": "as a single dose or in 2 equally divided doses"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The 100 mg prolonged-release capsule is a fixed dose and its SmPC states it is not suitable for children under 12 years; the children's figures above are the formulary's, for the other presentations."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "Nitrofurantoin is contraindicated in renal dysfunction and in patients with an eGFR below 45 mL/min.",
+     "source": "smpc-nitrofurantoin-100pr",
+     "status": "verified",
+     "section": "4.2 and 4.3",
+     "note": "The SmPC gives a contraindication rather than a dose reduction, so no renal dose band is recorded."
+    },
+    "elderly": {
+     "value": "Provided there is no significant renal impairment, the dose is that of any normal adult; the SmPC refers to its warnings about long-term therapy in elderly patients.",
+     "source": "smpc-nitrofurantoin-100pr",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Take with food or milk, for example at meal times. Absorption is increased by food or by agents that delay gastric emptying, and gastrointestinal reactions may be minimised by taking it with food or milk.",
+     "source": "smpc-nitrofurantoin-100pr",
+     "status": "verified",
+     "section": "4.2, 4.4 and 4.5"
+    },
+    "method": {
+     "value": "For oral use; the 100 mg prolonged-release capsule is a fixed dose.",
+     "source": "smpc-nitrofurantoin-100pr",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Absorption is increased by food or by agents that delay gastric emptying, and decreased by magnesium trisilicate.",
+     "Probenecid and sulfinpyrazone decrease its renal excretion.",
+     "Carbonic anhydrase inhibitors and alkalinisation of the urine decrease its antibacterial activity.",
+     "There is antibacterial antagonism with quinolone anti-infectives.",
+     "It interferes with some tests for glucose in urine.",
+     "As an antibacterial it inactivates oral typhoid vaccine."
+    ],
+    "source": "smpc-nitrofurantoin-100pr",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "2 years.",
+     "source": "smpc-nitrofurantoin-100pr",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Store in light and moisture resistant containers. Do not exceed 30 C in aluminium/aluminium packs, and do not store above 25 C in PVC/polyethylene/Aclar/aluminium blister packs.",
+     "source": "smpc-nitrofurantoin-100pr",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-nitrofurantoin-100pr",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 6,
-  "fields_verified": 82,
-  "fields_pending": 6,
+  "drugs": 7,
+  "fields_verified": 96,
+  "fields_pending": 7,
   "fields_no_data": 0,
   "fields_not_applicable": 0
  }
