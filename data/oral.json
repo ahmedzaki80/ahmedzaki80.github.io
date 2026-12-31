@@ -214,6 +214,16 @@
       "revision": "first authorised 8 August 2022",
       "read": "2026-12-31",
       "note": "SmPC published by the Ethiopian Food and Drug Authority, PDF. No UK SmPC for cloxacillin capsules was found, so this approved label is the document used, and the record names it rather than presenting it as UK wording."
+    },
+    "sg-ndf-sultamicillin-375": {
+      "type": "regulator_product_information",
+      "title": "UNASYN ORAL TABLET 375 MG (sultamicillin tosilate) - product information, Singapore National Drug Formulary",
+      "holder": "Pfizer Private Limited (licence holder); Pfizer Global Supply Japan Inc. (manufacturer)",
+      "pl": "SIN04892P",
+      "url": "https://www.ndf.gov.sg/about-drugs/product-information/sin04892p/",
+      "revision": "NDF last updated 20 November 2026",
+      "read": "2026-12-31",
+      "note": "Product information published in Singapore's National Drug Formulary, read for the 375 mg film-coated tablet. No UK or EU SmPC for a sultamicillin tablet was found, so this approved product information is the document used and the record names it."
     }
   },
   "drug_order": [
@@ -237,7 +247,8 @@
     "tedizolid",
     "oxytetracycline",
     "tetracycline",
-    "cloxacillin"
+    "cloxacillin",
+    "sultamicillin"
   ],
   "drugs": {
     "cephalexin": {
@@ -4025,13 +4036,143 @@
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
+    },
+    "sultamicillin": {
+      "id": "sultamicillin",
+      "generic_name": "Sultamicillin",
+      "atc": {
+        "value": "J01CR04",
+        "source": "sg-ndf-sultamicillin-375",
+        "status": "verified",
+        "section": "Anatomical Therapeutic Chemical code"
+      },
+      "drug_class": {
+        "value": "Antibiotic, penicillin with a beta-lactamase inhibitor (sultamicillin is the oral prodrug of ampicillin and sulbactam)",
+        "source": "sg-ndf-sultamicillin-375",
+        "status": "verified",
+        "section": "Product information and 4.2"
+      },
+      "forms": {
+        "value": [
+          "375 mg film-coated tablets (sultamicillin tosilate)"
+        ],
+        "source": "sg-ndf-sultamicillin-375",
+        "status": "verified",
+        "section": "Dosage form and strength"
+      },
+      "indications": {
+        "value": [
+          "Infections caused by susceptible micro-organisms",
+          "Upper respiratory tract infections including sinusitis, otitis media and tonsillitis",
+          "Lower respiratory tract infections including bacterial pneumonias and bronchitis",
+          "Urinary tract infections and pyelonephritis",
+          "Skin and soft tissue infections",
+          "Gonococcal infections"
+        ],
+        "source": "sg-ndf-sultamicillin-375",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications",
+        "note": "The information also says sultamicillin may be indicated in patients who need sulbactam/ampicillin after initial intramuscular or intravenous treatment with it."
+      },
+      "dosing": {
+        "adult": {
+          "value": [
+            {
+              "indication": "Adults, including the elderly",
+              "dose": "375 to 750 mg",
+              "interval": "twice daily"
+            },
+            {
+              "indication": "Uncomplicated gonorrhoea",
+              "dose": "2.25 g (six 375 mg tablets) as a single oral dose",
+              "interval": "with probenecid 1.0 g to prolong plasma concentrations"
+            }
+          ],
+          "source": "sg-ndf-sultamicillin-375",
+          "status": "verified",
+          "section": "4.2 Posology",
+          "note": "Treatment is usually continued until 48 hours after fever and other abnormal signs have resolved, normally for 5 to 14 days; any infection caused by haemolytic streptococci should be treated for at least 10 days."
+        },
+        "paediatric": {
+          "value": [
+            {
+              "group": "Children weighing less than 30 kg",
+              "dose": "25 to 50 mg/kg/day",
+              "interval": "in two divided doses"
+            },
+            {
+              "group": "Children weighing 30 kg or more",
+              "dose": "the usual adult dose",
+              "interval": ""
+            }
+          ],
+          "source": "sg-ndf-sultamicillin-375",
+          "status": "verified",
+          "section": "4.2 Use in children and infants"
+        }
+      },
+      "renal": {
+        "label": {
+          "value": "With severe renal impairment (creatinine clearance 30 mL/min or less) the elimination of sulbactam and ampicillin is affected similarly, so their plasma ratio stays constant; the dose should be given less frequently in accordance with usual practice for ampicillin.",
+          "source": "sg-ndf-sultamicillin-375",
+          "status": "verified",
+          "section": "4.2 Use in patients with renal impairment"
+        },
+        "institutional": {
+          "value": null,
+          "source": null,
+          "status": "not_supplied",
+          "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+        }
+      },
+      "administration": {
+        "method": {
+          "value": "Oral.",
+          "source": "sg-ndf-sultamicillin-375",
+          "status": "verified",
+          "section": "4.2 Posology and method of administration"
+        }
+      },
+      "interactions": {
+        "value": [
+          "Probenecid 1.0 g is given with the single 2.25 g dose used for uncomplicated gonorrhoea, to prolong plasma concentrations of sulbactam and ampicillin."
+        ],
+        "source": "sg-ndf-sultamicillin-375",
+        "status": "verified",
+        "section": "4.2 Posology",
+        "note": "The information read here does not set out a full interaction section; this is the interaction it states, and no list is invented to fill the gap."
+      },
+      "stability": {
+        "storage": {
+          "value": null,
+          "source": null,
+          "status": "no_data",
+          "note": "The product information read here does not give storage conditions or a shelf life for the tablet, so neither is recorded rather than guessed."
+        }
+      },
+      "egyptian_products": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+      },
+      "references": [
+        "sg-ndf-sultamicillin-375"
+      ],
+      "last_verified": "2026-12-31",
+      "verification": {
+        "fields_verified": 9,
+        "fields_pending": 1,
+        "fields_no_data": 1,
+        "fields_not_applicable": 0
+      }
     }
   },
   "summary": {
-    "drugs": 21,
-    "fields_verified": 270,
-    "fields_pending": 21,
-    "fields_no_data": 13,
+    "drugs": 22,
+    "fields_verified": 279,
+    "fields_pending": 22,
+    "fields_no_data": 14,
     "fields_not_applicable": 0
   }
 }
