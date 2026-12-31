@@ -931,6 +931,16 @@
       "revision": "emc last updated 15 Oct 2026",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The marketing authorisation holder and number sit in a part of the page that was not captured in the text read here, so neither is recorded rather than guessed."
+    },
+    "smpc-levofloxacin-500-oral": {
+      "type": "uk_smpc",
+      "title": "Levofloxacin 500mg tablets - Summary of Product Characteristics",
+      "holder": "Ipca Laboratories UK Limited",
+      "pl": "PL 28278/0002",
+      "url": "https://www.medicines.org.uk/emc/product/12153/smpc",
+      "revision": "emc last updated 02 Oct 2026",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
     }
   },
   "drug_order": [
@@ -10420,8 +10430,8 @@
         "status": "verified"
       },
       "verification": {
-        "fields_verified": 23,
-        "fields_pending": 2,
+        "fields_verified": 31,
+        "fields_pending": 3,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       },
@@ -10442,6 +10452,128 @@
           "mg",
           "g"
         ]
+      },
+      "oral": {
+        "label": {
+          "value": "Levofloxacin 500mg tablets (Ipca Laboratories UK Limited)",
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "500 mg film-coated tablets"
+          ],
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Acute bacterial sinusitis",
+              "regimen": "500 mg once daily, 10 to 14 days"
+            },
+            {
+              "indication": "Acute bacterial exacerbations of chronic bronchitis",
+              "regimen": "500 mg once daily, 7 to 10 days"
+            },
+            {
+              "indication": "Community-acquired pneumonia",
+              "regimen": "500 mg once or twice daily, 7 to 14 days"
+            },
+            {
+              "indication": "Pyelonephritis",
+              "regimen": "500 mg once daily, 7 to 10 days"
+            },
+            {
+              "indication": "Uncomplicated cystitis",
+              "regimen": "250 mg once daily, 3 days"
+            },
+            {
+              "indication": "Complicated urinary tract infections",
+              "regimen": "500 mg once daily, 7 to 14 days"
+            },
+            {
+              "indication": "Chronic bacterial prostatitis",
+              "regimen": "500 mg once daily, 28 days"
+            },
+            {
+              "indication": "Complicated skin and soft tissue infections",
+              "regimen": "500 mg once or twice daily, 7 to 14 days"
+            },
+            {
+              "indication": "Inhalation anthrax",
+              "regimen": "500 mg once daily, 8 weeks"
+            }
+          ],
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults with creatinine clearance above 50 mL/min",
+          "note": "The label states that the tablets may be used to complete a course in patients who improved on intravenous levofloxacin, at the same dose, because the oral and parenteral forms are bioequivalent."
+        },
+        "administration": {
+          "value": "The tablets should be swallowed without crushing and with a sufficient amount of liquid. They may be taken during meals or between meals.",
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "There is no clinically relevant interaction with food, so the tablets may be administered regardless of food intake. They should be taken at least two hours before or after iron salts, zinc salts, magnesium- or aluminium-containing antacids, didanosine (buffered formulations) and sucralfate, because absorption can be reduced.",
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration and 4.5 Interaction with other medicinal products"
+        },
+        "renal": {
+          "value": [
+            {
+              "creatinine_clearance_ml_min": "50 to 20, for a 500 mg once daily regimen",
+              "dose": "first dose 500 mg, then 250 mg every 24 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "19 to 10, for a 500 mg once daily regimen",
+              "dose": "first dose 500 mg, then 125 mg every 24 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "below 10, including haemodialysis and CAPD, for a 500 mg once daily regimen",
+              "dose": "first dose 500 mg, then 125 mg every 24 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "50 to 20, for a 500 mg twice daily regimen",
+              "dose": "first dose 500 mg, then 250 mg every 12 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "19 to 10, for a 500 mg twice daily regimen",
+              "dose": "first dose 500 mg, then 125 mg every 12 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "below 10, for a 500 mg twice daily regimen",
+              "dose": "first dose 500 mg, then 125 mg every 24 hours; no additional dose is required after haemodialysis or CAPD"
+            }
+          ],
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Impaired renal function",
+          "note": "The label prints this as a table whose columns are the three usual regimens; the rows above follow its 500 mg once daily and 500 mg twice daily columns, and the 250 mg once daily column is not reproduced here."
+        },
+        "hepatic": {
+          "value": "No adjustment of dosage is required, because levofloxacin is not metabolised to any relevant extent by the liver and is mainly excreted by the kidneys.",
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Impaired liver function"
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral tablets as well as the infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-levofloxacin-500-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "colistin": {
@@ -23795,8 +23927,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 826,
-    "fields_pending": 35,
+    "fields_verified": 834,
+    "fields_pending": 36,
     "fields_no_data": 25,
     "fields_not_applicable": 0
   },
