@@ -194,6 +194,16 @@
       "revision": "authorisation dated 28/03/2008; SPC as printed 12/07/2008",
       "read": "2026-12-31",
       "note": "Irish HPRA-published SPC, PDF. No current UK SmPC for oxytetracycline tablets was found, so this approved label is the document used; the record says so rather than presenting it as current UK wording."
+    },
+    "ie-spc-tetracycline-250": {
+      "type": "ie_spc",
+      "title": "Tetracycline 250 mg Hard Capsules - Summary of Product Characteristics (Irish Medicines Board authorisation)",
+      "holder": "Clonmel Healthcare Limited",
+      "pl": "PA 126/51/2",
+      "url": "https://assets.hpra.ie/products/Human/14873/LicenseSPC_PA0126-051-002_22082006152337.pdf",
+      "revision": "first authorised 06 June 1986; SPC as printed 22/08/2006",
+      "read": "2026-12-31",
+      "note": "Irish HPRA-published SPC, PDF. No current UK SmPC for tetracycline capsules was found, so this approved label is the document used; the record says so rather than presenting it as current UK wording."
     }
   },
   "drug_order": [
@@ -215,7 +225,8 @@
     "cotrimoxazole",
     "phenoxymethylpenicillin",
     "tedizolid",
-    "oxytetracycline"
+    "oxytetracycline",
+    "tetracycline"
   ],
   "drugs": {
     "cephalexin": {
@@ -3754,13 +3765,139 @@
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
+    },
+    "tetracycline": {
+      "id": "tetracycline",
+      "generic_name": "Tetracycline",
+      "atc": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label as read here does not print an ATC code, so none is recorded rather than supplied from elsewhere."
+      },
+      "drug_class": {
+        "value": "Antibiotic, tetracycline",
+        "source": "ie-spc-tetracycline-250",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications and label heading"
+      },
+      "forms": {
+        "value": [
+          "250 mg hard capsules (tetracycline hydrochloride 250 mg)"
+        ],
+        "source": "ie-spc-tetracycline-250",
+        "status": "verified",
+        "section": "2. Qualitative and quantitative composition and 3. Pharmaceutical form"
+      },
+      "indications": {
+        "value": [
+          "In the treatment of infections due to micro-organisms sensitive to tetracycline."
+        ],
+        "source": "ie-spc-tetracycline-250",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications",
+        "note": "The label states the indication in that one sentence, with no list of infections; it is kept as it stands rather than expanded."
+      },
+      "dosing": {
+        "adult": {
+          "value": [
+            {
+              "indication": "Usual adult dose",
+              "dose": "1000 to 2000 mg total daily dose",
+              "interval": "in divided doses"
+            }
+          ],
+          "source": "ie-spc-tetracycline-250",
+          "status": "verified",
+          "section": "4.2 Posology, adults"
+        },
+        "paediatric": {
+          "value": [
+            {
+              "group": "Children",
+              "dose": "20 to 40 mg/kg total daily dose",
+              "interval": "in divided doses"
+            }
+          ],
+          "source": "ie-spc-tetracycline-250",
+          "status": "verified",
+          "section": "4.2 Posology, children"
+        }
+      },
+      "renal": {
+        "label": {
+          "value": "Use in patients with advanced renal insufficiency is contraindicated. In renal insufficiency the tetracyclines should be given with great caution and the dosage may require reduction.",
+          "source": "ie-spc-tetracycline-250",
+          "status": "verified",
+          "section": "4.3 Contraindications and 4.4 Special warnings"
+        },
+        "institutional": {
+          "value": null,
+          "source": null,
+          "status": "not_supplied",
+          "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+        }
+      },
+      "administration": {
+        "method": {
+          "value": "Oral.",
+          "source": "ie-spc-tetracycline-250",
+          "status": "verified",
+          "section": "4.2 Route of administration"
+        },
+        "food": {
+          "value": "Absorption is diminished by the soluble salts of divalent and trivalent metals, with which tetracyclines form stable complexes, and to a variable degree by milk or food. It has been recommended that tetracycline be taken before food.",
+          "source": "ie-spc-tetracycline-250",
+          "status": "verified",
+          "section": "5.2 Pharmacokinetic properties"
+        }
+      },
+      "interactions": {
+        "value": [
+          "Absorption is diminished by soluble salts of divalent and trivalent metals, and to a variable degree by milk or food.",
+          "Tetracyclines should be given with great caution in hepatic insufficiency, with careful monitoring of dosage by serum levels."
+        ],
+        "source": "ie-spc-tetracycline-250",
+        "status": "verified",
+        "section": "5.2 and 4.4"
+      },
+      "stability": {
+        "shelf_life": {
+          "value": "3 years.",
+          "source": "ie-spc-tetracycline-250",
+          "status": "verified",
+          "section": "6.3 Shelf life"
+        },
+        "storage": {
+          "value": "Do not store above 25 degrees Celsius. Keep the container tightly closed.",
+          "source": "ie-spc-tetracycline-250",
+          "status": "verified",
+          "section": "6.4 Special precautions for storage"
+        }
+      },
+      "egyptian_products": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+      },
+      "references": [
+        "ie-spc-tetracycline-250"
+      ],
+      "last_verified": "2026-12-31",
+      "verification": {
+        "fields_verified": 11,
+        "fields_pending": 1,
+        "fields_no_data": 1,
+        "fields_not_applicable": 0
+      }
     }
   },
   "summary": {
-    "drugs": 19,
-    "fields_verified": 249,
-    "fields_pending": 19,
-    "fields_no_data": 11,
+    "drugs": 20,
+    "fields_verified": 260,
+    "fields_pending": 20,
+    "fields_no_data": 12,
     "fields_not_applicable": 0
   }
 }
