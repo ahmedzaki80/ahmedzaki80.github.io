@@ -893,6 +893,16 @@
       "revision": "emc last updated 07 Jul 2026",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The marketing authorisation number sits in a part of the page that was not captured in the text read here, so none is given rather than guessed."
+    },
+    "smpc-metronidazole-400-oral": {
+      "type": "uk_smpc",
+      "title": "Metronidazole 400 mg Tablets - Summary of Product Characteristics",
+      "holder": "Milpharm Limited",
+      "pl": "PL 16363/0026",
+      "url": "https://www.medicines.org.uk/emc/product/12817/smpc",
+      "revision": "emc last updated 30 Apr 2025",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
     }
   },
   "drug_order": [
@@ -13055,10 +13065,115 @@
         "calculable": true
       },
       "verification": {
-        "fields_verified": 15,
-        "fields_pending": 0,
-        "fields_no_data": 1,
+        "fields_verified": 22,
+        "fields_pending": 1,
+        "fields_no_data": 2,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Metronidazole 400 mg Tablets (Milpharm Limited)",
+          "source": "smpc-metronidazole-400-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "400 mg tablets"
+          ],
+          "source": "smpc-metronidazole-400-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Prophylaxis against anaerobic infection, chiefly abdominal (especially colorectal) and gynaecological surgery",
+              "regimen": "400 mg 8-hourly during the 24 hours immediately preceding operation, followed by post-operative intravenous or rectal administration until the patient is able to take tablets"
+            },
+            {
+              "indication": "Treatment of established anaerobic infection",
+              "regimen": "800 mg followed by 400 mg 8-hourly; a course is about 7 days, depending on the condition"
+            },
+            {
+              "indication": "Urogenital trichomoniasis",
+              "regimen": "2000 mg as a single dose, or 200 mg three times daily, or 400 mg twice daily, for 5 to 7 days (7 days for the single dose); the consort should be treated concurrently where re-infection is likely"
+            },
+            {
+              "indication": "Bacterial vaginosis",
+              "regimen": "400 mg twice daily for 5 to 7 days, or 2000 mg as a single dose"
+            },
+            {
+              "indication": "Amoebiasis, invasive intestinal disease",
+              "regimen": "800 mg three times daily for 5 days"
+            },
+            {
+              "indication": "Amoebiasis, intestinal disease in less susceptible subjects and chronic amoebic hepatitis",
+              "regimen": "400 mg three times daily for 5 to 10 days"
+            },
+            {
+              "indication": "Amoebic liver abscess and other forms of extra-intestinal amoebiasis; symptomless cyst passers",
+              "regimen": "400 to 800 mg three times daily for 5 to 10 days"
+            },
+            {
+              "indication": "Giardiasis",
+              "regimen": "2000 mg once daily for 3 days, or 400 mg three times daily for 5 days, or 500 mg twice daily for 7 to 10 days"
+            },
+            {
+              "indication": "Acute ulcerative gingivitis",
+              "regimen": "200 mg three times daily for 3 days"
+            },
+            {
+              "indication": "Acute dental infections",
+              "regimen": "200 mg three times daily for 3 to 7 days"
+            },
+            {
+              "indication": "Leg ulcers and pressure sores",
+              "regimen": "400 mg three times daily for 7 days"
+            }
+          ],
+          "source": "smpc-metronidazole-400-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults and children over 10 years",
+          "note": "The label gives the elderly the adult doses but suggests cautious use of high-dose regimens in that age group. Children's doses are in the same section and are not reproduced here."
+        },
+        "administration": {
+          "value": "Oral administration. The tablets should be swallowed with water, not chewed.",
+          "source": "smpc-metronidazole-400-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "It is recommended that the tablets be taken during or after a meal.",
+          "source": "smpc-metronidazole-400-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "renal": {
+          "value": "The label gives no dose adjustment for renal impairment. It states that metronidazole can be used in chronic renal failure and that it is rapidly removed from the plasma by dialysis.",
+          "source": "smpc-metronidazole-400-oral",
+          "status": "verified",
+          "section": "5.2 Pharmacokinetic properties",
+          "note": "Section 4.4 points to section 4.2 for renal insufficiency, and section 4.2 as read here gives no dose adjustment."
+        },
+        "hepatic": {
+          "value": null,
+          "source": null,
+          "status": "no_data",
+          "note": "The label gives no hepatic dose adjustment. Section 4.4 points to section 4.2 for hepatic insufficiency, and section 4.2 as read here states none; the hepatic content of the label is the warning about severe hepatotoxicity in Cockayne Syndrome, which is not a dose adjustment."
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral tablets as well as the infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-metronidazole-400-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "ciprofloxacin": {
@@ -23345,9 +23460,9 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 794,
-    "fields_pending": 31,
-    "fields_no_data": 24,
+    "fields_verified": 801,
+    "fields_pending": 32,
+    "fields_no_data": 25,
     "fields_not_applicable": 0
   },
   "calculator_support": {
