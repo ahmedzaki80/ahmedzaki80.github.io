@@ -119,6 +119,16 @@
    "revision": "19 November 2020",
    "read": "2026-12-31",
    "note": "No UK SmPC exists for roxithromycin, so this approved European SmPC from the Swedish MPA is the label used."
+  },
+  "rcp-spiramycin-3miu": {
+   "type": "smpc",
+   "title": "ROVAMYCINE 3 MILLIONS UI, comprimé pelliculé (spiramycine) - Résumé des Caractéristiques du Produit",
+   "holder": "Tamrisa Access",
+   "pl": "French ANSM, RCP R0434015",
+   "url": "https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0434015.htm",
+   "revision": "updated 06/03/2025",
+   "read": "2026-12-31",
+   "note": "No UK SmPC exists for spiramycin, so this French RCP is the label used. The record translates its figures; the document is in French and the translation is the record's, not the holder's."
   }
  },
  "drug_order": [
@@ -132,7 +142,8 @@
   "cefprozil",
   "cefdinir",
   "erythromycin",
-  "roxithromycin"
+  "roxithromycin",
+  "spiramycin"
  ],
  "drugs": {
   "cephalexin": {
@@ -2366,13 +2377,192 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "spiramycin": {
+   "id": "spiramycin",
+   "generic_name": "Spiramycin",
+   "atc": {
+    "value": "J01FA02",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, macrolide",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 1.5 million IU and 3 million IU"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths",
+    "note": "The 3 million IU film-coated tablet is the presentation the RCP read covers."
+   },
+   "indications": {
+    "value": [
+     "Documented group A beta-haemolytic streptococcal pharyngitis, as an alternative to a beta-lactam, particularly when a beta-lactam cannot be used",
+     "Acute sinusitis, where a beta-lactam is impossible",
+     "Superinfection of acute bronchitis, and exacerbations of chronic bronchitis",
+     "Community-acquired pneumonia in patients without risk factors, without clinical signs of severity and without clinical pointers to a pneumococcal cause; in suspected atypical pneumonia, whatever the severity and the patient",
+     "Benign skin infections: impetigo, impetiginisation of dermatoses, ecthyma, infectious dermohypodermitis including erysipelas, and erythrasma",
+     "Dental and stomatological infections",
+     "Non-gonococcal genital infections",
+     "Chemoprophylaxis of rheumatic fever recurrence where beta-lactams are contraindicated",
+     "Toxoplasmosis in pregnancy"
+    ],
+    "source": "rcp-spiramycin-3miu",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The RCP limits its indications to infection due to organisms defined as susceptible. The formulary entry states a wider list, including respiratory, buccal, skin and soft tissue infection and gonorrhoea as an alternative in penicillin allergy; that is the formulary's statement and is not merged into the label's."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "General adult dosage, normal renal function",
+       "dose": "6 to 9 million IU per 24 hours",
+       "interval": "that is 2 to 3 tablets a day in 2 to 3 doses"
+      },
+      {
+       "indication": "Pharyngitis",
+       "dose": "as above",
+       "interval": "for 10 days"
+      },
+      {
+       "indication": "Prophylaxis of meningococcal meningitis",
+       "dose": "3 million IU",
+       "interval": "every 12 hours for 5 days"
+      }
+     ],
+     "source": "rcp-spiramycin-3miu",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The RCP states this dosage is not adapted to children and is reserved for adults."
+    },
+    "paediatric": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The RCP read states that this tablet dosage is not adapted to children and is reserved for adults, and gives no children's dose; none is recorded rather than calculated from an adult dose."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "indication": "Mild to moderate infection (formulary)",
+       "dose": "6 to 9 million IU per day",
+       "interval": "in 2 divided doses"
+      },
+      {
+       "indication": "Severe infection (formulary)",
+       "dose": "12 to 15 million IU per day",
+       "interval": "in 2 divided doses"
+      },
+      {
+       "indication": "Gonorrhoea (formulary)",
+       "dose": "12 to 13.5 million IU",
+       "interval": "single dose"
+      },
+      {
+       "indication": "Acute toxoplasmosis in pregnancy before 18 weeks (formulary, marked off-label)",
+       "dose": "1 g (3 million IU)",
+       "interval": "every 8 hours"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary's ranges, held beside the RCP because it states a severe-infection dose and a gonorrhoea dose that the RCP section read does not."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No dose adjustment is necessary in renal insufficiency, because the active molecule is not eliminated renally.",
+     "source": "rcp-spiramycin-3miu",
+     "status": "verified",
+     "section": "4.2 and 4.4"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The RCP section read gives no instruction about food for this tablet, so none is recorded."
+    },
+    "method": {
+     "value": "Swallow the tablets whole with a glass of water.",
+     "source": "rcp-spiramycin-3miu",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Drugs that cause torsades de pointes: class Ia antiarrhythmics (quinidine, hydroquinidine, disopyramide), class III antiarrhythmics (amiodarone, sotalol, dofetilide, ibutilide), sultopride, and other torsadogenic drugs (arsenic, bepridil, cisapride, diphemanil, intravenous dolasetron, intravenous erythromycin, levofloxacin, mizolastine, moxifloxacin, prucalopride, toremifene, intravenous vincamine), with an increased risk of ventricular arrhythmia and torsades de pointes.",
+     "Levodopa: with carbidopa, inhibition of its antiparkinsonian effect, with clinical monitoring and possible dose adaptation."
+    ],
+    "source": "rcp-spiramycin-3miu",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "3 years.",
+     "source": "rcp-spiramycin-3miu",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Keep at a temperature not exceeding 25 C.",
+     "source": "rcp-spiramycin-3miu",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "warnings": {
+    "value": [
+     "Severe cutaneous reactions have been reported with this product, including Stevens-Johnson syndrome, Lyell syndrome and acute generalised exanthematous pustulosis; patients must be told the signs, watched closely, and treatment stopped at the first sign, with no further spiramycin afterwards.",
+     "Very rare haemolytic anaemia has been reported in glucose-6-phosphate dehydrogenase deficiency, so use is not recommended in that group.",
+     "QT interval prolongation has been reported with macrolides including spiramycin; caution is needed where there are known risk factors."
+    ],
+    "source": "rcp-spiramycin-3miu",
+    "status": "verified",
+    "section": "4.4"
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "rcp-spiramycin-3miu",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 12,
+    "fields_pending": 1,
+    "fields_no_data": 2,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 11,
-  "fields_verified": 149,
-  "fields_pending": 11,
-  "fields_no_data": 4,
+  "drugs": 12,
+  "fields_verified": 161,
+  "fields_pending": 12,
+  "fields_no_data": 6,
   "fields_not_applicable": 0
  }
 }
