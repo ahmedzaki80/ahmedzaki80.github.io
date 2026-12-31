@@ -138,6 +138,15 @@
    "url": "https://www.medicines.org.uk/emc/product/7329/smpc",
    "revision": "17/05/2021",
    "read": "2026-12-31"
+  },
+  "smpc-rifaximin-550": {
+   "type": "uk_smpc",
+   "title": "Rifaximin 550 mg film-coated tablets - Summary of Product Characteristics",
+   "holder": "Norgine Limited",
+   "pl": "PL 20011/0020",
+   "url": "https://www.medicines.org.uk/emc/product/2976/smpc",
+   "revision": "21/05/2026",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
@@ -153,7 +162,8 @@
   "erythromycin",
   "roxithromycin",
   "spiramycin",
-  "fosfomycin"
+  "fosfomycin",
+  "rifaximin"
  ],
  "drugs": {
   "cephalexin": {
@@ -2720,13 +2730,172 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "rifaximin": {
+   "id": "rifaximin",
+   "generic_name": "Rifaximin",
+   "atc": {
+    "value": "A07AA11",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, rifamycin (intestinal antibiotic)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 200 mg and 550 mg"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Reduction in recurrence of episodes of overt hepatic encephalopathy in patients aged 18 years and older"
+    ],
+    "source": "smpc-rifaximin-550",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The 550 mg tablet SmPC covers hepatic encephalopathy only. The formulary entry also lists moderate to severe irritable bowel syndrome without constipation and travellers' diarrhoea due to non-invasive E. coli, with the limitation that it should not be used where there is fever, blood in the stool or a pathogen other than E. coli; those are the formulary's indications for the other presentations."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Reduction in recurrence of overt hepatic encephalopathy",
+       "dose": "550 mg",
+       "interval": "twice a day, as long-term treatment"
+      }
+     ],
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "4.2",
+     "note": "In the pivotal study 91% of patients were also taking lactulose. It can be taken with or without food, with a glass of water."
+    },
+    "paediatric": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The SmPC states that safety and efficacy below 18 years have not been established and gives no children's dose, so none is recorded. The formulary gives 200 mg three times daily for 3 days for travellers' diarrhoea from 12 years, which belongs to the 200 mg presentation and is not this tablet's dose."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "indication": "Moderate to severe irritable bowel syndrome without constipation (formulary)",
+       "dose": "550 mg",
+       "interval": "three times daily for 14 days"
+      },
+      {
+       "indication": "Travellers' diarrhoea, moderate to severe (formulary)",
+       "dose": "200 mg",
+       "interval": "three times daily for 3 days"
+      },
+      {
+       "indication": "Treatment of hepatic encephalopathy (formulary)",
+       "dose": "600 to 1200 mg daily, usually in 3 divided doses",
+       "interval": "for 7 to 21 days"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary's other regimens, held beside the SmPC because they cover indications and presentations the 550 mg tablet SmPC does not."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No dosing change is anticipated, but caution should be used in patients with impaired renal function.",
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "hepatic": {
+     "value": "No dosage adjustment is necessary in patients with hepatic insufficiency.",
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "elderly": {
+     "value": "No dosage adjustment is necessary; safety and efficacy data showed no difference between elderly and younger patients.",
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "May be taken with or without food.",
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "method": {
+     "value": "Orally, with a glass of water.",
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "There is no experience of giving rifaximin to someone taking another rifamycin for a systemic infection.",
+     "In vitro rifaximin did not inhibit the major CYP enzymes and was a weak inducer of CYP3A4; in healthy subjects it did not significantly affect CYP3A4 substrates, but in patients with hepatic impairment it cannot be excluded that it lowers exposure to CYP3A4 substrates such as warfarin, antiepileptics, antiarrhythmics and oral contraceptives, because systemic exposure is higher in that group.",
+     "Both falls and rises in INR have been reported in patients on warfarin; the INR should be monitored carefully when rifaximin is started or stopped and the anticoagulant dose adjusted if needed.",
+     "Ciclosporin 600 mg with rifaximin 550 mg raised rifaximin mean Cmax 83-fold and AUC 124-fold; the clinical significance is unknown."
+    ],
+    "source": "smpc-rifaximin-550",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "3 years.",
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "No special storage conditions required.",
+     "source": "smpc-rifaximin-550",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-rifaximin-550",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 1,
+    "fields_no_data": 1,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 13,
-  "fields_verified": 174,
-  "fields_pending": 13,
-  "fields_no_data": 6,
+  "drugs": 14,
+  "fields_verified": 188,
+  "fields_pending": 14,
+  "fields_no_data": 7,
   "fields_not_applicable": 0
  }
 }
