@@ -153,6 +153,17 @@
         if (!list) return;
         var ids = data.drug_order || Object.keys(data.drugs);
 
+        // Every count on the page comes from the data, so a fixed number in the
+        // copy can never fall out of step with the records.
+        var banner = document.getElementById('oralBannerCounts');
+        if (banner && data.summary) {
+            var sm = data.summary;
+            banner.textContent = sm.drugs + (sm.drugs === 1 ? ' record is' : ' records are') +
+                ' published: ' + sm.fields_verified + ' fields verified from a named document, ' +
+                sm.fields_pending + ' still marked pending' +
+                (sm.fields_no_data ? ', ' + sm.fields_no_data + ' with no data in the source' : '') + '.';
+        }
+
         function draw(q) {
             q = (q || '').trim().toLowerCase();
             var shown = ids.filter(function (id) {
