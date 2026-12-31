@@ -923,6 +923,14 @@
       "revision": "emc last updated 09 Jul 2026",
       "read": "2026-12-31",
       "note": "The oral capsule label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
+    },
+    "smpc-ciprofloxacin-500-oral": {
+      "type": "uk_smpc",
+      "title": "Ciprofloxacin 500 mg film-coated tablets - Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/4346/smpc",
+      "revision": "emc last updated 15 Oct 2026",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The marketing authorisation holder and number sit in a part of the page that was not captured in the text read here, so neither is recorded rather than guessed."
     }
   },
   "drug_order": [
@@ -13925,10 +13933,173 @@
         "calculable": true
       },
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 0,
+        "fields_verified": 23,
+        "fields_pending": 1,
         "fields_no_data": 0,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Ciprofloxacin 500 mg film-coated tablets",
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "500 mg film-coated tablets"
+          ],
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Lower respiratory tract infections",
+              "regimen": "500 to 750 mg twice daily, 7 to 14 days"
+            },
+            {
+              "indication": "Acute exacerbation of chronic sinusitis; chronic suppurative otitis media",
+              "regimen": "500 to 750 mg twice daily, 7 to 14 days"
+            },
+            {
+              "indication": "Malignant external otitis",
+              "regimen": "750 mg twice daily, 28 days up to 3 months"
+            },
+            {
+              "indication": "Uncomplicated cystitis",
+              "regimen": "250 to 500 mg twice daily for 3 days; in pre-menopausal women 500 mg as a single dose may be used"
+            },
+            {
+              "indication": "Complicated cystitis; uncomplicated pyelonephritis",
+              "regimen": "500 mg twice daily, 7 days"
+            },
+            {
+              "indication": "Complicated pyelonephritis",
+              "regimen": "500 to 750 mg twice daily, at least 10 days, and longer than 21 days in some circumstances such as abscesses"
+            },
+            {
+              "indication": "Prostatitis",
+              "regimen": "500 to 750 mg twice daily, 2 to 4 weeks acute, 4 to 6 weeks chronic"
+            },
+            {
+              "indication": "Gonococcal urethritis and cervicitis",
+              "regimen": "500 mg as a single dose"
+            },
+            {
+              "indication": "Epididymo-orchitis and pelvic inflammatory disease",
+              "regimen": "500 to 750 mg twice daily, at least 14 days"
+            },
+            {
+              "indication": "Diarrhoea caused by bacterial pathogens including Shigella other than S. dysenteriae type 1, and empirical treatment of severe travellers' diarrhoea",
+              "regimen": "500 mg twice daily, 1 day"
+            },
+            {
+              "indication": "Diarrhoea caused by Shigella dysenteriae type 1",
+              "regimen": "500 mg twice daily, 5 days"
+            },
+            {
+              "indication": "Diarrhoea caused by Vibrio cholerae",
+              "regimen": "500 mg twice daily, 3 days"
+            },
+            {
+              "indication": "Typhoid fever",
+              "regimen": "500 mg twice daily, 7 days"
+            },
+            {
+              "indication": "Intra-abdominal infections due to Gram-negative bacteria",
+              "regimen": "500 to 750 mg twice daily, 5 to 14 days"
+            },
+            {
+              "indication": "Skin and soft tissue infections",
+              "regimen": "500 to 750 mg twice daily, 7 to 14 days"
+            },
+            {
+              "indication": "Bone and joint infections",
+              "regimen": "500 to 750 mg twice daily, up to a maximum of 3 months"
+            },
+            {
+              "indication": "Neutropenic patients with fever suspected to be bacterial, with other antibacterials",
+              "regimen": "500 to 750 mg twice daily, continued over the whole period of neutropenia"
+            },
+            {
+              "indication": "Prophylaxis of invasive infections due to Neisseria meningitidis",
+              "regimen": "500 mg as a single dose"
+            },
+            {
+              "indication": "Inhalation anthrax, post-exposure prophylaxis and curative treatment by the oral route",
+              "regimen": "500 mg twice daily, 60 days from confirmation of exposure"
+            }
+          ],
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults",
+          "note": "The label notes that some infections (pelvic inflammatory disease, intra-abdominal infections, infections in neutropenic patients, bone and joint infections) may need co-administration of other antibacterials, and that infections due to Pseudomonas, Acinetobacter or Staphylococci may need higher doses with another agent."
+        },
+        "administration": {
+          "value": "Tablets are to be swallowed unchewed with fluid and can be taken independent of mealtimes. If taken on an empty stomach the active substance is absorbed more rapidly. They should not be taken with dairy products (milk, yoghurt) or mineral-fortified fruit juice (calcium-fortified orange juice).",
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "Absorption is faster on an empty stomach. Multivalent cation-containing drugs and mineral supplements (calcium, magnesium, aluminium, iron), polymeric phosphate binders, sucralfate, antacids and highly buffered drugs containing magnesium, aluminium or calcium reduce absorption, so ciprofloxacin should be given 1 to 2 hours before or at least 4 hours after them. The restriction does not apply to H2 receptor blockers.",
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration and 4.5 Interaction with other medicinal products"
+        },
+        "renal": {
+          "value": [
+            {
+              "creatinine_clearance_ml_min": "above 60",
+              "dose": "see the usual dosage"
+            },
+            {
+              "creatinine_clearance_ml_min": "30 to 60",
+              "dose": "250 to 500 mg every 12 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "30 or below",
+              "dose": "250 to 500 mg every 24 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "haemodialysis",
+              "dose": "250 to 500 mg every 24 hours, after dialysis"
+            },
+            {
+              "creatinine_clearance_ml_min": "peritoneal dialysis",
+              "dose": "250 to 500 mg every 24 hours"
+            }
+          ],
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Patients with renal or hepatic impairment"
+        },
+        "hepatic": {
+          "value": "No dose adjustment is required in patients with impaired liver function.",
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Patients with renal or hepatic impairment"
+        },
+        "enteral_note": {
+          "value": "The label states that in severe cases, or if the patient is unable to take tablets (for example patients on enteral nutrition), therapy should be started intravenously until a switch to oral administration is possible.",
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral tablets as well as the infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-ciprofloxacin-500-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "ampicillin": {
@@ -23624,8 +23795,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 817,
-    "fields_pending": 34,
+    "fields_verified": 826,
+    "fields_pending": 35,
     "fields_no_data": 25,
     "fields_not_applicable": 0
   },
