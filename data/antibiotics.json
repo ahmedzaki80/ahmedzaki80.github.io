@@ -903,6 +903,16 @@
       "revision": "emc last updated 30 Apr 2025",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
+    },
+    "smpc-linezolid-600-oral": {
+      "type": "uk_smpc",
+      "title": "Linezolid 600 mg Film-Coated Tablets - Summary of Product Characteristics",
+      "holder": "Amarox Limited",
+      "pl": "PL 49445/0092",
+      "url": "https://www.medicines.org.uk/emc/product/13583/smpc",
+      "revision": "emc last updated 17 Jun 2026",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
     }
   },
   "drug_order": [
@@ -15892,10 +15902,82 @@
         "infusion_max": null
       },
       "verification": {
-        "fields_verified": 15,
-        "fields_pending": 0,
+        "fields_verified": 23,
+        "fields_pending": 1,
         "fields_no_data": 0,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Linezolid 600 mg Film-Coated Tablets (Amarox Limited)",
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "600 mg film-coated tablets"
+          ],
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Nosocomial pneumonia",
+              "regimen": "600 mg twice daily for 10 to 14 consecutive days"
+            },
+            {
+              "indication": "Community acquired pneumonia",
+              "regimen": "600 mg twice daily for 10 to 14 consecutive days"
+            },
+            {
+              "indication": "Complicated skin and soft tissue infections",
+              "regimen": "600 mg twice daily for 10 to 14 consecutive days"
+            }
+          ],
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "4.2 Posology, recommended dosage and duration for adults",
+          "note": "The maximum treatment duration is 28 days. No increase in dose or duration is required for infections with concurrent bacteraemia. The label states that patients started on the parenteral formulation may be switched to an oral presentation with no dose adjustment, because oral bioavailability is approximately 100%."
+        },
+        "administration": {
+          "value": "Oral use, twice daily.",
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "The film-coated tablets may be taken with or without food.",
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "renal": {
+          "value": "No dose adjustment is required. In severe renal impairment (creatinine clearance below 30 mL/min) no adjustment is required either, but linezolid should be used with special caution because exposure to the two primary metabolites is higher. About 30% of a dose is removed during 3 hours of haemodialysis, so linezolid should be given after dialysis.",
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "4.2 Renal impairment"
+        },
+        "hepatic": {
+          "value": "No dose adjustment is required, but clinical data are limited and the label recommends using linezolid in hepatic impairment only when the anticipated benefit outweighs the theoretical risk.",
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "4.2 Hepatic impairment"
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral tablets as well as the infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-linezolid-600-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "ertapenem": {
@@ -23460,8 +23542,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 801,
-    "fields_pending": 32,
+    "fields_verified": 809,
+    "fields_pending": 33,
     "fields_no_data": 25,
     "fields_not_applicable": 0
   },
