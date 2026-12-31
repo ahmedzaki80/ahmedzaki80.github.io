@@ -913,6 +913,16 @@
       "revision": "emc last updated 17 Jun 2026",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
+    },
+    "smpc-clindamycin-300-oral": {
+      "type": "uk_smpc",
+      "title": "Clindamycin 300 mg Capsules, Hard - Summary of Product Characteristics",
+      "holder": "Brown & Burk UK Limited",
+      "pl": "PL 25298/0066",
+      "url": "https://www.medicines.org.uk/emc/product/10645/smpc",
+      "revision": "emc last updated 09 Jul 2026",
+      "read": "2026-12-31",
+      "note": "The oral capsule label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
     }
   },
   "drug_order": [
@@ -15333,10 +15343,82 @@
         ]
       },
       "verification": {
-        "fields_verified": 16,
-        "fields_pending": 0,
+        "fields_verified": 24,
+        "fields_pending": 1,
         "fields_no_data": 0,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Clindamycin 300 mg Capsules, Hard (Brown & Burk UK Limited)",
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "300 mg hard capsules"
+          ],
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Moderately severe infection",
+              "regimen": "150 to 300 mg every six hours"
+            },
+            {
+              "indication": "Severe infection",
+              "regimen": "300 to 450 mg every six hours"
+            },
+            {
+              "indication": "Beta-haemolytic streptococcal infection",
+              "regimen": "Continue treatment for at least 10 days to diminish the likelihood of subsequent rheumatic fever or glomerulonephritis"
+            }
+          ],
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults",
+          "note": "The label states that dosage requirements in the elderly should not be influenced by age alone, because the half-life, volume of distribution, clearance and extent of absorption are not altered by age."
+        },
+        "administration": {
+          "value": "Oral. The capsules should always be swallowed whole and washed down with a full glass of water while in an upright position, no less than 30 minutes before lying down, to avoid the possibility of oesophageal irritation.",
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "Absorption of the capsules is not appreciably modified by the presence of food. Section 5.2 adds that absorption is not significantly diminished by food in the stomach, though the rate of absorption may be reduced.",
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration and 5.2 Pharmacokinetic properties"
+        },
+        "renal": {
+          "value": "Clindamycin dosage modification is not necessary in patients with renal insufficiency.",
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "4.2 Dosage in renal and hepatic impairment"
+        },
+        "hepatic": {
+          "value": "Clindamycin dosage modification is not necessary in patients with hepatic insufficiency.",
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "4.2 Dosage in renal and hepatic impairment"
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral capsules as well as the infusion. The oral figures in this block are the capsule label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-clindamycin-300-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "linezolid": {
@@ -23542,8 +23624,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 809,
-    "fields_pending": 33,
+    "fields_verified": 817,
+    "fields_pending": 34,
     "fields_no_data": 25,
     "fields_not_applicable": 0
   },
