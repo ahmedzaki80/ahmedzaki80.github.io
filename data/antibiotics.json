@@ -884,6 +884,15 @@
       "revision": "emc last updated 21 May 2026",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
+    },
+    "smpc-clarithromycin-500-oral": {
+      "type": "uk_smpc",
+      "title": "Clarithromycin 500 mg film-coated tablets - Summary of Product Characteristics",
+      "holder": "Aurobindo Pharma - Milpharm Ltd",
+      "url": "https://www.medicines.org.uk/emc/product/7072/smpc",
+      "revision": "emc last updated 07 Jul 2026",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The marketing authorisation number sits in a part of the page that was not captured in the text read here, so none is given rather than guessed."
     }
   },
   "drug_order": [
@@ -21410,10 +21419,90 @@
         ]
       },
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 0,
+        "fields_verified": 22,
+        "fields_pending": 1,
         "fields_no_data": 1,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Clarithromycin 500 mg film-coated tablets (Aurobindo Pharma - Milpharm Ltd)",
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "500 mg film-coated tablets"
+          ],
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Respiratory tract, skin and soft tissue infections",
+              "regimen": "250 mg twice daily, which may be increased to 500 mg twice daily in severe infections; usual duration 6 to 14 days"
+            },
+            {
+              "indication": "Eradication of H. pylori in duodenal ulcer, triple therapy with lansoprazole 30 mg twice daily plus amoxicillin 1000 mg twice daily",
+              "regimen": "500 mg twice daily, for 6 to 14 days"
+            },
+            {
+              "indication": "Eradication of H. pylori, triple therapy with lansoprazole 30 mg twice daily plus metronidazole 400 mg twice daily",
+              "regimen": "500 mg twice daily, for 6 to 14 days"
+            },
+            {
+              "indication": "Eradication of H. pylori, triple therapy with omeprazole 40 mg daily plus amoxicillin 1000 mg twice daily or metronidazole 400 mg twice daily",
+              "regimen": "500 mg twice daily, for 6 to 14 days"
+            },
+            {
+              "indication": "Eradication of H. pylori, triple therapy with omeprazole 20 mg daily plus amoxicillin 1000 mg twice daily",
+              "regimen": "500 mg twice daily, for 6 to 14 days"
+            }
+          ],
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults",
+          "note": "Adults and children older than 12 years; the elderly take the adult dose. The label does not recommend the film-coated tablets for children younger than 12 years and points to the paediatric suspension instead."
+        },
+        "administration": {
+          "value": "Clarithromycin may be given without regard to meals, as food does not affect the extent of bioavailability.",
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "4.2 Posology and method of administration"
+        },
+        "food": {
+          "value": "Food does not affect the extent of bioavailability, so the tablets may be given without regard to meals.",
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "4.2 Posology and method of administration"
+        },
+        "renal": {
+          "value": "With creatinine clearance below 30 mL/min the dose should be reduced by one half: 250 mg once daily, or 250 mg twice daily in more severe infections. Treatment should not be continued beyond 14 days in these patients.",
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "4.2 Renal impairment"
+        },
+        "hepatic": {
+          "value": "Clarithromycin should not be used in patients with severe hepatic failure in combination with renal impairment.",
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "4.4 Special warnings and precautions for use"
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral tablets as well as the infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-clarithromycin-500-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "thiamphenicol": {
@@ -23256,8 +23345,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 786,
-    "fields_pending": 30,
+    "fields_verified": 794,
+    "fields_pending": 31,
     "fields_no_data": 24,
     "fields_not_applicable": 0
   },
