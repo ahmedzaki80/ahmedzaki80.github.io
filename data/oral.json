@@ -64,6 +64,15 @@
    "revision": "March 2014",
    "read": "2026-12-31",
    "note": "Irish HPRA SmPC. No current UK SmPC for a cefpodoxime tablet was found, so this approved European SPC is the label used."
+  },
+  "smpc-doxycycline-100": {
+   "type": "uk_smpc",
+   "title": "Doxycycline 100 mg Capsules - Summary of Product Characteristics",
+   "holder": "Sovereign Medical",
+   "pl": "PL 06464/3108",
+   "url": "https://www.medicines.org.uk/emc/product/13082/smpc",
+   "revision": "17/03/2026",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
@@ -71,7 +80,8 @@
   "amoxicillin",
   "cefixime",
   "cefaclor",
-  "cefpodoxime"
+  "cefpodoxime",
+  "doxycycline"
  ],
  "drugs": {
   "cephalexin": {
@@ -1128,12 +1138,243 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "doxycycline": {
+   "id": "doxycycline",
+   "generic_name": "Doxycycline",
+   "atc": {
+    "value": "J01AA02",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, tetracycline derivative",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Capsule 100 mg (doxycycline hyclate)",
+     "Tablet 50 mg, 100 mg and 200 mg"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Respiratory tract infections: pneumonia and other lower respiratory tract infections due to susceptible strains, Mycoplasma pneumoniae pneumonia, chronic bronchitis, sinusitis",
+     "Urinary tract infections caused by susceptible strains",
+     "Sexually transmitted infections due to Chlamydia trachomatis, non-gonococcal urethritis due to Ureaplasma urealyticum, chancroid, granuloma inguinale and lymphogranuloma venereum; an alternative in gonorrhoea and syphilis",
+     "Skin infections, including acne vulgaris when antibiotic therapy is considered necessary",
+     "Ophthalmic infections due to susceptible strains, trachoma and inclusion conjunctivitis",
+     "Rickettsial infections",
+     "Other infections that respond to tetracyclines"
+    ],
+    "source": "smpc-doxycycline-100",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The formulary entry additionally lists anthrax including post-exposure inhalational anthrax, cholera, actinomycosis, listeriosis, malaria prophylaxis and relapsing fever; those are the formulary's indications and are not repeated as the label's."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Acute infection, adults and children 12 to under 18 years",
+       "dose": "200 mg on the first day, as a single dose or in divided doses, then 100 mg daily",
+       "interval": "daily"
+      },
+      {
+       "indication": "More severe infection",
+       "dose": "200 mg daily",
+       "interval": "throughout treatment"
+      },
+      {
+       "indication": "Acne vulgaris",
+       "dose": "50 mg",
+       "interval": "daily with food or fluid, for 6 to 12 weeks"
+      },
+      {
+       "indication": "Uncomplicated gonococcal infection, chlamydial urethral, endocervical or rectal infection, non-gonococcal urethritis",
+       "dose": "100 mg",
+       "interval": "twice daily for 7 days"
+      },
+      {
+       "indication": "Acute epididymo-orchitis due to Chlamydia trachomatis or Neisseria gonorrhoeae",
+       "dose": "100 mg",
+       "interval": "twice daily for 10 days"
+      },
+      {
+       "indication": "Primary and secondary syphilis in non-pregnant penicillin-allergic patients",
+       "dose": "200 mg",
+       "interval": "twice daily for two weeks, as an alternative to penicillin"
+      },
+      {
+       "indication": "Louse and tick-borne relapsing fever",
+       "dose": "100 mg or 200 mg depending on severity",
+       "interval": "single dose"
+      },
+      {
+       "indication": "Chloroquine-resistant falciparum malaria",
+       "dose": "200 mg",
+       "interval": "daily for at least 7 days, with a rapid-acting schizonticide such as quinine"
+      },
+      {
+       "indication": "Malaria prophylaxis, adults and children over 12 years",
+       "dose": "100 mg",
+       "interval": "daily, starting 1 to 2 days before travel, during travel, and for 4 weeks after leaving the area"
+      },
+      {
+       "indication": "Prevention of scrub typhus",
+       "dose": "200 mg",
+       "interval": "single dose"
+      },
+      {
+       "indication": "Prevention of travellers' diarrhoea in adults",
+       "dose": "200 mg on the first day, as a single dose or 100 mg every 12 hours, then 100 mg daily",
+       "interval": "daily throughout the stay; no data beyond 21 days"
+      },
+      {
+       "indication": "Prevention of leptospirosis",
+       "dose": "200 mg once each week during the stay and 200 mg at the end of the trip",
+       "interval": "weekly; no data beyond 21 days"
+      },
+      {
+       "indication": "Rocky Mountain spotted fever",
+       "dose": "100 mg",
+       "interval": "every 12 hours"
+      }
+     ],
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Therapy continues for at least 24 to 48 hours after symptoms and fever subside, at least 3 days after the fever subsides in Rocky Mountain spotted fever, and for 10 days in streptococcal infection. The minimum course is 5 to 7 days."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children 8 to under 12 years, 45 kg or less",
+       "dose": "initial 4.4 mg/kg, then 2.2 mg/kg maintenance (single or two divided doses); up to 4.4 mg/kg throughout in severe infection",
+       "interval": "as above"
+      },
+      {
+       "group": "Children over 45 kg",
+       "dose": "the adult dose",
+       "interval": "as for adults"
+      },
+      {
+       "group": "Rocky Mountain spotted fever, children under 45 kg",
+       "dose": "2.2 mg/kg",
+       "interval": "twice a day"
+      }
+     ],
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The SmPC states doxycycline should not be used under 8 years because of the risk of tooth discolouration, and that use in children 8 to under 12 years should be carefully justified where other drugs are unavailable, unlikely to be effective or contraindicated."
+    },
+    "duration": {
+     "value": "Continue for at least 24 to 48 hours after symptoms and fever have subsided; the minimum course is 5 to 7 days; 10 days in streptococcal infection to prevent rheumatic fever or glomerulonephritis.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No dosage adjustment is necessary in the presence of renal impairment: studies to date indicate that the usual recommended doses do not lead to accumulation.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "hepatic": {
+     "value": "The SmPC refers to its warnings and precautions for use in impaired hepatic function and states no dose figure, so none is recorded here.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "elderly": {
+     "value": "Doxycycline may be prescribed in the elderly in the usual dosages with no special precautions.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Absorption is not notably influenced by simultaneous ingestion of food or milk. If gastric irritation occurs the capsules may be given with food or milk.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "method": {
+     "value": "Oral only. Swallow the capsules with plenty of water, sitting or standing, and well before retiring at night, to reduce the risk of oesophageal irritation and ulceration.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Absorption may be impaired by antacids containing aluminium, calcium or magnesium, and by oral zinc, iron salts or bismuth preparations; doses should be maximally separated.",
+     "Avoid giving doxycycline with penicillin, because a bacteriostatic drug may interfere with its bactericidal action.",
+     "Prolonged prothrombin time has been reported with warfarin; reduced doses of the anticoagulant may be needed.",
+     "The half-life may be shortened by barbiturates, carbamazepine or phenytoin, and a higher daily dose considered; alcohol may also shorten it.",
+     "Pregnancy or breakthrough bleeding has been attributed to tetracyclines with oral contraceptives.",
+     "Doxycycline may raise plasma ciclosporin concentrations, so co-administration needs monitoring.",
+     "Concurrent methoxyflurane has been reported to cause renal failure.",
+     "Concomitant isotretinoin or other systemic retinoids should be avoided, each being associated with benign intracranial hypertension.",
+     "False elevations of urinary catecholamine levels may occur with the fluorescence test."
+    ],
+    "source": "smpc-doxycycline-100",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "3 years.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Do not store above 25 C. Keep in the original package. Store in a dry place.",
+     "source": "smpc-doxycycline-100",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-doxycycline-100",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 15,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 5,
-  "fields_verified": 67,
-  "fields_pending": 5,
+  "drugs": 6,
+  "fields_verified": 82,
+  "fields_pending": 6,
   "fields_no_data": 0,
   "fields_not_applicable": 0
  }
