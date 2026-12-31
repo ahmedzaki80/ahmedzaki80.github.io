@@ -45,12 +45,22 @@
    "url": "https://www.medicines.org.uk/emc/product/15047/smpc",
    "revision": "7 July 2026",
    "read": "2026-12-31"
+  },
+  "smpc-cefaclor-500": {
+   "type": "uk_smpc",
+   "title": "Distaclor 500 mg capsules (Cefaclor 500 mg capsules) - Summary of Product Characteristics",
+   "holder": "Flynn Pharma Limited",
+   "pl": "PL 13621/0008",
+   "url": "https://www.medicines.org.uk/emc/product/15784/smpc",
+   "revision": "03/12/2025",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
   "cephalexin",
   "amoxicillin",
-  "cefixime"
+  "cefixime",
+  "cefaclor"
  ],
  "drugs": {
   "cephalexin": {
@@ -647,12 +657,242 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "cefaclor": {
+   "id": "cefaclor",
+   "generic_name": "Cefaclor",
+   "atc": {
+    "value": "J01DC04",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (second generation)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Capsule 250 mg and 500 mg",
+     "Powder for oral suspension 125 mg/5 mL, 250 mg/5 mL and 375 mg/5 mL",
+     "Modified-release tablet 375 mg, 500 mg and 750 mg"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Respiratory tract infections, including pneumonia, bronchitis, exacerbations of chronic bronchitis, pharyngitis and tonsillitis, and as part of the management of sinusitis",
+     "Otitis media",
+     "Skin and soft tissue infections",
+     "Urinary tract infections, including pyelonephritis and cystitis, in both acute and chronic infection"
+    ],
+    "source": "smpc-cefaclor-500",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC adds that cefaclor eradicates streptococci from the nasopharynx but that data establishing prevention of rheumatic fever or bacterial endocarditis are not available."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Usual adult dosage",
+       "dose": "250 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "More severe infection, or organisms that are less susceptible",
+       "dose": "up to 500 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "indication": "Maximum daily dose",
+       "dose": "4 g per day",
+       "interval": "in divided doses"
+      },
+      {
+       "indication": "Patients on regular haemodialysis",
+       "dose": "loading dose 250 mg to 1 g before dialysis, then 250 to 500 mg",
+       "interval": "every 6 to 8 hours during interdialytic periods"
+      }
+     ],
+     "source": "smpc-cefaclor-500",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Elderly patients take the adult dose."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children, usual daily dose",
+       "dose": "20 mg/kg per day",
+       "interval": "in divided doses every 8 hours"
+      },
+      {
+       "group": "Bronchitis and pneumonia",
+       "dose": "20 mg/kg per day",
+       "interval": "in three divided doses"
+      },
+      {
+       "group": "Otitis media and pharyngitis",
+       "dose": "20 mg/kg per day",
+       "interval": "the daily dose may be divided every 12 hours"
+      },
+      {
+       "group": "More serious infection, otitis media, sinusitis, less susceptible organisms",
+       "dose": "40 mg/kg per day, to a maximum of 1 g daily",
+       "interval": "in divided doses"
+      },
+      {
+       "group": "Suspension, under 1 year (about 9 kg)",
+       "dose": "2.5 mL of 125 mg/5 mL",
+       "interval": "three times a day"
+      },
+      {
+       "group": "Suspension, 1 to 5 years (9 to 18 kg)",
+       "dose": "5.0 mL of 125 mg/5 mL",
+       "interval": "three times a day"
+      },
+      {
+       "group": "Suspension, over 5 years",
+       "dose": "5.0 mL of 250 mg/5 mL",
+       "interval": "three times a day"
+      },
+      {
+       "group": "Beta-haemolytic streptococcal infection",
+       "dose": "therapeutic dose",
+       "interval": "for at least 10 days"
+      }
+     ],
+     "source": "smpc-cefaclor-500",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Safety and efficacy have not been established in infants under one month."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "group": "Immediate-release capsules and suspension (formulary)",
+       "dose": "250 to 500 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "group": "Modified-release tablets (formulary)",
+       "dose": "500 mg",
+       "interval": "every 12 hours, clinically equivalent to 250 mg three times daily of the immediate-release form and not to 500 mg three times daily"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary carries the extended-release schedule that the capsule SmPC does not cover; its equivalence warning is quoted as it stands."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "Cefaclor may be given in the presence of impaired renal function, and under those conditions the dosage is usually unchanged; the SmPC refers to its special warnings for the cautions that apply.",
+     "source": "smpc-cefaclor-500",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "formulary": {
+     "value": [
+      {
+       "creatinine_clearance_ml_min": "mild to severe impairment",
+       "dose": "no dosage adjustment necessary; use with caution",
+       "interval": "unchanged"
+      },
+      {
+       "creatinine_clearance_ml_min": "end-stage renal disease on intermittent haemodialysis",
+       "dose": "supplement with 250 to 500 mg after dialysis, given after haemodialysis on dialysis days",
+       "interval": "as the usual schedule"
+      },
+      {
+       "creatinine_clearance_ml_min": "peritoneal dialysis",
+       "dose": "250 to 500 mg",
+       "interval": "every 8 hours"
+      },
+      {
+       "creatinine_clearance_ml_min": "children, GFR below 10 mL/min/1.73 m2",
+       "dose": "50% of the recommended dose",
+       "interval": "as the usual schedule"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage adjustment",
+     "note": "The formulary states the dialysis and paediatric figures the capsule SmPC does not."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Total absorption is the same whether cefaclor is given with or without food, but taken with food the peak concentration is 50 to 75% of the fasting value and appears about 45 minutes to an hour later.",
+     "source": "smpc-cefaclor-500",
+     "status": "verified",
+     "section": "5.2"
+    },
+    "method": {
+     "value": "Administered orally.",
+     "source": "smpc-cefaclor-500",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Rare reports of increased prothrombin time, with or without clinical bleeding, in patients taking cefaclor and warfarin together; regular monitoring of prothrombin time should be considered, with dose adjustment if necessary.",
+     "The renal excretion of cefaclor is inhibited by probenecid."
+    ],
+    "source": "smpc-cefaclor-500",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "3 years.",
+     "source": "smpc-cefaclor-500",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Store below 25 C. Store in the original package to protect from light.",
+     "source": "smpc-cefaclor-500",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-cefaclor-500",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 3,
-  "fields_verified": 39,
-  "fields_pending": 3,
+  "drugs": 4,
+  "fields_verified": 53,
+  "fields_pending": 4,
   "fields_no_data": 0,
   "fields_not_applicable": 0
  }
