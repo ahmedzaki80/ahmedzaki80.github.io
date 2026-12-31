@@ -147,6 +147,16 @@
    "url": "https://www.medicines.org.uk/emc/product/2976/smpc",
    "revision": "21/05/2026",
    "read": "2026-12-31"
+  },
+  "rcp-secnidazole-500": {
+   "type": "smpc",
+   "title": "FLAGENTYL 500 mg, comprimé pelliculé sécable (secnidazole) - Résumé des Caractéristiques du Produit",
+   "holder": "Sanofi Winthrop Industrie",
+   "pl": "French ANSM, RCP R0406075, CIP 34009 322 819 8 5",
+   "url": "https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0406075.htm",
+   "revision": "ANSM update 01/07/2023",
+   "read": "2026-12-31",
+   "note": "No UK SmPC exists for secnidazole, so this French RCP is the label used; the figures in the record are its translation. The RCP's own section 10 is left blank by the holder, so the ANSM update date is the revision date given here."
   }
  },
  "drug_order": [
@@ -163,7 +173,8 @@
   "roxithromycin",
   "spiramycin",
   "fosfomycin",
-  "rifaximin"
+  "rifaximin",
+  "secnidazole"
  ],
  "drugs": {
   "cephalexin": {
@@ -2889,13 +2900,195 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0
    }
+  },
+  "secnidazole": {
+   "id": "secnidazole",
+   "generic_name": "Secnidazole",
+   "atc": {
+    "value": "P01AB07",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antiprotozoal, nitroimidazole",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 500 mg and 1 g"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Urethritis and vaginitis due to Trichomonas vaginalis",
+     "Intestinal amoebiasis",
+     "Hepatic amoebiasis",
+     "Giardiasis"
+    ],
+    "source": "rcp-secnidazole-500",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The formulary entry lists bacterial vaginosis and trichomoniasis, with the instruction to treat partners at the same time; that is the formulary's statement, while the RCP's own indications above also cover amoebiasis and giardiasis."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Urethritis and vaginitis due to Trichomonas vaginalis",
+       "dose": "2 g",
+       "interval": "single dose, at the start of a meal"
+      },
+      {
+       "indication": "Symptomatic intestinal amoebiasis (histolytica form)",
+       "dose": "2 g",
+       "interval": "single dose, at the start of a meal"
+      },
+      {
+       "indication": "Asymptomatic intestinal amoebiasis (minuta and cystic forms)",
+       "dose": "the same daily dose",
+       "interval": "for 3 days"
+      },
+      {
+       "indication": "Hepatic amoebiasis",
+       "dose": "1.5 g per day",
+       "interval": "in one or more doses at the start of meals, for 5 days"
+      }
+     ],
+     "source": "rcp-secnidazole-500",
+     "status": "verified",
+     "section": "4.2",
+     "note": "At the suppurative stage of hepatic amoebiasis the RCP directs that secnidazole be given together with drainage of the pus or abscess."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Symptomatic intestinal amoebiasis",
+       "dose": "30 mg/kg per day",
+       "interval": "single dose, for one day"
+      },
+      {
+       "group": "Hepatic amoebiasis",
+       "dose": "30 mg/kg per day",
+       "interval": "in one or more doses at the start of meals, for 5 days"
+      },
+      {
+       "group": "Giardiasis",
+       "dose": "30 mg/kg per day",
+       "interval": "single dose, for one day"
+      }
+     ],
+     "source": "rcp-secnidazole-500",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The RCP gives these children's doses for amoebiasis and giardiasis only and states none for trichomoniasis in children."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "indication": "Bacterial vaginosis (formulary)",
+       "dose": "2 g",
+       "interval": "single dose"
+      },
+      {
+       "indication": "Trichomoniasis (formulary)",
+       "dose": "2 g",
+       "interval": "single dose, with sexual partners treated at the same time"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary's regimens, held beside the RCP because bacterial vaginosis is not among the RCP's own indications."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The RCP section read gives no renal dose adjustment for secnidazole; the formulary states no adjustment is needed, and that is recorded as the formulary's statement below rather than as the label's."
+    },
+    "formulary": {
+     "value": "No dosage adjustment is needed in renal impairment, and none in hepatic impairment.",
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage adjustment"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "The single dose is taken at the start of a meal.",
+     "source": "rcp-secnidazole-500",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "method": {
+     "value": "Oral route.",
+     "source": "rcp-secnidazole-500",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Disulfiram: delusional episodes and confusional states, so the combination is not advised.",
+     "Alcohol: an antabuse effect with heat, flushing, vomiting and tachycardia; alcoholic drinks and alcohol-containing medicines should be avoided.",
+     "Oral anticoagulants, described for warfarin: increased anticoagulant effect and bleeding risk through reduced hepatic catabolism, so the prothrombin time and INR should be checked more often and the anticoagulant dose adjusted during treatment and for 8 days after it stops."
+    ],
+    "source": "rcp-secnidazole-500",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "3 years.",
+     "source": "rcp-secnidazole-500",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Keep at a temperature not exceeding 30 C.",
+     "source": "rcp-secnidazole-500",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "rcp-secnidazole-500",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 13,
+    "fields_pending": 1,
+    "fields_no_data": 1,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 14,
-  "fields_verified": 188,
-  "fields_pending": 14,
-  "fields_no_data": 7,
+  "drugs": 15,
+  "fields_verified": 201,
+  "fields_pending": 15,
+  "fields_no_data": 8,
   "fields_not_applicable": 0
  }
 }
