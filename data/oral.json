@@ -100,6 +100,15 @@
    "revision": "December 2026",
    "read": "2026-12-31",
    "note": "No UK or Irish SmPC for cefdinir was found, so the FDA label is the document used."
+  },
+  "smpc-erythromycin-250": {
+   "type": "uk_smpc",
+   "title": "Erythromycin 250 mg Gastro-resistant Tablets - Summary of Product Characteristics",
+   "holder": "Brown & Burk UK Ltd",
+   "pl": "PL 25298/0036",
+   "url": "https://www.medicines.org.uk/emc/product/10659/smpc",
+   "revision": "13/05/2025",
+   "read": "2026-12-31"
   }
  },
  "drug_order": [
@@ -111,7 +120,8 @@
   "doxycycline",
   "nitrofurantoin",
   "cefprozil",
-  "cefdinir"
+  "cefdinir",
+  "erythromycin"
  ],
  "drugs": {
   "cephalexin": {
@@ -1995,13 +2005,195 @@
     "fields_no_data": 1,
     "fields_not_applicable": 0
    }
+  },
+  "erythromycin": {
+   "id": "erythromycin",
+   "generic_name": "Erythromycin",
+   "atc": {
+    "value": "J01FA01 (systemic); D10AF02 (topical)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, macrolide",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 250 mg and 500 mg (gastro-resistant tablet for the 250 mg)",
+     "Powder for oral suspension 125 mg/5 mL, 200 mg/5 mL, 250 mg/5 mL and 400 mg/5 mL",
+     "Topical gel, ointment, solution and lotion 2%"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths",
+    "note": "The topical presentations are listed for completeness; this record covers the oral drug."
+   },
+   "indications": {
+    "value": [
+     "Upper respiratory tract infections: tonsillitis, peritonsillar abscess, pharyngitis, laryngitis, sinusitis, secondary infection in influenza and the common cold",
+     "Lower respiratory tract infections: tracheitis, acute and chronic bronchitis, pneumonia including lobar, bronchopneumonia and primary atypical pneumonia, bronchiectasis, Legionnaires' disease",
+     "Ear infections: otitis media and otitis externa, mastoiditis",
+     "Eye infections: blepharitis",
+     "Oral infections: gingivitis, Vincent's angina",
+     "Skin and soft tissue infections: boils and carbuncles, paronychia, abscesses, pustular acne, impetigo, cellulitis, erysipelas",
+     "Gastro-intestinal infections: cholecystitis, staphylococcal enterocolitis",
+     "Prophylaxis: before and after operation or trauma, burns, and rheumatic fever"
+    ],
+    "source": "smpc-erythromycin-250",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states the drug is for prophylaxis and treatment of infection caused by erythromycin-sensitive organisms. The formulary entry adds bowel decontamination with neomycin before colorectal surgery, which is the formulary's use."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Mild to moderate infection, adults and children over 8 years",
+       "dose": "2 g daily",
+       "interval": "in divided doses"
+      },
+      {
+       "indication": "Severe infection",
+       "dose": "up to 4 g daily",
+       "interval": "in divided doses"
+      }
+     ],
+     "source": "smpc-erythromycin-250",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Elderly patients: no special dosage recommendations."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children 2 to 8 years, mild to moderate infection",
+       "dose": "1 g daily",
+       "interval": "in divided doses"
+      },
+      {
+       "group": "Infants and babies, mild to moderate infection",
+       "dose": "500 mg daily",
+       "interval": "in divided doses"
+      },
+      {
+       "group": "Severe infection in either group",
+       "dose": "the dose may be doubled",
+       "interval": "in divided doses"
+      }
+     ],
+     "source": "smpc-erythromycin-250",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The SmPC directs younger children to the suspension."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "group": "Erythromycin base or stearate (formulary)",
+       "dose": "250 to 500 mg",
+       "interval": "every 6 to 12 hours, to a maximum of 4 g daily"
+      },
+      {
+       "group": "Erythromycin ethylsuccinate (formulary)",
+       "dose": "400 to 800 mg",
+       "interval": "every 6 to 12 hours, to a maximum of 4 g daily"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary also states that, because of differences in absorption, 400 mg of the ethylsuccinate gives the same serum levels as 250 mg of the base or stearate. Held beside the SmPC because the two express the dose differently: daily totals there, per-dose ranges by salt here."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The SmPC section read gives no renal dose adjustment for erythromycin, and none is recorded rather than inferred from another macrolide."
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": null,
+     "source": null,
+     "status": "no_data",
+     "note": "The SmPC section read states no food instruction for this gastro-resistant tablet; the formulary states none either, so no food rule is recorded."
+    },
+    "method": {
+     "value": "Swallow whole with a glass of water. Do not crush or chew.",
+     "source": "smpc-erythromycin-250",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Serum concentrations of many drugs metabolised by cytochrome P450 may rise: acenocoumarol, alfentanil, astemizole, bromocriptine, carbamazepine, cilostazol, ciclosporin, digoxin, dihydroergotamine, disopyramide, ergotamine, hexobarbitone, methylprednisolone, midazolam, omeprazole, phenytoin, quinidine, rifabutin, sildenafil, tacrolimus, terfenadine, domperidone, ivabradine, theophylline, triazolam, valproate, vinblastine and the antifungals fluconazole, ketoconazole and itraconazole; monitoring and dose adjustment may be needed, and particular care is required with drugs that prolong the QTc interval.",
+     "CYP3A4 inducers such as rifampicin, phenytoin, carbamazepine, phenobarbital and St John's wort may lower erythromycin levels; erythromycin should not be used during, and for two weeks after, treatment with an inducer.",
+     "Contraindicated with the HMG-CoA reductase inhibitors lovastatin and simvastatin, and with lomitapide.",
+     "Caution with systemic and inhaled corticosteroids metabolised by CYP3A.",
+     "Some antibiotics may in rare cases reduce the effect of combined oral contraceptives.",
+     "Terfenadine, astemizole, ivabradine and pimozide metabolism is significantly altered, with rare serious cardiovascular events including torsade de pointes; ergotamine and dihydroergotamine have caused acute ergot toxicity; cisapride levels rise with the same risk.",
+     "In vitro antagonism with bactericidal beta-lactams, and erythromycin antagonises clindamycin, lincomycin, chloramphenicol, streptomycin, the tetracyclines and colistin.",
+     "Oral anticoagulants such as warfarin and rivaroxaban: increased anticoagulant effect has been reported.",
+     "Triazolam, midazolam and related benzodiazepines: clearance falls.",
+     "Theophylline levels may rise at high doses, while erythromycin levels may fall.",
+     "Colchicine toxicity has been reported; verapamil has caused hypotension, bradyarrhythmia and lactic acidosis; cimetidine may raise erythromycin levels; zopiclone clearance falls.",
+     "Caution with hydroxychloroquine or chloroquine because of the QT risk."
+    ],
+    "source": "smpc-erythromycin-250",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "24 months in the tablet container; 30 months in the blister.",
+     "source": "smpc-erythromycin-250",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Do not store above 25 C. In the tablet container, keep the container tightly closed and store in the original container; in the blister, store in the original package.",
+     "source": "smpc-erythromycin-250",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-erythromycin-250",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 11,
+    "fields_pending": 1,
+    "fields_no_data": 2,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 9,
-  "fields_verified": 123,
-  "fields_pending": 9,
-  "fields_no_data": 2,
+  "drugs": 10,
+  "fields_verified": 134,
+  "fields_pending": 10,
+  "fields_no_data": 4,
   "fields_not_applicable": 0
  }
 }
