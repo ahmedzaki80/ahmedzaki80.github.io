@@ -109,6 +109,16 @@
    "url": "https://www.medicines.org.uk/emc/product/10659/smpc",
    "revision": "13/05/2025",
    "read": "2026-12-31"
+  },
+  "smpc-roxithromycin-150": {
+   "type": "smpc",
+   "title": "Roximstad 150 mg and 300 mg film-coated tablets (roxithromycin) - Summary of Product Characteristics",
+   "holder": "Stada Arzneimittel AG",
+   "pl": "Swedish MPA 150 mg 16952, 300 mg 16953",
+   "url": "https://docetp.mpa.se/LMF/Roximstad%20film-coated%20tablet%20ENG%20SmPC_09001bee807a8341.pdf",
+   "revision": "19 November 2020",
+   "read": "2026-12-31",
+   "note": "No UK SmPC exists for roxithromycin, so this approved European SmPC from the Swedish MPA is the label used."
   }
  },
  "drug_order": [
@@ -121,7 +131,8 @@
   "nitrofurantoin",
   "cefprozil",
   "cefdinir",
-  "erythromycin"
+  "erythromycin",
+  "roxithromycin"
  ],
  "drugs": {
   "cephalexin": {
@@ -2187,12 +2198,180 @@
     "fields_no_data": 2,
     "fields_not_applicable": 0
    }
+  },
+  "roxithromycin": {
+   "id": "roxithromycin",
+   "generic_name": "Roxithromycin",
+   "atc": {
+    "value": "J01FA06",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, macrolide (semi-synthetic)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 100 mg, 150 mg and 300 mg"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Community-acquired pneumonia, in particular caused by Mycoplasma pneumoniae, Chlamydophila psittaci (ornithosis) or Chlamydophila pneumoniae (TWAR)",
+     "Tonsillitis, pharyngitis and acute otitis media in patients with hypersensitivity to beta-lactam antibiotics, or when such treatment is considered unsuitable for other reasons",
+     "Urogenital infections caused by Chlamydia trachomatis",
+     "Skin and soft tissue infections such as furunculosis, pyodermia, impetigo and erysipelas, in patients with hypersensitivity to beta-lactams or when such treatment is unsuitable for other reasons"
+    ],
+    "source": "smpc-roxithromycin-150",
+    "status": "verified",
+    "section": "4.1",
+    "note": "The SmPC states the drug is for infection due to roxithromycin-susceptible organisms and directs the prescriber to national guidance on resistance. The formulary entry additionally lists dental infections, acute bronchitis and acute exacerbations of chronic bronchitis and non-gonococcal urethritis."
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Normal dosage",
+       "dose": "150 mg",
+       "interval": "twice daily, every 12 hours"
+      },
+      {
+       "indication": "Pneumonia",
+       "dose": "300 mg",
+       "interval": "once daily"
+      }
+     ],
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The tablet is taken at least 15 minutes before a meal to ensure maximal absorption. No change is needed in the elderly or in renal insufficiency."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Children over 40 kg",
+       "dose": "the adult dose",
+       "interval": "as for adults"
+      },
+      {
+       "group": "Children under 40 kg",
+       "dose": "not recommended for this tablet",
+       "interval": "—"
+      }
+     ],
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The tablets are not suitable for children under 6 years, for whom other forms are available. The formulary gives a general children's dose of 5 to 8 mg/kg per day in two divided doses for other presentations; it is recorded here as the formulary's figure, not as this tablet's."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "group": "Formulary adult dose",
+       "dose": "300 mg once daily, or 150 mg twice daily",
+       "interval": "usually five to ten days, depending on the indication and clinical response"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "Held beside the SmPC because the formulary states the course length, which the SmPC section read does not."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "No change in dosage is necessary in renal insufficiency.",
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "hepatic": {
+     "value": "Use with caution in mild to moderate hepatic insufficiency. Not recommended in severe hepatic insufficiency; if use is essential, half of the usual daily dose, 150 mg, may be given, with liver function monitored regularly and treatment stopped if the parameters deteriorate.",
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "elderly": {
+     "value": "No change in dosage is necessary.",
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Take the tablet at least 15 minutes before a meal, to ensure maximal absorption.",
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "method": {
+     "value": "For oral use.",
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Roxithromycin is a weak inhibitor of CYP3A4, increasing midazolam AUC by 47%; a clinically relevant inhibition cannot be excluded in some people.",
+     "Co-administration of cisapride, ergot alkaloid derivatives, pimozide, astemizole and terfenadine is contraindicated, and caution is needed with other narrow-therapeutic-window CYP3A substrates.",
+     "The SmPC records QT prolongation and torsades de pointes with astemizole, cisapride and pimozide when their levels rise, and states that the potential for interaction with roxithromycin cannot be ruled out."
+    ],
+    "source": "smpc-roxithromycin-150",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "5 years.",
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Do not store above 30 C.",
+     "source": "smpc-roxithromycin-150",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-roxithromycin-150",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 15,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 10,
-  "fields_verified": 134,
-  "fields_pending": 10,
+  "drugs": 11,
+  "fields_verified": 149,
+  "fields_pending": 11,
   "fields_no_data": 4,
   "fields_not_applicable": 0
  }
