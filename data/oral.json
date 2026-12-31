@@ -184,6 +184,16 @@
       "url": "https://www.ema.europa.eu/en/documents/product-information/sivextro-epar-product-information_en.pdf",
       "read": "2026-12-31",
       "note": "European Medicines Agency product information, PDF. Section 4.1 in the text extracted here names the powder for concentrate for solution for infusion; the oral presentations share the active substance and section 4.2 gives the oral dosing, which is what this record keeps."
+    },
+    "ie-spc-oxytetracycline-250": {
+      "type": "ie_spc",
+      "title": "Oxytetracycline 250 mg Tablets - Summary of Product Characteristics (Irish Medicines Board authorisation)",
+      "holder": "Clonmel Healthcare Limited",
+      "pl": "PA0126/032/001",
+      "url": "https://assets.hpra.ie/products/Human/14865/LicenseSPC_PA0126-032-001_12072008021645.pdf",
+      "revision": "authorisation dated 28/03/2008; SPC as printed 12/07/2008",
+      "read": "2026-12-31",
+      "note": "Irish HPRA-published SPC, PDF. No current UK SmPC for oxytetracycline tablets was found, so this approved label is the document used; the record says so rather than presenting it as current UK wording."
     }
   },
   "drug_order": [
@@ -204,7 +214,8 @@
     "secnidazole",
     "cotrimoxazole",
     "phenoxymethylpenicillin",
-    "tedizolid"
+    "tedizolid",
+    "oxytetracycline"
   ],
   "drugs": {
     "cephalexin": {
@@ -3596,13 +3607,160 @@
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
+    },
+    "oxytetracycline": {
+      "id": "oxytetracycline",
+      "generic_name": "Oxytetracycline",
+      "atc": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label as read here does not print an ATC code, so none is recorded rather than supplied from elsewhere."
+      },
+      "drug_class": {
+        "value": "Antibiotic, tetracycline",
+        "source": "ie-spc-oxytetracycline-250",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications and label heading"
+      },
+      "forms": {
+        "value": [
+          "250 mg tablets (oxytetracycline equivalent to 250 mg oxytetracycline dihydrate)"
+        ],
+        "source": "ie-spc-oxytetracycline-250",
+        "status": "verified",
+        "section": "2. Qualitative and quantitative composition"
+      },
+      "indications": {
+        "value": [
+          "Infections due to sensitive micro-organisms: acute and chronic bronchitis including prophylaxis of acute exacerbations, broncho-pneumonia",
+          "Atypical pneumonia caused by Mycoplasma pneumoniae, infected bronchiectasis, bronchiolitis",
+          "Otitis media, Vincent's angina",
+          "Urinary tract infections, non-gonococcal urethritis",
+          "Gastro-intestinal and biliary tract infections, soft-tissue infections, post-partum endometritis",
+          "Meningitis, endocarditis caused by rickettsiae or anaerobic streptococci",
+          "Acne vulgaris, gonorrhoea and syphilis where penicillin is unsuitable, granuloma inguinale, chancroid",
+          "Brucellosis usually with streptomycin, cholera, amoebiasis as an adjunct, typhus and Q fever, psittacosis, lymphogranuloma venereum, trachoma to supplement topical therapy"
+        ],
+        "source": "ie-spc-oxytetracycline-250",
+        "status": "verified",
+        "section": "4.1 Therapeutic indications"
+      },
+      "dosing": {
+        "adult": {
+          "value": [
+            {
+              "indication": "Most infections",
+              "dose": "250 mg or 500 mg",
+              "interval": "every six hours for five to ten days"
+            },
+            {
+              "indication": "Respiratory infections such as acute exacerbation of bronchitis and pneumonia caused by mycoplasma",
+              "dose": "500 mg",
+              "interval": "four times daily"
+            },
+            {
+              "indication": "Prophylaxis of respiratory infections",
+              "dose": "250 mg",
+              "interval": "two or three times daily"
+            },
+            {
+              "indication": "Gonorrhoea, syphilis, brucellosis and most diseases associated with tropical regions",
+              "dose": "total daily dose usually two or three grams, rarely more",
+              "interval": "continued at least two days after symptoms subside"
+            }
+          ],
+          "source": "ie-spc-oxytetracycline-250",
+          "status": "verified",
+          "section": "4.2 Posology, adults"
+        },
+        "paediatric": {
+          "value": [
+            {
+              "group": "Children under 12 years",
+              "dose": "not recommended unless considered essential by the physician",
+              "interval": ""
+            }
+          ],
+          "source": "ie-spc-oxytetracycline-250",
+          "status": "verified",
+          "section": "4.2 Posology, children"
+        }
+      },
+      "renal": {
+        "label": {
+          "value": "Use in patients with advanced renal insufficiency is contraindicated. In renal insufficiency the tetracyclines should be given with great caution and the dosage may require reduction.",
+          "source": "ie-spc-oxytetracycline-250",
+          "status": "verified",
+          "section": "4.3 Contraindications and 4.4 Special warnings"
+        },
+        "institutional": {
+          "value": null,
+          "source": null,
+          "status": "not_supplied",
+          "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+        }
+      },
+      "administration": {
+        "method": {
+          "value": "Oral.",
+          "source": "ie-spc-oxytetracycline-250",
+          "status": "verified",
+          "section": "4.2 Route of administration"
+        },
+        "food": {
+          "value": "Absorption is reduced in the presence of milk or antacids containing divalent or trivalent metallic ions.",
+          "source": "ie-spc-oxytetracycline-250",
+          "status": "verified",
+          "section": "4.2 Posology and method of administration"
+        }
+      },
+      "interactions": {
+        "value": [
+          "Absorption is reduced by milk and by antacids containing divalent or trivalent metallic ions.",
+          "Tetracyclines should be given with great caution in patients receiving potentially hepatotoxic drugs, with careful monitoring of dosage by serum levels."
+        ],
+        "source": "ie-spc-oxytetracycline-250",
+        "status": "verified",
+        "section": "4.2 and 4.4"
+      },
+      "stability": {
+        "shelf_life": {
+          "value": "3 years.",
+          "source": "ie-spc-oxytetracycline-250",
+          "status": "verified",
+          "section": "6.3 Shelf life"
+        },
+        "storage": {
+          "value": "Do not store above 25 degrees Celsius. Keep the container tightly closed.",
+          "source": "ie-spc-oxytetracycline-250",
+          "status": "verified",
+          "section": "6.4 Special precautions for storage"
+        }
+      },
+      "egyptian_products": {
+        "value": null,
+        "source": null,
+        "status": "pending",
+        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+      },
+      "references": [
+        "ie-spc-oxytetracycline-250"
+      ],
+      "last_verified": "2026-12-31",
+      "verification": {
+        "fields_verified": 11,
+        "fields_pending": 1,
+        "fields_no_data": 1,
+        "fields_not_applicable": 0
+      }
     }
   },
   "summary": {
-    "drugs": 18,
-    "fields_verified": 238,
-    "fields_pending": 18,
-    "fields_no_data": 10,
+    "drugs": 19,
+    "fields_verified": 249,
+    "fields_pending": 19,
+    "fields_no_data": 11,
     "fields_not_applicable": 0
   }
 }
