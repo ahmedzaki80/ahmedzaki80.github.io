@@ -54,13 +54,24 @@
    "url": "https://www.medicines.org.uk/emc/product/15784/smpc",
    "revision": "03/12/2025",
    "read": "2026-12-31"
+  },
+  "smpc-cefpodoxime-100": {
+   "type": "smpc",
+   "title": "Cefodox 100 mg film-coated tablets (cefpodoxime proxetil) - Summary of Product Characteristics",
+   "holder": "Sanofi-Aventis Ireland Limited",
+   "pl": "PA0540/033/002",
+   "url": "https://assets.hpra.ie/products/Human/17937/LicenseSPC_PA0540-033-002_30092015132149.pdf",
+   "revision": "March 2014",
+   "read": "2026-12-31",
+   "note": "Irish HPRA SmPC. No current UK SmPC for a cefpodoxime tablet was found, so this approved European SPC is the label used."
   }
  },
  "drug_order": [
   "cephalexin",
   "amoxicillin",
   "cefixime",
-  "cefaclor"
+  "cefaclor",
+  "cefpodoxime"
  ],
  "drugs": {
   "cephalexin": {
@@ -887,12 +898,242 @@
     "fields_no_data": 0,
     "fields_not_applicable": 0
    }
+  },
+  "cefpodoxime": {
+   "id": "cefpodoxime",
+   "generic_name": "Cefpodoxime",
+   "atc": {
+    "value": "J01DD13",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "drug_class": {
+    "value": "Antibiotic, cephalosporin (third generation)",
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Pharmacological category"
+   },
+   "last_verified": "2026-12-31",
+   "forms": {
+    "value": [
+     "Tablet 100 mg and 200 mg (cefpodoxime proxetil)",
+     "Powder for oral suspension 50 mg/5 mL and 100 mg/5 mL"
+    ],
+    "source": "enf2023",
+    "status": "verified",
+    "section": "Dosage form/strengths"
+   },
+   "indications": {
+    "value": [
+     "Upper respiratory tract infections caused by sensitive organisms, including sinusitis; in tonsillitis and pharyngitis reserved for recurrent or chronic infection where the organism is known or suspected to be resistant to commonly used antibiotics",
+     "Lower respiratory tract infections, including acute bronchitis, relapses or exacerbations of chronic bronchitis, and bacterial pneumonia including in patients compromised by other illness",
+     "Upper and lower urinary tract infections, including cystitis and acute pyelonephritis",
+     "Skin and soft tissue infections",
+     "Uncomplicated gonococcal urethritis"
+    ],
+    "source": "smpc-cefpodoxime-100",
+    "status": "verified",
+    "section": "4.1"
+   },
+   "dosing": {
+    "adult": {
+     "value": [
+      {
+       "indication": "Sinusitis",
+       "dose": "200 mg",
+       "interval": "twice daily, morning and evening"
+      },
+      {
+       "indication": "Pharyngitis and tonsillitis",
+       "dose": "100 mg",
+       "interval": "twice daily"
+      },
+      {
+       "indication": "Other upper respiratory tract infections",
+       "dose": "100 mg",
+       "interval": "twice daily"
+      },
+      {
+       "indication": "Lower respiratory tract infections, including acute bronchitis, exacerbations of chronic bronchitis and bacterial pneumonia",
+       "dose": "100 to 200 mg, depending on the severity",
+       "interval": "twice daily"
+      },
+      {
+       "indication": "Uncomplicated lower urinary tract infection",
+       "dose": "100 mg",
+       "interval": "twice daily"
+      },
+      {
+       "indication": "Uncomplicated upper urinary tract infection",
+       "dose": "200 mg",
+       "interval": "twice daily"
+      },
+      {
+       "indication": "Uncomplicated gonococcal urethritis",
+       "dose": "200 mg",
+       "interval": "single dose"
+      },
+      {
+       "indication": "Skin and soft tissue infection",
+       "dose": "200 mg",
+       "interval": "twice daily"
+      }
+     ],
+     "source": "smpc-cefpodoxime-100",
+     "status": "verified",
+     "section": "4.2",
+     "note": "Tablets are taken during meals with some liquid, for optimum absorption. In the elderly, no change is needed provided renal function is normal."
+    },
+    "paediatric": {
+     "value": [
+      {
+       "group": "Infants, children and adolescents, susceptible mild to moderate infection (formulary)",
+       "dose": "5 mg/kg per dose, usual maximum 200 mg per dose",
+       "interval": "every 12 hours"
+      },
+      {
+       "group": "Children 12 years and over, bacterial exacerbation of chronic bronchitis (formulary)",
+       "dose": "200 mg",
+       "interval": "every 12 hours for 10 days"
+      },
+      {
+       "group": "Otitis media, 2 months to 12 years (formulary)",
+       "dose": "5 mg/kg per dose, maximum 200 mg per dose",
+       "interval": "every 12 hours, with the course length set by age and severity"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosing: Pediatric",
+     "note": "The tablet SmPC states that children are treated with the separate paediatric presentation and refers to its own prescribing information, so the children's figures here are the formulary's."
+    },
+    "formulary_adult": {
+     "value": [
+      {
+       "indication": "Acute exacerbation of chronic obstructive pulmonary disease",
+       "dose": "200 mg",
+       "interval": "twice daily for 3 to 7 days"
+      },
+      {
+       "indication": "Acute otitis media",
+       "dose": "200 mg",
+       "interval": "twice daily for 5 to 7 days, or 10 days in severe infection"
+      },
+      {
+       "indication": "Community-acquired pneumonia, outpatient",
+       "dose": "200 mg",
+       "interval": "twice daily as part of a combination regimen, for a minimum of 5 days"
+      },
+      {
+       "indication": "Acute bacterial rhinosinusitis",
+       "dose": "200 mg",
+       "interval": "twice daily for 5 to 7 days"
+      },
+      {
+       "indication": "Skin and soft tissue infection",
+       "dose": "400 mg",
+       "interval": "every 12 hours for 7 to 14 days"
+      },
+      {
+       "indication": "Group A streptococcal pharyngitis",
+       "dose": "100 mg",
+       "interval": "twice daily for 5 to 10 days"
+      },
+      {
+       "indication": "Acute uncomplicated cystitis",
+       "dose": "100 mg",
+       "interval": "twice daily for 5 to 7 days"
+      }
+     ],
+     "source": "enf2023",
+     "status": "verified",
+     "section": "Dosage Regimen",
+     "note": "The formulary's indication-by-indication regimens with their durations, held beside the SmPC doses because the SmPC gives the unit dose per indication and the formulary gives the course length."
+    }
+   },
+   "renal": {
+    "label": {
+     "value": "The dose does not need modification when creatinine clearance exceeds 40 mL/min. Below that, pharmacokinetic studies show an increase in elimination half-life and peak plasma concentration, so the dose should be adjusted appropriately. The unit dose is either 100 mg or 200 mg depending on the type of infection.",
+     "source": "smpc-cefpodoxime-100",
+     "status": "verified",
+     "section": "4.2",
+     "note": "The SmPC does not print creatinine clearance bands for the adjustment below 40 mL/min, and none is recorded here rather than inferred."
+    },
+    "hepatic": {
+     "value": "The dose does not require modification in hepatic impairment.",
+     "source": "smpc-cefpodoxime-100",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "institutional": {
+     "value": null,
+     "source": null,
+     "status": "not_supplied",
+     "note": "No institutional protocol has been supplied. The label figures above are not copied into this slot."
+    }
+   },
+   "administration": {
+    "food": {
+     "value": "Tablets should be taken during meals with some liquid, for optimum absorption.",
+     "source": "smpc-cefpodoxime-100",
+     "status": "verified",
+     "section": "4.2"
+    },
+    "method": {
+     "value": "Oral, as film-coated tablets; children are treated with the separate paediatric presentation.",
+     "source": "smpc-cefpodoxime-100",
+     "status": "verified",
+     "section": "4.2"
+    }
+   },
+   "interactions": {
+    "value": [
+     "Antacids and histamine H2-antagonists reduce the bioavailability of cefpodoxime by about 30%, so drugs that raise gastric pH should be taken 2 or 3 hours after cefpodoxime; a fall in gastric pH (pentagastrin) increases bioavailability.",
+     "Probenecid reduces the excretion of cephalosporins.",
+     "Cephalosporins potentially enhance the anticoagulant effect of coumarins and reduce the contraceptive effect of oestrogens.",
+     "Isolated cases of a positive Coombs test have been reported with cephalosporins."
+    ],
+    "source": "smpc-cefpodoxime-100",
+    "status": "verified",
+    "section": "4.5"
+   },
+   "stability": {
+    "shelf_life": {
+     "value": "3 years.",
+     "source": "smpc-cefpodoxime-100",
+     "status": "verified",
+     "section": "6.3"
+    },
+    "storage": {
+     "value": "Do not store above 25 C.",
+     "source": "smpc-cefpodoxime-100",
+     "status": "verified",
+     "section": "6.4"
+    }
+   },
+   "egyptian_products": {
+    "value": [],
+    "source": null,
+    "status": "pending",
+    "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+   },
+   "references": [
+    "smpc-cefpodoxime-100",
+    "enf2023"
+   ],
+   "verification": {
+    "fields_verified": 14,
+    "fields_pending": 1,
+    "fields_no_data": 0,
+    "fields_not_applicable": 0
+   }
   }
  },
  "summary": {
-  "drugs": 4,
-  "fields_verified": 53,
-  "fields_pending": 4,
+  "drugs": 5,
+  "fields_verified": 67,
+  "fields_pending": 5,
   "fields_no_data": 0,
   "fields_not_applicable": 0
  }
