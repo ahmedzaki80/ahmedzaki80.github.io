@@ -961,6 +961,16 @@
       "revision": "emc last updated 26 Apr 2024",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the cefuroxime infusion label, not from this one; the oral ester and the intravenous salt are different products and their figures are not interchangeable."
+    },
+    "smpc-co-amoxiclav-500-125-oral": {
+      "type": "uk_smpc",
+      "title": "Co-amoxiclav 500 mg/125 mg film-coated tablets - Summary of Product Characteristics",
+      "holder": "Milpharm Limited",
+      "pl": "PL 16363/0603",
+      "url": "https://www.medicines.org.uk/emc/product/4078/smpc",
+      "revision": "emc last updated 14 Sep 2026",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
     }
   },
   "drug_order": [
@@ -17501,10 +17511,97 @@
         ]
       },
       "verification": {
-        "fields_verified": 17,
-        "fields_pending": 0,
+        "fields_verified": 25,
+        "fields_pending": 1,
         "fields_no_data": 0,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Co-amoxiclav 500 mg/125 mg film-coated tablets (Milpharm Limited)",
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "500 mg/125 mg film-coated tablets"
+          ],
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Adults and children of 40 kg or more",
+              "regimen": "one 500 mg/125 mg tablet three times a day, which is a total daily dose of 1500 mg amoxicillin with 375 mg clavulanic acid"
+            },
+            {
+              "indication": "Duration",
+              "regimen": "determined by the patient's response; some infections such as osteomyelitis need longer, and treatment should not be extended beyond 14 days without review"
+            }
+          ],
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults and children of 40 kg or more",
+          "note": "The label states that if a higher daily dose of amoxicillin is needed, another preparation should be chosen rather than giving unnecessarily high daily doses of clavulanic acid, and that the tablets cannot be divided, so children under 25 kg must not be given them."
+        },
+        "administration": {
+          "value": "For oral use. Co-amoxiclav should be administered with a meal to minimise potential gastrointestinal intolerance. Therapy can be started parenterally according to the intravenous formulation's SmPC and continued with an oral preparation.",
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "Taken with a meal to minimise potential gastrointestinal intolerance.",
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "renal": {
+          "value": [
+            {
+              "creatinine_clearance_ml_min": "above 30",
+              "dose": "no adjustment in dose required"
+            },
+            {
+              "creatinine_clearance_ml_min": "10 to 30",
+              "dose": "500 mg/125 mg twice daily"
+            },
+            {
+              "creatinine_clearance_ml_min": "below 10",
+              "dose": "500 mg/125 mg once daily"
+            },
+            {
+              "creatinine_clearance_ml_min": "haemodialysis",
+              "dose": "500 mg/125 mg every 24 hours, plus 500 mg/125 mg during dialysis, repeated at the end of dialysis"
+            }
+          ],
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "4.2 Renal impairment, adults and children of 40 kg or more",
+          "note": "Dose adjustments are based on the maximum recommended level of amoxicillin, as the label states."
+        },
+        "hepatic": {
+          "value": "Dose with caution and monitor hepatic function at regular intervals.",
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "4.2 Hepatic impairment",
+          "note": "The label also lists a history of jaundice or hepatic impairment due to amoxicillin/clavulanic acid among the contraindications."
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral tablets as well as the infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-co-amoxiclav-500-125-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "cefoperazone-sulbactam": {
@@ -24136,8 +24233,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 851,
-    "fields_pending": 38,
+    "fields_verified": 859,
+    "fields_pending": 39,
     "fields_no_data": 25,
     "fields_not_applicable": 0
   },
