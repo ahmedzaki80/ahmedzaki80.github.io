@@ -941,6 +941,16 @@
       "revision": "emc last updated 02 Oct 2026",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
+    },
+    "smpc-moxifloxacin-400-oral": {
+      "type": "uk_smpc",
+      "title": "Avelox 400 mg film-coated tablets - Summary of Product Characteristics",
+      "holder": "Bayer plc",
+      "pl": "PL 00010/0291",
+      "url": "https://www.medicines.org.uk/emc/product/6771/smpc",
+      "revision": "emc last updated 05 Jun 2024",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
     }
   },
   "drug_order": [
@@ -20017,10 +20027,93 @@
         ]
       },
       "verification": {
-        "fields_verified": 16,
-        "fields_pending": 0,
+        "fields_verified": 25,
+        "fields_pending": 1,
         "fields_no_data": 0,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Avelox 400 mg film-coated tablets (Bayer plc)",
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "400 mg film-coated tablets"
+          ],
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Acute exacerbation of chronic obstructive pulmonary disease, including bronchitis",
+              "regimen": "400 mg once daily for 5 to 10 days"
+            },
+            {
+              "indication": "Community acquired pneumonia",
+              "regimen": "400 mg once daily for 10 days"
+            },
+            {
+              "indication": "Acute bacterial sinusitis",
+              "regimen": "400 mg once daily for 7 days"
+            },
+            {
+              "indication": "Mild to moderate pelvic inflammatory disease",
+              "regimen": "400 mg once daily for 14 days"
+            }
+          ],
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults",
+          "note": "One 400 mg film-coated tablet once daily is the recommended dose. The tablets have been studied in clinical trials for up to 14 days, and the label states the recommended dose and the duration for the indication should not be exceeded."
+        },
+        "administration": {
+          "value": "The film-coated tablet should be swallowed whole with sufficient liquid and may be taken independent of meals.",
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "Moxifloxacin has no clinically relevant interaction with food, including dairy products.",
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "4.5 Interaction with food"
+        },
+        "renal": {
+          "value": "No adjustment of dosage is required in patients with mild to severely impaired renal function, or in patients on chronic dialysis, that is haemodialysis and continuous ambulatory peritoneal dialysis.",
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "4.2 Renal/hepatic impairment"
+        },
+        "hepatic": {
+          "value": "No adjustment is stated for mild to moderate impairment; the label says there are insufficient data in patients with impaired liver function, and impaired liver function is among the contraindications.",
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "4.2 Renal/hepatic impairment and 4.3 Contraindications",
+          "note": "Kept as the label words it: an absence of data rather than a dose."
+        },
+        "sequential": {
+          "value": "In clinical studies of sequential therapy most patients switched from intravenous to oral therapy within 4 days for community-acquired pneumonia and within 6 days for complicated skin and skin structure infections; the recommended total duration is 7 to 14 days and 7 to 21 days respectively.",
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "4.2 Sequential (intravenous followed by oral) therapy"
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral tablets as well as the infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are never merged.",
+          "source": "smpc-moxifloxacin-400-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "azithromycin": {
@@ -23927,8 +24020,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 834,
-    "fields_pending": 36,
+    "fields_verified": 843,
+    "fields_pending": 37,
     "fields_no_data": 25,
     "fields_not_applicable": 0
   },
