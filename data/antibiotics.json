@@ -951,6 +951,16 @@
       "revision": "emc last updated 05 Jun 2024",
       "read": "2026-12-31",
       "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the infusion label, not from this one."
+    },
+    "smpc-cefuroxime-axetil-250-oral": {
+      "type": "uk_smpc",
+      "title": "Zinnat Tablets 250mg (cefuroxime axetil) - Summary of Product Characteristics",
+      "holder": "Sandoz Pharmaceuticals d.d.",
+      "pl": "PL 48870/0044",
+      "url": "https://www.medicines.org.uk/emc/product/3810/smpc",
+      "revision": "emc last updated 26 Apr 2024",
+      "read": "2026-12-31",
+      "note": "The oral tablet label, read for the oral block of this record. The intravenous figures in this record come from the cefuroxime infusion label, not from this one; the oral ester and the intravenous salt are different products and their figures are not interchangeable."
     }
   },
   "drug_order": [
@@ -18182,10 +18192,116 @@
         ]
       },
       "verification": {
-        "fields_verified": 13,
-        "fields_pending": 0,
+        "fields_verified": 21,
+        "fields_pending": 1,
         "fields_no_data": 0,
         "fields_not_applicable": 0
+      },
+      "oral": {
+        "label": {
+          "value": "Zinnat Tablets 250mg (cefuroxime axetil) (Sandoz Pharmaceuticals d.d.)",
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "1. Name of the medicinal product"
+        },
+        "forms": {
+          "value": [
+            "250 mg film-coated tablets (cefuroxime axetil)"
+          ],
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "3. Pharmaceutical form"
+        },
+        "dose_adult": {
+          "value": [
+            {
+              "indication": "Acute tonsillitis and pharyngitis, acute bacterial sinusitis",
+              "regimen": "250 mg twice daily"
+            },
+            {
+              "indication": "Acute otitis media",
+              "regimen": "500 mg twice daily"
+            },
+            {
+              "indication": "Acute exacerbations of chronic bronchitis",
+              "regimen": "500 mg twice daily"
+            },
+            {
+              "indication": "Cystitis",
+              "regimen": "250 mg twice daily"
+            },
+            {
+              "indication": "Pyelonephritis",
+              "regimen": "250 mg twice daily"
+            },
+            {
+              "indication": "Uncomplicated skin and soft tissue infections",
+              "regimen": "250 mg twice daily"
+            },
+            {
+              "indication": "Lyme disease",
+              "regimen": "500 mg twice daily for 14 days (range 10 to 21 days)"
+            }
+          ],
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "4.2 Posology, adults and children of 40 kg or more",
+          "note": "The usual course is seven days, and may range from five to ten. The label states that the tablets and the granules for oral suspension are not bioequivalent and are not substitutable milligram for milligram."
+        },
+        "administration": {
+          "value": "Oral use. The tablets should be taken after food for optimum absorption.",
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration"
+        },
+        "food": {
+          "value": "Taken after food for optimum absorption. Drugs that reduce gastric acidity may lower the bioavailability of cefuroxime axetil compared with the fasting state and tend to cancel the enhanced absorption after food.",
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "4.2 Method of administration and 4.5 Interaction with other medicinal products"
+        },
+        "renal": {
+          "value": [
+            {
+              "creatinine_clearance_ml_min": "30 or above (per 1.73 m2)",
+              "dose": "no dose adjustment; standard individual dose of 125 to 500 mg twice daily"
+            },
+            {
+              "creatinine_clearance_ml_min": "10 to 29",
+              "dose": "standard individual dose every 24 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "below 10",
+              "dose": "standard individual dose every 48 hours"
+            },
+            {
+              "creatinine_clearance_ml_min": "during haemodialysis",
+              "dose": "a single additional standard individual dose at the end of each dialysis"
+            }
+          ],
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "4.2 Table 5, Recommended doses in renal impairment",
+          "note": "The label adds that the safety and efficacy of cefuroxime axetil in renal failure have not been established, and that cefuroxime is effectively removed by dialysis."
+        },
+        "hepatic": {
+          "value": "There are no data in patients with hepatic impairment. Because cefuroxime is eliminated primarily by the kidney, hepatic dysfunction is expected to have no effect on its pharmacokinetics.",
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "4.2 Hepatic impairment"
+        },
+        "products_egypt": {
+          "value": null,
+          "source": null,
+          "status": "pending",
+          "note": "The Egyptian price and availability listing has not been read for the oral presentation. No product or price is recorded here rather than guessed."
+        },
+        "cross_link": {
+          "value": "This record covers the oral cefuroxime axetil tablets as well as the intravenous cefuroxime infusion. The oral figures in this block are the tablet label's; the infusion figures above are the infusion label's. The two are different products and are never merged.",
+          "source": "smpc-cefuroxime-axetil-250-oral",
+          "status": "verified",
+          "section": "record note"
+        }
       }
     },
     "cefoxitin": {
@@ -24020,8 +24136,8 @@
   "summary": {
     "drugs": 41,
     "egyptian_products": 236,
-    "fields_verified": 843,
-    "fields_pending": 37,
+    "fields_verified": 851,
+    "fields_pending": 38,
     "fields_no_data": 25,
     "fields_not_applicable": 0
   },
