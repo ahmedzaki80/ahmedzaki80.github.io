@@ -12,11 +12,12 @@
         flush: 'Water flush',
         dose_adjustment: 'Dose adjustment for tube administration',
         hazards: 'Hazards the label names',
+        alternative_form: 'A form the module records that may suit better',
         in_module: 'Record in',
         form_read: 'Form read'
     };
 
-    var ORDER = ['crushing', 'tube_route', 'feed_interaction', 'flush', 'dose_adjustment', 'hazards'];
+    var ORDER = ['crushing', 'tube_route', 'feed_interaction', 'flush', 'dose_adjustment', 'hazards', 'alternative_form'];
 
     var STATE_META = {
         pending: { tag: 'tag-warn', label: 'Data pending verification' },
@@ -55,6 +56,12 @@
                 '<p>' + esc(f.value) + '</p>' +
                 (f.note ? '<p class="field-note">' + esc(f.note) + '</p>' : '') +
                 (typeof f.source === 'string' ? sourceNote(f.source, data) : '') + '</div>';
+        }
+        if (f.status === 'verified' && f.source === 'module-cross-reference') {
+            return '<div class="field">' + title +
+                '<span class="tag tag-plan">Cross-reference, not the label</span></div>' +
+                '<p>' + esc(f.value) + '</p>' +
+                '<p class="field-note">' + esc((data.sources[f.source] || {}).note || '') + '</p></div>';
         }
         var st = STATE_META[f.status] || STATE_META.pending;
         return '<div class="field state-pending">' + title +

@@ -11,7 +11,7 @@
     }
 
     var STATES = ['verified', 'pending', 'no_data', 'not_applicable'];
-    var FIELDS = ['crushing', 'tube_route', 'feed_interaction', 'flush', 'dose_adjustment', 'hazards'];
+    var FIELDS = ['crushing', 'tube_route', 'feed_interaction', 'flush', 'dose_adjustment', 'hazards', 'alternative_form'];
 
     function run(data) {
         var ids = data.drug_order || Object.keys(data.drugs);
@@ -27,7 +27,7 @@
             var d = data.drugs[id];
             ok(id + ': names its drug', typeof d.generic_name === 'string' && d.generic_name.length > 0);
             ok(id + ': names the form that was read', typeof d.form_read === 'string' && d.form_read.length > 0);
-            ok(id + ': names the module it belongs to', d.in_module === 'oral' || d.in_module === 'intravenous', d.in_module);
+            ok(id + ': names the module it belongs to', /^(oral|intravenous)/.test(d.in_module), d.in_module);
             ok(id + ': names its label', !!data.sources[d.label_source], d.label_source);
 
             FIELDS.forEach(function (key) {
@@ -73,10 +73,17 @@
 
         Object.keys(data.sources).forEach(function (id) {
             var s = data.sources[id];
-            ok('source ' + id + ': has a url', /^https:\/\//.test(s.url || ''), s.url);
+            if (s.type === 'internal_cross_reference') {
+                // a cross-reference to this site's own records is not a document
+                ok('source ' + id + ': says it is not a label', /not a label/i.test(s.note || ''), s.note);
+            } else {
+                ok('source ' + id + ': has a url', /^https:\/\//.test(s.url || ''), s.url);
+            }
             ok('source ' + id + ': has a read date', /^\d{4}-\d{2}-\d{2}$/.test(s.read || ''), s.read);
             ok('source ' + id + ': has a title', typeof s.title === 'string' && s.title.length > 0);
-            ok('source ' + id + ': is a label, not a summary', /smpc|label|product information/i.test(s.type + ' ' + s.title), s.type);
+            if (s.type !== 'internal_cross_reference') {
+                ok('source ' + id + ': is a label, not a summary', /smpc|label|product information/i.test(s.type + ' ' + s.title), s.type);
+            }
         });
 
         // a source that no field uses is a leftover and should be removed

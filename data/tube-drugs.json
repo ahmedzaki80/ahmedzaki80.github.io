@@ -80,6 +80,12 @@
       "revision": "emc last updated 21 May 2026",
       "read": "2027-01-01",
       "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
+    },
+    "module-cross-reference": {
+      "type": "internal_cross_reference",
+      "title": "This site's own records for the drug",
+      "read": "2027-01-01",
+      "note": "Not a label statement and not a source document: a cross-reference to the forms this site's intravenous and oral records carry for the same drug, printed so a reader holding a tube and a tablet can see whether the module records a liquid or dispersible form. It says nothing about whether that form may be given through a tube."
     }
   },
   "drug_order": [
@@ -95,7 +101,7 @@
     "levofloxacin": {
       "id": "levofloxacin",
       "generic_name": "Levofloxacin",
-      "in_module": "oral",
+      "in_module": "intravenous (with an oral block)",
       "form_read": "500 mg film-coated tablets",
       "label_source": "tube-smpc-levofloxacin-500",
       "crushing": {
@@ -135,12 +141,18 @@
         "status": "no_data",
         "note": "The label names no hazard specific to tube administration: no blockage, no mucosal effect, no altered absorption through a tube."
       },
-      "last_verified": "2027-01-01"
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 500 mg film-coated tablets. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     },
     "cefuroxime": {
       "id": "cefuroxime",
       "generic_name": "Cefuroxime axetil",
-      "in_module": "oral",
+      "in_module": "intravenous (with an oral block)",
       "form_read": "250 mg film-coated tablets (cefuroxime axetil)",
       "label_source": "tube-smpc-cefuroxime-axetil-250",
       "crushing": {
@@ -180,12 +192,18 @@
         "status": "no_data",
         "note": "The label names no hazard specific to tube administration."
       },
-      "last_verified": "2027-01-01"
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 250 mg film-coated tablets (cefuroxime axetil). No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     },
     "ciprofloxacin": {
       "id": "ciprofloxacin",
       "generic_name": "Ciprofloxacin",
-      "in_module": "oral",
+      "in_module": "intravenous (with an oral block)",
       "form_read": "500 mg film-coated tablets",
       "label_source": "tube-smpc-ciprofloxacin-500",
       "crushing": {
@@ -227,12 +245,18 @@
         "status": "no_data",
         "note": "The label names no hazard specific to tube administration."
       },
-      "last_verified": "2027-01-01"
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 500 mg film-coated tablets. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     },
     "metronidazole": {
       "id": "metronidazole",
       "generic_name": "Metronidazole",
-      "in_module": "oral",
+      "in_module": "intravenous (with an oral block)",
       "form_read": "400 mg tablets",
       "label_source": "tube-smpc-metronidazole-400",
       "crushing": {
@@ -272,12 +296,18 @@
         "status": "no_data",
         "note": "The label names no hazard specific to tube administration."
       },
-      "last_verified": "2027-01-01"
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 400 mg tablets. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     },
     "clindamycin": {
       "id": "clindamycin",
       "generic_name": "Clindamycin",
-      "in_module": "oral",
+      "in_module": "intravenous (with an oral block)",
       "form_read": "300 mg hard capsules",
       "label_source": "tube-smpc-clindamycin-300",
       "crushing": {
@@ -319,7 +349,13 @@
         "section": "4.2 Method of administration",
         "note": "This is the label's own hazard statement about the capsule and the oesophagus; it is not a statement about a feeding tube."
       },
-      "last_verified": "2027-01-01"
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 300 mg hard capsules. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     },
     "phenoxymethylpenicillin": {
       "id": "phenoxymethylpenicillin",
@@ -364,12 +400,18 @@
         "status": "no_data",
         "note": "The label names no hazard specific to tube administration."
       },
-      "last_verified": "2027-01-01"
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 250 mg tablets (phenoxymethylpenicillin potassium). No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     },
     "azithromycin": {
       "id": "azithromycin",
       "generic_name": "Azithromycin",
-      "in_module": "oral",
+      "in_module": "intravenous (with an oral block)",
       "form_read": "250 mg film-coated tablets",
       "label_source": "tube-smpc-azithromycin-250-oral",
       "crushing": {
@@ -409,12 +451,18 @@
         "status": "no_data",
         "note": "The label names no hazard specific to tube administration."
       },
-      "last_verified": "2027-01-01"
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 250 mg film-coated tablets. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
     "drugs": 7,
-    "fields_verified": 11,
+    "fields_verified": 18,
     "fields_pending": 0,
     "fields_no_data": 31,
     "fields_not_applicable": 0
