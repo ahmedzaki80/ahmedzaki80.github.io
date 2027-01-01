@@ -86,6 +86,26 @@
       "title": "This site's own records for the drug",
       "read": "2027-01-01",
       "note": "Not a label statement and not a source document: a cross-reference to the forms this site's intravenous and oral records carry for the same drug, printed so a reader holding a tube and a tablet can see whether the module records a liquid or dispersible form. It says nothing about whether that form may be given through a tube."
+    },
+    "tube-smpc-tetracycline-250": {
+      "type": "product_label",
+      "title": "Tetracycline 250 mg Hard Capsules - Summary of Product Characteristics",
+      "holder": "Clonmel Healthcare Limited",
+      "pl": "PA 126/51/2",
+      "url": "https://assets.hpra.ie/products/Human/14873/LicenseSPC_PA0126-051-002_22082006152337.pdf",
+      "revision": "Irish HPRA-published SPC, printed 22/08/2006",
+      "read": "2027-01-01",
+      "note": "The oral label for this presentation, read for the tube section."
+    },
+    "tube-smpc-oxytetracycline-250": {
+      "type": "product_label",
+      "title": "Oxytetracycline 250 mg Tablets - Summary of Product Characteristics",
+      "holder": "Clonmel Healthcare Limited",
+      "pl": "PA0126/032/001",
+      "url": "https://assets.hpra.ie/products/Human/14865/LicenseSPC_PA0126-032-001_12072008021645.pdf",
+      "revision": "Irish HPRA-published SPC, printed 12/07/2008",
+      "read": "2027-01-01",
+      "note": "The oral label for this presentation, read for the tube section."
     }
   },
   "drug_order": [
@@ -95,7 +115,9 @@
     "metronidazole",
     "clindamycin",
     "phenoxymethylpenicillin",
-    "azithromycin"
+    "azithromycin",
+    "tetracycline",
+    "oxytetracycline"
   ],
   "drugs": {
     "levofloxacin": {
@@ -458,13 +480,114 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "tetracycline": {
+      "id": "tetracycline",
+      "generic_name": "Tetracycline",
+      "in_module": "oral",
+      "form_read": "250 mg hard capsules",
+      "label_source": "tube-smpc-tetracycline-250",
+      "crushing": {
+        "value": "The capsules are swallowed as they are dispensed; the label gives no instruction to open or crush them and describes the absorption of the tetracyclines as incomplete and irregular from the gastrointestinal tract.",
+        "source": "tube-smpc-tetracycline-250",
+        "status": "verified",
+        "section": "4.2 and 5.2",
+        "note": "The label states no crushing instruction either way. Nothing here should be read as permission to open the capsule."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states that absorption is diminished by the soluble salts of divalent and trivalent metals and to a variable degree by milk or food, and recommends taking tetracycline before food. It does not name enteral feed, so no feed rule is recorded."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 250 mg hard capsules (tetracycline hydrochloride 250 mg). No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
+    },
+    "oxytetracycline": {
+      "id": "oxytetracycline",
+      "generic_name": "Oxytetracycline",
+      "in_module": "oral",
+      "form_read": "250 mg tablets",
+      "label_source": "tube-smpc-oxytetracycline-250",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing or dispersing the tablet; it describes the route as oral and says absorption is reduced in the presence of milk or antacids containing divalent or trivalent metallic ions."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names milk and antacids with divalent or trivalent metallic ions as reducing absorption. It does not name enteral feed."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 250 mg tablets (oxytetracycline equivalent to 250 mg oxytetracycline dihydrate). No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 7,
-    "fields_verified": 18,
+    "drugs": 9,
+    "fields_verified": 21,
     "fields_pending": 0,
-    "fields_no_data": 31,
+    "fields_no_data": 42,
     "fields_not_applicable": 0
   }
 }
