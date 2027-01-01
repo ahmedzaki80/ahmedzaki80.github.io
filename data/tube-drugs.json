@@ -50,13 +50,24 @@
       "revision": "emc last updated 30 Apr 2025",
       "read": "2027-01-01",
       "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
+    },
+    "tube-smpc-clindamycin-300": {
+      "type": "uk_smpc",
+      "title": "Clindamycin 300 mg Capsules, Hard - Summary of Product Characteristics",
+      "holder": "Brown & Burk UK Limited",
+      "pl": "PL 25298/0066",
+      "url": "https://www.medicines.org.uk/emc/product/10645/smpc",
+      "revision": "emc last updated 09 Jul 2026",
+      "read": "2027-01-01",
+      "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
     }
   },
   "drug_order": [
     "levofloxacin",
     "cefuroxime",
     "ciprofloxacin",
-    "metronidazole"
+    "metronidazole",
+    "clindamycin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -240,13 +251,60 @@
         "note": "The label names no hazard specific to tube administration."
       },
       "last_verified": "2027-01-01"
+    },
+    "clindamycin": {
+      "id": "clindamycin",
+      "generic_name": "Clindamycin",
+      "in_module": "oral",
+      "form_read": "300 mg hard capsules",
+      "label_source": "tube-smpc-clindamycin-300",
+      "crushing": {
+        "value": "Clindamycin capsules should always be swallowed whole and washed down with a full glass of water while in an upright position and no less than 30 minutes before lying down to avoid the possibility of oesophageal irritation.",
+        "source": "tube-smpc-clindamycin-300",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label requires the capsules whole and upright, with the reason stated. It does not say whether the contents may be opened and given through a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": "Absorption of clindamycin capsules is not appreciably modified by the presence of food.",
+        "source": "tube-smpc-clindamycin-300",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "This is about food, not enteral feed; the label does not name feed."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label requires a full glass of water with the capsule but states no flush volume for a tube."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": "The label names oesophageal irritation as the reason for swallowing the capsules whole with water while upright and not lying down for 30 minutes.",
+        "source": "tube-smpc-clindamycin-300",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "This is the label's own hazard statement about the capsule and the oesophagus; it is not a statement about a feeding tube."
+      },
+      "last_verified": "2027-01-01"
     }
   },
   "summary": {
-    "drugs": 4,
-    "fields_verified": 6,
+    "drugs": 5,
+    "fields_verified": 9,
     "fields_pending": 0,
-    "fields_no_data": 18,
+    "fields_no_data": 21,
     "fields_not_applicable": 0
   }
 }
