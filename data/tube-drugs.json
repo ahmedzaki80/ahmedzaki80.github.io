@@ -40,12 +40,23 @@
       "revision": "emc last updated 15 Oct 2026",
       "read": "2027-01-01",
       "note": "The oral tablet label. Read for the tube section from sections 4.2 and 4.5."
+    },
+    "tube-smpc-metronidazole-400": {
+      "type": "uk_smpc",
+      "title": "Metronidazole 400 mg Tablets - Summary of Product Characteristics",
+      "holder": "Milpharm Limited",
+      "pl": "PL 16363/0026",
+      "url": "https://www.medicines.org.uk/emc/product/12817/smpc",
+      "revision": "emc last updated 30 Apr 2025",
+      "read": "2027-01-01",
+      "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
     }
   },
   "drug_order": [
     "levofloxacin",
     "cefuroxime",
-    "ciprofloxacin"
+    "ciprofloxacin",
+    "metronidazole"
   ],
   "drugs": {
     "levofloxacin": {
@@ -184,13 +195,58 @@
         "note": "The label names no hazard specific to tube administration."
       },
       "last_verified": "2027-01-01"
+    },
+    "metronidazole": {
+      "id": "metronidazole",
+      "generic_name": "Metronidazole",
+      "in_module": "oral",
+      "form_read": "400 mg tablets",
+      "label_source": "tube-smpc-metronidazole-400",
+      "crushing": {
+        "value": "Metronidazole tablets should be swallowed with water (not chewed).",
+        "source": "tube-smpc-metronidazole-400",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label says the tablets are not chewed. It does not say whether they may be crushed or dispersed for a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube. Silence is the finding, not permission."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label requires the tablets to be taken during or after a meal, and names alcohol and disulfiram as interactions. It does not name enteral feed, so no feed rule is recorded."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration, because it does not address it."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01"
     }
   },
   "summary": {
-    "drugs": 3,
-    "fields_verified": 5,
+    "drugs": 4,
+    "fields_verified": 6,
     "fields_pending": 0,
-    "fields_no_data": 13,
+    "fields_no_data": 18,
     "fields_not_applicable": 0
   }
 }
