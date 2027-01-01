@@ -106,6 +106,16 @@
       "revision": "Irish HPRA-published SPC, printed 12/07/2008",
       "read": "2027-01-01",
       "note": "The oral label for this presentation, read for the tube section."
+    },
+    "tube-smpc-co-amoxiclav-500-125": {
+      "type": "product_label",
+      "title": "Co-amoxiclav 500 mg/125 mg film-coated tablets - Summary of Product Characteristics",
+      "holder": "Milpharm Limited",
+      "pl": "PL 16363/0603",
+      "url": "https://www.medicines.org.uk/emc/product/4078/smpc",
+      "revision": "emc last updated 14 Sep 2026",
+      "read": "2027-01-01",
+      "note": "The oral label for this presentation, read for the tube section."
     }
   },
   "drug_order": [
@@ -117,7 +127,8 @@
     "phenoxymethylpenicillin",
     "azithromycin",
     "tetracycline",
-    "oxytetracycline"
+    "oxytetracycline",
+    "amoxicillin-clavulanate"
   ],
   "drugs": {
     "levofloxacin": {
@@ -581,13 +592,64 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "amoxicillin-clavulanate": {
+      "id": "amoxicillin-clavulanate",
+      "generic_name": "Amoxicillin-clavulanate",
+      "in_module": "intravenous (with an oral block)",
+      "form_read": "500 mg/125 mg film-coated tablets",
+      "label_source": "tube-smpc-co-amoxiclav-500-125",
+      "crushing": {
+        "value": "As the tablets cannot be divided, children weighing less than 25 kg must not be treated with Co-amoxiclav tablets.",
+        "source": "tube-smpc-co-amoxiclav-500-125",
+        "status": "verified",
+        "section": "4.2 Posology",
+        "note": "The label says the tablets cannot be divided. It does not say whether they may be crushed or dispersed, and no instruction is recorded here."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube. It says therapy can be started parenterally and continued with an oral preparation, which is about the route in general, not about a tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label requires administration with a meal to minimise gastrointestinal intolerance. It does not name enteral feed."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 500 mg/125 mg film-coated tablets. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 9,
-    "fields_verified": 21,
+    "drugs": 10,
+    "fields_verified": 23,
     "fields_pending": 0,
-    "fields_no_data": 42,
+    "fields_no_data": 47,
     "fields_not_applicable": 0
   }
 }
