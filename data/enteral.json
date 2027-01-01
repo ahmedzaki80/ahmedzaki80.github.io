@@ -3,7 +3,7 @@
   "module": "enteral-nutrition",
   "status": "started",
   "generated": "2026-12-31",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "scope": "Adult enteral tube feeds from the Fresenius Kabi GB range, read from the manufacturer's own datacard for each product. Egyptian availability and price are not yet read for enteral feeds. Paediatric feeds, oral nutritional supplements, home enteral nutrition and drug administration through a feeding tube are not built.",
   "policy": {
     "primary_source": "The manufacturer's own product datacard for the exact product, PDF, named on every field with the heading it sits in. A figure with no open document is left empty and marked, never inferred.",
@@ -143,6 +143,13 @@
       "url": "https://nutricia.com.au/content/dam/sn/local/anz/adult/7/2021/02/Nutrison-Factsheet-AUS-Sept-2020.pdf",
       "read": "2026-12-31",
       "note": "Manufacturer's factsheet for the Australian product, PDF. It is the document used because it is the manufacturer's own and it is open. Whether the product sold in Egypt is the same formulation is not verified here, and no claim is made that it is."
+    },
+    "eg-market-fresubin-energy-fibre": {
+      "type": "price_listing",
+      "title": "Fresubin Energy Fibre - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/drugs/a614c477-8cd5-4ffa-bcc3-e53b1c93e5d2/fresubin-energy-fibre-500-ml",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site says an older box may carry an older printed price and that pharmacies may differ slightly."
     }
   },
   "feed_order": [
@@ -326,7 +333,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -492,7 +499,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries Fresubin energy fibre 500 ml, which are different products, so none of their prices is carried across. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -658,7 +665,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -824,10 +831,22 @@
         "section": "ORDER CODES"
       },
       "egyptian_availability": {
-        "value": null,
-        "source": null,
-        "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "value": [
+          {
+            "name": "Fresubin energy fibre 500 ml",
+            "name_ar": "فريسوبين انرجي فايبر 500 مل",
+            "manufacturer": "Fresenius Kabi",
+            "pack": "500 ml",
+            "price_egp": "320",
+            "unit_price": "0.64 EGP per ml",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/a614c477-8cd5-4ffa-bcc3-e53b1c93e5d2/fresubin-energy-fibre-500-ml"
+          }
+        ],
+        "source": "eg-market-fresubin-energy-fibre",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. Only boxes whose own name carries this product's name are recorded."
       },
       "last_verified": "2026-12-31"
     },
@@ -991,7 +1010,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -1155,7 +1174,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31",
       "card_notes": {
@@ -1333,7 +1352,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -1500,7 +1519,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -1667,7 +1686,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31",
       "card_notes": {
@@ -1837,7 +1856,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -2003,7 +2022,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -2168,7 +2187,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed; the UK card's order codes are the distributor's, not an Egyptian product listing."
+        "note": "No Egyptian price is recorded: the listing read carries no box of this product. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     },
@@ -2355,15 +2374,15 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "Egyptian availability and price are not yet read for enteral feeds. Nothing is recorded here rather than guessed."
+        "note": "No Egyptian price is recorded: the listing read carries Nutrison advanced diason 1000 ml; Nutrison protein plus 1000 ml, which are different products, so none of their prices is carried across. It stays pending rather than being filled from another product, strength or pack."
       },
       "last_verified": "2026-12-31"
     }
   },
   "summary": {
     "feeds": 13,
-    "fields_verified": 162,
-    "fields_pending": 13,
+    "fields_verified": 163,
+    "fields_pending": 12,
     "fields_no_data": 10,
     "fields_not_applicable": 0
   }

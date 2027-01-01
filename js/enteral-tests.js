@@ -62,7 +62,9 @@
             ok('source ' + id + ': has a url', /^https:\/\//.test(s.url || ''), s.url);
             ok('source ' + id + ': has a read date', /^\d{4}-\d{2}-\d{2}$/.test(s.read || ''), s.read);
             ok('source ' + id + ': has a title', typeof s.title === 'string' && s.title.length > 0);
-            ok('source ' + id + ': has a document code', typeof s.document_code === 'string' && s.document_code.length > 0);
+            if (s.type === 'manufacturer_product_document') {
+                ok('source ' + id + ': has a document code', typeof s.document_code === 'string' && s.document_code.length > 0);
+            }
         });
 
         ids.forEach(function (id) {

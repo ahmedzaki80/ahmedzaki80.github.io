@@ -3,7 +3,7 @@
   "module": "oral-antibiotics",
   "status": "started",
   "generated": "2026-12-31",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "policy": {
     "scope": "Oral antibacterials sold in Egypt, taken from the Egyptian National Antimicrobial Formulary 2023. The intravenous module is separate because an oral record is about the dose, the dosage forms, absorption and interactions rather than about preparation.",
     "primary_source": "The product's own approved information for the exact oral presentation: the UK Summary of Product Characteristics (emc) for the capsules, or another label where no current UK SmPC exists. Each record names the label it used.",
@@ -224,6 +224,146 @@
       "revision": "NDF last updated 20 November 2026",
       "read": "2026-12-31",
       "note": "Product information published in Singapore's National Drug Formulary, read for the 375 mg film-coated tablet. No UK or EU SmPC for a sultamicillin tablet was found, so this approved product information is the document used and the record names it."
+    },
+    "eg-market-cephalexin": {
+      "type": "price_listing",
+      "title": "Cefalexin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/dd14eaadea52/cefalexin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-amoxicillin": {
+      "type": "price_listing",
+      "title": "Amoxicillin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/2148dd43b437/amoxicillin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-cefixime": {
+      "type": "price_listing",
+      "title": "Cefixime - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/f43e0cc1f065/cefixime",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-cefaclor": {
+      "type": "price_listing",
+      "title": "Cefaclor - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/8a739d117f61/cefaclor",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-cefpodoxime": {
+      "type": "price_listing",
+      "title": "Cefpodoxime - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/3b9dcb899352/cefpodoxime",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-doxycycline": {
+      "type": "price_listing",
+      "title": "Doxycycline - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/87460a460d37/doxycycline",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-nitrofurantoin": {
+      "type": "price_listing",
+      "title": "Nitrofurantoin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/a06f198abc08/nitrofurantoin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-cefprozil": {
+      "type": "price_listing",
+      "title": "Cefprozil - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/cfe95b76410a/cefprozil",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-cefdinir": {
+      "type": "price_listing",
+      "title": "Cefdinir - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/cc5765a01df3/cefdinir",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-erythromycin": {
+      "type": "price_listing",
+      "title": "Erythromycin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/26b70e443f3a/erythromycin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-roxithromycin": {
+      "type": "price_listing",
+      "title": "Roxithromycin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/1e8f16f7efc1/roxithromycin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-spiramycin": {
+      "type": "price_listing",
+      "title": "Spiramycin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/fb7d0e4a7584/spiramycin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-fosfomycin": {
+      "type": "price_listing",
+      "title": "Fosfomycin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/81ff9c27c613/fosfomycin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-rifaximin": {
+      "type": "price_listing",
+      "title": "Rifaximin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/5834afa77c3a/rifaximin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-secnidazole": {
+      "type": "price_listing",
+      "title": "Secnidazole - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/c6c7f007edb0/secnidazole",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-cotrimoxazole": {
+      "type": "price_listing",
+      "title": "Sulphamethoxazole + trimethoprim - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/c1651afc8417/sulphamethoxazole-trimethoprim",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-phenoxymethylpenicillin": {
+      "type": "price_listing",
+      "title": "Phenoxymethyl penicillin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/c261a5f1bd34/phenoxymethyl-penicillin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-tedizolid": {
+      "type": "price_listing",
+      "title": "Tedizolid phosphate - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/da2f79e283d1/tedizolid-phosphate",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-oxytetracycline": {
+      "type": "price_listing",
+      "title": "Oxytetracycline + polymyxin - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/35cfea862160/oxytetracycline-polymyxin",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
+    },
+    "eg-market-tetracycline": {
+      "type": "price_listing",
+      "title": "Tetracycline - Egyptian products and official public prices",
+      "url": "https://drugs.doseshq.com/en/ingredient/84c6dfd565d6/tetracycline",
+      "read": "2027-01-01",
+      "note": "A listing of products sold in Egypt with their official published prices, read product by product. It reproduces the public price lists; it is not the Egyptian Drug Authority register, and the site itself says an older box may still carry an older printed price and that pharmacies may differ slightly. Only the boxes at the strengths this record covers are transcribed."
     }
   },
   "drug_order": [
@@ -410,18 +550,116 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Cephalexin 250mg 12caps. b.p.2000",
+            "name_ar": "سيفاليكسين 250مجم 12 كبسولة",
+            "manufacturer": "Arab Drug Company.",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12caps",
+            "price_egp": "5.28",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/1159df91-220b-46f2-b982-d4d3ad960f9c/cephalexin-250mg-12caps-b-p-2000"
+          },
+          {
+            "name": "Cephalexcid 250mg 12caps",
+            "name_ar": "سيفاليكسيد 250 مجم 12 كبسول",
+            "manufacturer": "Cid",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12caps",
+            "price_egp": "6.43",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/36b78ce3-ec04-4a4e-8b58-05407e4019bf/cephalexcid-250mg-12caps"
+          },
+          {
+            "name": "Ceflodix 500 mg 12 caps",
+            "name_ar": "سيفلودكس 500مجم 12 كبسولا",
+            "manufacturer": "Arab Caps / Pharopharma",
+            "strength": "500 mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "9",
+            "unit_price": "0.75 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/5fc0b3df-f633-4976-a179-284af1808ee1/ceflodix-500-mg-12-caps"
+          },
+          {
+            "name": "Cephlex 250 mg 12 caps",
+            "name_ar": "سيفلكس 250 مجم 12 كبسولة",
+            "manufacturer": "Kahira",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "9",
+            "unit_price": "0.75 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/69a85b91-0565-4c5f-8166-3f2b296c6886/cephlex-250-mg-12-caps"
+          },
+          {
+            "name": "Cephalexin 500mg 10 caps",
+            "name_ar": "سيفالكسين 500مجم 10 كبسولات",
+            "manufacturer": "Arab Drug Company.",
+            "strength": "500 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "10",
+            "unit_price": "1 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/3a3712fa-35e4-4c15-9ade-b6e7655c736e/cephalexin-500mg-10-caps"
+          },
+          {
+            "name": "Cephalexcid 500 mg 12 caps",
+            "name_ar": "سيفاليكسيد 500 مجم 12 كبسولة",
+            "manufacturer": "Cid",
+            "strength": "500 mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "10.30",
+            "unit_price": "0.86 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/ae5dd599-cf85-47c8-87ad-a20feb96db46/cephalexcid-500-mg-12-caps"
+          },
+          {
+            "name": "Keflex 250mg 12 cap",
+            "name_ar": "كفلكس 250مجم 12 كبسولة",
+            "manufacturer": "Epci",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 cap",
+            "price_egp": "10.55",
+            "unit_price": "0.88 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/636cbede-daf7-4621-bcf6-17182df82ed6/keflex-250mg-12-cap"
+          },
+          {
+            "name": "Neocef 500mg 12 caps",
+            "name_ar": "نيوسيف 500 مجم 12 كبسولة",
+            "manufacturer": "El Nile.",
+            "strength": "500 mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "12",
+            "unit_price": "1 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/f0f553a3-a024-448f-861a-d66a5998eef9/neocef-500mg-12-caps"
+          }
+        ],
+        "source": "eg-market-cephalexin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 43 products with this active ingredient from 16 manufacturers. Official prices from 4 to 132 EGP.; the boxes recorded here are the capsule form this record covers, at the strength it states."
       },
       "references": [
         "smpc-cefalexin-500",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 12,
-        "fields_pending": 1,
+        "fields_verified": 13,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -624,18 +862,116 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Amoxycillin 250mg 12 caps b.p.2013",
+            "name_ar": "اموكسيسيللين 250مجم 12 كبسولة",
+            "manufacturer": "Arab Drug Company.",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "4.70",
+            "unit_price": "0.39 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/5a79ee93-11a6-4ca8-b6f4-1ad64fb3c01c/amoxycillin-250mg-12-caps-b-p-2013"
+          },
+          {
+            "name": "Ibiamox 250mg 12 caps",
+            "name_ar": "ابياموكس 250مجم 12 كبسولة",
+            "manufacturer": "Amoun",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "5.70",
+            "unit_price": "0.48 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/421f99a7-f350-4e4d-80fe-8b014bd6ea58/ibiamox-250mg-12-caps"
+          },
+          {
+            "name": "Amoxicid 250mg 12 caps",
+            "name_ar": "اموكسيسيد 250مجم 12 كبسولة",
+            "manufacturer": "Cid",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "6.25",
+            "unit_price": "0.52 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/6caa6a53-a653-4a13-b713-90d4c0006d10/amoxicid-250mg-12-caps"
+          },
+          {
+            "name": "Amoxycillin 500mg 10 caps b.p.2013",
+            "name_ar": "اموكسيسيلين 500 مجم 10 كبسولة",
+            "manufacturer": "Arab Drug Company.",
+            "strength": "500 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "6.50",
+            "unit_price": "0.65 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/0050d1d4-d2b5-4a91-a806-12ebb77dbfec/amoxycillin-500mg-10-caps-b-p-2013"
+          },
+          {
+            "name": "Hiconcil 250mg 12caps",
+            "name_ar": "هايكونسيل 250مجم 12 كبسولة",
+            "manufacturer": "Pharco",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12caps",
+            "price_egp": "6.50",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/7e275785-5e88-4d70-a52a-8e7daeba46f4/hiconcil-250mg-12caps"
+          },
+          {
+            "name": "Biomox 250mg 12 cap",
+            "name_ar": "بيوموكس 250مجم 12 كبسولة",
+            "manufacturer": "Sedico",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 cap",
+            "price_egp": "7.30",
+            "unit_price": "0.61 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/51173fee-1fe8-44e0-ae18-d0e56e18de9a/biomox-250mg-12-cap"
+          },
+          {
+            "name": "Amoxicillin 500mg 12 caps",
+            "name_ar": "اموكسيسيللين 500 مجم 12 كبسولة",
+            "manufacturer": "October Pharma",
+            "strength": "500 mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "8.10",
+            "unit_price": "0.68 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/766a3050-d074-4200-90b7-0a0814fea597/amoxicillin-500mg-12-caps"
+          },
+          {
+            "name": "Amoxil 500mg 12 caps",
+            "name_ar": "اموكسيل 500 مجم 12 كبسولات",
+            "manufacturer": "Mup / Smithkline Beecham",
+            "strength": "500 mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "9",
+            "unit_price": "0.75 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/1bf71154-afc3-401c-aa82-5460d34fec8c/amoxil-500mg-12-caps"
+          }
+        ],
+        "source": "eg-market-amoxicillin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 60 products with this active ingredient from 19 manufacturers. Official prices from 3 to 70 EGP.; the boxes recorded here are the capsule form this record covers, at the strength it states."
       },
       "references": [
         "smpc-amoxicillin-500",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 12,
-        "fields_pending": 1,
+        "fields_verified": 13,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -830,18 +1166,44 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Cefabrum 200mg 8 tab",
+            "name_ar": "سيفابروم 200 مجم 8 اقراص",
+            "manufacturer": "Alfacure Pharmaceuticals",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": "8 tab",
+            "price_egp": "38",
+            "unit_price": "4.75 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/fbbd58b2-250e-464d-a409-4c7015cd6711/cefabrum-200mg-8-tab"
+          },
+          {
+            "name": "Cefalotrigenex 200mg 8 f.c. tabs",
+            "name_ar": "سيفالوتريجينيكس 200مجم 8 اقراص",
+            "manufacturer": "Shifa Medical Products / Nali Pharma International",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "66.50",
+            "unit_price": "8.31 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/61a5c1ce-abc9-4a24-92fd-d7c8de02ec17/cefalotrigenex-200mg-8-f-c-tabs"
+          }
+        ],
+        "source": "eg-market-cefixime",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 26 products with this active ingredient from 13 manufacturers. Official prices from 21.50 to 159 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-cefixime-200",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 15,
-        "fields_pending": 1,
+        "fields_verified": 16,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -1060,18 +1422,56 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Cefbiolor 250 mg 10 caps",
+            "name_ar": "سيفبيولور 250 مجم 10 كبسولات",
+            "manufacturer": "Sigma / Sabaa",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "16",
+            "unit_price": "1.60 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/ba7da312-0b71-4b54-aac4-4181a7cbb420/cefbiolor-250-mg-10-caps"
+          },
+          {
+            "name": "Cefaclor 250mg 12 caps.",
+            "name_ar": "سيفاكلور 250 مجم 12 كبسول",
+            "manufacturer": "Pharco B",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "25.20",
+            "unit_price": "2.10 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/73a96cb5-a1a6-46d5-a83e-faa69026137a/cefaclor-250mg-12-caps"
+          },
+          {
+            "name": "Bacticlor 250mg 12 cap",
+            "name_ar": "بكتيكلور 250مجم 12 كبسولة",
+            "manufacturer": "Pharco B / Ranbaxy",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 cap",
+            "price_egp": "27",
+            "unit_price": "2.25 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/0542466d-fb07-43e3-8942-774cdf430228/bacticlor-250mg-12-cap"
+          }
+        ],
+        "source": "eg-market-cefaclor",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 20 products with this active ingredient from 9 manufacturers. Official prices from 16 to 160 EGP.; the boxes recorded here are the capsule form this record covers, at the strength it states."
       },
       "references": [
         "smpc-cefaclor-500",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 1,
+        "fields_verified": 15,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -1290,18 +1690,92 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Cefoprox 100mg 5 f.c.tab",
+            "name_ar": "سيفوبروكس 100 مجم 5 اقراص",
+            "manufacturer": "T3a Pharma",
+            "strength": "100mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "22",
+            "unit_price": "4.40 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/51e42401-7136-4193-a535-961aa45173c5/cefoprox-100mg-5-f-c-tab"
+          },
+          {
+            "name": "Podacef 100mg 10 f.c.tab",
+            "name_ar": "بوداسيف 100مجم 10 اقراص",
+            "manufacturer": "Pharco B",
+            "strength": "100mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "26.40",
+            "unit_price": "2.64 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/ee203125-b17c-4a8c-a3bd-00d4e7711764/podacef-100mg-10-f-c-tab"
+          },
+          {
+            "name": "Podacef 200mg 10 f.c. tab",
+            "name_ar": "بوداسيف 200مجم 10 اقراص",
+            "manufacturer": "Pharco B",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "31.50",
+            "unit_price": "3.15 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/b43728ff-0889-42d0-ab8f-8e24c3fb2ef5/podacef-200mg-10-f-c-tab"
+          },
+          {
+            "name": "Cefoprox 200mg 5 f.c. tab",
+            "name_ar": "سيفوبروكس 200مجم 5 قرص",
+            "manufacturer": "T3a Pharma",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "35",
+            "unit_price": "7 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/a2bbecb1-255b-4c3f-8e90-49ddc51469a2/cefoprox-200mg-5-f-c-tab"
+          },
+          {
+            "name": "Cefporesp 200mg 10 f.c.tab",
+            "name_ar": "سيفوريسب 200 مجم 10 قرص",
+            "manufacturer": "Chemipharm / Napco",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "55",
+            "unit_price": "5.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/31652dd7-4420-494c-bf37-8ea35efa3e23/cefporesp-200mg-10-f-c-tab"
+          },
+          {
+            "name": "Spectrodoxime 200mg 10 f.c. tab",
+            "name_ar": "سبيكترودوكسيم 200مجم 10 اقراص",
+            "manufacturer": "Kahira / International Trading Office",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "55",
+            "unit_price": "5.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/44db88c5-6f40-4f83-accd-9bbb9013cff0/spectrodoxime-200mg-10-f-c-tab"
+          }
+        ],
+        "source": "eg-market-cefpodoxime",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 15 products with this active ingredient from 10 manufacturers. Official prices from 22 to 60 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-cefpodoxime-100",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 1,
+        "fields_verified": 15,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -1521,18 +1995,116 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Tolexine 100mg 5 cap",
+            "name_ar": "تولكسين 100مجم 5 كبسولات",
+            "manufacturer": "Al Hikma Pharmaceuticals",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "5 cap",
+            "price_egp": "9.85",
+            "unit_price": "1.97 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/2d78d66b-c9c0-4090-ab86-8bce4663d149/tolexine-100mg-5-cap"
+          },
+          {
+            "name": "Farcodoxin 100mg 10 caps",
+            "name_ar": "فاركودوكسين 100مجم 10 كبسولات",
+            "manufacturer": "Pharco",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "11",
+            "unit_price": "1.10 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/44df88f8-dc3e-43e0-a6e8-4877f05c6a2e/farcodoxin-100mg-10-caps"
+          },
+          {
+            "name": "Doxy m.r.100 mg 10 caps",
+            "name_ar": "دوكسي ام ار 100مجم 10 كبسولات",
+            "manufacturer": "Adwia",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "12",
+            "unit_price": "1.20 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/359b21aa-f311-47f1-ac5a-eda6b1801f68/doxy-m-r-100-mg-10-caps"
+          },
+          {
+            "name": "Tolexine 100mg 10 cap",
+            "name_ar": "تولكسين 100مجم 10 كبسولات",
+            "manufacturer": "Al Hikma Pharmaceuticals",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "10 cap",
+            "price_egp": "18.85",
+            "unit_price": "1.89 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/0071dfb9-dd9f-40ea-9211-e75c02ce617e/tolexine-100mg-10-cap"
+          },
+          {
+            "name": "Doxydox 100 mg 10 caps",
+            "name_ar": "دوكسي دوكس 100مجم 10 كبسولات",
+            "manufacturer": "Eipico",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "23",
+            "unit_price": "2.30 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/e3b0e161-7cc7-4e5b-8acf-d3924002f02d/doxydox-100-mg-10-caps"
+          },
+          {
+            "name": "Doxymycin 100 mg 10 caps",
+            "name_ar": "دوكسي مايسين 100 مجم 10 كبسولات",
+            "manufacturer": "El Nile.",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "30",
+            "unit_price": "3 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/8c94b845-abfb-462b-8734-df9bed4da74b/doxymycin-100-mg-10-caps"
+          },
+          {
+            "name": "Tabocine 100mg 10 caps",
+            "name_ar": "تابوسين 100 مجم 10 كبسولات",
+            "manufacturer": "Tabuk Pharmaceutical Manufacturing Company",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "46",
+            "unit_price": "4.60 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/6b5e655a-2e73-45ab-aed9-e16c6c859847/tabocine-100mg-10-caps"
+          },
+          {
+            "name": "Vibramycin 100mg 10 caps",
+            "name_ar": "فيبراميسين 100مجم 10 كبسولات",
+            "manufacturer": "Pfizer",
+            "strength": "100mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "65",
+            "unit_price": "6.50 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/67b29982-be3a-43ad-9e66-d67ca1c40a8e/vibramycin-100mg-10-caps"
+          }
+        ],
+        "source": "eg-market-doxycycline",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 12 products with this active ingredient from 10 manufacturers. Official prices from 9.85 to 65 EGP.; the boxes recorded here are the capsule form this record covers, at the strength it states."
       },
       "references": [
         "smpc-doxycycline-100",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 15,
-        "fields_pending": 1,
+        "fields_verified": 16,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -1707,18 +2279,32 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Colifuran 100mg 20 tab",
+            "name_ar": "كوليفيوران 100مجم 20 قرص",
+            "manufacturer": "Kahira",
+            "strength": "100mg",
+            "form": "Tablet",
+            "pack": "20 tab",
+            "price_egp": "2.40",
+            "unit_price": "0.12 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/423f8180-10c3-4dfd-a50f-191669076ff0/colifuran-100mg-20-tab"
+          }
+        ],
+        "source": "eg-market-nitrofurantoin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 8 products with this active ingredient from 4 manufacturers. Official prices from 2.40 to 82 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-nitrofurantoin-100pr",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 1,
+        "fields_verified": 15,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -1914,18 +2500,56 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Cefzil 250 mg 8 f.c. tab",
+            "name_ar": "سيفزيل 250 مجم 20قراص",
+            "manufacturer": "Smithkline Beecham",
+            "strength": "250mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "20",
+            "unit_price": "2.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/cea059fe-6ee6-4bdd-8f7a-62a84dac8475/cefzil-250-mg-8-f-c-tab"
+          },
+          {
+            "name": "Cefzil 500mg 8 f.c. tab",
+            "name_ar": "سيفزيل 500مجم 8 اقراص",
+            "manufacturer": "Smithkline Beecham",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "34",
+            "unit_price": "4.25 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/74b93245-5ea1-406e-951f-f735d5bdfb7e/cefzil-500mg-8-f-c-tab"
+          },
+          {
+            "name": "Zilospore 500mg 10 f.c.tab.",
+            "name_ar": "زيلوسبور 500مجم 10 قرص",
+            "manufacturer": "Pharco B",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "35",
+            "unit_price": "3.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/60fd2d96-4ff6-46b2-bb88-e22771f99a4b/zilospore-500mg-10-f-c-tab"
+          }
+        ],
+        "source": "eg-market-cefprozil",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 9 products with this active ingredient from 3 manufacturers. Official prices from 20 to 35 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "fda-cefprozil",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 13,
-        "fields_pending": 1,
+        "fields_verified": 14,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -2117,18 +2741,116 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Cedenir 300mg 10 caps",
+            "name_ar": "سيدينير 300مجم 10 كبسولات",
+            "manufacturer": "Unipharma Co.",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "45",
+            "unit_price": "4.50 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/b1412fbe-0dcd-43d0-8c74-676989bad130/cedenir-300mg-10-caps"
+          },
+          {
+            "name": "Spectracefocure 300 mg 10 caps",
+            "name_ar": "سبيكتراسيفوكيور 300مجم 10 كبسول",
+            "manufacturer": "Kahira / Evercure Company-Egypt",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "45",
+            "unit_price": "4.50 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/e4b942b1-39c1-49f9-92c2-177baddb0b45/spectracefocure-300-mg-10-caps"
+          },
+          {
+            "name": "Merbactadin 300mg 10 caps",
+            "name_ar": "ميرباكتدين 300مجم 10 كبسول",
+            "manufacturer": "Shifa Medical Products / Mash Premiere",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "52.50",
+            "unit_price": "5.25 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/55a65661-3507-4328-beac-55f29eddb5f8/merbactadin-300mg-10-caps"
+          },
+          {
+            "name": "Cefdin 300mg 10 caps",
+            "name_ar": "سيفدين 300مجم 10 كبسولات",
+            "manufacturer": "Novartis",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "63",
+            "unit_price": "6.30 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/2a43f708-8589-4937-89db-bbd417eb579c/cefdin-300mg-10-caps"
+          },
+          {
+            "name": "Denrocef 300mg 10 caps",
+            "name_ar": "دنروسيف 300 مجم 10 كبسولات",
+            "manufacturer": "Shifa Medical Products / Spimaco Misr",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "67.50",
+            "unit_price": "6.75 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/32cca36b-c600-4e30-82af-5f13f17537f6/denrocef-300mg-10-caps"
+          },
+          {
+            "name": "Dinar 300mg 10 caps",
+            "name_ar": "دينار 300 مجم 10 كبسولات",
+            "manufacturer": "Adwia",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "69",
+            "unit_price": "6.90 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/593152b3-c5c9-46fd-a9f9-9388bd6f0174/dinar-300mg-10-caps"
+          },
+          {
+            "name": "Cefathird 300mg 10 caps",
+            "name_ar": "سيفاثيرد 300مجم 10 كبسولات",
+            "manufacturer": "Egpi",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 caps",
+            "price_egp": "90",
+            "unit_price": "9 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/8b2cd1a4-74bc-4271-8b30-0cf4a7b7f626/cefathird-300mg-10-caps"
+          },
+          {
+            "name": "Egynir 300mg 10 cap",
+            "name_ar": "ايجينير 300مجم 10 كبسولات",
+            "manufacturer": "Sigma Tec Pharmaceutical Industries / Egyphar",
+            "strength": "300 mg",
+            "form": "Capsule",
+            "pack": "10 cap",
+            "price_egp": "100",
+            "unit_price": "10 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/ebc15659-d9b9-47a2-bc81-bd4ebcda4408/egynir-300mg-10-cap"
+          }
+        ],
+        "source": "eg-market-cefdinir",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 32 products with this active ingredient from 15 manufacturers. Official prices from 30 to 232 EGP.; the boxes recorded here are the capsule form this record covers, at the strength it states."
       },
       "references": [
         "fda-cefdinir",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 1,
+        "fields_verified": 15,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -2299,18 +3021,80 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Erythrocin 250 mg tab",
+            "name_ar": "اريثروسين 250مجم 20 قرص",
+            "manufacturer": "Abbott Laboratories",
+            "strength": "250mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "3.75",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/9b599c21-c82a-4bca-9078-85dbc663c2ea/erythrocin-250-mg-tab"
+          },
+          {
+            "name": "Erythromycin stearate 250mg 10 f.c. tabs",
+            "name_ar": "اريثروميسين ستيرات 250 مجم 10 اقراص",
+            "manufacturer": "Hi-Pharm",
+            "strength": "250mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "6.50",
+            "unit_price": "0.65 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/657f9b20-2570-4be3-b057-fbd149025642/erythromycin-stearate-250mg-10-f-c-tabs"
+          },
+          {
+            "name": "Erythromycin stearate 500 mg 8 f.c. tab",
+            "name_ar": "اريثروميسين ستيرات 500 مجم 8 اقراص",
+            "manufacturer": "Hi-Pharm",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "8.40",
+            "unit_price": "1.05 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/b2b62d79-9218-4d66-adfb-dede79cb2643/erythromycin-stearate-500-mg-8-f-c-tab"
+          },
+          {
+            "name": "Erythromycin 500 mg 12 entric c. tabs",
+            "name_ar": "اريثرومايسين 500مجم 12 قرص",
+            "manufacturer": "Amriya",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "11",
+            "unit_price": "0.92 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/e82ad840-3dd2-4108-9f25-b21c4a0228e7/erythromycin-500-mg-12-entric-c-tabs"
+          },
+          {
+            "name": "Erythrocin 500 mg 12 tabs",
+            "name_ar": "اريثروسين 500مجم 12 قرص",
+            "manufacturer": "Kahira / Abbott Laboratories",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": "12 tabs",
+            "price_egp": "12",
+            "unit_price": "1 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/3a0ab263-83fc-4948-b70a-ce1c64373014/erythrocin-500-mg-12-tabs"
+          }
+        ],
+        "source": "eg-market-erythromycin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 14 products with this active ingredient from 9 manufacturers. Official prices from 3.75 to 20 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-erythromycin-250",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 11,
-        "fields_pending": 1,
+        "fields_verified": 12,
+        "fields_pending": 0,
         "fields_no_data": 2,
         "fields_not_applicable": 0
       }
@@ -2467,18 +3251,68 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Roxid 100mg 10 tab",
+            "name_ar": "روكسيد 100مجم 10 اقراص",
+            "manufacturer": "T3a Pharma",
+            "strength": "100mg",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "11",
+            "unit_price": "1.10 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/f4430f7c-2ce3-4408-8a8c-e98db4922e22/roxid-100mg-10-tab"
+          },
+          {
+            "name": "Roxid 300mg 5 tab",
+            "name_ar": "روكسيد 300مجم 5 قرص",
+            "manufacturer": "T3a Pharma",
+            "strength": "300 mg",
+            "form": "Tablet",
+            "pack": "5 tab",
+            "price_egp": "16.80",
+            "unit_price": "3.36 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/e79c8569-ae3e-4320-ae7d-a0385b11c5e6/roxid-300mg-5-tab"
+          },
+          {
+            "name": "Roxicin 300mg 5 f.c.tab",
+            "name_ar": "روكسيسين 300مجم 5 اقراص",
+            "manufacturer": "El-Obour",
+            "strength": "300 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "20",
+            "unit_price": "4 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/48b2a756-8be3-4a74-81dd-69058ae6525e/roxicin-300mg-5-f-c-tab"
+          },
+          {
+            "name": "Roxicin 150mg 10 f.c.tab",
+            "name_ar": "روكسيسين 150مجم 10 اقراص",
+            "manufacturer": "El-Obour",
+            "strength": "150mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "25",
+            "unit_price": "2.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/c292329d-b58a-4567-b9bf-fa2de7088488/roxicin-150mg-10-f-c-tab"
+          }
+        ],
+        "source": "eg-market-roxithromycin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 4 products with this active ingredient from 2 manufacturers. Official prices from 11 to 25 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-roxithromycin-150",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 15,
-        "fields_pending": 1,
+        "fields_verified": 16,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -2646,18 +3480,116 @@
         "section": "4.4"
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Aspram 1.5 m.i.u. 8 f.c. tab",
+            "name_ar": "اسبرام 1.5 مليون وحدة دولية 8 اقراص",
+            "manufacturer": "Alexandria",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "5.50",
+            "unit_price": "0.69 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/11c27cc5-d2f8-425c-87e4-91f092b17b7c/aspram-1-5-m-i-u-8-f-c-tab"
+          },
+          {
+            "name": "Unispira 1.5 miu 10 f.c.tabs",
+            "name_ar": "يونيسبيرا 1.5 مليون وحدة دولية 10 اقراص",
+            "manufacturer": "Unipharma Co.",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "17",
+            "unit_price": "1.70 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/b5621818-2bfb-4f24-979f-97fb4691d30c/unispira-1-5-miu-10-f-c-tabs"
+          },
+          {
+            "name": "Spiramycin 1.5 m.i.u. 10 tab",
+            "name_ar": "سبيراميسين 1.5 مليون وحدة دولية 10 قرص",
+            "manufacturer": "Pharopharma",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "20",
+            "unit_price": "2 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/aafb6ea6-bdeb-44c8-98f0-9d0631ef8554/spiramycin-1-5-m-i-u-10-tab"
+          },
+          {
+            "name": "Rovapex 3m.i.u. 10 f.c.tab",
+            "name_ar": "روفابكس 3مليون وحدة 10 اقراص",
+            "manufacturer": "Multi-Apex",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "20.40",
+            "unit_price": "2.04 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/bb9eca2a-dfca-41e6-acf2-b27d0cdcfa2c/rovapex-3m-i-u-10-f-c-tab"
+          },
+          {
+            "name": "Rovamycin 1.5 m.i.u. 16 tab",
+            "name_ar": "روفاميسين 1.5 مليون وحدة 16 قرص",
+            "manufacturer": "Sanofi",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": "16 tab",
+            "price_egp": "23",
+            "unit_price": "1.44 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/a4dcd7e8-9de0-492c-bceb-05580984ce4d/rovamycin-1-5-m-i-u-16-tab"
+          },
+          {
+            "name": "Rovamycin 3  m.i.u. 10 tab",
+            "name_ar": "روفاميسين 3 مليون وحدة دولية 10 اقراص",
+            "manufacturer": "Sanofi",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "28.80",
+            "unit_price": "2.88 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/a1e47797-888a-4cf9-8d31-c9812b700f7c/rovamycin-3-m-i-u-10-tab"
+          },
+          {
+            "name": "Spiramycin 3 m.i.u. 10 tab",
+            "name_ar": "سيبراميسين 3م.و.د 10اقراص",
+            "manufacturer": "Pharopharma",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "42",
+            "unit_price": "4.20 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/78f5995c-aa4e-4b8b-ba25-da2e35606a84/spiramycin-3-m-i-u-10-tab"
+          },
+          {
+            "name": "Rovac 1.5 m.i.u. 10 f.c. tab",
+            "name_ar": "روفاك 1.5 م.وحدة 10 اقراص",
+            "manufacturer": "Delta Pharma",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "53.50",
+            "unit_price": "5.35 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/e1474b80-b253-48ee-9050-16b579a4c7d7/rovac-1-5-m-i-u-10-f-c-tab"
+          }
+        ],
+        "source": "eg-market-spiramycin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 13 products with this active ingredient from 7 manufacturers. Official prices from 5.50 to 110 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "rcp-spiramycin-3miu",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 12,
-        "fields_pending": 1,
+        "fields_verified": 13,
+        "fields_pending": 0,
         "fields_no_data": 2,
         "fields_not_applicable": 0
       }
@@ -2800,18 +3732,44 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Fosforon 3gm 1 sachet",
+            "name_ar": "فوسفورون 3جم 1 كيس",
+            "manufacturer": "Globe International Pharmaceuticals",
+            "strength": "Not confirmed, check the box",
+            "form": "Sachet",
+            "pack": "1 sachet",
+            "price_egp": "39",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/1958959a-15db-42ba-bbf7-20726b50af94/fosforon-3gm-1-sachet"
+          },
+          {
+            "name": "Monuril 3gm 1 sachet",
+            "name_ar": "مونيوريل 3جم 1 كيس",
+            "manufacturer": "Zambon / Pharmacon",
+            "strength": "Not confirmed, check the box",
+            "form": "Sachet",
+            "pack": "1 sachet",
+            "price_egp": "293",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/bb24c039-e6fe-444f-b837-cf2bff6f8e06/monuril-3gm-1-sachet"
+          }
+        ],
+        "source": "eg-market-fosfomycin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 2 products with this active ingredient from 2 manufacturers. Official prices from 39 to 293 EGP.; the boxes recorded here are the sachet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-fosfomycin-3g",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 13,
-        "fields_pending": 1,
+        "fields_verified": 14,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -2959,18 +3917,116 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Traveria 200 mg 10 f.c. tab",
+            "name_ar": "ترافيريا 200 مجم 20 قرص",
+            "manufacturer": "Western Pharmaceuticals Industries",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "63",
+            "unit_price": "6.30 EGP per tablet",
+            "availability": "Available",
+            "url": "https://drugs.doseshq.com/en/drugs/e2145f23-0aa9-4995-97b4-96d632d5cb15/traveria-200-mg-10-f-c-tab"
+          },
+          {
+            "name": "Rifaxerose 550 mg 10 f.c. tabs",
+            "name_ar": "ريفاكسيروز 550مجم 10 اقراص",
+            "manufacturer": "Averroes Pharma",
+            "strength": "550mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "82",
+            "unit_price": "8.20 EGP per tablet",
+            "availability": "Unavailable",
+            "url": "https://drugs.doseshq.com/en/drugs/ec5aab31-c15b-43e4-b7fb-c423a4449855/rifaxerose-550-mg-10-f-c-tabs"
+          },
+          {
+            "name": "Idibact 550 mg 20 tab",
+            "name_ar": "اديباكت 550 مجم 20 اقراص",
+            "manufacturer": "International Drug Industries / Novell Pharma",
+            "strength": "550mg",
+            "form": "Tablet",
+            "pack": "20 tab",
+            "price_egp": "103.70",
+            "unit_price": "5.19 EGP per tablet",
+            "availability": "Unavailable",
+            "url": "https://drugs.doseshq.com/en/drugs/0fe15e7a-eccd-48e7-b7d6-041ef8831de9/idibact-550-mg-20-tab"
+          },
+          {
+            "name": "Biorefamin 200 mg 20 f.c.tabs",
+            "name_ar": "بيوريفامين 200مجم 20 قرص",
+            "manufacturer": "Sovalue Pharma",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "126",
+            "unit_price": "6.30 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/fd68eaeb-d922-4ec7-9640-61957fbe007b/biorefamin-200-mg-20-f-c-tabs"
+          },
+          {
+            "name": "Trencedia 200 mg 30 f.c. tabs",
+            "name_ar": "ترينسيديا 200مجم 30 قرص",
+            "manufacturer": "Marcyrl Co.",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "130.50",
+            "unit_price": "4.35 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/7cebf418-7a92-4274-8df8-dcf4809ac945/trencedia-200-mg-30-f-c-tabs"
+          },
+          {
+            "name": "Gastrobiotic 200 mg 20 f.c.tab",
+            "name_ar": "جاستروبيوتك 200مجم 20 قرص",
+            "manufacturer": "Andalous Pharma",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "162",
+            "unit_price": "8.10 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/446fa99d-7bba-45a0-9206-f061f7be8a55/gastrobiotic-200-mg-20-f-c-tab"
+          },
+          {
+            "name": "Gastrobiotic 200 mg 30 f.c.tab",
+            "name_ar": "جاستروبيوتك 200مجم 30 قرص",
+            "manufacturer": "Andalous Pharma",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "162",
+            "unit_price": "5.40 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/dd0c4b24-5913-49ae-84b7-9723e1538903/gastrobiotic-200-mg-30-f-c-tab"
+          },
+          {
+            "name": "Traviguard 200 mg 20 f.c. tabs",
+            "name_ar": "ترافي جارد 200 مجم 20 قرص",
+            "manufacturer": "Trend Pharm",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "162",
+            "unit_price": "8.10 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/6dfc9a9e-5bf6-429f-b91b-c8300493bad2/traviguard-200-mg-20-f-c-tabs"
+          }
+        ],
+        "source": "eg-market-rifaximin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 24 products with this active ingredient from 14 manufacturers. Official prices from 63 to 516 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-rifaximin-550",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 1,
+        "fields_verified": 15,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -3141,18 +4197,116 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Secinda misr 500 mg 4 tab",
+            "name_ar": "سيكندا مصر 500 مجم 4 قرص",
+            "manufacturer": "Misr",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": "4 tab",
+            "price_egp": "11",
+            "unit_price": "2.75 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/2da64c6f-3b6a-4cad-b2c2-367067e9256f/secinda-misr-500-mg-4-tab"
+          },
+          {
+            "name": "Secnida-misr 500mg 4 tab",
+            "name_ar": "سيكنيدا -مصر 500مجم 4قرص",
+            "manufacturer": "Misr",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": "4 tab",
+            "price_egp": "11",
+            "unit_price": "2.75 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/6a5efa39-1d88-46c2-aea5-20c3b310236c/secnida-misr-500mg-4-tab"
+          },
+          {
+            "name": "Senidal 500mg 4 f.c. tab",
+            "name_ar": "سينيدال 500مجم 4 اقراص",
+            "manufacturer": "Global Napi Pharmaceuticals",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "11",
+            "unit_price": "2.75 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/ed9884a7-2a2c-45e2-bde7-39da802959a0/senidal-500mg-4-f-c-tab"
+          },
+          {
+            "name": "Eurozole 500mg 4 tab",
+            "name_ar": "يوروزول 500مجم 4 اقراص",
+            "manufacturer": "European Egyptian Pharm. Ind.",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": "4 tab",
+            "price_egp": "11.50",
+            "unit_price": "2.88 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/00f48c97-a982-4a7a-b96b-ee3b0133f46a/eurozole-500mg-4-tab"
+          },
+          {
+            "name": "Secnidazole 500mg 4 tab",
+            "name_ar": "سيكنيدازول 500مجم 4 اقراص",
+            "manufacturer": "Eipico",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": "4 tab",
+            "price_egp": "15",
+            "unit_price": "3.75 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/66146f66-f173-4064-93da-d699f02731a1/secnidazole-500mg-4-tab"
+          },
+          {
+            "name": "Flagentyl 500mg 4 f.c. tabs",
+            "name_ar": "فلاجنتيل 500مجم 4 اقراص",
+            "manufacturer": "Sanofi",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "21.60",
+            "unit_price": "5.40 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/54e88da0-8bac-45c5-a299-faec339315d5/flagentyl-500mg-4-f-c-tabs"
+          },
+          {
+            "name": "Fladazole 500mg 4 tab",
+            "name_ar": "فلادازول 500مجم 4 اقراص",
+            "manufacturer": "Amoun",
+            "strength": "500 mg",
+            "form": "Tablet",
+            "pack": "4 tab",
+            "price_egp": "26",
+            "unit_price": "6.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/06f92932-2a22-4ac9-88b4-665c1072bf0c/fladazole-500mg-4-tab"
+          },
+          {
+            "name": "Amebazol 1gm 2 f.c. tabs",
+            "name_ar": "اميبازول 1جم 2 قرص",
+            "manufacturer": "Egyphar",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "27",
+            "unit_price": "13.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/3265b0a7-1a78-46b0-91c4-e6ebc9684920/amebazol-1gm-2-f-c-tabs"
+          }
+        ],
+        "source": "eg-market-secnidazole",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 11 products with this active ingredient from 9 manufacturers. Official prices from 11 to 84 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "rcp-secnidazole-500",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 13,
-        "fields_pending": 1,
+        "fields_verified": 14,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -3335,18 +4489,116 @@
         }
       },
       "egyptian_products": {
-        "value": [],
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Chemotrim 400/80mg 20 tabs",
+            "name_ar": "كيموتريم 400/80مجم 20 قرص",
+            "manufacturer": "Kahira",
+            "strength": "400/80mg",
+            "form": "Tablet",
+            "pack": "20 tabs",
+            "price_egp": "9",
+            "unit_price": "0.45 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/a41e79d6-f161-488c-951e-f6bcbc4b9ea7/chemotrim-400-80mg-20-tabs"
+          },
+          {
+            "name": "Sutrim forte 800/160mg 10 tab",
+            "name_ar": "ستريم فورت 10 اقراص",
+            "manufacturer": "Memphis",
+            "strength": "800/160mg",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "17",
+            "unit_price": "1.70 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/d3f150da-3d51-4f6e-ab5f-cdeafa0181d0/sutrim-forte-800-160mg-10-tab"
+          },
+          {
+            "name": "Septazole forte 800/160mg 10 tabs",
+            "name_ar": "سيبتازول فورت 800/160مجم 10قرص",
+            "manufacturer": "Alexandria",
+            "strength": "800/160mg",
+            "form": "Tablet",
+            "pack": "10 tabs",
+            "price_egp": "28",
+            "unit_price": "2.80 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/b10ecea7-9f1e-4e2f-98bb-ac889b187593/septazole-forte-800-160mg-10-tabs"
+          },
+          {
+            "name": "Cotril fort 800/160mg 10 tab",
+            "name_ar": "كوتريل فورت 12اقراص",
+            "manufacturer": "El Nasr",
+            "strength": "800/160mg",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "35",
+            "unit_price": "3.50 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/09d25f7a-8f8b-49eb-8e64-d275ce518b8e/cotril-fort-800-160mg-10-tab"
+          },
+          {
+            "name": "Cotril 400/80mg 20 tab",
+            "name_ar": "كوتريل 400/80مجم 20 قرص",
+            "manufacturer": "El Nasr",
+            "strength": "400/80mg",
+            "form": "Tablet",
+            "pack": "20 tab",
+            "price_egp": "38",
+            "unit_price": "1.90 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/5d52fcb2-9e1a-43c1-abd5-beb1981f3737/cotril-400-80mg-20-tab"
+          },
+          {
+            "name": "Septazole forte 800/160mg 20 tab",
+            "name_ar": "سيبتازول فورت 20 قرص",
+            "manufacturer": "Alexandria",
+            "strength": "800/160mg",
+            "form": "Tablet",
+            "pack": "20 tab",
+            "price_egp": "56",
+            "unit_price": "2.80 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/219384ea-15ab-4f9e-a801-64e42bceb57d/septazole-forte-800-160mg-20-tab"
+          },
+          {
+            "name": "Septazole 400/80mg 20*10 tab",
+            "name_ar": "سيبتازول 400/80مجم 20*10 اقراص",
+            "manufacturer": "Alexandria",
+            "strength": "400/80mg",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "340",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/03e6a63b-da39-4f1f-80bc-3df5238724f0/septazole-400-80mg-20-10-tab"
+          },
+          {
+            "name": "Sutrim 400/80mg 20*10 tab",
+            "name_ar": "ستريم 400/80مجم 20*10 اقراص",
+            "manufacturer": "Memphis",
+            "strength": "400/80mg",
+            "form": "Tablet",
+            "pack": "10 tab",
+            "price_egp": "340",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/928a3946-9927-4851-9722-7e7b3c385b48/sutrim-400-80mg-20-10-tab"
+          }
+        ],
+        "source": "eg-market-cotrimoxazole",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 20 products with this active ingredient from 8 manufacturers. Official prices from 5.25 to 340 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "smpc-cotrimoxazole-480",
         "enf2023"
       ],
       "verification": {
-        "fields_verified": 14,
-        "fields_pending": 1,
+        "fields_verified": 15,
+        "fields_pending": 0,
         "fields_no_data": 0,
         "fields_not_applicable": 0
       }
@@ -3492,18 +4744,56 @@
         }
       },
       "egyptian_products": {
-        "value": null,
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here. The strengths the formulary lists for Egypt are in the forms field above."
+        "value": [
+          {
+            "name": "Ospen 400 000 i.u/5ml susp. 60 ml",
+            "name_ar": "اوسبين 400000 وحدة دولية/5مل معلق 60 مل",
+            "manufacturer": "El Nile. / Novartis",
+            "strength": "000 i.u/5ml",
+            "form": "Tablet",
+            "pack": "60 ml",
+            "price_egp": "7.50",
+            "unit_price": "0.13 EGP per ml",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/a1466b89-0d75-4b4b-a522-17cef727cd97/ospen-400-000-i-u-5ml-susp-60-ml"
+          },
+          {
+            "name": "Ospen 1.0 miu 12 f.c.tabs",
+            "name_ar": "اوسبن 1 مليون وحدة 12 قرص",
+            "manufacturer": "Sandoz",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "24",
+            "unit_price": "2 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/d6469d24-4514-43b7-835f-7761a05409c7/ospen-1-0-miu-12-f-c-tabs"
+          },
+          {
+            "name": "Ospen 1.5 miu 12 f.c.tabs",
+            "name_ar": "اوسبن 1.5 مليون وحدة 12 قرص",
+            "manufacturer": "Sandoz",
+            "strength": "Not confirmed, check the box",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "41",
+            "unit_price": "3.42 EGP per tablet",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/3d977b8e-1aae-463e-8d40-96853f16da97/ospen-1-5-miu-12-f-c-tabs"
+          }
+        ],
+        "source": "eg-market-phenoxymethylpenicillin",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 3 products with this active ingredient from 2 manufacturers. Official prices from 7.50 to 41 EGP.; the boxes recorded here are the tablet form the listing carries, because none of those boxes matched the strength in this record's form exactly."
       },
       "references": [
         "smpc-phenoxymethylpenicillin-250"
       ],
       "last_verified": "2026-12-31",
       "verification": {
-        "fields_verified": 11,
-        "fields_pending": 1,
+        "fields_verified": 12,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -3625,18 +4915,44 @@
         }
       },
       "egyptian_products": {
-        "value": null,
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+        "value": [
+          {
+            "name": "Tedimerp 200 mg 6 f.c. tabs",
+            "name_ar": "تيديميرب 200مجم 6 اقراص",
+            "manufacturer": "Hikma",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": null,
+            "price_egp": "160",
+            "unit_price": "26.67 EGP per tablet",
+            "availability": "Unavailable",
+            "url": "https://drugs.doseshq.com/en/drugs/ec957ffe-b0bf-44ff-a3dc-2b148e16f182/tedimerp-200-mg-6-f-c-tabs"
+          },
+          {
+            "name": "Zolidocyrl 200mg 6 tabs",
+            "name_ar": "زوليدوكيرل 200مجم 6 اقراص",
+            "manufacturer": "Marcyrl Co.",
+            "strength": "200 mg",
+            "form": "Tablet",
+            "pack": "6 tabs",
+            "price_egp": "299",
+            "unit_price": "49.83 EGP per tablet",
+            "availability": "Available",
+            "url": "https://drugs.doseshq.com/en/drugs/eeb58acd-8015-4b78-8f54-b4335ef6324c/zolidocyrl-200mg-6-tabs"
+          }
+        ],
+        "source": "eg-market-tedizolid",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 2 products with this active ingredient from 2 manufacturers. Official prices from 160 to 299 EGP.; the boxes recorded here are the tablet form this record covers, at the strength it states."
       },
       "references": [
         "eu-smpc-tedizolid-200"
       ],
       "last_verified": "2026-12-31",
       "verification": {
-        "fields_verified": 12,
-        "fields_pending": 1,
+        "fields_verified": 13,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -3772,18 +5088,32 @@
         }
       },
       "egyptian_products": {
-        "value": null,
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+        "value": [
+          {
+            "name": "Oxytetracid 250 mg 16 caps",
+            "name_ar": "اوكسيتيتراسيد 250مجم 16 كبسول",
+            "manufacturer": "Cid",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "16 caps",
+            "price_egp": "11",
+            "unit_price": "0.69 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/d537f8d8-81ef-4451-96b3-7e5b7ced0ca4/oxytetracid-250-mg-16-caps"
+          }
+        ],
+        "source": "eg-market-oxytetracycline",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 7 products with this active ingredient from 5 manufacturers. Official prices from 4.50 to 28 EGP.; the boxes recorded here are boxes at the strength this record states, in the oral form the listing carries rather than the tablet form this record names; each entry states its own form."
       },
       "references": [
         "ie-spc-oxytetracycline-250"
       ],
       "last_verified": "2026-12-31",
       "verification": {
-        "fields_verified": 11,
-        "fields_pending": 1,
+        "fields_verified": 12,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -3898,18 +5228,116 @@
         }
       },
       "egyptian_products": {
-        "value": null,
-        "source": null,
-        "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+        "value": [
+          {
+            "name": "Tetracycline hcl 250 mg 16 caps. usp 24",
+            "name_ar": "تيتراسيكلين هيدروكلوريد 250مجم 16 كبسول",
+            "manufacturer": "El Nasr",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "16 caps",
+            "price_egp": "11",
+            "unit_price": "0.69 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/4d64f741-9e2d-4b89-bb1f-67c820628b99/tetracycline-hcl-250-mg-16-caps-usp-24"
+          },
+          {
+            "name": "Tetracycline hydrochloride 250mg 16caps. usp24",
+            "name_ar": "تتراسيكلين 250مجم 16 كبسولة",
+            "manufacturer": "El Nasr",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "16caps",
+            "price_egp": "11",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/e275b906-ac88-405d-a587-78139ef52dc5/tetracycline-hydrochloride-250mg-16caps-usp24"
+          },
+          {
+            "name": "Tetracycline 250mg 12caps",
+            "name_ar": "تيتراسيكلين 250مجم 12 كبسولة",
+            "manufacturer": "Hi-Pharm / Pyramids For Trading Pharmaceuticals-Egypt",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12caps",
+            "price_egp": "16.50",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/df807cad-3c68-4231-bfa2-e5e927ae3486/tetracycline-250mg-12caps"
+          },
+          {
+            "name": "Tetracycline 250 mg 12 caps. (adco)",
+            "name_ar": "تتراسيكلين 250 مجم 12 كبسولة ادكو",
+            "manufacturer": "Arab Drug Company.",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "16.50",
+            "unit_price": "1.38 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/29e6bf5d-1baf-47c3-9a56-c563ec5b7f07/tetracycline-250-mg-12-caps-adco"
+          },
+          {
+            "name": "Tetracycline 250 mg 12 caps. b.p 2012",
+            "name_ar": "تيتراسيكلين 250مجم 12 كبسولة",
+            "manufacturer": "Hi-Pharm / Pyramids For Trading Pharmaceuticals-Egypt",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "12 caps",
+            "price_egp": "16.50",
+            "unit_price": "1.38 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/abf829c6-7f73-4616-a201-46e154866b35/tetracycline-250-mg-12-caps-b-p-2012"
+          },
+          {
+            "name": "Tetracid 250 mg 16 cap",
+            "name_ar": "تتراسيد 250 مجم 16 كبسولة",
+            "manufacturer": "Cid",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "16 cap",
+            "price_egp": "22",
+            "unit_price": "1.38 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/de53f714-2a42-4772-97e6-64f8331f69ea/tetracid-250-mg-16-cap"
+          },
+          {
+            "name": "Tetracycline 250 mg 36 caps. b.p 2012",
+            "name_ar": "تيتراسيكلين 250مجم 12 كبسول",
+            "manufacturer": "Arab Drug Company.",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "36 caps",
+            "price_egp": "24.75",
+            "unit_price": "0.69 EGP per capsule",
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/676810fa-a9b7-4a60-bd45-1052d7ad4270/tetracycline-250-mg-36-caps-b-p-2012"
+          },
+          {
+            "name": "Tetracycline 250 mg 240 caps. (adco)",
+            "name_ar": "تتراسيكلين 250 مجم 240 كبسولة ادكو",
+            "manufacturer": "Arab Drug Company.",
+            "strength": "250mg",
+            "form": "Capsule",
+            "pack": "240 caps",
+            "price_egp": "462",
+            "unit_price": null,
+            "availability": "unknown - the listing states no confirmed availability for this product",
+            "url": "https://drugs.doseshq.com/en/drugs/c0106d3e-2ecd-4260-9f66-c186a4216ae4/tetracycline-250-mg-240-caps-adco"
+          }
+        ],
+        "source": "eg-market-tetracycline",
+        "status": "verified",
+        "section": "Egyptian products and official public prices",
+        "note": "Prices are the official published prices as the listing reproduces them, read on 2027-01-01. The listing carries 10 products with this active ingredient from 5 manufacturers. Official prices from 4.75 to 462 EGP.; the boxes recorded here are the capsule form this record covers, at the strength it states."
       },
       "references": [
         "ie-spc-tetracycline-250"
       ],
       "last_verified": "2026-12-31",
       "verification": {
-        "fields_verified": 11,
-        "fields_pending": 1,
+        "fields_verified": 12,
+        "fields_pending": 0,
         "fields_no_data": 1,
         "fields_not_applicable": 0
       }
@@ -4024,7 +5452,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+        "note": "No Egyptian price is recorded: the listing read here carries no product for this ingredient. It stays pending rather than being filled from another strength, pack or product."
       },
       "references": [
         "et-smpc-cloxacillin-500"
@@ -4154,7 +5582,7 @@
         "value": null,
         "source": null,
         "status": "pending",
-        "note": "The Egyptian price and availability listing has not been read for the oral presentations yet, so no product or price is recorded here."
+        "note": "No Egyptian price is recorded: the listing read here carries no product for this ingredient. It stays pending rather than being filled from another strength, pack or product."
       },
       "references": [
         "sg-ndf-sultamicillin-375"
@@ -4170,8 +5598,8 @@
   },
   "summary": {
     "drugs": 22,
-    "fields_verified": 279,
-    "fields_pending": 22,
+    "fields_verified": 299,
+    "fields_pending": 2,
     "fields_no_data": 14,
     "fields_not_applicable": 0
   }
