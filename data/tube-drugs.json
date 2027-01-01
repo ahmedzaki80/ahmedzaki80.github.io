@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "module": "tube-drugs",
+  "status": "started",
+  "generated": "2027-01-01",
+  "last_verified": "2027-01-01",
+  "scope": "Giving a drug through an enteral feeding tube, for the drugs already in this site's intravenous and oral modules. Each entry is one drug, read from that drug's own label. What the label does not state is marked, never filled from habit: the common practice of crushing a tablet and flushing a tube is not a documented statement unless a document read here states it.",
+  "policy": {
+    "primary_source": "The product's own approved label for the exact presentation, named on every field with the section it sits in. Where the label says nothing on a point, the field says that rather than borrowing a rule from another drug, another salt or another form.",
+    "states": "Verified: the label states it. No available data: the label was read and says nothing on this point. Data pending verification: the part of the label that would carry it was not in the document read here, so the question is still open. Not applicable: the question does not arise for this presentation.",
+    "silence": "Silence is recorded as silence. A label that never mentions a feeding tube is a finding, and it is written as one; it is not turned into permission.",
+    "per_product": "Each entry belongs to one drug and one label. Nothing is carried across a salt, a strength, a formulation or a manufacturer, even where two products are close.",
+    "not_practice": "This section records what documents say. It is not a procedure, and it does not replace the hospital's own policy on enteral medication administration."
+  },
+  "sources": {
+    "tube-smpc-levofloxacin-500": {
+      "type": "uk_smpc",
+      "title": "Levofloxacin 500mg tablets - Summary of Product Characteristics",
+      "holder": "Ipca Laboratories UK Limited",
+      "pl": "PL 28278/0002",
+      "url": "https://www.medicines.org.uk/emc/product/12153/smpc",
+      "revision": "emc last updated 02 Oct 2026",
+      "read": "2027-01-01",
+      "note": "The oral tablet label. Read for the tube section from sections 4.2 and 4.5."
+    },
+    "tube-smpc-cefuroxime-axetil-250": {
+      "type": "uk_smpc",
+      "title": "Zinnat Tablets 250mg (cefuroxime axetil) - Summary of Product Characteristics",
+      "holder": "Sandoz Pharmaceuticals d.d.",
+      "pl": "PL 48870/0044",
+      "url": "https://www.medicines.org.uk/emc/product/3810/smpc",
+      "revision": "emc last updated 26 Apr 2024",
+      "read": "2027-01-01",
+      "note": "The oral tablet label. Read for the tube section from sections 4.2 and 4.5."
+    },
+    "tube-smpc-ciprofloxacin-500": {
+      "type": "uk_smpc",
+      "title": "Ciprofloxacin 500 mg film-coated tablets - Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/4346/smpc",
+      "revision": "emc last updated 15 Oct 2026",
+      "read": "2027-01-01",
+      "note": "The oral tablet label. Read for the tube section from sections 4.2 and 4.5."
+    }
+  },
+  "drug_order": [
+    "levofloxacin",
+    "cefuroxime",
+    "ciprofloxacin"
+  ],
+  "drugs": {
+    "levofloxacin": {
+      "id": "levofloxacin",
+      "generic_name": "Levofloxacin",
+      "in_module": "oral",
+      "form_read": "500 mg film-coated tablets",
+      "label_source": "tube-smpc-levofloxacin-500",
+      "crushing": {
+        "value": "The tablets should be swallowed without crushing and with a sufficient amount of liquid.",
+        "source": "tube-smpc-levofloxacin-500",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label forbids crushing. It does not say whether the tablet may be dispersed in water or given through a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube at all. That silence is the finding: it is not permission, and no other source is substituted for it."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names iron salts, zinc salts, magnesium- or aluminium-containing antacids, buffered didanosine and sucralfate as reducing absorption, and requires 2 hours before or after them. It does not name enteral feed, so no feed rule is recorded here; the antacid rule is on the drug's oral record and is not extended to feed."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for administration through a tube, because it does not address tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration: no blockage, no mucosal effect, no altered absorption through a tube."
+      },
+      "last_verified": "2027-01-01"
+    },
+    "cefuroxime": {
+      "id": "cefuroxime",
+      "generic_name": "Cefuroxime axetil",
+      "in_module": "oral",
+      "form_read": "250 mg film-coated tablets (cefuroxime axetil)",
+      "label_source": "tube-smpc-cefuroxime-axetil-250",
+      "crushing": {
+        "value": "Zinnat tablets should not be crushed and are therefore unsuitable for treatment of patients who cannot swallow tablets.",
+        "source": "tube-smpc-cefuroxime-axetil-250",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label gives the reason the tablets are unsuitable for a patient who cannot swallow, and points to the oral suspension in children. It does not say whether the tablets may be dispersed and given through a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube. Silence is recorded as silence."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label requires the tablets to be taken after food for optimum absorption, and states that drugs reducing gastric acidity may lower bioavailability and cancel that effect. It does not name enteral feed, so no feed rule is recorded."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration, because it does not address it."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01"
+    },
+    "ciprofloxacin": {
+      "id": "ciprofloxacin",
+      "generic_name": "Ciprofloxacin",
+      "in_module": "oral",
+      "form_read": "500 mg film-coated tablets",
+      "label_source": "tube-smpc-ciprofloxacin-500",
+      "crushing": {
+        "value": "Tablets are to be swallowed unchewed with fluid.",
+        "source": "tube-smpc-ciprofloxacin-500",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label says the tablets are swallowed unchewed. It does not say whether they may be crushed or dispersed for a tube."
+      },
+      "tube_route": {
+        "value": "In severe cases or if the patient is unable to take tablets (e.g. patients on enteral nutrition), it is recommended to commence therapy with intravenous ciprofloxacin until a switch to oral administration is possible.",
+        "source": "tube-smpc-ciprofloxacin-500",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "This is the label's only mention of enteral nutrition, and what it recommends is the intravenous route, not the tablet through the tube. It is recorded as the label words it, without reading it as a general rule."
+      },
+      "feed_interaction": {
+        "value": "The simultaneous administration of ciprofloxacin (oral) and multivalent cation-containing drugs and mineral supplements (calcium, magnesium, aluminium, iron), polymeric phosphate binders, sucralfate or antacids, and highly buffered drugs containing magnesium, aluminium or calcium reduces the absorption of ciprofloxacin. Ciprofloxacin should be administered either 1-2 hours before or at least 4 hours after these preparations.",
+        "source": "tube-smpc-ciprofloxacin-500",
+        "status": "verified",
+        "section": "4.5 Interaction with other medicinal products",
+        "note": "The label names drugs and supplements, not enteral feed. Enteral feeds contain these cations, but the label does not say so, and no feed separation is recorded here as a label statement."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration, because it does not address tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01"
+    }
+  },
+  "summary": {
+    "drugs": 3,
+    "fields_verified": 5,
+    "fields_pending": 0,
+    "fields_no_data": 13,
+    "fields_not_applicable": 0
+  }
+}
