@@ -70,6 +70,16 @@
       "revision": "emc last updated 08 Sep 2025",
       "read": "2027-01-01",
       "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
+    },
+    "tube-smpc-azithromycin-250-oral": {
+      "type": "uk_smpc",
+      "title": "Azithromycin 250mg film-coated tablets - Summary of Product Characteristics",
+      "holder": "Aurobindo Pharma - Milpharm Ltd",
+      "pl": "PL 16363/0461",
+      "url": "https://www.medicines.org.uk/emc/product/2272/smpc",
+      "revision": "emc last updated 21 May 2026",
+      "read": "2027-01-01",
+      "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
     }
   },
   "drug_order": [
@@ -78,7 +88,8 @@
     "ciprofloxacin",
     "metronidazole",
     "clindamycin",
-    "phenoxymethylpenicillin"
+    "phenoxymethylpenicillin",
+    "azithromycin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -354,13 +365,58 @@
         "note": "The label names no hazard specific to tube administration."
       },
       "last_verified": "2027-01-01"
+    },
+    "azithromycin": {
+      "id": "azithromycin",
+      "generic_name": "Azithromycin",
+      "in_module": "oral",
+      "form_read": "250 mg film-coated tablets",
+      "label_source": "tube-smpc-azithromycin-250-oral",
+      "crushing": {
+        "value": "Tablets should be swallowed whole as a single daily dose and may be taken with or without a meal.",
+        "source": "tube-smpc-azithromycin-250-oral",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label requires the tablets whole, and points to other pharmaceutical forms for patients unable to swallow tablets. It does not say whether a tablet may be dispersed for a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states that food does not affect the extent of bioavailability and that administration immediately before a meal may improve gastrointestinal tolerability. It does not name enteral feed."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01"
     }
   },
   "summary": {
-    "drugs": 6,
-    "fields_verified": 10,
+    "drugs": 7,
+    "fields_verified": 11,
     "fields_pending": 0,
-    "fields_no_data": 26,
+    "fields_no_data": 31,
     "fields_not_applicable": 0
   }
 }
