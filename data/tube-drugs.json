@@ -60,6 +60,16 @@
       "revision": "emc last updated 09 Jul 2026",
       "read": "2027-01-01",
       "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
+    },
+    "tube-smpc-phenoxymethylpenicillin-250": {
+      "type": "uk_smpc",
+      "title": "Phenoxymethylpenicillin 250 mg Tablets - Summary of Product Characteristics",
+      "holder": "Flamingo Pharma UK Ltd.",
+      "pl": "PL 43461/0073",
+      "url": "https://www.medicines.org.uk/emc/product/15480/smpc",
+      "revision": "emc last updated 08 Sep 2025",
+      "read": "2027-01-01",
+      "note": "The oral label, read for the tube section from sections 4.2, 4.4 and 4.5."
     }
   },
   "drug_order": [
@@ -67,7 +77,8 @@
     "cefuroxime",
     "ciprofloxacin",
     "metronidazole",
-    "clindamycin"
+    "clindamycin",
+    "phenoxymethylpenicillin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -298,13 +309,58 @@
         "note": "This is the label's own hazard statement about the capsule and the oesophagus; it is not a statement about a feeding tube."
       },
       "last_verified": "2027-01-01"
+    },
+    "phenoxymethylpenicillin": {
+      "id": "phenoxymethylpenicillin",
+      "generic_name": "Phenoxymethylpenicillin",
+      "in_module": "oral",
+      "form_read": "250 mg tablets",
+      "label_source": "tube-smpc-phenoxymethylpenicillin-250",
+      "crushing": {
+        "value": "The recommended dose should be swallowed whole with water, about half an hour before meals or 2 hours after food, as ingestion of phenoxymethylpenicillin with meals slightly reduces the absorption of the drug.",
+        "source": "tube-smpc-phenoxymethylpenicillin-250",
+        "status": "verified",
+        "section": "4.2 Posology and method of administration",
+        "note": "The label requires the tablets whole. It does not say whether they may be crushed or dispersed for a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube. It does say that tablets are not usually given to children under 5 years or to children who have difficulty swallowing, and that the more appropriate formulation should be used."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names meals, not enteral feed: absorption is slightly reduced when taken with meals, which is why it is taken about half an hour before or 2 hours after food."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01"
     }
   },
   "summary": {
-    "drugs": 5,
-    "fields_verified": 9,
+    "drugs": 6,
+    "fields_verified": 10,
     "fields_pending": 0,
-    "fields_no_data": 21,
+    "fields_no_data": 26,
     "fields_not_applicable": 0
   }
 }
