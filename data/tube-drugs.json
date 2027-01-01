@@ -116,6 +116,16 @@
       "revision": "emc last updated 14 Sep 2026",
       "read": "2027-01-01",
       "note": "The oral label for this presentation, read for the tube section."
+    },
+    "tube-smpc-sultamicillin-375": {
+      "type": "product_label",
+      "title": "UNASYN ORAL TABLET 375 MG (sultamicillin tosilate) - product information, Singapore National Drug Formulary",
+      "holder": "Pfizer Private Limited",
+      "pl": "SIN04892P",
+      "url": "https://www.ndf.gov.sg/about-drugs/product-information/sin04892p/",
+      "revision": "NDF last updated 20 November 2026",
+      "read": "2027-01-01",
+      "note": "The oral label for this presentation, read for the tube section."
     }
   },
   "drug_order": [
@@ -128,7 +138,8 @@
     "azithromycin",
     "tetracycline",
     "oxytetracycline",
-    "amoxicillin-clavulanate"
+    "amoxicillin-clavulanate",
+    "sultamicillin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -643,13 +654,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "sultamicillin": {
+      "id": "sultamicillin",
+      "generic_name": "Sultamicillin",
+      "in_module": "oral",
+      "form_read": "375 mg film-coated tablets",
+      "label_source": "tube-smpc-sultamicillin-375",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The product information read here gives no instruction on crushing, splitting or dispersing the tablet."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The product information read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The product information read here names probenecid as an interaction and says nothing about food or enteral feed."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The product information read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The product information read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The product information read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-01",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 375 mg film-coated tablets (sultamicillin tosilate). No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 10,
-    "fields_verified": 23,
+    "drugs": 11,
+    "fields_verified": 24,
     "fields_pending": 0,
-    "fields_no_data": 47,
+    "fields_no_data": 53,
     "fields_not_applicable": 0
   }
 }
