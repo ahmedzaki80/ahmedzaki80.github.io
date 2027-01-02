@@ -214,6 +214,16 @@
       "revision": "December 2026",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-erythromycin-250": {
+      "type": "uk_smpc",
+      "title": "Erythromycin 250 mg Gastro-resistant Tablets - Summary of Product Characteristics",
+      "holder": "Brown & Burk UK Ltd",
+      "pl": "PL 25298/0036",
+      "url": "https://www.medicines.org.uk/emc/product/10659/smpc",
+      "revision": "13/05/2025",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -236,7 +246,8 @@
     "doxycycline",
     "nitrofurantoin",
     "cefprozil",
-    "cefdinir"
+    "cefdinir",
+    "erythromycin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -1251,13 +1262,64 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "erythromycin": {
+      "id": "erythromycin",
+      "generic_name": "Erythromycin",
+      "in_module": "oral",
+      "form_read": "Tablet 250 mg and 500 mg (gastro-resistant tablet for the 250 mg)",
+      "label_source": "tube-smpc-erythromycin-250",
+      "crushing": {
+        "value": "Swallow whole with a glass of water.",
+        "source": "tube-smpc-erythromycin-250",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label requires the gastro-resistant tablets whole. It does not say whether the tablet may be dispersed or given through a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry these oral forms for the drug: Tablet 250 mg and 500 mg (gastro-resistant tablet for the 250 mg); Powder for oral suspension 125 mg/5 mL, 200 mg/5 mL, 250 mg/5 mL and 400 mg/5 mL; Topical gel, ointment, solution and lotion 2%. Of those, Powder for oral suspension 125 mg/5 mL, 200 mg/5 mL, 250 mg/5 mL and 400 mg/5 mL could be considered where a tablet cannot be swallowed — a cross-reference, not a label statement about tubes.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 20,
-    "fields_verified": 33,
+    "drugs": 21,
+    "fields_verified": 35,
     "fields_pending": 0,
-    "fields_no_data": 107,
+    "fields_no_data": 112,
     "fields_not_applicable": 0
   }
 }
