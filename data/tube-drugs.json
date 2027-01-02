@@ -274,6 +274,16 @@
       "revision": "ANSM update 01/07/2023",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-cotrimoxazole-480": {
+      "type": "uk_smpc",
+      "title": "Co-Trimoxazole 80/400 mg Tablets - Summary of Product Characteristics",
+      "holder": "Tillomed Laboratories Ltd",
+      "pl": "PL 11311/0352",
+      "url": "https://www.medicines.org.uk/emc/product/11465/smpc",
+      "revision": "16/08/2025",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -302,7 +312,8 @@
     "spiramycin",
     "fosfomycin",
     "rifaximin",
-    "secnidazole"
+    "secnidazole",
+    "cotrimoxazole"
   ],
   "drugs": {
     "levofloxacin": {
@@ -1618,13 +1629,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "cotrimoxazole": {
+      "id": "cotrimoxazole",
+      "generic_name": "Sulfamethoxazole with trimethoprim (co-trimoxazole)",
+      "in_module": "oral",
+      "form_read": "Tablet 400 mg sulfamethoxazole with 80 mg trimethoprim, and 800/160 mg (double strength)",
+      "label_source": "tube-smpc-cotrimoxazole-480",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing, opening or dispersing this form. That is a silence, not permission."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry these oral forms for the drug: Tablet 400 mg sulfamethoxazole with 80 mg trimethoprim, and 800/160 mg (double strength); Oral suspension 200 mg sulfamethoxazole with 40 mg trimethoprim per 5 mL. Of those, Oral suspension 200 mg sulfamethoxazole with 40 mg trimethoprim per 5 mL could be considered where a tablet cannot be swallowed — a cross-reference, not a label statement about tubes.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 26,
-    "fields_verified": 40,
+    "drugs": 27,
+    "fields_verified": 41,
     "fields_pending": 0,
-    "fields_no_data": 142,
+    "fields_no_data": 148,
     "fields_not_applicable": 0
   }
 }
