@@ -499,6 +499,16 @@
       "revision": "March 2025",
       "read": "2027-01-02",
       "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-moxifloxacin-400-oral": {
+      "type": "uk_smpc",
+      "title": "Avelox 400 mg film-coated tablets - Summary of Product Characteristics",
+      "holder": "Bayer plc",
+      "pl": "PL 00010/0291",
+      "url": "https://www.medicines.org.uk/emc/product/6771/smpc",
+      "revision": "emc last updated 05 Jun 2024",
+      "read": "2027-01-02",
+      "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -553,7 +563,8 @@
     "flucloxacillin",
     "benzylpenicillin",
     "cephradine",
-    "cefoperazone"
+    "cefoperazone",
+    "moxifloxacin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -3170,13 +3181,64 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "moxifloxacin": {
+      "id": "moxifloxacin",
+      "generic_name": "Moxifloxacin",
+      "in_module": "intravenous (with an oral block)",
+      "form_read": "400 mg film-coated tablets",
+      "label_source": "tube-smpc-moxifloxacin-400-oral",
+      "crushing": {
+        "value": "The film-coated tablet should be swallowed whole with sufficient liquid and may be taken independent of meals.",
+        "source": "tube-smpc-moxifloxacin-400-oral",
+        "status": "verified",
+        "section": "4.2 Method of administration",
+        "note": "The label requires the tablet whole. It does not say whether it may be dispersed for a tube."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The oral label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The oral label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The oral label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The oral label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The oral label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: 400 mg film-coated tablets. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 52,
-    "fields_verified": 67,
+    "drugs": 53,
+    "fields_verified": 69,
     "fields_pending": 0,
-    "fields_no_data": 275,
+    "fields_no_data": 280,
     "fields_not_applicable": 22
   }
 }
