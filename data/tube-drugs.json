@@ -136,6 +136,16 @@
       "revision": "02/06/2025",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-amoxicillin-500": {
+      "type": "uk_smpc",
+      "title": "Amoxicillin 500 mg Capsules - Summary of Product Characteristics",
+      "holder": "Brown & Burk UK Limited",
+      "pl": "PL 25298/0089",
+      "url": "https://www.medicines.org.uk/emc/product/10638/smpc",
+      "revision": "09/10/2025",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -150,7 +160,8 @@
     "oxytetracycline",
     "amoxicillin-clavulanate",
     "sultamicillin",
-    "cephalexin"
+    "cephalexin",
+    "amoxicillin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -765,13 +776,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "amoxicillin": {
+      "id": "amoxicillin",
+      "generic_name": "Amoxicillin",
+      "in_module": "oral",
+      "form_read": "Capsule 250 mg and 500 mg",
+      "label_source": "tube-smpc-amoxicillin-500",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing, opening or dispersing this form. That is a silence, not permission."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry these oral forms for the drug: Capsule 250 mg and 500 mg; Tablet 125 mg, 875 mg and 1 g; Extended-release tablet 775 mg; Powder for oral suspension 125, 200, 250 and 400 mg/5 mL; Oral drops 100 mg/mL; Powder for injection 250 mg, 500 mg and 1 g (parenteral presentations belong to the intravenous module). Of those, Powder for oral suspension 125, 200, 250 and 400 mg/5 mL could be considered where a tablet cannot be swallowed — a cross-reference, not a label statement about tubes.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 12,
-    "fields_verified": 25,
+    "drugs": 13,
+    "fields_verified": 26,
     "fields_pending": 0,
-    "fields_no_data": 59,
+    "fields_no_data": 65,
     "fields_not_applicable": 0
   }
 }
