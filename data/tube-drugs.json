@@ -186,6 +186,16 @@
       "revision": "17/03/2026",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-nitrofurantoin-100pr": {
+      "type": "uk_smpc",
+      "title": "MacroBID 100 mg Prolonged-release Capsules (Nitrofurantoin 100 mg Prolonged-Release Capsules) - Summary of Product Characteristics",
+      "holder": "ADVANZ Pharma",
+      "pl": "PL 12762/0052",
+      "url": "https://www.medicines.org.uk/emc/product/15362/smpc",
+      "revision": "August 2025",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -205,7 +215,8 @@
     "cefixime",
     "cefaclor",
     "cefpodoxime",
-    "doxycycline"
+    "doxycycline",
+    "nitrofurantoin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -1070,13 +1081,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "nitrofurantoin": {
+      "id": "nitrofurantoin",
+      "generic_name": "Nitrofurantoin",
+      "in_module": "oral",
+      "form_read": "Tablet 100 mg",
+      "label_source": "tube-smpc-nitrofurantoin-100pr",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing, opening or dispersing this form. That is a silence, not permission."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: Tablet 100 mg; Capsule 50 mg and 100 mg; Prolonged-release capsule 100 mg. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 17,
-    "fields_verified": 30,
+    "drugs": 18,
+    "fields_verified": 31,
     "fields_pending": 0,
-    "fields_no_data": 89,
+    "fields_no_data": 95,
     "fields_not_applicable": 0
   }
 }
