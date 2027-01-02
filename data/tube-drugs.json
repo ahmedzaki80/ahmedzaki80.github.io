@@ -205,6 +205,15 @@
       "revision": "2016",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-fda-cefdinir": {
+      "type": "fda_label",
+      "title": "Cefdinir Capsules USP 300 mg - prescribing information (DailyMed)",
+      "holder": "Preferred Pharmaceuticals, Inc.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5142dca-4fb8-467d-910a-e8228e694c94",
+      "revision": "December 2026",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -226,7 +235,8 @@
     "cefpodoxime",
     "doxycycline",
     "nitrofurantoin",
-    "cefprozil"
+    "cefprozil",
+    "cefdinir"
   ],
   "drugs": {
     "levofloxacin": {
@@ -1191,13 +1201,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "cefdinir": {
+      "id": "cefdinir",
+      "generic_name": "Cefdinir",
+      "in_module": "oral",
+      "form_read": "Capsule 300 mg",
+      "label_source": "tube-fda-cefdinir",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing, opening or dispersing this form. That is a silence, not permission."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry these oral forms for the drug: Capsule 300 mg; Powder for oral suspension 125 mg/5 mL and 250 mg/5 mL. Of those, Powder for oral suspension 125 mg/5 mL and 250 mg/5 mL could be considered where a tablet cannot be swallowed — a cross-reference, not a label statement about tubes.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 19,
-    "fields_verified": 32,
+    "drugs": 20,
+    "fields_verified": 33,
     "fields_pending": 0,
-    "fields_no_data": 101,
+    "fields_no_data": 107,
     "fields_not_applicable": 0
   }
 }
