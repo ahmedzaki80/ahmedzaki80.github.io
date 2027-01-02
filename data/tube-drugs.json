@@ -264,6 +264,16 @@
       "revision": "21/05/2026",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-rcp-secnidazole-500": {
+      "type": "smpc",
+      "title": "FLAGENTYL 500 mg, comprimé pelliculé sécable (secnidazole) - Résumé des Caractéristiques du Produit",
+      "holder": "Sanofi Winthrop Industrie",
+      "pl": "French ANSM, RCP R0406075, CIP 34009 322 819 8 5",
+      "url": "https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0406075.htm",
+      "revision": "ANSM update 01/07/2023",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -291,7 +301,8 @@
     "roxithromycin",
     "spiramycin",
     "fosfomycin",
-    "rifaximin"
+    "rifaximin",
+    "secnidazole"
   ],
   "drugs": {
     "levofloxacin": {
@@ -1557,13 +1568,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "secnidazole": {
+      "id": "secnidazole",
+      "generic_name": "Secnidazole",
+      "in_module": "oral",
+      "form_read": "Tablet 500 mg and 1 g",
+      "label_source": "tube-rcp-secnidazole-500",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing, opening or dispersing this form. That is a silence, not permission."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry only these oral forms for the drug: Tablet 500 mg and 1 g. No oral solution, dispersible tablet, granules or suspension is recorded here for it.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 25,
-    "fields_verified": 39,
+    "drugs": 26,
+    "fields_verified": 40,
     "fields_pending": 0,
-    "fields_no_data": 136,
+    "fields_no_data": 142,
     "fields_not_applicable": 0
   }
 }
