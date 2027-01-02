@@ -552,6 +552,15 @@
       "revision": "Juillet 2015 / V1 (ANSM update 01/07/2023)",
       "read": "2027-01-02",
       "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-fda-lincomycin-300": {
+      "type": "fda_label",
+      "title": "Lincomycin Injection, USP (600 mg/2 mL, 300 mg/mL) - US prescribing information",
+      "holder": "Micro Labs Limited, for Micro Labs USA, Inc.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=20c0e8af-a78f-47f8-ace4-06b80def7003",
+      "revision": "Rev. 03/2026",
+      "read": "2027-01-02",
+      "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -612,7 +621,8 @@
     "aztreonam",
     "chloramphenicol",
     "clarithromycin",
-    "thiamphenicol"
+    "thiamphenicol",
+    "lincomycin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -3530,13 +3540,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "lincomycin": {
+      "id": "lincomycin",
+      "generic_name": "Lincomycin",
+      "in_module": "intravenous",
+      "form_read": "Solution for injection (300 mg/mL)",
+      "label_source": "tube-fda-lincomycin-300",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "not_applicable",
+        "note": "This record is a powder for solution for infusion: there is no solid oral form to crush, open or disperse. The question does not arise for this presentation."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube. For an infusion that silence is expected, and it is recorded rather than read as permission."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume for tube administration."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry no oral form for this drug, so there is nothing here to point to as an alternative.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 58,
-    "fields_verified": 74,
+    "drugs": 59,
+    "fields_verified": 75,
     "fields_pending": 0,
-    "fields_no_data": 306,
-    "fields_not_applicable": 26
+    "fields_no_data": 311,
+    "fields_not_applicable": 27
   }
 }
