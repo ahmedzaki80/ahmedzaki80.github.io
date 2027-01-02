@@ -166,6 +166,16 @@
       "revision": "03/12/2025",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-cefpodoxime-100": {
+      "type": "smpc",
+      "title": "Cefodox 100 mg film-coated tablets (cefpodoxime proxetil) - Summary of Product Characteristics",
+      "holder": "Sanofi-Aventis Ireland Limited",
+      "pl": "PA0540/033/002",
+      "url": "https://assets.hpra.ie/products/Human/17937/LicenseSPC_PA0540-033-002_30092015132149.pdf",
+      "revision": "March 2014",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -183,7 +193,8 @@
     "cephalexin",
     "amoxicillin",
     "cefixime",
-    "cefaclor"
+    "cefaclor",
+    "cefpodoxime"
   ],
   "drugs": {
     "levofloxacin": {
@@ -948,13 +959,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "cefpodoxime": {
+      "id": "cefpodoxime",
+      "generic_name": "Cefpodoxime",
+      "in_module": "oral",
+      "form_read": "Tablet 100 mg and 200 mg (cefpodoxime proxetil)",
+      "label_source": "tube-smpc-cefpodoxime-100",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing, opening or dispersing this form. That is a silence, not permission."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry these oral forms for the drug: Tablet 100 mg and 200 mg (cefpodoxime proxetil); Powder for oral suspension 50 mg/5 mL and 100 mg/5 mL. Of those, Powder for oral suspension 50 mg/5 mL and 100 mg/5 mL could be considered where a tablet cannot be swallowed — a cross-reference, not a label statement about tubes.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 15,
-    "fields_verified": 28,
+    "drugs": 16,
+    "fields_verified": 29,
     "fields_pending": 0,
-    "fields_no_data": 77,
+    "fields_no_data": 83,
     "fields_not_applicable": 0
   }
 }
