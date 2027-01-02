@@ -89,6 +89,7 @@
         // a source that no field uses is a leftover and should be removed
         var used = {};
         ids.forEach(function (id) {
+            if (typeof data.drugs[id].label_source === 'string') used[data.drugs[id].label_source] = true;
             FIELDS.forEach(function (k) {
                 var f = data.drugs[id][k];
                 if (f && typeof f.source === 'string') used[f.source] = true;
