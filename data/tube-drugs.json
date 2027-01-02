@@ -146,6 +146,16 @@
       "revision": "09/10/2025",
       "read": "2027-01-02",
       "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-cefixime-200": {
+      "type": "uk_smpc",
+      "title": "Suprax Tablets 200 mg - Summary of Product Characteristics",
+      "holder": "Mercury Pharmaceuticals Ltd",
+      "pl": "PL 12762/0684",
+      "url": "https://www.medicines.org.uk/emc/product/15047/smpc",
+      "revision": "7 July 2026",
+      "read": "2027-01-02",
+      "note": "The oral label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -161,7 +171,8 @@
     "amoxicillin-clavulanate",
     "sultamicillin",
     "cephalexin",
-    "amoxicillin"
+    "amoxicillin",
+    "cefixime"
   ],
   "drugs": {
     "levofloxacin": {
@@ -826,13 +837,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "cefixime": {
+      "id": "cefixime",
+      "generic_name": "Cefixime",
+      "in_module": "oral",
+      "form_read": "Tablet 200 mg (film-coated)",
+      "label_source": "tube-smpc-cefixime-200",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here gives no instruction on crushing, opening or dispersing this form. That is a silence, not permission."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry these oral forms for the drug: Tablet 200 mg (film-coated); Capsule 200 mg and 400 mg; Powder for oral suspension 100 mg/5 mL and 200 mg/5 mL. Of those, Powder for oral suspension 100 mg/5 mL and 200 mg/5 mL could be considered where a tablet cannot be swallowed — a cross-reference, not a label statement about tubes.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 13,
-    "fields_verified": 26,
+    "drugs": 14,
+    "fields_verified": 27,
     "fields_pending": 0,
-    "fields_no_data": 65,
+    "fields_no_data": 71,
     "fields_not_applicable": 0
   }
 }
