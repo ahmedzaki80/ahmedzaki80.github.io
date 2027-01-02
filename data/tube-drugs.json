@@ -358,6 +358,14 @@
       "url": "https://www.medicines.org.uk/emc/product/6346/smpc",
       "read": "2027-01-02",
       "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-imipenem-fda": {
+      "type": "fda_label",
+      "title": "PRIMAXIN IV (imipenem and cilastatin sodium) for injection - US prescribing information",
+      "holder": "Merck Sharp & Dohme LLC",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f41d8abd-7792-4918-1b93-bd83ea01955e",
+      "read": "2027-01-02",
+      "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -395,7 +403,8 @@
     "piperacillin-tazobactam",
     "ceftriaxone",
     "cefepime",
-    "ceftazidime"
+    "ceftazidime",
+    "imipenem-cilastatin"
   ],
   "drugs": {
     "levofloxacin": {
@@ -2162,13 +2171,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "imipenem-cilastatin": {
+      "id": "imipenem-cilastatin",
+      "generic_name": "Imipenem / Cilastatin",
+      "in_module": "intravenous",
+      "form_read": "Powder for solution for infusion",
+      "label_source": "tube-imipenem-fda",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "not_applicable",
+        "note": "This record is a powder for solution for infusion: there is no solid oral form to crush, open or disperse. The question does not arise for this presentation."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube. For an infusion that silence is expected, and it is recorded rather than read as permission."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume for tube administration."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry no oral form for this drug, so there is nothing here to point to as an alternative.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 35,
-    "fields_verified": 50,
+    "drugs": 36,
+    "fields_verified": 51,
     "fields_pending": 0,
-    "fields_no_data": 189,
-    "fields_not_applicable": 6
+    "fields_no_data": 194,
+    "fields_not_applicable": 7
   }
 }
