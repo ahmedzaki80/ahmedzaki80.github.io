@@ -71,6 +71,15 @@
         ok('summary: not-applicable count matches the entries', data.summary.fields_not_applicable === na,
             data.summary.fields_not_applicable + ' vs ' + na);
 
+        if (data.coverage) {
+            ok('coverage: the intravenous count covers every intravenous record',
+                data.coverage.intravenous_covered <= data.coverage.intravenous_records,
+                data.coverage.intravenous_covered + '/' + data.coverage.intravenous_records);
+            ok('coverage: the oral count covers every oral record',
+                data.coverage.oral_covered <= data.coverage.oral_records,
+                data.coverage.oral_covered + '/' + data.coverage.oral_records);
+        }
+
         Object.keys(data.sources).forEach(function (id) {
             var s = data.sources[id];
             if (s.type === 'internal_cross_reference') {

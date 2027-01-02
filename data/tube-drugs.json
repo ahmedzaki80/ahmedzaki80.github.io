@@ -3833,5 +3833,12 @@
     "fields_pending": 0,
     "fields_no_data": 331,
     "fields_not_applicable": 31
+  },
+  "coverage": {
+    "intravenous_records": 41,
+    "intravenous_covered": 41,
+    "oral_records": 22,
+    "oral_covered": 22,
+    "note": "Read from the two module data files when this file was written, so the page can state how much of the module it covers without a typed number."
   }
 }

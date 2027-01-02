@@ -114,10 +114,20 @@
         var host = document.getElementById('tubeCounts');
         if (!host || !data.summary) return;
         var s = data.summary;
+        var cov = data.coverage;
+        var coverage = '';
+        if (cov) {
+            coverage = ' That is ' + cov.intravenous_covered + ' of the ' + cov.intravenous_records +
+                ' intravenous records and ' + cov.oral_covered + ' of the ' + cov.oral_records +
+                ' oral records' + (cov.intravenous_covered === cov.intravenous_records && cov.oral_covered === cov.oral_records
+                    ? ', so the section covers the whole module.' : ', so part of the module is still to come.');
+        }
         host.textContent = s.drugs + (s.drugs === 1 ? ' drug is' : ' drugs are') + ' recorded: ' +
             s.fields_verified + ' fields the label states, ' +
             s.fields_no_data + ' where the label read says nothing on the point' +
-            (s.fields_pending ? ', ' + s.fields_pending + ' still open because the part of the label that would carry them was not in the document read here' : '') + '.';
+            (s.fields_pending ? ', ' + s.fields_pending + ' still open because the part of the label that would carry them was not in the document read here' : '') +
+            (s.fields_not_applicable ? ', ' + s.fields_not_applicable + ' not applicable (an infusion has no solid form to crush)' : '') + '.' +
+            coverage;
     }
 
     function boot() {
