@@ -571,6 +571,13 @@
       "revision": "03/06/2026",
       "read": "2027-01-02",
       "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
+    },
+    "tube-smpc-zavicefta-2-05": {
+      "type": "uk_smpc",
+      "title": "Zavicefta 2 g/0.5 g powder for concentrate for solution for infusion - Summary of Product Characteristics",
+      "url": "https://www.medicines.org.uk/emc/product/2465/smpc",
+      "read": "2027-01-02",
+      "note": "The label for this presentation, re-read on 2027-01-02 for the tube section."
     }
   },
   "drug_order": [
@@ -633,7 +640,8 @@
     "clarithromycin",
     "thiamphenicol",
     "lincomycin",
-    "rifampicin"
+    "rifampicin",
+    "ceftazidime-avibactam"
   ],
   "drugs": {
     "levofloxacin": {
@@ -3651,13 +3659,63 @@
         "status": "verified",
         "section": "cross-reference to this site's own records, not the label"
       }
+    },
+    "ceftazidime-avibactam": {
+      "id": "ceftazidime-avibactam",
+      "generic_name": "Ceftazidime / avibactam",
+      "in_module": "intravenous",
+      "form_read": "Powder for concentrate for solution for infusion",
+      "label_source": "tube-smpc-zavicefta-2-05",
+      "crushing": {
+        "value": null,
+        "source": null,
+        "status": "not_applicable",
+        "note": "This record is a powder for solution for infusion: there is no solid oral form to crush, open or disperse. The question does not arise for this presentation."
+      },
+      "tube_route": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not mention a nasogastric tube, a gastrostomy or administration through a feeding tube. For an infusion that silence is expected, and it is recorded rather than read as permission."
+      },
+      "feed_interaction": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here does not name enteral feed as an interaction or as a binding problem."
+      },
+      "flush": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no water flush volume for tube administration."
+      },
+      "dose_adjustment": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here states no dose adjustment for tube administration."
+      },
+      "hazards": {
+        "value": null,
+        "source": null,
+        "status": "no_data",
+        "note": "The label read here names no hazard specific to tube administration."
+      },
+      "last_verified": "2027-01-02",
+      "alternative_form": {
+        "value": "This site's records carry no oral form for this drug, so there is nothing here to point to as an alternative.",
+        "source": "module-cross-reference",
+        "status": "verified",
+        "section": "cross-reference to this site's own records, not the label"
+      }
     }
   },
   "summary": {
-    "drugs": 60,
-    "fields_verified": 76,
+    "drugs": 61,
+    "fields_verified": 77,
     "fields_pending": 0,
-    "fields_no_data": 316,
-    "fields_not_applicable": 28
+    "fields_no_data": 321,
+    "fields_not_applicable": 29
   }
 }
